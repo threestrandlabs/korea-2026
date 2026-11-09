@@ -151,6 +151,7 @@
         '<span class="pinlinks">' +
         '<a class="pinlink" href="' + esc(pinKakaoUrl(p)) + '" target="_blank" rel="noopener">Kakao</a>' +
         '<a class="pinlink" href="' + esc(pinNaverUrl(p)) + '" target="_blank" rel="noopener">Naver</a>' +
+        '<a class="pinlink" href="https://www.google.com/maps/search/?api=1&query=' + p.lat + ',' + p.lng + '" target="_blank" rel="noopener">Google</a>' +
         '</span>' +
         '</li>';
     }).join('');
@@ -336,10 +337,16 @@
     if (!fl) return '';
     var opts = (fl.options || []).map(function (o) {
       var link = o.link ? '<a class="extlink" href="' + esc(o.link) + '" target="_blank" rel="noopener">Check flights ↗</a>' : '';
+      var title = (o.option === 'Booked' || !o.option) ?
+        ('<b>' + esc(o.airline) + '</b>') :
+        ('<b>Option ' + esc(o.option) + ': ' + esc(o.airline) + '</b>');
+      var badge = o.booking_status ? (' ' + badgeHtml(o.booking_status)) : '';
       return '' +
         '<div class="opt">' +
-        '<b>Option ' + esc(o.option) + ': ' + esc(o.airline) + '</b>' +
-        '<span class="note">' + esc(o.type || '') + '</span>' +
+        '<div class="row" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;">' +
+        title + badge +
+        '</div>' +
+        '<span class="note">' + esc(o.type || '') + (o.flight_numbers ? ' · ' + esc(o.flight_numbers) : '') + '</span>' +
         '<div class="kvs">' +
         '<div><span>Outbound</span>' + esc(o.outbound && (o.outbound.dep + ' → ' + o.outbound.arr) || 'TBD') + '</div>' +
         '<div><span>Return</span>' + esc(o.return && (o.return.dep + ' → ' + o.return.arr) || 'TBD') + '</div>' +
@@ -357,11 +364,68 @@
       '<h2 style="margin:0;">Flights</h2>' + badgeHtml(fl.booking_status) +
       '</div>' +
       '<div class="subcard">' +
-      '<span class="note">Airline decision: ' + esc(fl.airline_decision || 'TBD') + ' · Budget cap: ' + esc(fl.budget_cap || 'TBD') + '</span>' +
+      '<span class="note">Airline decision: ' + esc(fl.airline_decision || 'TBD') + (fl.budget_cap ? ' · Budget cap: ' + esc(fl.budget_cap) : '') + '</span>' +
       '<div class="optlist">' + (opts || emptyState('No flight options yet', 'Flight search results will show up here.', 0)) + '</div>' +
       '<span class="note">' + esc(fl.source || '') + '</span>' +
       '</div>' +
       '</section>';
+  }
+
+  function renderStayCard(title, leg) {
+    if (!leg) return '';
+    var dates = '';
+    if (leg.check_in && leg.check_out) {
+      dates = fmtDateLong(leg.check_in.slice(0, 10)) + ' – ' + fmtDateLong(leg.check_out.slice(0, 10)) + ' (' + (leg.nights || 3) + ' nights)';
+    }
+    var times = [];
+    if (leg.check_in && leg.check_in.length > 10) times.push('Check-in: ' + leg.check_in.slice(11));
+    if (leg.check_out && leg.check_out.length > 10) times.push('Check-out: ' + leg.check_out.slice(11));
+
+    var kvs = [];
+    if (dates) kvs.push('<div><span>Dates</span>' + esc(dates) + '</div>');
+    if (times.length) kvs.push('<div><span>Times</span>' + esc(times.join(', ')) + '</div>');
+    if (leg.station) kvs.push('<div><span>Nearest station</span>' + esc(leg.station) + '</div>');
+    if (leg.provisional_transport_hub) kvs.push('<div><span>Transport hub</span>' + esc(leg.provisional_transport_hub) + '</div>');
+    if (leg.requirements) kvs.push('<div><span>Requirements</span>' + esc(leg.requirements) + '</div>');
+
+    return '' +
+      '<div class="subcard">' +
+      '<div class="row" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;">' +
+      '<h3 style="margin:0;">' + esc(title) + '</h3>' + badgeHtml(leg.booking_status || leg.decision) +
+      '</div>' +
+      '<div class="hotelcard">' +
+      '<div class="row" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;">' +
+      '<b>' + esc(leg.name) + '</b>' +
+      '</div>' +
+      (leg.area && leg.area !== leg.name ? '<span class="note">' + esc(leg.area) + '</span>' : '') +
+      '<div class="kvs">' + kvs.join('') + '</div>' +
+      (leg.station_note ? '<span class="note">🚇 ' + esc(leg.station_note) + '</span>' : '') +
+      (leg.note ? '<span class="note">' + esc(leg.note) + '</span>' : '') +
+      '</div>' +
+      '</div>';
+  }
+
+  function renderAreaRecommendations(recs) {
+    if (!recs || !recs.length) return '';
+    var items = recs.map(function (r) {
+      if (r.recommendation) {
+        return '<div class="opt" style="border-style:solid;"><b>💡 Recommendation</b><p style="margin:4px 0 0;">' + esc(r.recommendation) + '</p></div>';
+      }
+      return '' +
+        '<div class="opt">' +
+        '<b>' + esc(r.area) + '</b>' +
+        '<div class="kvs">' +
+        '<div><span>Pros</span>' + esc(r.pros) + '</div>' +
+        '<div><span>Cons</span>' + esc(r.cons) + '</div>' +
+        '<div><span>Fit</span>' + esc(r.fit) + '</div>' +
+        '</div>' +
+        '</div>';
+    }).join('');
+    return '' +
+      '<div class="subcard">' +
+      '<h3 style="margin:0;">Last-leg area recommendations</h3>' +
+      '<div class="optlist">' + items + '</div>' +
+      '</div>';
   }
 
   function renderHotelGroup(label, g) {
@@ -398,6 +462,21 @@
   function renderHotels() {
     var h = DATA.hotels;
     if (!h) return '';
+    if (h.seoul_first_leg) {
+      var recs = (DATA.overview && DATA.overview.last_leg_area_recommendations) || [];
+      return '' +
+        '<section class="card sec">' +
+        '<div class="row" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;">' +
+        '<h2 style="margin:0;">Stays</h2>' + badgeHtml(h.booking_status) +
+        '</div>' +
+        '<span class="note">' + esc(h.price_basis || '') + '</span>' +
+        renderStayCard('Leg 1: Seoul (13–16 Dec · 3 nights)', h.seoul_first_leg) +
+        renderStayCard('Leg 2: Busan (16–19 Dec · 3 nights)', h.busan) +
+        renderStayCard('Leg 3: Seoul (19–22 Dec · 3 nights)', h.seoul_last_leg) +
+        renderAreaRecommendations(recs) +
+        (h.shortlist_archived && h.shortlist_archived.note ? '<span class="note">' + esc(h.shortlist_archived.note) + '</span>' : '') +
+        '</section>';
+    }
     return '' +
       '<section class="card sec">' +
       '<div class="row" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;">' +
@@ -411,29 +490,41 @@
   }
 
   // ---------- overview: all places ----------
+  function googleRouteUrl(pins) {
+    if (!pins || !pins.length) return '';
+    var valid = pins.filter(function (p) { return p.lat != null && p.lng != null; });
+    if (!valid.length) return '';
+    if (valid.length === 1) {
+      return 'https://www.google.com/maps/search/?api=1&query=' + valid[0].lat + ',' + valid[0].lng;
+    }
+    return 'https://www.google.com/maps/dir/' + valid.map(function (p) {
+      return p.lat + ',' + p.lng;
+    }).join('/');
+  }
+
   function renderAllPlaces() {
     var ap = DATA.overview && DATA.overview.all_places;
     if (!ap) return '';
     var seoul = ap.seoul, busan = ap.busan;
-    var seoulMaps = '' +
-      '<div class="mapsrow">' +
-      mapFigure(seoul.map_image, 'Seoul · all places') +
-      mapFigure(seoul.region_map_image, 'Seoul region · out-of-town places (airport, rail park, Everland)') +
-      '</div>';
-    var busanMaps = '<div class="mapsrow">' + mapFigure(busan.map_image, 'Busan · all places') + '</div>';
+    var seoulUrl = seoul ? googleRouteUrl(seoul.pins) : '';
+    var busanUrl = busan ? googleRouteUrl(busan.pins) : '';
+    var seoulLink = seoulUrl ?
+      '<div class="maplink-row"><a class="btn" href="' + esc(seoulUrl) + '" target="_blank" rel="noopener">🗺️ Open Seoul route in Google Maps ↗</a></div>' : '';
+    var busanLink = busanUrl ?
+      '<div class="maplink-row"><a class="btn" href="' + esc(busanUrl) + '" target="_blank" rel="noopener">🗺️ Open Busan route in Google Maps ↗</a></div>' : '';
     return '' +
       '<section class="card sec">' +
       '<h2>🗺️ All places</h2>' +
       '<div class="placesblock">' +
       '<h3>Seoul</h3>' +
       (seoul.note ? '<p class="note">' + esc(seoul.note) + '</p>' : '') +
-      seoulMaps +
+      seoulLink +
       renderPinList(seoul.pins) +
       '</div>' +
       '<div class="placesblock">' +
       '<h3>Busan</h3>' +
       (busan.note ? '<p class="note">' + esc(busan.note) + '</p>' : '') +
-      busanMaps +
+      busanLink +
       renderPinList(busan.pins) +
       '</div>' +
       '</section>';
@@ -586,6 +677,29 @@
       '</div>';
   }
 
+  function renderNightViewAlternatives(alts) {
+    if (!alts || !alts.length) return '';
+    var items = alts.map(function (item) {
+      var isBanpo = /banpo/i.test(item);
+      var prefixMatch = item.match(/^([^:]+:)(.*)$/);
+      var textHtml = prefixMatch ?
+        ('<b>' + esc(prefixMatch[1]) + '</b>' + esc(prefixMatch[2])) :
+        esc(item);
+      if (isBanpo) {
+        return '<p class="planb-caution">❄️ ' + textHtml + '</p>';
+      }
+      return '<p>' + textHtml + '</p>';
+    }).join('');
+
+    return '' +
+      '<details class="planb night-views" open>' +
+      '<summary>🌃 Night view alternatives</summary>' +
+      '<div class="planb-body">' +
+      items +
+      '</div>' +
+      '</details>';
+  }
+
   function renderDay(day) {
     var rate = DATA.meta.exchange_rate.krw_per_sgd;
     var total = sumCost(day.stops);
@@ -602,6 +716,10 @@
     var dirsHtml = (day.directions && day.directions.length) ?
       day.directions.map(renderDirection).join('') :
       emptyState('No directions yet', 'Getting-around steps for ' + day.date_label + ' will show up here.', day.day - 1);
+
+    var mapRouteUrl = googleRouteUrl(day.map_pins);
+    var dayMapLink = mapRouteUrl ?
+      '<div class="maplink-row"><a class="btn" href="' + esc(mapRouteUrl) + '" target="_blank" rel="noopener">🗺️ Open route in Google Maps ↗</a></div>' : '';
 
     return '' +
       '<section class="card dayhead">' +
@@ -625,10 +743,11 @@
       '<section class="card tlcard">' +
       '<h3>Timeline</h3>' +
       '<div>' + stopsHtml + '</div>' +
+      renderNightViewAlternatives(day.night_view_alternatives) +
       '</section>' +
       '<section class="card dircard">' +
       '<h3>Getting around</h3>' +
-      mapFigure(day.map_image, 'Day ' + day.day + ' map') +
+      dayMapLink +
       '<div>' + dirsHtml + '</div>' +
       '</section>' +
       renderPlanB(day.plan_b);
@@ -642,6 +761,9 @@
       '';
     var dirsHtml = (pb.directions && pb.directions.length) ? pb.directions.map(renderDirection).join('') : '';
     var subline = [pb.area, pb.walking, pb.rides].filter(Boolean).map(esc).join(' · ');
+    var summaries = '' +
+      (pb.rail_bike_summary ? '<div class="othernote"><b>Gangchon Rail Park (Option A):</b><p>' + esc(pb.rail_bike_summary) + '</p></div>' : '') +
+      (pb.everland_summary ? '<div class="othernote"><b>Everland (Option B):</b><p>' + esc(pb.everland_summary) + '</p></div>' : '');
     var extraLists = '' +
       (pb.other_ways_to_get_there && pb.other_ways_to_get_there.length ?
         '<div class="othernote"><b>Other ways there:</b><ul>' +
@@ -649,24 +771,23 @@
         '</ul></div>' : '') +
       (pb.notes && pb.notes.length ?
         '<div class="othernote"><ul>' + pb.notes.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>' : '');
+
+    var tlSection = stopsHtml ?
+      '<section class="card tlcard planbtl"><h3>Plan B timeline</h3><div>' + stopsHtml + '</div></section>' : '';
+    var dirSection = dirsHtml ?
+      '<section class="card dircard planbdir"><h3>Plan B: getting around</h3><div>' + dirsHtml + '</div>' + extraLists + '</section>' : '';
+
     return '' +
       '<section class="card planbday">' +
       '<div class="planbday-badge">🔀 ' + esc(pb.label) + ' — pick one for the day</div>' +
       '<h2 class="planbday-title">' + esc(pb.title) + '</h2>' +
       (pb.summary ? '<p class="note">' + esc(pb.summary) + '</p>' : '') +
       (subline ? '<p class="note">' + subline + '</p>' : '') +
+      summaries +
       heroPhotoHtml(pb.hero_photo) +
       '</section>' +
-      '<section class="card tlcard planbtl">' +
-      '<h3>Plan B timeline</h3>' +
-      '<div>' + stopsHtml + '</div>' +
-      '</section>' +
-      '<section class="card dircard planbdir">' +
-      '<h3>Plan B: getting around</h3>' +
-      mapFigure(pb.map_image, pb.label + ' map') +
-      '<div>' + dirsHtml + '</div>' +
-      extraLists +
-      '</section>';
+      tlSection +
+      dirSection;
   }
 
   // ---------- footer ----------
