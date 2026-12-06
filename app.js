@@ -423,7 +423,7 @@
     }).join('');
     return '' +
       '<div class="subcard">' +
-      '<h3 style="margin:0;">Last-leg area recommendations</h3>' +
+      '<h3 style="margin:0;">Last-leg area (chosen / considered)</h3>' +
       '<div class="optlist">' + items + '</div>' +
       '</div>';
   }

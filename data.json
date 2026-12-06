@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Korea trip: Seoul + Busan, 13–22 Dec 2026",
-    "generated": "2026-10-26 (SGT), updated 2026-11-10 (SGT) — night views",
+    "generated": "2026-10-26 (SGT), updated 2026-12-06 (SGT) — last-leg stay booked, Busan Station transfer, KE passenger perks",
     "sources": {},
     "exchange_rate": {
       "krw_per_sgd": 1037,
@@ -9,21 +9,22 @@
       "basis": "exa.ai SGDKRW 1,037.21; Korean bank reference 1,037.36"
     },
     "caveats": [
-      "Seoul 13–16 Dec: Seochon hanok Airbnb booked (Seochon (Ogin-dong), near Gyeongbokgung Station). Check-in 16:00, check-out 12:00.",
-      "Busan 16–19 Dec: stay booked in Cheonghak-dong, Yeongdo. Check-in 15:00, check-out 11:00. No subway on Yeongdo; use taxi/bus to Nampo (Line 1).",
-      "Seoul 19–22 Dec: last-leg stay NOT booked. Directions use Seoul Station as a neutral hub until chosen.",
+      "All 3 stays are booked Airbnbs, shown at neighbourhood level: Seoul 13–16 Dec Seochon (Ogin-dong), near Gyeongbokgung Station (check-in 16:00, check-out 12:00); Busan 16–19 Dec Cheonghak-dong, Yeongdo (check-in 15:00, check-out 11:00, self check-in); Seoul 19–22 Dec Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7) (check-in 16:00, check-out 11:00).",
+      "Busan: no subway on Yeongdo. From Busan Station take a taxi (recommended with bags, about 15–20 min, ₩10,000–18,000 estimate) or bus 88 / 101 (also 88-1) toward Taejongdae; same in reverse on Day 7 checkout.",
+      "Days 7–10 directions start from Chungmuro. Namsan Tower (Day 8) is a short walk from the Myeongdong / Chungmuro stay. Day 10: checkout 11:00, leave about 13:15–13:30, AREX Express via Line 4 (3 stops) or airport bus 6015 from Chungmuro / Myeongdong.",
       "Flights booked: KE648 SIN→ICN 13 Dec 10:30–18:10; KE645 ICN→SIN 22 Dec 18:35→23 Dec 00:15. Party of 2.",
-      "Prices use ₩1,037 = S$1. Transport fares from official/reference sources (AREX, Korail); taxi amounts are estimates.",
+      "Korean Air passenger perks (non-Korean nationals; ticket bought via official Korean Air channels), valid until 31 Dec 2026 (KST): LOTTE Department Store Myeongdong Main Store, 1F Tax Refund Lounge next to Gucci (Day 7 afternoon 14:45–15:45 while waiting for check-in; Day 10 morning is the backup) and The Hyundai Seoul, Global Desk 6F (Day 9, 15:45–17:00, do this first so sunset is not rushed). Bring passport, the KE648 boarding pass and the Korean Air app.",
+      "Prices use ₩1,037 = S$1. Transport fares from official/reference sources (AREX, Korail, Busan city bus, Airport Limousine 6015); taxi amounts are estimates.",
       "Day maps: use the Google Maps route link on each day to explore pins and directions.",
       "Former Day 4 rail-bike / Everland options are preserved as optional Plan B on Day 8.",
       "Booking status legend: Booked / Not booked / Needs booking / No booking needed / TBD.",
-      "Night views added 10 Nov 2026 (SGT): Naksan (D2), Bugak Skyway (D3), Huinnyeoul sunset (D4), Busan Tower + Hwangnyeongsan alt (D5), Gwangalli bridge lights + alts (D6), Seoullo 7017 (D7), Namsan Tower (D8), last-leg alts (D9). Banpo rainbow fountain off in winter. Tower hours/prices verified Nov 2026 from Visit Seoul / operators; confirm nearer the date."
+      "Night views added 10 Nov 2026 (SGT): Naksan (D2), Bugak Skyway (D3), Huinnyeoul sunset (D4), Busan Tower + Hwangnyeongsan alt (D5), Gwangalli bridge lights + alts (D6), Seoullo 7017 (D7), Namsan Tower (D8, now close to the Chungmuro stay), last-leg alts (D9). Banpo rainbow fountain off in winter. Tower hours/prices verified Nov 2026 from Visit Seoul / operators; confirm nearer the date."
     ],
     "photos_note": "Photos are from Wikimedia Commons under free licences (CC0, public domain, KOGL Type 1, CC BY, CC BY-SA). Each photo lists its author, licence and source page. Resized and converted to WebP for this page; no other changes. Dish photos are examples, not the exact restaurant."
   },
   "overview": {
     "travellers": 2,
-    "traveller_note": "James + a friend; twin beds preferred (bed each). First Seoul and Busan stays booked; last-leg TBD.",
+    "traveller_note": "James + a friend; twin beds preferred (bed each). All three stays booked (Airbnb).",
     "dates": {
       "start": "2026-12-13",
       "end": "2026-12-22"
@@ -60,7 +61,7 @@
         "area": "Cheonghak-dong, Yeongdo",
         "check_in": "15:00",
         "check_out": "11:00",
-        "transport_note": "No subway on Yeongdo; taxi/bus to Nampo Stn (Line 1). Busan Station ~15–20 min by taxi."
+        "transport_note": "No subway on Yeongdo. Kakao T taxi from Busan Station about 15–20 min (estimate ₩10,000–18,000 / S$9.64–S$17.36). Or city bus 88 or 101 toward Taejongdae (Yeongdo-gu Office also lists 88-1) to Cheonghak Market or Yeongdo-gu Office; about 15–25 min; adult ₩1,550 card / ₩1,700 cash (S$1.49 / S$1.64). Confirm the stop on Kakao Map."
       },
       {
         "leg": "KTX Busan → Seoul",
@@ -71,19 +72,21 @@
         "booking_status": "Needs booking"
       },
       {
-        "leg": "Seoul — last-leg stay TBD",
+        "leg": "Seoul — Myeongdong / Chungmuro (booked)",
         "nights": 3,
         "from": "2026-12-19",
         "to": "2026-12-22",
-        "area": "TBD (see last_leg_area_recommendations)",
-        "booking_status": "Not booked"
+        "area": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
+        "check_in": "16:00",
+        "check_out": "11:00",
+        "booking_status": "Booked"
       },
       {
-        "leg": "AREX to Incheon T2 + KE645 home",
+        "leg": "To Incheon T2 (AREX Express or airport bus 6015) + KE645 home",
         "date": "2026-12-22",
         "weekday": "Tuesday",
-        "time": "Be at ICN ~15:30 for 18:35 departure",
-        "booking_status": "Flight booked; AREX no booking needed"
+        "time": "Be at ICN T2 ~15:30 for 18:35 departure",
+        "booking_status": "Flight booked; AREX and 6015 need no advance booking"
       }
     ],
     "all_places": {
@@ -135,10 +138,10 @@
           {
             "no": 4,
             "key": "seoul_lastleg",
-            "name": "Seoul, last-leg stay TBD",
-            "name_ko": "서울 후반 숙소 (미정)",
-            "lat": 37.55285,
-            "lng": 126.97257,
+            "name": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
+            "name_ko": "명동·충무로 (충무로역 7번 출구)",
+            "lat": 37.56123,
+            "lng": 126.99454,
             "days": [
               "Day 7",
               "Day 8",
@@ -634,34 +637,34 @@
         ]
       }
     },
-    "summary": "Seoul Seochon 13–16 Dec (3 nights, booked) → KTX Wed 16 Dec → Busan Yeongdo 16–19 Dec (3 nights, booked) → KTX Sat 19 Dec → Seoul last-leg TBD 19–22 Dec (3 nights) → AREX to ICN for KE645 at 18:35.",
+    "summary": "Seoul Seochon 13–16 Dec (3 nights, booked Airbnb) → KTX Wed 16 Dec → Busan Yeongdo 16–19 Dec (3 nights, booked Airbnb) → KTX Sat 19 Dec → Seoul Myeongdong / Chungmuro 19–22 Dec (3 nights, booked Airbnb) → AREX Express or airport bus 6015 to ICN for KE645 at 18:35.",
     "last_leg_area_recommendations": [
       {
-        "area": "Hongdae / Sangsu",
-        "pros": "Matches the shopping/café Day 9 plan; AREX all-stop from Hongik Univ. to ICN; lively food scene; good twin-studio/Airbnb stock.",
-        "cons": "Can be noisy at night; further from classic Myeongdong souvenir shops.",
-        "fit": "Best match if Day 9 stays Hongdae/Mangwon-focused. You had already liked a Sangsu Airbnb earlier."
+        "area": "Myeongdong / Chungmuro (booked)",
+        "pros": "3 min from Chungmuro Station Exit 7 (Line 3/4); Namsan cable car is a short walk via Myeongdong; easy Day 10 exit (Line 4 to Seoul Station + AREX Express, or airport bus 6015 from Chungmuro/Myeongdong); dense shopping and LOTTE Myeongdong perk on the doorstep; farewell dinner in Myeongdong is a short walk home.",
+        "cons": "Touristy and busy compared with Sangsu or Seongsu.",
+        "fit": "Booked 19–22 Dec. Check-in 16:00, check-out 11:00."
       },
       {
-        "area": "Myeongdong / Seoul Station edge",
-        "pros": "Easiest airport exit (walk/short hop to AREX Express at Seoul Station); dense shopping; simple with luggage on Day 10.",
-        "cons": "Touristy and busy; less neighbourhood feel than Sangsu or Seongsu.",
-        "fit": "Safest logistics pick for the 18:35 flight."
+        "area": "Hongdae / Sangsu (considered, not used)",
+        "pros": "Would have sat on the Day 9 shopping/café doorstep; AREX all-stop from Hongik Univ.",
+        "cons": "Can be noisy at night; further from Namsan and the Day 10 AREX Express.",
+        "fit": "Earlier shortlist favourite; not needed once the Chungmuro stay was booked."
       },
       {
-        "area": "Seongsu",
-        "pros": "Trendy cafés and concept stores sit on Day 8’s doorstep; newer loft-style stays with space for two beds.",
-        "cons": "Longer trip to ICN (Line 2 + AREX); Sundays can be crowded.",
-        "fit": "Strong if you want the last leg to feel different from Seochon’s heritage vibe."
+        "area": "Seongsu (considered, not used)",
+        "pros": "Trendy cafés on Day 8’s doorstep.",
+        "cons": "Longer trip to ICN.",
+        "fit": "Nice contrast with Seochon, but weaker for the 18:35 flight."
       },
       {
-        "area": "Euljiro / Jongno",
-        "pros": "Central; vintage cafés and late-night food; reasonable access to Seoul Station.",
-        "cons": "Overlaps a bit with your first-leg Jongno days; shopping is more niche than Hongdae/Seongsu.",
-        "fit": "Fine compromise if you want quiet-central without Myeongdong crowds."
+        "area": "Euljiro / Jongno (considered, not used)",
+        "pros": "Central; reasonable access to Seoul Station.",
+        "cons": "Overlaps a bit with the first-leg Jongno days.",
+        "fit": "Was a quiet-central compromise."
       },
       {
-        "recommendation": "Hongdae / Sangsu first, Myeongdong / Seoul Station edge as the logistics backup. Both support twin beds and the restructured last-leg shopping days; Hongdae makes Day 9 effortless, Myeongdong makes Day 10 effortless."
+        "recommendation": "Chosen and booked: Myeongdong / Chungmuro Airbnb. Namsan Tower is now a short walk or cable-car hop from the stay; Day 10 is Line 4 (3 stops) to Seoul Station + AREX Express, or airport limousine 6015 from Chungmuro / Myeongdong."
       }
     ]
   },
@@ -696,8 +699,8 @@
     ]
   },
   "hotels": {
-    "booking_status": "Partial — 2 of 3 stays booked",
-    "price_basis": "Booked stays: prices on the booking confirmations (not re-listed here). Last-leg TBD.",
+    "booking_status": "All 3 stays booked (Airbnb)",
+    "price_basis": "Booked stays: prices not re-listed here.",
     "seoul_first_leg": {
       "decision": "Booked",
       "name": "Seochon (Ogin-dong), near Gyeongbokgung Station",
@@ -715,22 +718,22 @@
       "nights": 3,
       "check_in": "2026-12-16 15:00",
       "check_out": "2026-12-19 11:00",
-      "station_note": "No subway on Yeongdo; taxi/bus to Nampo Station (Line 1) across Yeongdo Bridge. Busan Station ~15–20 min by taxi.",
+      "station_note": "No subway on Yeongdo. Kakao T from Busan Station typically 15–20 min (estimate ₩10,000–18,000 / S$9.64–S$17.36). Or city bus 88 or 101 toward Taejongdae (Yeongdo-gu Office also lists 88-1) from Busan Station; get off at Cheonghak Market or Yeongdo-gu Office; about 15–25 min; adult ₩1,550 card / ₩1,700 cash. Confirm the exact bus stop on Kakao Map.",
+      "note": "Self check-in.",
       "booking_status": "Booked"
     },
     "seoul_last_leg": {
-      "decision": "TBD",
-      "name": "Seoul, last-leg stay TBD",
-      "area": "TBD — see overview.last_leg_area_recommendations",
+      "decision": "Booked",
+      "name": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
+      "area": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
       "nights": 3,
-      "check_in": "2026-12-19",
-      "check_out": "2026-12-22",
-      "requirements": "2 people, bed each; good shopping/food; easy path to ICN on 22 Dec",
-      "booking_status": "Not booked",
-      "provisional_transport_hub": "Seoul Station"
+      "check_in": "2026-12-19 16:00",
+      "check_out": "2026-12-22 11:00",
+      "station": "Chungmuro Station (Line 3 / 4), Exit 7 — 3-minute walk",
+      "booking_status": "Booked"
     },
     "shortlist_archived": {
-      "note": "Earlier Myeongdong/Hongdae/Seomyeon shortlists from Oct are archived in backup-2026-11-10; first two legs are now booked."
+      "note": "Earlier last-leg shortlists (Myeongdong, Hongdae, Seomyeon) are retired; all three stays are now booked. Area comparison above is kept as context."
     }
   },
   "days": [
@@ -814,7 +817,7 @@
           "cost_krw": null,
           "vs_singapore": null,
           "booking_status": "Booked",
-          "booking_note": "Check-in 16:00 / check-out 12:00. Address for travellers: Seochon (Ogin-dong), near Gyeongbokgung Station. 13–16 Dec (3 nights).",
+          "booking_note": "Check-in 16:00 / check-out 12:00. Seochon (Ogin-dong), near Gyeongbokgung Station. 13–16 Dec (3 nights).",
           "photos": []
         },
         {
@@ -1628,9 +1631,9 @@
       "area": "Seochon → KTX → Yeongdo (Cheonghak-dong) + Huinnyeoul / Nampo",
       "title": "KTX to Busan, Yeongdo check-in, cliff village",
       "walking": "About 3–5 km walking (estimate)",
-      "rides": "1 KTX + 2–3 taxis",
+      "rides": "1 KTX + taxi or bus to Yeongdo + local taxis",
       "note": "Travel day. Rail-bike / Everland day-trips from the old plan move to an optional last-leg Plan B (see Day 8).",
-      "planning_summary": "Checkout Seochon by 12:00 → Seoul Station → midday KTX (₩54,400 pp, ~2.5 h) → taxi to Yeongdo Cheonghak-dong (check-in 15:00) → Huinnyeoul Culture Village → optional Jagalchi dinner across the bridge.",
+      "planning_summary": "Checkout Seochon by 12:00 → Seoul Station → midday KTX (₩54,400 pp, ~2.5 h) → Kakao T (or bus 88/101) to Yeongdo Cheonghak-dong (check-in 15:00, self check-in) → Huinnyeoul Culture Village → optional Jagalchi dinner across the bridge.",
       "hero_photo": {
         "key": "jagalchi"
       },
@@ -1692,16 +1695,16 @@
           "emoji": "🚕",
           "place": "Busan Station → Yeongdo check-in",
           "type": "hotel",
-          "description": "Taxi about 15–20 min to Cheonghak-dong, Yeongdo. Yeongdo has no subway — Kakao T is the easy move with bags. Check-in from 15:00.",
+          "description": "Kakao T is easiest with bags: about 5 km across Yeongdo Bridge to Cheonghak-dong, Yeongdo. Typically 15–20 min in traffic (sometimes ~10 min in light traffic); estimate ₩10,000–18,000 (S$9.64–S$17.36). Bus option: city bus 88 or 101 toward Taejongdae from Busan Station (Yeongdo-gu Office also lists 88-1); get off at Cheonghak Market or Yeongdo-gu Office, then a short walk; about 15–25 min; adult ₩1,550 card / ₩1,700 cash (S$1.49 / S$1.64). Confirm the stop on Kakao Map. Yeongdo has no subway. Check-in from 15:00; self check-in.",
           "restaurant": null,
-          "cost_text": "Taxi estimate ₩12,000–18,000 (S$11.57–S$17.36)",
+          "cost_text": "Taxi estimate ₩10,000–18,000 (S$9.64–S$17.36); bus ₩1,550 card / ₩1,700 cash (S$1.49 / S$1.64)",
           "cost_krw": {
-            "min": 12000,
+            "min": 1550,
             "max": 18000
           },
           "vs_singapore": null,
           "booking_status": "Booked",
-          "booking_note": "Stay in Cheonghak-dong, Yeongdo. Check-in 15:00 / check-out 11:00. 16–19 Dec (3 nights).",
+          "booking_note": "Airbnb in Cheonghak-dong, Yeongdo. Check-in 15:00 / check-out 11:00, self check-in. 16–19 Dec (3 nights).",
           "photos": []
         },
         {
@@ -1837,15 +1840,19 @@
           "to": "Yeongdo stay (Cheonghak-dong)",
           "to_ko": "영도 청학동",
           "modes": [
-            "Taxi (Kakao T)"
+            "Taxi (Kakao T)",
+            "or city bus 88 / 101"
           ],
           "steps": [
-            "Kakao T to Cheonghak-dong, Yeongdo.",
-            "About 15–20 min depending on traffic."
+            "With bags, Kakao T is the easy move. About 5 km across Yeongdo Bridge to Cheonghak-dong, Yeongdo. Typically 15–20 min in traffic (sometimes ~10 min in light traffic). Fare estimate ₩10,000–18,000 (S$9.64–S$17.36).",
+            "Bus option: from Busan Station take city bus 88 or 101 toward Taejongdae (태종대). Yeongdo-gu Office also lists 88-1 from Busan Station to Yeongdo District Hall. Board on the Taejongdae-bound stop (often described as near Exit 7 — confirm the stop side on Kakao Map so you don’t go the wrong way).",
+            "Get off at Cheonghak Market (청학시장) or Yeongdo-gu Office / Yeongdo District Hall (영도구청), both in Cheonghak-dong, then a short walk. Check Kakao Map for the closest stop to the stay.",
+            "Bus ride about 15–25 min depending on traffic. Route 88 is roughly every 25 min on weekdays (longer on weekends); 101 is usually more frequent. Adult fare ₩1,550 (S$1.49) with a transit card, ₩1,700 (S$1.64) cash (Busan city bus fare, in effect since 6 Oct 2023).",
+            "City buses have limited bag space, so taxi is better with luggage. If the live route is unclear, check Kakao Map rather than guessing a stop."
           ],
-          "time": "15–20 min",
-          "fare": "Taxi estimate ₩12,000–18,000",
-          "check": "Taxi estimate.",
+          "time": "Taxi 15–20 min (sometimes ~10); bus 15–25 min",
+          "fare": "Taxi estimate ₩10,000–18,000 (S$9.64–S$17.36); bus ₩1,550 card / ₩1,700 cash (S$1.49 / S$1.64)",
+          "check": "Taxi fare is an estimate. Confirm the bus stop and headsign on Kakao Map before boarding.",
           "kakao_url": null,
           "naver_url": null
         },
@@ -2500,12 +2507,12 @@
       "weekday": "Saturday",
       "date_label": "Sat 19 Dec",
       "city": "Busan → Seoul",
-      "area": "Yeongdo → Busan Station → Seoul Station → last-leg stay TBD",
-      "title": "KTX back to Seoul, settle into last leg",
-      "walking": "About 2–3 km walking (estimate)",
-      "rides": "1 taxi + 1 KTX + local transfer TBD",
-      "note": "Transit day Busan → Seoul. Last-leg stay not booked yet — directions hub = Seoul Station until chosen. Night view: Seoullo 7017 (short). Banpo fountain off in winter.",
-      "planning_summary": "Checkout Yeongdo by 11:00 → taxi to Busan Station → midday KTX (~2.5 h, ₩54,400 pp) → Seoul Station → settle into last-leg stay (TBD) → optional Seoullo 7017 stroll by the station → dinner near the stay.",
+      "area": "Yeongdo → Busan Station → Seoul Station → Myeongdong / Chungmuro",
+      "title": "KTX back to Seoul, settle into Myeongdong",
+      "walking": "About 3–4 km walking (estimate)",
+      "rides": "1 taxi or bus + 1 KTX + Line 4 (or taxi)",
+      "note": "Transit day Busan → Seoul. Check-in at the Myeongdong / Chungmuro Airbnb is 16:00 — leave bags at Seoul Station or Myeongdong, then a light afternoon nearby (LOTTE Myeongdong KE perk, optional Seoullo 7017). Night view: Seoullo 7017 (short Line 4 hop) or Myeongdong / Namsangol lights. Banpo fountain off in winter.",
+      "planning_summary": "Checkout Yeongdo by 11:00 → taxi (or bus 88/101) to Busan Station → midday KTX (~2.5 h, ₩54,400 pp) → Seoul Station, leave bags → Line 4 to Chungmuro (3 stops) or taxi → LOTTE Myeongdong KE perk (1F Tax Refund Lounge) while waiting for 16:00 check-in → optional Seoullo 7017 → dinner in Myeongdong.",
       "hero_photo": {
         "key": "ktx"
       },
@@ -2515,7 +2522,7 @@
           "emoji": "🧳",
           "place": "Check out Yeongdo stay (by 11:00)",
           "type": "hotel",
-          "description": "Checkout by 11:00. Kakao T to Busan Station with bags.",
+          "description": "Checkout by 11:00. Kakao T to Busan Station with bags is easiest; bus 88/101 is the cheaper option.",
           "restaurant": null,
           "cost_text": null,
           "cost_krw": null,
@@ -2529,11 +2536,11 @@
           "emoji": "🚕",
           "place": "Yeongdo → Busan Station",
           "type": "transport",
-          "description": "Taxi about 15–20 min to Busan Station KTX.",
+          "description": "Kakao T typically 15–20 min (sometimes ~10 min in light traffic); estimate ₩10,000–18,000 (S$9.64–S$17.36). Bus option in reverse: Cheonghak Market or Yeongdo-gu Office, bus 88 or 101 (or 88-1) toward Busan Station (not Taejongdae); about 15–25 min; ₩1,550 card / ₩1,700 cash. Confirm direction on Kakao Map. Allow a buffer before the KTX.",
           "restaurant": null,
-          "cost_text": "Taxi estimate ₩12,000–18,000 (S$11.57–S$17.36)",
+          "cost_text": "Taxi estimate ₩10,000–18,000 (S$9.64–S$17.36); bus ₩1,550 card / ₩1,700 cash (S$1.49 / S$1.64)",
           "cost_krw": {
-            "min": 12000,
+            "min": 1550,
             "max": 18000
           },
           "vs_singapore": null,
@@ -2546,7 +2553,7 @@
           "emoji": "🚄",
           "place": "KTX Busan → Seoul",
           "type": "transport",
-          "description": "Late-morning KTX so you arrive Seoul Station early afternoon for last-leg check-in. ~2.5 h.",
+          "description": "Late-morning KTX so you arrive Seoul Station early afternoon. Check-in at Chungmuro is only at 16:00, so there is a relaxed gap for luggage storage and a light Myeongdong afternoon. ~2.5 h.",
           "restaurant": null,
           "cost_text": "₩54,400 (S$52.46) pp standard adult reference",
           "cost_krw": {
@@ -2564,40 +2571,57 @@
         },
         {
           "time": "14:30",
-          "emoji": "🏨",
-          "place": "Arrive Seoul Station → last-leg stay TBD",
-          "type": "hotel",
-          "description": "From Seoul Station, go to whatever last-leg stay you book (Hongdae/Sangsu, Myeongdong, Seongsu, or Euljiro — see recommendations). Until booked, treat Seoul Station as the transport hub.",
+          "emoji": "🚄",
+          "place": "Arrive Seoul Station — bags, then Chungmuro",
+          "type": "transport",
+          "description": "Check-in is 16:00, so leave bags first. At Seoul Station: staffed T-Luggage on B1 near Exit 1 (typically 09:00–22:00, Seoul Metropolitan Government / operator) or coin lockers / T-Locker (05:00–24:00; weekend first 4 hours about ₩3,100–6,100 / S$2.99–S$5.88 for S/M/L — confirm the posted rate; T-money or card). There is also T-Luggage at Myeong-dong Station B1 near Exits 9–10 if you would rather wander Myeongdong bag-free. Then Line 4 from Seoul Station to Chungmuro — 3 stops (Hoehyeon, Myeongdong, Chungmuro), about 6–8 min, standard subway fare ~₩1,550 (S$1.49). Use Exit 7; the stay is a 3-minute walk (public notes: neighbourhood and station only). Or a short taxi, estimate ₩8,000–12,000 (S$7.71–S$11.57), about 10–15 min.",
           "restaurant": null,
-          "cost_text": "Local transfer TBD by area",
-          "cost_krw": null,
+          "cost_text": "Subway ~₩1,550 (S$1.49); taxi estimate ₩8,000–12,000 (S$7.71–S$11.57); lockers extra",
+          "cost_krw": {
+            "min": 1550,
+            "max": 12000
+          },
           "vs_singapore": null,
-          "booking_status": "Not booked",
-          "booking_note": "Last-leg stay 19–22 Dec not decided. Placeholder base for directions: Seoul Station.",
+          "booking_status": "Booked",
+          "booking_note": "Myeongdong / Chungmuro Airbnb booked, 19–22 Dec. Check-in 16:00, check-out 11:00. Locker prices: confirm the board on the day.",
           "photos": []
         },
         {
-          "time": "16:00–18:00",
-          "emoji": "☕",
-          "place": "Easy settle-in afternoon",
+          "time": "14:45–15:45",
+          "emoji": "🛍️",
+          "place": "LOTTE Department Store Myeongdong — Korean Air perk",
           "type": "activity",
-          "description": "Unpack, nap, convenience-store snacks. No big agenda after the train.",
+          "description": "A short walk from the Chungmuro stay, and a relaxed way to use the gap before 16:00 check-in. Collect at the 1F Tax Refund Lounge next to Gucci; you get a LOTTE Tourist Membership Card. Perks: (a) an extra 7% shopping coupon on a single purchase of ₩300,000 or more (S$289) — some brands excluded; show the coupon before paying; (b) a ₩5,000 (S$4.82) food voucher for the Main Store Food Hall on spends of ₩20,000 or more (S$19.29); (c) a free OSULLOC matcha and milk soft-serve, redeemed at OSULLOC in the Main Building B1 Food Market. Korean Air international-passenger perk (non-Korean nationals only). The ticket must have been bought via the Korean Air website, app, service centre, or a regional office. Bring your foreign passport, your Korean Air boarding pass (keep the KE648 arrival boarding pass), and the Korean Air app. At the desk, complete the consent form and email verification. Valid until 31 Dec 2026 (KST). If this afternoon feels tight after the KTX, collect on Day 10 morning instead (backup) — you are still next door.",
+          "restaurant": null,
+          "cost_text": "Free to collect; shopping/food vouchers have spend thresholds",
+          "cost_krw": null,
+          "vs_singapore": null,
+          "booking_status": "No booking needed",
+          "booking_note": "Valid until 31 Dec 2026 (KST). Desk: 1F Tax Refund Lounge, LOTTE Department Store Myeongdong Main Store, next to Gucci. Backup: Day 10 morning before leaving for ICN.",
+          "photos": []
+        },
+        {
+          "time": "16:00",
+          "emoji": "🏨",
+          "place": "Check in — Myeongdong / Chungmuro Airbnb",
+          "type": "hotel",
+          "description": "Check-in from 16:00. 3-minute walk from Chungmuro Station Exit 7 (Line 3/4).",
           "restaurant": null,
           "cost_text": null,
           "cost_krw": null,
           "vs_singapore": null,
-          "booking_status": "No booking needed",
-          "booking_note": null,
+          "booking_status": "Booked",
+          "booking_note": "Booked 19–22 Dec. Check-in 16:00 / check-out 11:00.",
           "photos": []
         },
         {
           "time": "17:30–18:30",
           "emoji": "🌉",
-          "place": "Seoullo 7017 night stroll",
+          "place": "Optional Seoullo 7017 night stroll",
           "type": "activity",
-          "description": "Short elevated park walk right above Seoul Station — easy night lights without a long trip. Free. Good settle-in option before dinner near the last-leg stay. Banpo Bridge rainbow fountain is off in winter, so this is the low-effort Seoul evening pick.",
+          "description": "If you still have energy: Line 4 three stops back to Seoul Station and walk up onto Seoullo 7017 (free elevated park). Or do a shorter version in the 14:30–16:00 gap while bags are at Seoul Station, before heading to LOTTE / check-in. Nearby alternative: Namsangol Hanok Village, a short walk from Chungmuro, or just Myeongdong lights. Banpo Bridge rainbow fountain is off in winter — skip.",
           "restaurant": null,
-          "cost_text": "Free",
+          "cost_text": "Free (subway hop ~₩1,550 if you go back to Seoul Station)",
           "cost_krw": null,
           "vs_singapore": null,
           "booking_status": "No booking needed",
@@ -2607,10 +2631,10 @@
         {
           "time": "19:00",
           "emoji": "🍜",
-          "place": "Dinner near the last-leg stay",
+          "place": "Dinner in Myeongdong",
           "type": "meal",
-          "description": "Neighbourhood dinner once the stay is chosen.",
-          "restaurant": "TBD",
+          "description": "Easy neighbourhood dinner a short walk from the stay. No need to cross town after the transfer day.",
+          "restaurant": "TBD (Myeongdong)",
           "cost_text": "Estimate ₩15,000–35,000 (S$14.46–S$33.75) pp",
           "cost_krw": {
             "min": 15000,
@@ -2618,7 +2642,7 @@
           },
           "vs_singapore": null,
           "booking_status": "TBD",
-          "booking_note": "Depends on area.",
+          "booking_note": "Pick a place near Myeongdong / Chungmuro on the day.",
           "photos": []
         }
       ],
@@ -2650,10 +2674,10 @@
         {
           "order": 4,
           "key": "seoul_lastleg",
-          "name": "Seoul, last-leg stay TBD",
-          "name_ko": "서울 후반 숙소 (미정)",
-          "lat": 37.55285,
-          "lng": 126.97257
+          "name": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
+          "name_ko": "명동·충무로 (충무로역 7번 출구)",
+          "lat": 37.56123,
+          "lng": 126.99454
         },
         {
           "order": 5,
@@ -2672,14 +2696,17 @@
           "to": "Busan Station",
           "to_ko": "부산역",
           "modes": [
-            "Taxi"
+            "Taxi (Kakao T)",
+            "or city bus 88 / 101"
           ],
           "steps": [
-            "Kakao T with bags to Busan Station KTX."
+            "Checkout by 11:00. With bags, Kakao T to Busan Station KTX is the easy move — typically 15–20 min in traffic (sometimes ~10 min in light traffic). Fare estimate ₩10,000–18,000 (S$9.64–S$17.36).",
+            "Bus option (same routes in reverse): walk to Cheonghak Market or Yeongdo-gu Office and take bus 88 or 101 (or 88-1) toward Busan Station / the mainland — not toward Taejongdae. Ride about 15–25 min; adult ₩1,550 card / ₩1,700 cash. Confirm the stop and direction on Kakao Map.",
+            "Allow a buffer before your KTX; taxi is safer with luggage and a train to catch."
           ],
-          "time": "15–20 min",
-          "fare": "Taxi estimate ₩12,000–18,000",
-          "check": "Taxi estimate.",
+          "time": "Taxi 15–20 min (sometimes ~10); bus 15–25 min",
+          "fare": "Taxi estimate ₩10,000–18,000 (S$9.64–S$17.36); bus ₩1,550 card / ₩1,700 cash (S$1.49 / S$1.64)",
+          "check": "Taxi fare is an estimate. Confirm the bus direction on Kakao Map (Busan Station, not Taejongdae).",
           "kakao_url": null,
           "naver_url": null
         },
@@ -2705,46 +2732,49 @@
           "label": "C",
           "from": "Seoul Station",
           "from_ko": "서울역",
-          "to": "Last-leg stay TBD",
-          "to_ko": "서울 후반 숙소 (미정)",
+          "to": "Chungmuro stay / Myeongdong",
+          "to_ko": "충무로·명동",
           "modes": [
-            "TBD by area"
+            "Line 4",
+            "or taxi"
           ],
           "steps": [
-            "Hongdae/Sangsu: Line 2 or AREX all-stop toward Hongik Univ., or taxi.",
-            "Myeongdong / Seoul Station edge: walk or Line 4 one stop.",
-            "Seongsu: Line 2 via City Hall / Euljiro.",
-            "Euljiro/Jongno: Line 1 or 2 short hop."
+            "Leave bags at Seoul Station (T-Luggage B1 near Exit 1, 09:00–22:00, or T-Locker / coin lockers 05:00–24:00) — or take them with you and use T-Luggage at Myeong-dong Station (B1, Exits 9–10).",
+            "Line 4 toward Chungmuro / Sadang: three stops (Hoehyeon → Myeongdong → Chungmuro), about 6–8 min. Fare ~₩1,550 (S$1.49). Take Exit 7; the stay is a 3-minute walk.",
+            "Or taxi 10–15 min, estimate ₩8,000–12,000 (S$7.71–S$11.57).",
+            "LOTTE Department Store Myeongdong Main Store (1F Tax Refund Lounge next to Gucci) is a short walk from Chungmuro — collect the Korean Air perk before 16:00 check-in if you have energy."
           ],
-          "time": "15–40 min",
-          "fare": "TBD",
-          "check": "Update once stay is booked.",
+          "time": "6–8 min by Line 4; 10–15 min by taxi",
+          "fare": "Subway ~₩1,550 (S$1.49); taxi estimate ₩8,000–12,000 (S$7.71–S$11.57)",
+          "check": "Taxi fare is an estimate. Locker prices: confirm the board.",
           "kakao_url": null,
           "naver_url": null
         },
         {
           "label": "D",
-          "from": "Seoul Station / last-leg stay",
-          "from_ko": "서울역·숙소",
+          "from": "Chungmuro / Seoul Station",
+          "from_ko": "충무로·서울역",
           "to": "Seoullo 7017",
           "to_ko": "서울로7017",
           "modes": [
-            "Walk"
+            "Walk from Seoul Station",
+            "or Line 4"
           ],
           "steps": [
-            "From Seoul Station, follow signs up onto Seoullo 7017 (elevated park).",
-            "20–40 min stroll is enough; then walk or subway/taxi to dinner near the last-leg stay."
+            "Easiest immediately after the KTX: from Seoul Station follow signs up onto Seoullo 7017, then continue to Chungmuro.",
+            "After check-in: Line 4 three stops back to Seoul Station, then walk up onto the park. 20–40 min is enough."
           ],
-          "time": "5–15 min to access",
-          "fare": "Free",
+          "time": "5–15 min to access from Seoul Station",
+          "fare": "Free, or subway ~₩1,550 if coming from Chungmuro",
           "check": null,
           "kakao_url": null,
           "naver_url": null
         }
       ],
       "night_view_alternatives": [
-        "Primary: Seoullo 7017 (free, next to Seoul Station).",
-        "Alternatives later this leg: Namsan Tower (Day 8), Seoul Sky, Naksan.",
+        "Primary: Seoullo 7017 (free; Line 4 three stops from Chungmuro, or stroll it after arriving at Seoul Station before check-in).",
+        "Nearby: Myeongdong streets or Namsangol Hanok Village, a short walk from Chungmuro.",
+        "Alternatives later this leg: Namsan Tower (Day 8 — now very close), Seoul Sky, Naksan.",
         "Banpo Bridge rainbow fountain is off in winter — skip."
       ]
     },
@@ -2755,12 +2785,12 @@
       "weekday": "Sunday",
       "date_label": "Sun 20 Dec",
       "city": "Seoul",
-      "area": "East Seoul (Seongsu, Seoul Forest) then Goto Mall — shopping day",
+      "area": "Myeongdong / Chungmuro base → Seongsu, Seoul Forest, Goto Mall → Namsan Tower",
       "title": "Seongsu shops, Seoul Forest, Goto Mall",
       "walking": "About 7 km walking (estimate)",
-      "rides": "Several subway/taxi hops (Seongsu, Goto, Namsan)",
-      "note": "Base: last-leg stay TBD (directions via Seoul Station / Line 2 until chosen). Night view: Namsan Tower at dusk. Banpo rainbow fountain is off in winter — skip.",
-      "planning_summary": "Seongsu cafés and concept stores → lunch at Ramura → Seoul Forest → Goto Mall → Namsan Seoul Tower + cable car at dusk for night views → BBQ dinner. Alts: Seoul Sky (Lotte World Tower), Naksan Park; Banpo fountain off in winter. Optional Plan B: rail bike or Everland (needs advance booking).",
+      "rides": "Subway to Seongsu and Goto, then walk or short hop to the Namsan cable car",
+      "note": "Base: Myeongdong / Chungmuro Airbnb (3 min from Chungmuro Stn Exit 7). Night view: Namsan Tower at dusk — now a short walk to the cable car via Myeongdong. Banpo rainbow fountain is off in winter — skip.",
+      "planning_summary": "Seongsu cafés and concept stores → lunch at Ramura → Seoul Forest → Goto Mall → Namsan Seoul Tower + cable car at dusk (walkable from the stay / Myeongdong) → BBQ dinner back in Myeongdong. Alts: Seoul Sky (Lotte World Tower), Naksan Park; Banpo fountain off in winter. Optional Plan B: rail bike or Everland (needs advance booking).",
       "hero_photo": {
         "key": "seongsu"
       },
@@ -2841,7 +2871,7 @@
           "emoji": "🗼",
           "place": "Namsan Seoul Tower + cable car at dusk",
           "type": "activity",
-          "description": "Classic Seoul panorama at dusk. Ride the Namsan cable car up, then the tower observatory if you want the full view (separate tickets). Arrive ~1 hour before sunset for daylight → sunset → city lights. Dress warm — it is windy on top in December.",
+          "description": "Classic Seoul panorama at dusk, and now very close to the stay. From Chungmuro or Myeongdong, walk about 10–15 min to the Namsan cable car lower station (or one stop on Line 4 to Myeongdong, then walk). Ride the cable car up, then the tower observatory if you want the full view (separate tickets). Arrive ~1 hour before sunset for daylight → sunset → city lights. Dress warm — it is windy on top in December. Sunday 20 Dec is a weekend, so the observatory runs until 23:00 (last entry 30 min before close).",
           "restaurant": null,
           "cost_text": "Cable car RT adult ₩15,000 (S$14.46); observatory adult ₩29,000 (S$27.97); tickets separate",
           "cost_krw": {
@@ -2850,7 +2880,7 @@
           },
           "vs_singapore": null,
           "booking_status": "No booking needed",
-          "booking_note": "Cable car: daily 10:00–23:00; adult RT ₩15,000 / one-way ₩12,000 (Visit Seoul / namsancablecar.com, as of 2026). Tower observatory: weekdays 10:00–22:30, weekends 10:00–23:00; last entry 30 min before close; adult ₩29,000 (Visit Seoul). Access: Myeongdong Stn (Line 4) + walk/shuttle to cable car, or Namsan circular bus. Alternatives: Seoul Sky at Lotte World Tower (adult ₩33,000; Sun–Thu 10:30–22:00, Fri–Sat to 23:00); Naksan Park (free); Banpo fountain off in winter.",
+          "booking_note": "Cable car: daily 10:00–23:00; adult RT ₩15,000 / one-way ₩12,000 (Visit Seoul / namsancablecar.com, as of 2026). Tower observatory: weekdays 10:00–22:30, weekends 10:00–23:00; last entry 30 min before close; adult ₩29,000 (Visit Seoul). Access from the stay: walk via Myeongdong to the cable car, or Line 4 one stop to Myeongdong Stn + walk. Alternatives: Seoul Sky at Lotte World Tower (adult ₩33,000; Sun–Thu 10:30–22:00, Fri–Sat to 23:00); Naksan Park (free); Banpo fountain off in winter.",
           "photos": []
         },
         {
@@ -2858,7 +2888,7 @@
           "emoji": "🥩",
           "place": "Korean BBQ dinner",
           "type": "meal",
-          "description": "Dinner after Namsan — Korean BBQ near the last-leg stay, Myeongdong, or back toward Hongdae/Sangsu once chosen. If you skip the tower, keep the earlier BBQ timing.",
+          "description": "Dinner after Namsan — Korean BBQ in Myeongdong, a short walk from the cable car and from the Chungmuro stay. If you skip the tower, keep the earlier BBQ timing.",
           "restaurant": "TBD (Korean BBQ, restaurant not chosen)",
           "cost_text": "Samgyeopsal 200 g ₩21,321 (S$20.56) (Seoul average)",
           "cost_krw": {
@@ -2867,7 +2897,7 @@
           },
           "vs_singapore": "39% cheaper than Seorae SG, same 200 g, S$33.47 incl. service and GST",
           "booking_status": "TBD",
-          "booking_note": null,
+          "booking_note": "Convenient now that the last-leg stay is in Myeongdong / Chungmuro.",
           "photos": [
             {
               "key": "kbbq"
@@ -2879,10 +2909,10 @@
         {
           "order": 1,
           "key": "seoul_lastleg",
-          "name": "Seoul, last-leg stay TBD",
-          "name_ko": "서울 후반 숙소 (미정)",
-          "lat": 37.55285,
-          "lng": 126.97257
+          "name": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
+          "name_ko": "명동·충무로 (충무로역 7번 출구)",
+          "lat": 37.56123,
+          "lng": 126.99454
         },
         {
           "order": 2,
@@ -2920,20 +2950,21 @@
       "directions": [
         {
           "label": "A",
-          "from": "Last-leg stay TBD / Seoul Station hub",
-          "from_ko": "서울 후반 숙소 (미정)",
+          "from": "Myeongdong / Chungmuro stay",
+          "from_ko": "명동·충무로 숙소",
           "to": "Seongsu Station",
           "to_ko": "성수역",
           "modes": [
-            "Line 2 (green)"
+            "Line 3 + Line 2"
           ],
           "steps": [
-            "From Seoul Station area: get onto Line 2 (via City Hall / Euljiro transfer as needed).",
-            "Ride to Seongsu. Update this once the stay neighbourhood is fixed."
+            "Walk 3 min to Chungmuro Station.",
+            "Line 3 one stop to Euljiro 3-ga, then Line 2 toward Seongsu (via Euljiro 4-ga, Wangsimni).",
+            "About 25–35 min in total. Confirm on Kakao or Naver Map."
           ],
-          "time": "25–40 min",
+          "time": "25–35 min",
           "fare": "~₩1,550–2,150 (S$1.49–S$2.07)",
-          "check": "Confirm on Naver Map from your actual stay.",
+          "check": "Confirm on Naver or Kakao Map.",
           "kakao_url": null,
           "naver_url": null
         },
@@ -2976,40 +3007,42 @@
         },
         {
           "label": "D",
-          "from": "Goto Mall",
-          "from_ko": "고투몰",
-          "to": "Last-leg stay TBD",
-          "to_ko": "서울 후반 숙소 (미정)",
-          "modes": [
-            "Subway"
-          ],
-          "steps": [
-            "Reverse your morning path, or taxi if bags of shopping."
-          ],
-          "time": "25–40 min",
-          "fare": "Subway or taxi",
-          "check": null,
-          "kakao_url": null,
-          "naver_url": null
-        },
-        {
-          "label": "E",
           "from": "Goto Mall / Express Bus Terminal",
           "from_ko": "고투몰·고속터미널",
           "to": "Namsan cable car / Seoul Tower",
           "to_ko": "남산케이블카·서울타워",
           "modes": [
-            "Subway",
+            "Subway + walk",
             "or taxi"
           ],
           "steps": [
-            "Taxi toward Myeongdong / Namsan cable car lower station (~20–30 min depending on traffic).",
-            "Or subway toward Myeongdong Stn (Line 4), then walk / free shuttle toward the cable car.",
-            "Ride cable car up at dusk; observatory ticket is separate if you want the tower deck."
+            "Subway to Myeongdong Station (Line 4) or Chungmuro, then walk 10–15 min to the Namsan cable car lower station.",
+            "Or taxi toward the cable car lower station (~20–30 min depending on traffic).",
+            "Ride the cable car up at dusk; the observatory ticket is separate if you want the tower deck."
           ],
           "time": "25–40 min",
           "fare": "Subway ~₩1,550 (S$1.49); taxi estimate ₩12,000–20,000",
           "check": "Taxi estimate.",
+          "kakao_url": null,
+          "naver_url": null
+        },
+        {
+          "label": "E",
+          "from": "Namsan cable car lower station",
+          "from_ko": "남산케이블카 하부인",
+          "to": "Myeongdong / Chungmuro stay",
+          "to_ko": "명동·충무로 숙소",
+          "modes": [
+            "Walk"
+          ],
+          "steps": [
+            "Ride the cable car down (or walk the path if you prefer).",
+            "Walk 10–15 min through Myeongdong to the Chungmuro stay. No subway needed.",
+            "BBQ dinner can be on the way, in Myeongdong."
+          ],
+          "time": "10–15 min walk",
+          "fare": "Free (cable car fare already paid if you rode down)",
+          "check": null,
           "kakao_url": null,
           "naver_url": null
         }
@@ -3023,7 +3056,7 @@
         "booking_status": "Needs booking"
       },
       "night_view_alternatives": [
-        "Primary: Namsan Seoul Tower + cable car at dusk (cable car RT ₩15,000; observatory ₩29,000; separate tickets).",
+        "Primary: Namsan Seoul Tower + cable car at dusk (cable car RT ₩15,000; observatory ₩29,000; separate tickets). Now a short walk from the Myeongdong / Chungmuro stay.",
         "Alternative: Lotte World Tower Seoul Sky — adult ₩33,000; Sun–Thu 10:30–22:00, Fri–Sat 10:30–23:00; last admission 1h before close (official Seoul Sky site).",
         "Alternative: Naksan Park city-wall walk (free, 24h) if you want outdoors without tickets.",
         "Banpo Bridge rainbow fountain is off in winter — skip."
@@ -3036,12 +3069,12 @@
       "weekday": "Monday",
       "date_label": "Mon 21 Dec",
       "city": "Seoul",
-      "area": "West Seoul (Mangwon, Hongdae, Hyundai Seoul, Yeouido) + optional Noryangjin; farewell dinner",
+      "area": "Myeongdong / Chungmuro base → Mangwon, Hongdae, Hyundai Seoul, Yeouido + optional Noryangjin; farewell dinner back in Myeongdong",
       "title": "Hongdae, river sunset, sashimi, farewell dinner",
       "walking": "About 6–7 km walking (estimate)",
-      "rides": "4–5 subway rides (from last-leg stay TBD)",
-      "note": "Base: last-leg stay TBD. If you stay in Hongdae/Sangsu this day is almost on your doorstep. COEX / Lotte World Tower from old Day 6 can swap in if you prefer Gangnam. Night-view alts if you want a tower instead of (or after) Yeouido: Namsan, Seoul Sky, Seoullo, Naksan. Banpo fountain off in winter.",
-      "planning_summary": "Updated 27 Oct 2026. Mangwon, Yeonnam, Hongdae, Yeouido, Noryangjin. Lunch at Mangwon Market (Basak Macha pork cutlet) → Yeonnam-dong cafés → Hongdae → The Hyundai Seoul → sunset at Yeouido Hangang Park → Noryangjin Fish Market sashimi dinner (2 stops on Line 9). End with a farewell BBQ (Wangbijib or near the stay). Pack tonight for the 18:35 flight tomorrow. Night-view alternatives: Namsan Tower, Seoul Sky, Seoullo 7017, or Naksan (Banpo fountain off in winter).",
+      "rides": "4–5 subway rides (from Chungmuro, Line 3/4)",
+      "note": "Base: Myeongdong / Chungmuro Airbnb. Day 9 is a west-Seoul loop; you come back to Myeongdong for farewell dinner. At The Hyundai Seoul (Yeouido), collect the Korean Air free souvenir set at the Global Desk, 6F, before sunset. COEX / Lotte World Tower from old Day 6 can still swap in if you prefer Gangnam. Night-view alts: Namsan (very close to the stay), Seoul Sky, Seoullo, Naksan. Banpo fountain off in winter.",
+      "planning_summary": "Mangwon Market lunch → Yeonnam-dong cafés → Hongdae → The Hyundai Seoul (collect the KE souvenir set at the Global Desk, 6F) → sunset at Yeouido Hangang Park → Noryangjin Fish Market sashimi dinner (2 stops on Line 9). End with a farewell BBQ in Myeongdong (Wangbijib is now a short walk from the stay). Pack tonight for the 18:35 flight tomorrow. Night-view alternatives: Namsan Tower, Seoul Sky, Seoullo 7017, or Naksan (Banpo fountain off in winter).",
       "hero_photo": {
         "key": "mangwon"
       },
@@ -3110,13 +3143,13 @@
           "emoji": "🏬",
           "place": "The Hyundai Seoul",
           "type": "activity",
-          "description": "Big, bright mall with a great food hall.",
+          "description": "Big, bright mall with a great food hall. Go to the Global Desk on 6F first for the free Korean Air souvenir set (pen, sticky notes, stickers, luggage sticker), then browse. Leave enough time to walk to Yeouido Hangang Park for sunset (~17:15). Korean Air international-passenger perk (non-Korean nationals only). The ticket must have been bought via the Korean Air website, app, service centre, or a regional office. Bring your foreign passport, your Korean Air boarding pass (keep the KE648 arrival boarding pass), and the Korean Air app. At the desk, complete the consent form and email verification. Valid until 31 Dec 2026 (KST).",
           "restaurant": null,
           "cost_text": null,
           "cost_krw": null,
           "vs_singapore": null,
           "booking_status": "No booking needed",
-          "booking_note": null,
+          "booking_note": "Korean Air perk: collect at The Hyundai Seoul Global Desk, 6F. Valid until 31 Dec 2026 (KST). Free souvenir set. Do this before heading to the river so sunset is not rushed.",
           "photos": [
             {
               "key": "hyundai"
@@ -3165,9 +3198,9 @@
         {
           "time": "20:00–21:30",
           "emoji": "🥩",
-          "place": "Farewell dinner (Wangbijib Myeongdong or near stay)",
+          "place": "Farewell dinner (Wangbijib Myeongdong or nearby)",
           "type": "meal",
-          "description": "Celebratory BBQ. Wangbijib in Myeongdong is the old-plan pick; or choose somewhere near the last-leg stay.",
+          "description": "Celebratory BBQ. Wangbijib in Myeongdong is the old-plan pick and is now a short walk from the Chungmuro stay — no cross-town trip at the end of the day.",
           "restaurant": "Wangbijib Myeongdong (alt: BBQ buffet near Hongdae)",
           "cost_text": "BBQ buffet about S$14 (₩14,500) (friend's guide, unchecked)",
           "cost_krw": {
@@ -3176,7 +3209,7 @@
           },
           "vs_singapore": "60% cheaper than SG BBQ buffet dinner S$28.90–29.90++",
           "booking_status": "TBD",
-          "booking_note": "Last order 21:00. Price shown on page is the BBQ-buffet alternative (friend's guide, unchecked); Wangbijib price not on page",
+          "booking_note": "Last order 21:00. Price shown on page is the BBQ-buffet alternative (friend's guide, unchecked); Wangbijib price not on page. Convenient walk home to Chungmuro.",
           "photos": [
             {
               "key": "myeongdong"
@@ -3188,10 +3221,10 @@
         {
           "order": 1,
           "key": "seoul_lastleg",
-          "name": "Seoul, last-leg stay TBD",
-          "name_ko": "서울 후반 숙소 (미정)",
-          "lat": 37.55285,
-          "lng": 126.97257
+          "name": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
+          "name_ko": "명동·충무로 (충무로역 7번 출구)",
+          "lat": 37.56123,
+          "lng": 126.99454
         },
         {
           "order": 2,
@@ -3237,20 +3270,21 @@
       "directions": [
         {
           "label": "A",
-          "from": "Last-leg stay TBD",
-          "from_ko": "서울 후반 숙소 (미정)",
+          "from": "Myeongdong / Chungmuro stay",
+          "from_ko": "명동·충무로 숙소",
           "to": "Mangwon Market",
           "to_ko": "망원시장",
           "modes": [
-            "Line 2 / 6 as needed"
+            "Line 3 + Line 2 + Line 6"
           ],
           "steps": [
-            "Route depends on stay. From Seoul Station hub: Line 2 toward Hapjeong/Hongik then walk/bus to Mangwon, or Line 6.",
-            "Update with Naver Map once stay is fixed."
+            "Walk 3 min to Chungmuro Station.",
+            "Line 3 one stop to Euljiro 3-ga, then Line 2 west toward Hapjeong / Hongik Univ.",
+            "For Mangwon, transfer at Hapjeong to Line 6 (one stop) or walk from Hapjeong. About 30–40 min in total. Confirm on Kakao or Naver Map."
           ],
-          "time": "25–45 min",
-          "fare": "~₩1,550–2,150",
-          "check": "Naver Map from actual stay.",
+          "time": "30–40 min",
+          "fare": "~₩1,550–2,150 (S$1.49–S$2.07)",
+          "check": "Confirm on Naver or Kakao Map.",
           "kakao_url": null,
           "naver_url": null
         },
@@ -3314,25 +3348,26 @@
           "label": "E",
           "from": "Noryangjin",
           "from_ko": "노량진",
-          "to": "Last-leg stay / Myeongdong dinner",
-          "to_ko": "숙소·명동",
+          "to": "Myeongdong / Chungmuro stay (farewell dinner)",
+          "to_ko": "명동·충무로",
           "modes": [
-            "Line 1",
-            "taxi"
+            "Line 1 + Line 4",
+            "or taxi"
           ],
           "steps": [
-            "Line 1 toward Seoul Station / City Hall, then local transfer or taxi to dinner / stay."
+            "Line 1 toward Seoul Station, then Line 4 three stops to Chungmuro; or Line 1 to City Hall / transfer as directed by Kakao Map.",
+            "Farewell dinner in Myeongdong is a short walk from the stay. Taxi is fine if you are tired after Noryangjin."
           ],
-          "time": "20–40 min",
-          "fare": "Subway or taxi",
-          "check": null,
+          "time": "20–35 min",
+          "fare": "Subway ~₩1,550–2,150; taxi estimate ₩15,000–22,000",
+          "check": "Taxi estimate.",
           "kakao_url": null,
           "naver_url": null
         }
       ],
       "night_view_alternatives": [
         "Primary already on plan: Yeouido Hangang Park sunset.",
-        "Alternative: Namsan Tower + cable car (if skipped on Day 8).",
+        "Alternative: Namsan Tower + cable car (if skipped on Day 8) — now a short walk from the stay.",
         "Alternative: Seoul Sky observatory (adult ₩33,000; Sun–Thu to 22:00 — Monday is a weekday close).",
         "Alternative: Seoullo 7017 or Naksan for a free, shorter option.",
         "Banpo Bridge rainbow fountain is off in winter — skip."
@@ -3345,59 +3380,59 @@
       "weekday": "Tuesday",
       "date_label": "Tue 22 Dec",
       "city": "Seoul → Incheon",
-      "area": "Last-leg stay TBD → Seoul Station → Incheon T2",
-      "title": "Snacks, AREX, fly home",
+      "area": "Myeongdong / Chungmuro → ICN T2 (AREX Express or airport bus 6015)",
+      "title": "Checkout, snacks, fly home",
       "walking": "About 2 km walking (estimate)",
-      "rides": "Local transfer + 1 AREX Express",
-      "note": "Aim to be at ICN T2 by ~15:30 for the 18:35 KE645.",
-      "planning_summary": "Checkout last-leg stay → Seoul Station snack haul (optional) → AREX Express by ~14:00–14:30 (₩13,000, 51 min) → ICN T2 ~15:30 → KE645 at 18:35 → SIN 00:15 Wed 23 Dec.",
+      "rides": "Line 4 + AREX Express, or airport bus 6015",
+      "note": "Checkout 11:00. Aim to be at ICN T2 by ~15:30 for the 18:35 KE645. Two ways: Line 4 to Seoul Station + AREX Express (more punctual), or airport limousine 6015 from Chungmuro / Myeongdong (easier with bags). Backup: collect the LOTTE Myeongdong KE perk this morning if you skipped it on Day 7.",
+      "planning_summary": "Checkout 11:00 → easy Myeongdong snack / souvenir haul (LOTTE KE perk backup if needed) → leave about 13:15–13:30. Option A: Line 4 (3 stops) to Seoul Station + AREX Express (₩13,000, 51 min). Option B: airport bus 6015 from Chungmuro Station · Hotel PJ or Myeongdong Station (₩17,000; about 80 min, allow 95 in traffic). At ICN T2 ~15:30 → KE645 at 18:35 → SIN 00:15 Wed 23 Dec.",
       "hero_photo": {
         "key": "ktx"
       },
       "stops": [
         {
-          "time": "10:00–12:00",
+          "time": "11:00",
           "emoji": "🧳",
-          "place": "Pack, checkout (time depends on stay)",
+          "place": "Check out Myeongdong / Chungmuro stay (by 11:00)",
           "type": "hotel",
-          "description": "Checkout whenever the last-leg stay requires (often 11:00 or 12:00). Head to Seoul Station with bags. If the stay is in Hongdae, AREX all-stop from Hongik Univ. to ICN is an alternative to going via Seoul Station Express.",
+          "description": "Checkout by 11:00. Keep bags with you. There is a relaxed late-morning in Myeongdong before you need to leave for the airport around 13:15–13:30.",
           "restaurant": null,
           "cost_text": null,
           "cost_krw": null,
           "vs_singapore": null,
-          "booking_status": "Not booked",
-          "booking_note": "Last-leg stay TBD.",
+          "booking_status": "Booked",
+          "booking_note": "Checkout 11:00.",
           "photos": []
         },
         {
-          "time": "12:30–13:30",
+          "time": "11:15–13:00",
           "emoji": "🛒",
-          "place": "Snack haul at Seoul Station (Lotte Mart / shops)",
+          "place": "Myeongdong snack haul (LOTTE perk backup)",
           "type": "activity",
-          "description": "Optional last Korean snacks and gifts at Seoul Station before the airport train. City Airport Terminal check-in may be available for some airlines — confirm for KE645.",
+          "description": "Last Korean snacks and souvenirs in Myeongdong, a short walk from the stay. If you did not collect the LOTTE Department Store Myeongdong Korean Air perk on Day 7, do it now: 1F Tax Refund Lounge next to Gucci (Tourist Membership Card; extra 7% coupon from ₩300,000 / S$289; ₩5,000 / S$4.82 Food Hall voucher from ₩20,000 / S$19.29; free OSULLOC matcha and milk soft-serve at B1 Food Market). Korean Air international-passenger perk (non-Korean nationals only). The ticket must have been bought via the Korean Air website, app, service centre, or a regional office. Bring your foreign passport, your Korean Air boarding pass (keep the KE648 arrival boarding pass), and the Korean Air app. At the desk, complete the consent form and email verification. Valid until 31 Dec 2026 (KST). If you are taking AREX, you can also grab extras at Seoul Station shops after the short Line 4 ride.",
           "restaurant": null,
           "cost_text": "Shopping TBD",
           "cost_krw": null,
           "vs_singapore": null,
           "booking_status": "No booking needed",
-          "booking_note": "Old plan used Lotte Mart at Seoul Station; confirm hours nearer the date.",
+          "booking_note": "LOTTE perk valid until 31 Dec 2026 (KST). Only needed this morning if you skipped Day 7. Leave for the airport by about 13:15–13:30.",
           "photos": []
         },
         {
-          "time": "14:00",
+          "time": "13:15–14:30",
           "emoji": "🚆",
-          "place": "AREX Express Seoul Station → ICN T2",
+          "place": "To ICN T2 — AREX Express or airport bus 6015",
           "type": "transport",
-          "description": "Be on a train by about 14:00–14:30 so you reach T2 by ~15:00–15:30. KE645 departs 18:35; allow buffer for check-in and security. Express is 51 min non-stop.",
+          "description": "Aim to be at ICN T2 ~15:30 for KE645 at 18:35. Two options: A) Walk 3 min to Chungmuro Station, Line 4 three stops to Seoul Station (~6–8 min, ~₩1,550 / S$1.49), then AREX Express from Seoul Station B2, ₩13,000 (S$12.54), 51 min non-stop to T2. Leave the stay by about 13:15–13:30 so you are on a train by ~14:00–14:15. More punctual than the road. B) Airport limousine 6015 (Airport Limousine Co.): board at Chungmuro Station · Hotel PJ (충무로역.호텔피제이), opposite Daehan Theater near Chungmuro Exit 8, or at Myeongdong Station · Sejong Hotel. Adult ₩17,000 (S$16.39); from the city, pay on board with cash or a transit card. To T2 about 80 min; allow ~95 min in traffic. Official first/last from Ibis Ambassador Seoul Myeongdong 04:24–19:40; the Chungmuro stop is a few minutes later — afternoon is well inside the window. For a 15:30 T2 arrival, board by ~13:30. Confirm the stop and time on Kakao Map or airportlimousine.co.kr the morning of. Easier with bags; slightly less predictable than AREX.",
           "restaurant": null,
-          "cost_text": "₩13,000 (S$12.54) adult Express",
+          "cost_text": "AREX Express ₩13,000 (S$12.54) + subway ~₩1,550; or bus 6015 ₩17,000 (S$16.39)",
           "cost_krw": {
             "min": 13000,
-            "max": 13000
+            "max": 17000
           },
           "vs_singapore": null,
           "booking_status": "No booking needed",
-          "booking_note": "Target airport arrival ~15:30 for 18:35 flight. AREX Express adult ₩13,000 / 51 min (official).",
+          "booking_note": "Target airport arrival ~15:30 for 18:35 flight. AREX Express adult ₩13,000 / 51 min (official). 6015 adult ₩17,000 (Airport Limousine / Incheon Airport bus data, checked Dec 2026). No advance booking needed for either.",
           "photos": [
             {
               "key": "arex"
@@ -3437,10 +3472,10 @@
         {
           "order": 1,
           "key": "seoul_lastleg",
-          "name": "Seoul, last-leg stay TBD",
-          "name_ko": "서울 후반 숙소 (미정)",
-          "lat": 37.55285,
-          "lng": 126.97257
+          "name": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
+          "name_ko": "명동·충무로 (충무로역 7번 출구)",
+          "lat": 37.56123,
+          "lng": 126.99454
         },
         {
           "order": 2,
@@ -3462,21 +3497,22 @@
       "directions": [
         {
           "label": "A",
-          "from": "Last-leg stay TBD",
-          "from_ko": "서울 후반 숙소 (미정)",
+          "from": "Myeongdong / Chungmuro stay",
+          "from_ko": "명동·충무로 숙소",
           "to": "Seoul Station AREX",
           "to_ko": "서울역 공항철도",
           "modes": [
-            "TBD by area"
+            "Walk",
+            "Line 4"
           ],
           "steps": [
-            "From Myeongdong/Seoul Station edge: walk or one subway stop.",
-            "From Hongdae/Sangsu: you may take AREX all-stop from Hongik Univ. to ICN (slower, cheaper) — or come to Seoul Station for the Express.",
-            "From Seongsu/Euljiro: Line 2 to Seoul Station area / City Hall transfer."
+            "Walk 3 min to Chungmuro Station Exit 7.",
+            "Line 4 toward Seoul Station: three stops (Chungmuro → Myeongdong → Hoehyeon → Seoul Station), about 6–8 min. Fare ~₩1,550 (S$1.49).",
+            "Follow signs to AREX Express (customer centre at Seoul Station B2)."
           ],
-          "time": "15–40 min",
-          "fare": "TBD",
-          "check": "Update when stay is booked.",
+          "time": "15–25 min door to the AREX gate, including walking",
+          "fare": "Subway ~₩1,550 (S$1.49)",
+          "check": "Leave the stay by about 13:15–13:30.",
           "kakao_url": null,
           "naver_url": null
         },
@@ -3491,12 +3527,33 @@
           ],
           "steps": [
             "AREX Express customer centre at Seoul Station B2.",
-            "Buy Express ticket; ride non-stop to Terminal 2 (51 min).",
+            "Buy an Express ticket; ride non-stop to Terminal 2 (51 min, ₩13,000 / S$12.54).",
             "Follow airline check-in signs for Korean Air."
           ],
           "time": "51 min",
           "fare": "₩13,000 (S$12.54)",
-          "check": "Be at airport ~15:30 for 18:35 departure.",
+          "check": "Be at the airport ~15:30 for the 18:35 departure. More punctual than the road.",
+          "kakao_url": null,
+          "naver_url": null
+        },
+        {
+          "label": "C",
+          "from": "Chungmuro / Myeongdong",
+          "from_ko": "충무로·명동",
+          "to": "Incheon Airport T2",
+          "to_ko": "인천국제공항 T2",
+          "modes": [
+            "Airport limousine 6015"
+          ],
+          "steps": [
+            "Alternative to AREX, easier with bags. Board airport bus 6015 at Chungmuro Station · Hotel PJ (opposite Daehan Theater, near Chungmuro Exit 8) or Myeongdong Station · Sejong Hotel.",
+            "Adult ₩17,000 (S$16.39). From the city, pay on board with cash or a transit card (T-money). Credit cards and the Climate Card are not accepted on this boarding.",
+            "To T2 about 80 min; allow ~95 min in traffic. Official first/last from Ibis Ambassador Seoul Myeongdong 04:24–19:40 (Airport Limousine). Afternoon departure is fine.",
+            "For a ~15:30 T2 arrival, board by about 13:30. Confirm the stop and time on Kakao Map or airportlimousine.co.kr the morning of."
+          ],
+          "time": "About 80 min; allow ~95 min in traffic",
+          "fare": "₩17,000 (S$16.39) adult",
+          "check": "Confirm stop and time on the day. Slightly less predictable than AREX; nicer with luggage.",
           "kakao_url": null,
           "naver_url": null
         }
