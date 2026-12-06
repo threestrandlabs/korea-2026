@@ -1,0 +1,38 @@
+process.env.PW_EXPERIMENTAL_SERVICE_WORKER_NETWORK_EVENTS = '1';
+// Offline check: open once online, then reload with no network.
+// Run: node tests/offline.test.js
+const { chromium } = require('playwright');
+const fs = require('fs'), path = require('path');
+const ROOT = path.resolve(__dirname, '..'), ORIGIN = 'https://trip.test';
+const T = { '.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.png':'image/png','.webp':'image/webp','.webmanifest':'application/manifest+json' };
+let offline = false;
+(async () => {
+  const b = await chromium.launch();
+  const ctx = await b.newContext({ ignoreHTTPSErrors: true });
+  await ctx.route('**/*', (route) => {
+    const u = new URL(route.request().url());
+    if (offline || u.origin !== ORIGIN) return route.abort('internetdisconnected');
+    let p = decodeURIComponent(u.pathname); if (p.endsWith('/')) p += 'index.html';
+    const f = path.join(ROOT, p);
+    if (!fs.existsSync(f)) return route.fulfill({ status: 404, body: 'nf' });
+    route.fulfill({ status: 200, body: fs.readFileSync(f), contentType: T[path.extname(f)] || 'application/octet-stream' });
+  });
+  const page = await ctx.newPage();
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00');
+  await page.waitForSelector('.firsttimer');
+  const ok = await page.evaluate(async () => { const r = await navigator.serviceWorker.ready; return !!r.active; });
+  console.log('sw active', ok);
+  await page.reload(); await page.waitForSelector('.firsttimer');  // now controlled by SW, data cached with timestamp
+  console.log('controlled', await page.evaluate(() => !!navigator.serviceWorker.controller));
+  offline = true; await ctx.setOffline(true);
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d4');
+  await page.reload(); await page.waitForSelector('.dayhead', { timeout: 10000 });
+  const status = await page.locator('.status').textContent();
+  const n = await page.locator('.tli h4').count();
+  console.log('offline status:', status, '| d4 stops:', n);
+  if (!/No signal/.test(status) || n !== 7) { console.log('FAIL'); process.exit(1); }
+  const img = await page.evaluate(() => { const i = [...document.images].find(x => x.src.includes('chiikawa')); return i && i.naturalWidth; });
+  console.log('chiikawa img loaded offline:', img);
+  await b.close();
+  console.log('offline ok');
+})().catch(e => { console.error('ERR', e.message); process.exit(1); });

@@ -1,7 +1,9 @@
 (function () {
   'use strict';
 
-  var CHAR_IMAGES = ['chiikawa.png', 'hachiware.png', 'usagi.png', 'momonga.png', 'kurimanju.png', 'shisa.png'];
+  // Chiikawa + Hachiware lead; the friends appear in quieter spots.
+  var CHAR_IMAGES = ['chiikawa.png', 'hachiware.png'];
+  var FRIENDS = ['usagi.png', 'momonga.png', 'kurimanju.png', 'shisa.png'];
   var WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
   var MO = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
@@ -136,6 +138,90 @@
     return 'https://map.naver.com/p/search/' + encodeURIComponent(p.name_ko || p.name);
   }
 
+  // ---------- navigation (Naver first: it does public transport in Korea) ----------
+  var APP_NAME = 'kr2026.trip';
+
+  function naverWebUrl(q) {
+    return 'https://map.naver.com/p/search/' + encodeURIComponent(q);
+  }
+  function naverAppRouteUrl(nav) {
+    return 'nmap://route/public?dlat=' + nav.lat + '&dlng=' + nav.lng +
+      '&dname=' + encodeURIComponent(nav.name_ko) + '&appname=' + APP_NAME;
+  }
+  function kakaoUrl(nav) {
+    if (nav.lat == null) return 'https://map.kakao.com/link/search/' + encodeURIComponent(nav.name_ko);
+    var label = String(nav.name_ko).replace(/,/g, ' ');
+    return 'https://map.kakao.com/link/to/' + encodeURIComponent(label) + ',' + nav.lat + ',' + nav.lng;
+  }
+
+  function naverBtn(q, nav, label) {
+    var app = (nav && nav.lat != null) ? ' data-app="' + esc(naverAppRouteUrl(nav)) + '"' : '';
+    return '<a class="navbtn nb-naver" href="' + esc(naverWebUrl(q)) + '" target="_blank" rel="noopener" data-action="open-naver"' + app + '>' +
+      esc(label || '🚇 Naver') + '</a>';
+  }
+
+  function navRowHtml(nav) {
+    if (!nav || !nav.name_ko) return '';
+    return '' +
+      '<div class="navrow-stop">' +
+      naverBtn(nav.name_ko, nav, '🚇 Go (Naver)') +
+      '<a class="navbtn nb-kakao" href="' + esc(kakaoUrl(nav)) + '" target="_blank" rel="noopener">Kakao</a>' +
+      '<button type="button" class="navbtn nb-taxi" data-action="open-taxi" data-ko="' + esc(nav.name_ko) + '" data-en="' + esc(nav.name) + '">🚕 Taxi card</button>' +
+      '</div>';
+  }
+
+  function backupsHtml(s) {
+    var list = s.backups || [];
+    if (!list.length && !s.nearby_query) return '';
+    var items = list.map(function (x) {
+      return '' +
+        '<li class="bk">' +
+        '<span class="bk-txt"><b>' + esc(x.name) + '</b><span class="bk-note">' + esc(x.note || '') + '</span></span>' +
+        naverBtn(x.query, null, '🚇 Naver') +
+        '</li>';
+    }).join('');
+    var nearby = s.nearby_query ?
+      '<li class="bk bk-more">' + naverBtn(s.nearby_query, null, '🔍 More food nearby on Naver') + '</li>' : '';
+    return '' +
+      '<details class="planb backups">' +
+      '<summary>🍙 If it\'s crowded: ' + list.length + ' backup' + (list.length === 1 ? '' : 's') + ' nearby</summary>' +
+      '<ul class="bklist">' + items + nearby + '</ul>' +
+      '</details>';
+  }
+
+  // ---------- Korea time ----------
+  function nowKST() {
+    var m = /[?&]now=([0-9T:\-]+)/.exec(location.search);
+    if (m) return new Date(m[1] + (m[1].length <= 10 ? 'T09:00' : '') + ':00+09:00');
+    return new Date();
+  }
+  function kstParts(date) {
+    var k = new Date(date.getTime() + 9 * 3600 * 1000);
+    return { iso: k.toISOString().slice(0, 10), minutes: k.getUTCHours() * 60 + k.getUTCMinutes() };
+  }
+  function todayDay() {
+    var iso = kstParts(nowKST()).iso;
+    return DATA.days.find(function (d) { return d.date === iso; }) || null;
+  }
+  function startMinutes(time) {
+    var m = /^(\d{1,2}):(\d{2})/.exec(time || '');
+    return m ? (+m[1]) * 60 + (+m[2]) : null;
+  }
+  function endMinutes(time) {
+    var m = /[–-](\d{1,2}):(\d{2})\s*$/.exec(time || '');
+    return m ? (+m[1]) * 60 + (+m[2]) : null;
+  }
+  // Index of the stop happening now or next (by KST clock), or -1 when the day is done.
+  function nextStopIndex(stops, minutes) {
+    for (var i = 0; i < stops.length; i++) {
+      var st = startMinutes(stops[i].time);
+      if (st == null) continue;
+      var en = endMinutes(stops[i].time);
+      if (minutes < st || (en != null && minutes < en)) return i;
+    }
+    return -1;
+  }
+
   function renderPinList(pins) {
     if (!pins || !pins.length) return '';
     var items = pins.map(function (p) {
@@ -180,7 +266,7 @@
   }
 
   function emptyState(title, text, charIdx) {
-    var img = CHAR_IMAGES[((charIdx % CHAR_IMAGES.length) + CHAR_IMAGES.length) % CHAR_IMAGES.length];
+    var img = FRIENDS[((charIdx % FRIENDS.length) + FRIENDS.length) % FRIENDS.length];
     return '' +
       '<div class="empty">' +
       '<div class="slot slot-empty"><img class="charimg" src="img/' + img + '" alt=""></div>' +
@@ -234,6 +320,16 @@
   // ---------- header ----------
   function renderHeader() {
     var meta = DATA.meta, ov = DATA.overview;
+    if (state.tab !== 'overview') {
+      // Day pages: small header so today's plan is on the first screen.
+      return '' +
+        '<header class="card hd hd-compact">' +
+        '<a class="hdc-home" href="#overview" aria-label="Back to overview">' +
+        '<img class="bob" src="img/chiikawa.png" alt=""><img class="bob bob2" src="img/hachiware.png" alt="">' +
+        '<span class="hdc-title">Korea trip 2026</span></a>' +
+        dataStatusHtml() +
+        '</header>';
+    }
     var start = fmtDate(ov.dates.start), end = fmtDate(ov.dates.end);
     var metaLine = start.day + ' ' + start.mo + ' (' + start.wd + ') – ' + end.day + ' ' + end.mo + ' (' + end.wd + ') · ' +
       ov.travellers + ' travellers · ' + esc((ov.interests || []).join(', '));
@@ -264,12 +360,12 @@
     return '' +
       '<header class="card hd">' +
       '<div class="hero-row" aria-hidden="true">' +
-      '<img class="charimg" src="img/chiikawa.png" alt="">' +
-      '<img class="charimg" src="img/hachiware.png" alt="">' +
-      '<img class="charimg" src="img/usagi.png" alt="">' +
+      '<img class="charimg bob" src="img/chiikawa.png" alt="">' +
+      '<img class="charimg bob bob2" src="img/hachiware.png" alt="">' +
       '</div>' +
       '<div class="hd-main">' +
       '<span class="eyebrow">🔒 Private trip page · unlisted</span>' +
+      dataStatusHtml() +
       '<h1 class="ttl">' + esc(meta.title) + '</h1>' +
       '<p class="meta-line">' + metaLine + '</p>' +
       '<div class="route">' + pills + '</div>' +
@@ -288,11 +384,13 @@
     var out = '<nav class="tabs" aria-label="Trip days">';
     out += '<a class="tab" href="#overview" aria-pressed="' + (state.tab === 'overview') + '">' +
       '<span class="tslot solid">🗺️</span><span class="tt"><b>Overview</b><span>' + DATA.days.length + ' days</span></span></a>';
+    var today = todayDay();
     DATA.days.forEach(function (d) {
       var on = state.tab === d.id;
-      out += '<a class="tab" href="#' + d.id + '" aria-pressed="' + on + '">' +
+      var isToday = today && today.id === d.id;
+      out += '<a class="tab' + (isToday ? ' tab-today' : '') + '" href="#' + d.id + '" aria-pressed="' + on + '">' +
         '<span class="tslot"><img src="img/' + charFor(d.day) + '" alt=""></span>' +
-        '<span class="tt"><b>Day ' + d.day + '</b><span>' + esc(d.date_label) + '</span></span></a>';
+        '<span class="tt"><b>Day ' + d.day + (isToday ? ' · Today' : '') + '</b><span>' + esc(d.date_label) + '</span></span></a>';
     });
     out += '</nav>';
     return out;
@@ -303,7 +401,31 @@
     var meta = DATA.meta;
     if (!meta.caveats || !meta.caveats.length) return '';
     var items = meta.caveats.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('');
-    return '<section class="card notice"><strong>Good to know</strong><ul>' + items + '</ul></section>';
+    return '<details class="card notice"><summary><img src="img/hachiware.png" alt=""><strong>Good to know</strong> <span class="note">(' + meta.caveats.length + ' notes, tap to open)</span></summary><ul>' + items + '</ul></details>';
+  }
+
+  function renderFirstTimer() {
+    var list = DATA.first_timer || [];
+    if (!list.length) return '';
+    var items = list.map(function (x) {
+      return '<li class="ft"><span class="ft-emoji" aria-hidden="true">' + esc(x.emoji) + '</span><span><b>' + esc(x.title) + '</b><span class="ft-txt">' + esc(x.text) + '</span></span></li>';
+    }).join('');
+    return '' +
+      '<section class="card sec firsttimer">' +
+      '<div class="sec-chars" aria-hidden="true"><img src="img/chiikawa.png" alt=""><img src="img/hachiware.png" alt=""></div>' +
+      '<h2>First time in Seoul? Do these first</h2>' +
+      '<ul class="ftlist">' + items + '</ul>' +
+      '</section>';
+  }
+
+  function renderTodayCard() {
+    var t = todayDay();
+    if (!t) return '';
+    return '' +
+      '<a class="card todaycard" href="#' + t.id + '">' +
+      '<img src="img/' + charFor(t.day) + '" alt="">' +
+      '<span><b>Today is Day ' + t.day + '</b><span>' + esc(t.title) + ' · tap to open</span></span>' +
+      '</a>';
   }
 
   function renderRouteLeg(leg) {
@@ -617,7 +739,7 @@
 
   // ---------- overview page ----------
   function renderOverview() {
-    return renderCaveats() + renderSummary() + renderFlights() + renderHotels() + renderAllPlaces() + renderBoard() + renderPhrases() + renderPhotoCredits();
+    return renderTodayCard() + renderFirstTimer() + renderSummary() + renderCaveats() + renderFlights() + renderHotels() + renderAllPlaces() + renderBoard() + renderPhrases() + renderPhotoCredits();
   }
 
   // ---------- day view ----------
@@ -655,13 +777,18 @@
       '</details>';
   }
 
-  function renderStop(s, i, isLast) {
+  function renderStop(s, i, isLast, isNext) {
     var info = typeInfo(s.type);
+    var links = (s.booking_links || []).map(function (l) {
+      return '<a class="extlink" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + ' ↗</a>';
+    }).join(' · ');
     return '' +
-      '<div class="tli' + (isLast ? ' last' : '') + '">' +
+      '<div class="tli' + (isLast ? ' last' : '') + (s.optional ? ' optional' : '') + (isNext ? ' is-next' : '') + '"' + (isNext ? ' id="next-stop"' : '') + '>' +
       '<div class="ttime">' + esc(s.time || '') + '</div>' +
       '<div class="rail"><span class="dot ' + info.cls + '"></span><span class="rln"></span></div>' +
       '<div class="tcard">' +
+      (isNext ? '<span class="nextpill"><img src="img/chiikawa.png" alt="">Next up</span>' : '') +
+      (s.optional ? '<span class="optpill">⭐ Optional — skip if tired</span>' : '') +
       '<div class="trow"><span class="node sm ' + info.cls + '" aria-hidden="true">' + (s.emoji || '') + '</span><h4>' + esc(s.place) + '</h4>' + badgeHtml(s.booking_status) + '</div>' +
       (s.restaurant ? '<span class="restaurant">🍽️ ' + esc(s.restaurant) + '</span>' : '') +
       stopPhotosHtml(s) +
@@ -672,6 +799,9 @@
       (s.vs_singapore ? '<span class="vs">vs Singapore: ' + esc(s.vs_singapore) + '</span>' : '') +
       '</div>' +
       (s.booking_note ? '<span class="bnote">' + esc(s.booking_note) + '</span>' : '') +
+      (links ? '<span class="bnote">Book: ' + links + '</span>' : '') +
+      navRowHtml(s.nav) +
+      backupsHtml(s) +
       renderContingency(s.contingency) +
       '</div>' +
       '</div>';
@@ -709,8 +839,15 @@
     var prev = idx > 0 ? DATA.days[idx - 1] : null;
     var next = idx < DATA.days.length - 1 ? DATA.days[idx + 1] : null;
 
+    var today = todayDay();
+    var isToday = today && today.id === day.id;
+    var nextIdx = isToday ? nextStopIndex(day.stops, kstParts(nowKST()).minutes) : -1;
+    var bubble = isToday ?
+      (nextIdx >= 0 ? 'Today! Next up: ' + day.stops[nextIdx].place + ' (' + day.stops[nextIdx].time + ')' : 'All done for today. Rest well!') :
+      day.title;
+
     var stopsHtml = day.stops.length ?
-      day.stops.map(function (s, i) { return renderStop(s, i, i === day.stops.length - 1); }).join('') :
+      day.stops.map(function (s, i) { return renderStop(s, i, i === day.stops.length - 1, i === nextIdx); }).join('') :
       emptyState('Nothing planned yet', 'Stops for ' + day.date_label + ' will show up here.', day.day - 1);
 
     var dirsHtml = (day.directions && day.directions.length) ?
@@ -719,14 +856,16 @@
 
     var mapRouteUrl = googleRouteUrl(day.map_pins);
     var dayMapLink = mapRouteUrl ?
-      '<div class="maplink-row"><a class="btn" href="' + esc(mapRouteUrl) + '" target="_blank" rel="noopener">🗺️ Open route in Google Maps ↗</a></div>' : '';
+      '<div class="maplink-row"><a class="btn" href="' + esc(mapRouteUrl) + '" target="_blank" rel="noopener">🗺️ See all pins (Google, overview only) ↗</a></div>' +
+      '<p class="note">For directions use the 🚇 Go (Naver) button on each stop: Google Maps can\'t route public transport in Korea.</p>' : '';
 
     return '' +
-      '<section class="card dayhead">' +
-      '<div class="slot slot-dayhero"><img class="charimg" src="img/' + charFor(day.day) + '" alt=""></div>' +
+      '<section class="card dayhead' + (isToday ? ' is-today' : '') + '">' +
+      '<div class="speech"><div class="slot slot-dayhero"><img class="charimg" src="img/' + charFor(day.day) + '" alt=""></div>' +
+      '<p class="bubble">' + esc(bubble) + (isToday && nextIdx >= 0 ? ' <a href="#next-stop" data-action="jump-next">Show me ↓</a>' : '') + '</p></div>' +
       '<div class="dh-main">' +
       '<h2>Day ' + day.day + ': ' + esc(day.title) + '</h2>' +
-      '<p>' + esc(day.weekday) + ' ' + esc(day.date_label) + ' · ' + esc(day.city) + ' · ' + esc(day.area || '') + ' · ' + day.stops.length + ' stops</p>' +
+      '<p>' + esc(day.weekday) + ' ' + esc(day.date_label.replace(/^\w{3} /, '')) + ' · ' + esc(day.city) + ' · ' + esc(day.area || '') + ' · ' + day.stops.length + ' stops</p>' +
       '<p>' + esc(day.walking || '') + (day.walking && day.rides ? ' · ' : '') + esc(day.rides || '') + '</p>' +
       '</div>' +
       dayHeroPhotoHtml(day) +
@@ -757,7 +896,7 @@
   function renderPlanB(pb) {
     if (!pb) return '';
     var stopsHtml = (pb.stops && pb.stops.length) ?
-      pb.stops.map(function (s, i) { return renderStop(s, i, i === pb.stops.length - 1); }).join('') :
+      pb.stops.map(function (s, i) { return renderStop(s, i, i === pb.stops.length - 1, false); }).join('') :
       '';
     var dirsHtml = (pb.directions && pb.directions.length) ? pb.directions.map(renderDirection).join('') : '';
     var subline = [pb.area, pb.walking, pb.rides].filter(Boolean).map(esc).join(' · ');
@@ -795,10 +934,50 @@
     var meta = DATA.meta;
     return '' +
       '<footer class="foot">' +
+      '<div class="foot-chars" aria-hidden="true"><img src="img/hachiware.png" alt=""><img src="img/chiikawa.png" alt=""></div>' +
       'Personal, unlisted trip page · ₩' + meta.exchange_rate.krw_per_sgd.toLocaleString('en-US') + ' = S$1 (' + esc(meta.exchange_rate.as_of) + ')<br>' +
       'Chiikawa characters © nagano / chiikawa committee; used for a personal page only' +
       '</footer>';
   }
+
+  // ---------- data freshness (offline support) ----------
+  var dataStatus = { offline: false, savedAt: null };
+
+  function fmtSaved(ms) {
+    if (!ms) return 'earlier';
+    var k = new Date(ms + 9 * 3600 * 1000);
+    return k.getUTCDate() + ' ' + MO[k.getUTCMonth()] + ' ' + ('0' + k.getUTCHours()).slice(-2) + ':' + ('0' + k.getUTCMinutes()).slice(-2) + ' KST';
+  }
+
+  function dataStatusHtml() {
+    if (dataStatus.offline) {
+      return '<span class="status st-off">📴 No signal: showing the copy saved ' + esc(fmtSaved(dataStatus.savedAt)) + '</span>';
+    }
+    return '<span class="status st-on">✅ Up to date · works offline once opened</span>';
+  }
+
+  // ---------- taxi card ----------
+  var taxiEl = null;
+  function openTaxi(ko, en) {
+    if (!taxiEl) {
+      taxiEl = document.createElement('div');
+      taxiEl.className = 'taxicard';
+      taxiEl.setAttribute('role', 'dialog');
+      taxiEl.setAttribute('aria-modal', 'true');
+      document.body.appendChild(taxiEl);
+    }
+    taxiEl.innerHTML = '' +
+      '<div class="taxi-inner">' +
+      '<img src="img/chiikawa.png" alt="">' +
+      '<p class="taxi-ask">여기로 가 주세요</p>' +
+      '<p class="taxi-ko">' + esc(ko) + '</p>' +
+      '<p class="taxi-en">Please take me here · ' + esc(en) + '</p>' +
+      '<button type="button" class="btn" data-action="close-taxi">Close</button>' +
+      '</div>';
+    taxiEl.hidden = false;
+    taxiEl.querySelector('button').focus();
+  }
+  function closeTaxi() { if (taxiEl) taxiEl.hidden = true; }
 
   // ---------- main render ----------
   function currentDay() {
@@ -904,26 +1083,69 @@
       openMapLightbox(btn.getAttribute('data-src'), btn.getAttribute('data-w'), btn.getAttribute('data-h'), btn.getAttribute('data-alt'));
     } else if (action === 'close-lightbox') {
       closeLightbox();
+    } else if (action === 'open-taxi') {
+      openTaxi(btn.getAttribute('data-ko'), btn.getAttribute('data-en'));
+    } else if (action === 'close-taxi') {
+      closeTaxi();
+    } else if (action === 'jump-next') {
+      e.preventDefault();
+      var el = document.getElementById('next-stop');
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    } else if (action === 'open-naver') {
+      // On phones, try the Naver Map app with transit directions; fall back to the web link.
+      var appUrl = btn.getAttribute('data-app');
+      if (appUrl && /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) {
+        e.preventDefault();
+        var webUrl = btn.getAttribute('href');
+        var left = false;
+        var onHide = function () { left = true; };
+        document.addEventListener('visibilitychange', onHide, { once: true });
+        window.location.href = appUrl;
+        setTimeout(function () {
+          document.removeEventListener('visibilitychange', onHide);
+          if (!left && !document.hidden) window.location.href = webUrl;
+        }, 1600);
+      }
     }
   });
 
   document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && lightboxEl && !lightboxEl.hidden) closeLightbox();
+    if (e.key !== 'Escape') return;
+    if (lightboxEl && !lightboxEl.hidden) closeLightbox();
+    closeTaxi();
   });
 
   window.addEventListener('hashchange', render);
+  // Coming back to the app later in the day: refresh "Next up".
+  document.addEventListener('visibilitychange', function () {
+    if (!document.hidden && DATA) render();
+  });
 
   setupLightbox();
 
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    navigator.serviceWorker.register('sw.js').catch(function () { /* offline support unavailable */ });
+  }
+
   loadTheme();
-  fetch('data.json')
-    .then(function (r) { return r.json(); })
+  fetch('data.json', { cache: 'no-cache' })
+    .then(function (r) {
+      dataStatus.offline = r.headers.get('X-From-Cache') === '1';
+      dataStatus.savedAt = +(r.headers.get('X-Saved-At') || 0) || null;
+      return r.json();
+    })
     .then(function (json) {
       DATA = json;
+      // During the trip, open straight onto today's plan.
+      if (!location.hash) {
+        var t = todayDay();
+        if (t) history.replaceState(null, '', '#' + t.id);
+      }
       render();
     })
     .catch(function (err) {
       var app = document.getElementById('app');
-      app.textContent = 'Could not load trip data: ' + err.message;
+      app.innerHTML = '<div class="loading"><img src="img/hachiware.png" alt="" width="96" height="96"><p>Could not load the trip (' + esc(err.message) +
+        '). If you have no signal, open this page once while online so it can save itself for offline use.</p></div>';
     });
 })();
