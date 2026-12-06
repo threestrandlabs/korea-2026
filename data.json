@@ -20,7 +20,8 @@
       "Booking status legend: Booked / Not booked / Needs booking / No booking needed / TBD.",
       "Night views added 10 Nov 2026 (SGT): Naksan (D2), Bugak Skyway (D3), Huinnyeoul sunset (D4), Busan Tower + Hwangnyeongsan alt (D5), Gwangalli bridge lights + alts (D6), Seoullo 7017 (D7), Namsan Tower (D8, now close to the Chungmuro stay), last-leg alts (D9). Banpo rainbow fountain off in winter. Tower hours/prices verified Nov 2026 from Visit Seoul / operators; confirm nearer the date."
     ],
-    "photos_note": "Photos are from Wikimedia Commons under free licences (CC0, public domain, KOGL Type 1, CC BY, CC BY-SA). Each photo lists its author, licence and source page. Resized and converted to WebP for this page; no other changes. Dish photos are examples, not the exact restaurant."
+    "photos_note": "Photos are from Wikimedia Commons under free licences (CC0, public domain, KOGL Type 1, CC BY, CC BY-SA). Each photo lists its author, licence and source page. Resized and converted to WebP for this page; no other changes. Dish photos are examples, not the exact restaurant.",
+    "trip_ready_edit": "2026-12-06"
   },
   "overview": {
     "travellers": 2,
@@ -49,9 +50,10 @@
         "leg": "KTX Seoul → Busan",
         "date": "2026-12-16",
         "weekday": "Wednesday",
-        "duration": "about 2.5 h",
+        "duration": "2 h 41 min",
         "fare": "₩54,400 (S$52.46) pp",
-        "booking_status": "Needs booking"
+        "booking_status": "Booked",
+        "time": "13:18 → 15:59"
       },
       {
         "leg": "Busan — Cheonghak-dong, Yeongdo (booked)",
@@ -69,7 +71,8 @@
         "weekday": "Saturday",
         "duration": "about 2.5 h",
         "fare": "₩54,400 (S$52.46) pp",
-        "booking_status": "Needs booking"
+        "booking_status": "Needs booking",
+        "note": "Saturday train: book soon."
       },
       {
         "leg": "Seoul — Myeongdong / Chungmuro (booked)",
@@ -322,9 +325,11 @@
             "key": "hyundai",
             "name": "The Hyundai Seoul",
             "name_ko": "더현대 서울",
-            "lat": 37.56879,
-            "lng": 127.00777,
-            "days": [],
+            "lat": 37.5259,
+            "lng": 126.9284,
+            "days": [
+              "Day 9"
+            ],
             "on_map": "city"
           },
           {
@@ -766,7 +771,13 @@
           "vs_singapore": null,
           "booking_status": "Booked",
           "booking_note": "KE648 SIN 10:30 → ICN 18:10. Party of 2. 1 checked bag each.",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Incheon Airport T2",
+            "name_ko": "인천국제공항 제2여객터미널",
+            "lat": 37.46804,
+            "lng": 126.43486
+          }
         },
         {
           "time": "19:15",
@@ -787,7 +798,13 @@
             {
               "key": "arex"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Seoul Station",
+            "name_ko": "서울역",
+            "lat": 37.55285,
+            "lng": 126.97257
+          }
         },
         {
           "time": "20:15",
@@ -804,7 +821,13 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Taxi fare is an estimate; meter + traffic.",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Seochon (Ogin-dong), near Gyeongbokgung Station",
+            "name_ko": "서촌 (옥인동), 경복궁역 인근",
+            "lat": 37.5758,
+            "lng": 126.9735
+          }
         },
         {
           "time": "20:45",
@@ -818,15 +841,21 @@
           "vs_singapore": null,
           "booking_status": "Booked",
           "booking_note": "Check-in 16:00 / check-out 12:00. Seochon (Ogin-dong), near Gyeongbokgung Station. 13–16 Dec (3 nights).",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Seochon (Ogin-dong), near Gyeongbokgung Station",
+            "name_ko": "서촌 (옥인동), 경복궁역 인근",
+            "lat": 37.5758,
+            "lng": 126.9735
+          }
         },
         {
           "time": "21:15",
           "emoji": "🍜",
-          "place": "Easy dinner near Tongin Market / Seochon",
+          "place": "Late, easy dinner near the hanok",
           "type": "meal",
-          "description": "Grab something simple near Tongin Traditional Market or a convenience store, then sleep. Tomorrow is the palace day.",
-          "restaurant": "TBD (Tongin Market / Seochon)",
+          "description": "Tongin Market itself is closed by now. Eat whatever is open near Gyeongbokgung Station (Sejong Village Food Street alley by Exit 2), or grab a convenience-store meal and sleep. Tomorrow is the palace day.",
+          "restaurant": "Whatever is open near Gyeongbokgung Stn (see backups)",
           "cost_text": "Cup ramyun ₩1,300–2,000 (S$1.25–S$1.93) or a simple market meal",
           "cost_krw": {
             "min": 1300,
@@ -835,7 +864,31 @@
           "vs_singapore": "about the same for cup ramyun vs FairPrice",
           "booking_status": "No booking needed",
           "booking_note": null,
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Gyeongbokgung Station",
+            "name_ko": "경복궁역",
+            "lat": 37.5759,
+            "lng": 126.9735
+          },
+          "backups": [
+            {
+              "name": "Seochon Gyedan-jip",
+              "query": "서촌계단집",
+              "note": "Seafood and drinks, open late (about 16:00–04:00 per Time Out)."
+            },
+            {
+              "name": "Sejong Village Food Street",
+              "query": "세종마을음식문화거리",
+              "note": "Alley of small restaurants by Gyeongbokgung Stn Exit 2; hours vary by shop."
+            },
+            {
+              "name": "Convenience store",
+              "query": "경복궁역 편의점",
+              "note": "GS25 / CU / 7-Eleven: cup ramyun, gimbap, triangle kimbap."
+            }
+          ],
+          "nearby_query": "경복궁역 맛집"
         }
       ],
       "map_pins": [
@@ -952,7 +1005,13 @@
             {
               "key": "hanbok"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Gyeongbokgung Station",
+            "name_ko": "경복궁역",
+            "lat": 37.5759,
+            "lng": 126.9735
+          }
         },
         {
           "time": "10:00–12:30",
@@ -976,7 +1035,13 @@
             {
               "key": "guard"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Gyeongbokgung Palace",
+            "name_ko": "경복궁",
+            "lat": 37.5786,
+            "lng": 126.977
+          }
         },
         {
           "time": "12:30",
@@ -993,7 +1058,25 @@
           "vs_singapore": "23% pricier than SG bibimbap S$6.90–11.90",
           "booking_status": "No booking needed",
           "booking_note": null,
-          "photos": []
+          "photos": [],
+          "backups": [
+            {
+              "name": "Tosokchon Samgyetang",
+              "query": "토속촌삼계탕",
+              "note": "Ginseng chicken soup. Queues at lunch; 10:00–22:00."
+            },
+            {
+              "name": "Busan Sikdang",
+              "query": "부산식당 안국",
+              "note": "Simple Korean set meals, ~₩7,000–14,000 (older listing); near Anguk Exit 6."
+            },
+            {
+              "name": "Insa Dodam",
+              "query": "인사도담",
+              "note": "Hanok restaurant near Anguk; namul bibimbap at lunch."
+            }
+          ],
+          "nearby_query": "경복궁 맛집"
         },
         {
           "time": "13:30–15:00",
@@ -1011,7 +1094,13 @@
             {
               "key": "bukchon"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Bukchon Hanok Village",
+            "name_ko": "북촌한옥마을",
+            "lat": 37.58239,
+            "lng": 126.98586
+          }
         },
         {
           "time": "15:00–17:00",
@@ -1035,7 +1124,13 @@
             {
               "key": "insadong"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Ikseon-dong",
+            "name_ko": "익선동",
+            "lat": 37.57436,
+            "lng": 126.98978
+          }
         },
         {
           "time": "17:00–18:30",
@@ -1053,7 +1148,13 @@
             {
               "key": "gwanghwamun"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Gwanghwamun Square",
+            "name_ko": "광화문광장",
+            "lat": 37.57278,
+            "lng": 126.97686
+          }
         },
         {
           "time": "18:30–19:30",
@@ -1071,7 +1172,13 @@
             {
               "key": "lantern"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Cheonggye Plaza (lanterns)",
+            "name_ko": "청계광장",
+            "lat": 37.56921,
+            "lng": 126.97798
+          }
         },
         {
           "time": "19:30–21:00",
@@ -1095,7 +1202,36 @@
             {
               "key": "bindaetteok"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Gwangjang Market",
+            "name_ko": "광장시장",
+            "lat": 37.57019,
+            "lng": 126.9995
+          },
+          "backups": [
+            {
+              "name": "Soonhee Bindaetteok",
+              "query": "순희네빈대떡",
+              "note": "The famous mung bean pancake stall."
+            },
+            {
+              "name": "Buchon Yukhoe",
+              "query": "부촌육회",
+              "note": "Beef tartare, Michelin Bib Gourmand. Expect a queue."
+            },
+            {
+              "name": "Monyeo Gimbap",
+              "query": "모녀김밥",
+              "note": "The original mayak gimbap, about ₩3,000–4,000 a tray."
+            },
+            {
+              "name": "Gohyang Kalguksu",
+              "query": "광장시장 고향칼국수",
+              "note": "Knife-cut noodles and fresh mandu."
+            }
+          ],
+          "nearby_query": "광장시장 맛집"
         },
         {
           "time": "21:00–22:00",
@@ -1109,7 +1245,14 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Park open 24h (Visit Seoul / Seoul parks). Exhibition hall separate hours; skip at night. From Gwangjang / Dongdaemun: walk or short taxi (~10–15 min) to Naksan-gil / wall trail.",
-          "photos": []
+          "photos": [],
+          "optional": true,
+          "nav": {
+            "name": "Naksan Park (city wall)",
+            "name_ko": "낙산공원",
+            "lat": 37.58055,
+            "lng": 127.00745
+          }
         }
       ],
       "map_pins": [
@@ -1368,10 +1511,10 @@
         {
           "time": "9:30–10:30",
           "emoji": "🥐",
-          "place": "Tongin Traditional Market breakfast",
+          "place": "Tongin Market breakfast (oil tteokbokki)",
           "type": "meal",
-          "description": "Leafy Seochon market near the hanok. Oil bread, hotteok, kimbap, or a simple sit-down breakfast. Cash helps.",
-          "restaurant": "Tongin Market stalls",
+          "description": "The famous coin-lunchbox café only opens at 11:00 (coins on sale 11:00–15:00; café closed Mondays), so at 9:30 go for the oil tteokbokki (gireum tteokbokki) stalls and snacks, or a bakery nearby. Cash helps.",
+          "restaurant": "Tongin Market oil tteokbokki stalls",
           "cost_text": "About ₩5,000–12,000 (S$4.82–S$11.57) pp estimate",
           "cost_krw": {
             "min": 5000,
@@ -1379,8 +1522,27 @@
           },
           "vs_singapore": null,
           "booking_status": "No booking needed",
-          "booking_note": "Price range is an estimate from typical market snacks; not a quoted menu.",
-          "photos": []
+          "booking_note": "Coin lunchbox café: 11:00 start, closed Mondays (2026 guides). Whole market closed 3rd Sunday.",
+          "photos": [],
+          "nav": {
+            "name": "Tongin Traditional Market",
+            "name_ko": "통인시장",
+            "lat": 37.58076,
+            "lng": 126.97
+          },
+          "backups": [
+            {
+              "name": "Leedorim Blot Coffee X Bake",
+              "query": "이도림 블로트커피",
+              "note": "Bakery café, opens 08:00 (Catchtable listing)."
+            },
+            {
+              "name": "Hyoja Bakery",
+              "query": "효자베이커리",
+              "note": "Long-running Seochon bakery. Hours unconfirmed: check Naver."
+            }
+          ],
+          "nearby_query": "서촌 브런치"
         },
         {
           "time": "11:00–13:00",
@@ -1397,7 +1559,13 @@
           "vs_singapore": null,
           "booking_status": "Needs booking",
           "booking_note": "Palace ticket usually on the day; Secret Garden timed entry often needs advance booking. Confirm hours for 15 Dec nearer the date.",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Changdeokgung Palace",
+            "name_ko": "창덕궁",
+            "lat": 37.58239,
+            "lng": 126.9917
+          }
         },
         {
           "time": "13:15",
@@ -1414,7 +1582,31 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Estimate only.",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Anguk Station",
+            "name_ko": "안국역",
+            "lat": 37.5765,
+            "lng": 126.9854
+          },
+          "backups": [
+            {
+              "name": "Seoncheon",
+              "query": "선천 인사동",
+              "note": "Traditional Korean lunch set, 11:00–15:00 (older guide)."
+            },
+            {
+              "name": "Busan Sikdang",
+              "query": "부산식당 안국",
+              "note": "Simple Korean set meals near Anguk Exit 6."
+            },
+            {
+              "name": "Insa Dodam",
+              "query": "인사도담",
+              "note": "Hanok restaurant; namul bibimbap at lunch."
+            }
+          ],
+          "nearby_query": "안국역 맛집"
         },
         {
           "time": "14:30–16:30",
@@ -1428,7 +1620,13 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": null,
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Seochon (Ogin-dong), near Gyeongbokgung Station",
+            "name_ko": "서촌 (옥인동), 경복궁역 인근",
+            "lat": 37.5758,
+            "lng": 126.9735
+          }
         },
         {
           "time": "17:00–18:30",
@@ -1449,7 +1647,13 @@
             {
               "key": "insadong"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Insadong (Ssamzigil)",
+            "name_ko": "인사동 쌈지길",
+            "lat": 37.57426,
+            "lng": 126.98482
+          }
         },
         {
           "time": "19:00",
@@ -1470,7 +1674,31 @@
             {
               "key": "myeongdong"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Gyeongbokgung Station",
+            "name_ko": "경복궁역",
+            "lat": 37.5759,
+            "lng": 126.9735
+          },
+          "backups": [
+            {
+              "name": "Seochon Gyedan-jip",
+              "query": "서촌계단집",
+              "note": "Seafood and drinks, open late."
+            },
+            {
+              "name": "Sejong Village Food Street",
+              "query": "세종마을음식문화거리",
+              "note": "Small restaurants by Gyeongbokgung Stn Exit 2."
+            },
+            {
+              "name": "Tosokchon Samgyetang",
+              "query": "토속촌삼계탕",
+              "note": "Ginseng chicken soup, last order about 21:00."
+            }
+          ],
+          "nearby_query": "서촌 맛집"
         },
         {
           "time": "20:00–21:30",
@@ -1484,7 +1712,14 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Pavilion / lookout free. Café hours often into late evening (confirm on the day). Taxi from Seochon ~20–30 min (estimate ₩12,000–20,000 each way). Mountain road; no bus to the pavilion itself.",
-          "photos": []
+          "photos": [],
+          "optional": true,
+          "nav": {
+            "name": "Bugak Skyway Pavilion",
+            "name_ko": "북악팔각정",
+            "lat": 37.6014,
+            "lng": 126.974
+          }
         }
       ],
       "map_pins": [
@@ -1633,31 +1868,76 @@
       "walking": "About 3–5 km walking (estimate)",
       "rides": "1 KTX + taxi or bus to Yeongdo + local taxis",
       "note": "Travel day. Rail-bike / Everland day-trips from the old plan move to an optional last-leg Plan B (see Day 8).",
-      "planning_summary": "Checkout Seochon by 12:00 → Seoul Station → midday KTX (₩54,400 pp, ~2.5 h) → Kakao T (or bus 88/101) to Yeongdo Cheonghak-dong (check-in 15:00, self check-in) → Huinnyeoul Culture Village → optional Jagalchi dinner across the bridge.",
+      "planning_summary": "Late breakfast near the hanok (10:00) → pack, check out 11:30 → taxi to Seoul Station → booked KTX 13:18 → Busan 15:59 → Kakao T (or bus 88/101) to Yeongdo Cheonghak-dong (self check-in) → Huinnyeoul at twilight → pork gukbap dinner.",
       "hero_photo": {
         "key": "jagalchi"
       },
       "stops": [
         {
-          "time": "10:30",
+          "time": "10:00–11:00",
+          "emoji": "🍗",
+          "place": "Late breakfast: Tosokchon Samgyetang",
+          "type": "meal",
+          "description": "A filling ginseng chicken soup to carry you through the train (no lunch today). Opens 10:00: arrive at opening to beat the lunch queue.",
+          "restaurant": "Tosokchon Samgyetang (near Gyeongbokgung Stn Exit 2)",
+          "cost_text": "Samgyetang about ₩20,000–25,000 pp estimate",
+          "cost_krw": {
+            "min": 20000,
+            "max": 25000
+          },
+          "vs_singapore": null,
+          "booking_status": "No booking needed",
+          "booking_note": "Hours 10:00–22:00 daily (several guides). Check Naver on the day.",
+          "photos": [],
+          "nav": {
+            "name": "Tosokchon Samgyetang",
+            "name_ko": "토속촌삼계탕"
+          },
+          "backups": [
+            {
+              "name": "Leedorim Blot Coffee X Bake",
+              "query": "이도림 블로트커피",
+              "note": "Bakery café, opens 08:00."
+            },
+            {
+              "name": "PHAL",
+              "query": "PHAL 서촌",
+              "note": "Brunch 10:00–14:00, ~7 min from Gyeongbokgung Stn Exit 2."
+            },
+            {
+              "name": "Hyoja Bakery",
+              "query": "효자베이커리",
+              "note": "Seochon bakery. Hours unconfirmed: check Naver."
+            }
+          ],
+          "nearby_query": "서촌 브런치"
+        },
+        {
+          "time": "11:00–11:30",
           "emoji": "🧳",
-          "place": "Check out Seochon hanok (by 12:00)",
+          "place": "Pack and check out Seochon hanok (11:30)",
           "type": "hotel",
-          "description": "Check out by 12:00. Keep bags with you for the KTX.",
+          "description": "Back from breakfast, pack, and check out at 11:30 (latest 12:00). Keep bags with you for the KTX.",
           "restaurant": null,
           "cost_text": null,
           "cost_krw": null,
           "vs_singapore": null,
           "booking_status": "Booked",
           "booking_note": "Checkout 12:00.",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Seochon (Ogin-dong), near Gyeongbokgung Station",
+            "name_ko": "서촌 (옥인동), 경복궁역 인근",
+            "lat": 37.5758,
+            "lng": 126.9735
+          }
         },
         {
-          "time": "11:00",
+          "time": "11:45",
           "emoji": "🚇",
           "place": "Seochon → Seoul Station",
           "type": "transport",
-          "description": "Taxi with bags is easiest. Or walk to Gyeongbokgung Stn → Line 3 to Seoul Station.",
+          "description": "Taxi with bags is easiest (about 15–20 min). Or walk to Gyeongbokgung Stn → Line 3 to Seoul Station. You will have about an hour at the station: buy train snacks and find the platform.",
           "restaurant": null,
           "cost_text": "Taxi estimate ₩12,000–18,000; subway ~₩1,550 (S$1.49)",
           "cost_krw": {
@@ -1667,14 +1947,20 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Taxi estimate.",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Seoul Station",
+            "name_ko": "서울역",
+            "lat": 37.55285,
+            "lng": 126.97257
+          }
         },
         {
-          "time": "12:00",
+          "time": "13:18–15:59",
           "emoji": "🚄",
           "place": "KTX Seoul → Busan",
           "type": "transport",
-          "description": "Aim for a midday departure so you reach Busan Station ~14:30–15:00 and still make the 15:00 Yeongdo check-in. Fastest trains about 2 h 18 min; typical 2 h 30–50 min. Book Korail+ / korail.com.",
+          "description": "Booked KTX Seoul 13:18 → Busan 15:59 (2 h 41 min). Seat and car are on your Korail ticket. Grab snacks at Seoul Station before boarding: there is no lunch today.",
           "restaurant": null,
           "cost_text": "₩54,400 (S$52.46) pp standard adult (reference fare from 1 Sep 2026)",
           "cost_krw": {
@@ -1682,16 +1968,22 @@
             "max": 54400
           },
           "vs_singapore": null,
-          "booking_status": "Needs booking",
-          "booking_note": "KTX Seoul–Busan reference ₩54,400 since 1 Sep 2026 (Korail). Pick a specific train nearer the date.",
+          "booking_status": "Booked",
+          "booking_note": "Booked (Korail confirmation email). Be on the platform 10 min early.",
           "photos": [
             {
               "key": "ktx"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Busan Station",
+            "name_ko": "부산역",
+            "lat": 35.1151,
+            "lng": 129.0422
+          }
         },
         {
-          "time": "15:00",
+          "time": "16:00",
           "emoji": "🚕",
           "place": "Busan Station → Yeongdo check-in",
           "type": "hotel",
@@ -1705,42 +1997,73 @@
           "vs_singapore": null,
           "booking_status": "Booked",
           "booking_note": "Airbnb in Cheonghak-dong, Yeongdo. Check-in 15:00 / check-out 11:00, self check-in. 16–19 Dec (3 nights).",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Cheonghak-dong, Yeongdo",
+            "name_ko": "영도 청학동",
+            "lat": 35.0938,
+            "lng": 129.0625
+          }
         },
         {
-          "time": "16:00–17:30",
+          "time": "17:00–18:00",
           "emoji": "🌅",
           "place": "Huinnyeoul Culture Village",
           "type": "activity",
-          "description": "Coastal cliff village on Yeongdo — colourful houses, cafés, harbour views. Aim for late afternoon into sunset for the best light and harbour night lights from right where you’re staying. Short Kakao T from Cheonghak-dong (~10–15 min).",
+          "description": "Coastal cliff village on Yeongdo. You will just miss the sunset (~17:15), so come for twilight and the harbour lights. Short Kakao T from Cheonghak-dong (~10–15 min).",
           "restaurant": null,
           "cost_text": "Free (cafés extra)",
           "cost_krw": null,
           "vs_singapore": null,
           "booking_status": "No booking needed",
-          "booking_note": "Free to walk; cafés extra. Sunset mid-Dec ~17:15–17:30 (confirm nearer the date).",
-          "photos": []
+          "booking_note": "Free to walk; cafés extra. Some cafés close around 18:00.",
+          "photos": [],
+          "nav": {
+            "name": "Huinnyeoul Culture Village",
+            "name_ko": "흰여울문화마을",
+            "lat": 35.07776,
+            "lng": 129.04526
+          }
         },
         {
           "time": "18:30–20:00",
-          "emoji": "🐟",
-          "place": "Jagalchi Market lunch",
+          "emoji": "🍲",
+          "place": "Busan pork gukbap dinner",
           "type": "meal",
-          "description": "Taxi or bus across Yeongdo Bridge to Nampo / Jagalchi for hoe dinner if you still have energy. Otherwise eat near Yeongdo and rest.",
-          "restaurant": "Jagalchi Market (stall/restaurant TBD)",
-          "cost_text": "Raw fish meal ₩30,000–50,000 (S$28.93–48.22) per person",
+          "description": "Busan's signature dwaeji gukbap (pork and rice soup): warm, cheap and easy after a travel day. Eat near Nampo, or on Yeongdo if you are tired.",
+          "restaurant": "Pork gukbap near Nampo or Yeongdo (see backups)",
+          "cost_text": "Gukbap about ₩9,000–12,000 (S$8.68–11.57) pp estimate",
           "cost_krw": {
-            "min": 30000,
-            "max": 50000
+            "min": 9000,
+            "max": 12000
           },
-          "vs_singapore": "no data for Singapore",
+          "vs_singapore": null,
           "booking_status": "No booking needed",
-          "booking_note": "Agree full price incl. table charge first",
+          "booking_note": "No booking. Many gukbap places are open late.",
           "photos": [
             {
-              "key": "jagalchi"
+              "key": "gukbap_b"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Nampo Station",
+            "name_ko": "남포역",
+            "lat": 35.09777,
+            "lng": 129.03453
+          },
+          "backups": [
+            {
+              "name": "Halmae Gaya Milmyeon",
+              "query": "할매가야밀면",
+              "note": "Busan cold wheat noodles, Nampo; about 10:30–21:30."
+            },
+            {
+              "name": "Pork gukbap on Yeongdo",
+              "query": "영도 돼지국밥",
+              "note": "Closer to home if you are tired."
+            }
+          ],
+          "nearby_query": "남포동 돼지국밥"
         }
       ],
       "map_pins": [
@@ -1878,7 +2201,7 @@
           "label": "E",
           "from": "Huinnyeoul / Yeongdo",
           "from_ko": "흰여울·영도",
-          "to": "Jagalchi / Nampo (optional)",
+          "to": "Nampo (gukbap dinner, optional)",
           "to_ko": "자갈치·남포",
           "modes": [
             "Taxi",
@@ -1901,8 +2224,8 @@
         "everland_summary": "A friend's compromise option. Everland instead of the rail bike: 09:40 shuttle from Myeongdong, full day in the park, 18:30 shuttle back, dinner and late shopping at Doota. Sparex is left out to keep it relaxed."
       },
       "night_view_alternatives": [
-        "Primary tonight: Huinnyeoul Culture Village at sunset (harbour lights from Yeongdo).",
-        "Optional after: Jagalchi / Nampo across the bridge, then taxi home."
+        "Primary tonight: Huinnyeoul Culture Village at twilight (harbour lights from Yeongdo).",
+        "Optional after: Nampo across the bridge for dinner, then taxi home."
       ]
     },
     {
@@ -1934,7 +2257,13 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": null,
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Taejongdae",
+            "name_ko": "태종대",
+            "lat": 35.05851,
+            "lng": 129.08769
+          }
         },
         {
           "time": "12:30",
@@ -1951,7 +2280,20 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Estimate.",
-          "photos": []
+          "photos": [],
+          "backups": [
+            {
+              "name": "Halmae Gaya Milmyeon",
+              "query": "할매가야밀면",
+              "note": "Busan cold wheat noodles, ~5 min from Nampo Stn."
+            },
+            {
+              "name": "BIFF Square ssiat hotteok",
+              "query": "BIFF광장 씨앗호떡",
+              "note": "Seed-filled sweet pancake stalls: a snack, not a meal."
+            }
+          ],
+          "nearby_query": "남포동 맛집"
         },
         {
           "time": "14:00–16:00",
@@ -1969,7 +2311,13 @@
             {
               "key": "gamcheon"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Gamcheon Culture Village",
+            "name_ko": "감천문화마을",
+            "lat": 35.09634,
+            "lng": 129.00879
+          }
         },
         {
           "time": "16:30–18:00",
@@ -1993,7 +2341,13 @@
             {
               "key": "gukje"
             }
-          ]
+          ],
+          "nav": {
+            "name": "BIFF Square",
+            "name_ko": "BIFF광장",
+            "lat": 35.0989,
+            "lng": 129.0279
+          }
         },
         {
           "time": "18:00–19:15",
@@ -2010,7 +2364,13 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Hours daily 10:00–22:00, last entry 21:30 (Busan Infrastructure Corp / Visit Korea, checked Nov 2026). From Nampo Stn Exit 7 ~7–10 min walk + escalators.",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Busan Tower (Yongdusan Park)",
+            "name_ko": "부산타워",
+            "lat": 35.101,
+            "lng": 129.0324
+          }
         },
         {
           "time": "19:30",
@@ -2027,7 +2387,31 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Estimate.",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Nampo Station",
+            "name_ko": "남포역",
+            "lat": 35.09777,
+            "lng": 129.03453
+          },
+          "backups": [
+            {
+              "name": "Pork gukbap near Nampo",
+              "query": "남포동 돼지국밥",
+              "note": "If you liked last night's, or try another shop."
+            },
+            {
+              "name": "Halmae Gaya Milmyeon",
+              "query": "할매가야밀면",
+              "note": "Open to about 21:30."
+            },
+            {
+              "name": "BIFF Square street food",
+              "query": "BIFF광장",
+              "note": "Skewers, eomuk, flat dumplings in the evening."
+            }
+          ],
+          "nearby_query": "남포동 맛집"
         }
       ],
       "map_pins": [
@@ -2231,7 +2615,13 @@
             {
               "key": "yonggungsa"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Haedong Yonggungsa",
+            "name_ko": "해동용궁사",
+            "lat": 35.18843,
+            "lng": 129.22298
+          }
         },
         {
           "time": "12:00–13:00",
@@ -2246,13 +2636,29 @@
             "max": 50000
           },
           "vs_singapore": "no data for Singapore",
-          "booking_status": "TBD",
-          "booking_note": "Booking need not checked on page",
+          "booking_status": "Needs booking",
+          "booking_note": "Book a 12:00-ish slot on the official site (bluelinepark.com); Klook / KKday resell if sold out. Check the price on the official site.",
           "photos": [
             {
               "key": "blueline"
             }
-          ]
+          ],
+          "booking_links": [
+            {
+              "label": "Official site",
+              "url": "https://www.bluelinepark.com"
+            },
+            {
+              "label": "Klook",
+              "url": "https://www.klook.com/activity/133293-haeundae-blueline-park-ticket-in-busan/"
+            }
+          ],
+          "nav": {
+            "name": "Cheongsapo sky capsule stop",
+            "name_ko": "청사포정거장",
+            "lat": 35.16124,
+            "lng": 129.19138
+          }
         },
         {
           "time": "13:15",
@@ -2269,7 +2675,31 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Estimate.",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Haeundae Beach",
+            "name_ko": "해운대해수욕장",
+            "lat": 35.15929,
+            "lng": 129.15861
+          },
+          "backups": [
+            {
+              "name": "Haeundae Wonjo Halmae Gukbap",
+              "query": "해운대원조할매국밥",
+              "note": "Beef-and-rice soup classic, 07:30–20:30."
+            },
+            {
+              "name": "Geumsu Bokguk",
+              "query": "금수복국 해운대",
+              "note": "Pufferfish (bok) soup, a Busan favourite."
+            },
+            {
+              "name": "Haeundae Market",
+              "query": "해운대시장",
+              "note": "Street food alley: tteokbokki, eomuk, twigim."
+            }
+          ],
+          "nearby_query": "해운대 맛집"
         },
         {
           "time": "14:30–16:30",
@@ -2287,7 +2717,13 @@
             {
               "key": "haeundae"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Haeundae Beach",
+            "name_ko": "해운대해수욕장",
+            "lat": 35.15929,
+            "lng": 129.15861
+          }
         },
         {
           "time": "17:00–19:30",
@@ -2308,7 +2744,13 @@
             {
               "key": "centum"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Spa Land, Shinsegae Centum City",
+            "name_ko": "신세계 센텀시티 스파랜드",
+            "lat": 35.1689,
+            "lng": 129.1295
+          }
         },
         {
           "time": "19:30–21:00",
@@ -2322,7 +2764,14 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Bridge lights nightly. Drone show typically Saturday — does not fit this itinerary. Taxi Haeundae→Gwangalli ~10–15 min (estimate ₩8,000–12,000).",
-          "photos": []
+          "photos": [],
+          "optional": true,
+          "nav": {
+            "name": "Gwangalli Beach",
+            "name_ko": "광안리해수욕장",
+            "lat": 35.15089,
+            "lng": 129.11678
+          }
         },
         {
           "time": "21:15",
@@ -2339,7 +2788,13 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Fares are estimates.",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Cheonghak-dong, Yeongdo",
+            "name_ko": "영도 청학동",
+            "lat": 35.0938,
+            "lng": 129.0625
+          }
         }
       ],
       "map_pins": [
@@ -2529,7 +2984,13 @@
           "vs_singapore": null,
           "booking_status": "Booked",
           "booking_note": "Checkout 11:00.",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Cheonghak-dong, Yeongdo",
+            "name_ko": "영도 청학동",
+            "lat": 35.0938,
+            "lng": 129.0625
+          }
         },
         {
           "time": "10:30",
@@ -2546,7 +3007,13 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Taxi estimate.",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Busan Station",
+            "name_ko": "부산역",
+            "lat": 35.1151,
+            "lng": 129.0422
+          }
         },
         {
           "time": "11:30",
@@ -2562,12 +3029,18 @@
           },
           "vs_singapore": null,
           "booking_status": "Needs booking",
-          "booking_note": "Same Korail reference fare as outbound. Book a specific train.",
+          "booking_note": "Not booked yet. Saturday trains fill up: book soon on Korail.",
           "photos": [
             {
               "key": "ktx"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Seoul Station",
+            "name_ko": "서울역",
+            "lat": 37.55285,
+            "lng": 126.97257
+          }
         },
         {
           "time": "14:30",
@@ -2582,9 +3055,15 @@
             "max": 12000
           },
           "vs_singapore": null,
-          "booking_status": "Booked",
+          "booking_status": "No booking needed",
           "booking_note": "Myeongdong / Chungmuro Airbnb booked, 19–22 Dec. Check-in 16:00, check-out 11:00. Locker prices: confirm the board on the day.",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
+            "name_ko": "명동·충무로 (충무로역 7번 출구)",
+            "lat": 37.56123,
+            "lng": 126.99454
+          }
         },
         {
           "time": "14:45–15:45",
@@ -2598,7 +3077,13 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Valid until 31 Dec 2026 (KST). Desk: 1F Tax Refund Lounge, LOTTE Department Store Myeongdong Main Store, next to Gucci. Backup: Day 10 morning before leaving for ICN.",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "LOTTE Department Store Main (Myeongdong)",
+            "name_ko": "롯데백화점 본점",
+            "lat": 37.5647,
+            "lng": 126.981
+          }
         },
         {
           "time": "16:00",
@@ -2612,12 +3097,18 @@
           "vs_singapore": null,
           "booking_status": "Booked",
           "booking_note": "Booked 19–22 Dec. Check-in 16:00 / check-out 11:00.",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
+            "name_ko": "명동·충무로 (충무로역 7번 출구)",
+            "lat": 37.56123,
+            "lng": 126.99454
+          }
         },
         {
           "time": "17:30–18:30",
           "emoji": "🌉",
-          "place": "Optional Seoullo 7017 night stroll",
+          "place": "Seoullo 7017 night stroll",
           "type": "activity",
           "description": "If you still have energy: Line 4 three stops back to Seoul Station and walk up onto Seoullo 7017 (free elevated park). Or do a shorter version in the 14:30–16:00 gap while bags are at Seoul Station, before heading to LOTTE / check-in. Nearby alternative: Namsangol Hanok Village, a short walk from Chungmuro, or just Myeongdong lights. Banpo Bridge rainbow fountain is off in winter — skip.",
           "restaurant": null,
@@ -2626,7 +3117,14 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Open public walkway near Seoul Station. No ticket. Banpo rainbow fountain: off in winter — skip.",
-          "photos": []
+          "photos": [],
+          "optional": true,
+          "nav": {
+            "name": "Seoullo 7017",
+            "name_ko": "서울로7017",
+            "lat": 37.55645,
+            "lng": 126.97375
+          }
         },
         {
           "time": "19:00",
@@ -2643,7 +3141,26 @@
           "vs_singapore": null,
           "booking_status": "TBD",
           "booking_note": "Pick a place near Myeongdong / Chungmuro on the day.",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Myeongdong",
+            "name_ko": "명동",
+            "lat": 37.5636,
+            "lng": 126.985
+          },
+          "backups": [
+            {
+              "name": "Myeongdong Kyoja",
+              "query": "명동교자 본점",
+              "note": "Kalguksu and dumplings, Bib Gourmand. Queues move fast."
+            },
+            {
+              "name": "Myeongdong street food",
+              "query": "명동 길거리음식",
+              "note": "Evening stalls along the main street."
+            }
+          ],
+          "nearby_query": "명동 맛집"
         }
       ],
       "map_pins": [
@@ -2811,7 +3328,13 @@
             {
               "key": "seongsu"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Seongsu Station",
+            "name_ko": "성수역",
+            "lat": 37.54398,
+            "lng": 127.05697
+          }
         },
         {
           "time": "12:30",
@@ -2832,7 +3355,19 @@
             {
               "key": "kalguksu_b"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Ramura (Seongsu)",
+            "name_ko": "라무라 성수"
+          },
+          "backups": [
+            {
+              "name": "Anything nearby in Seongsu",
+              "query": "성수동 맛집",
+              "note": "Ramura has a break 14:30–17:30; go early if no booking."
+            }
+          ],
+          "nearby_query": "성수동 맛집"
         },
         {
           "time": "14:00–15:30",
@@ -2850,7 +3385,13 @@
             {
               "key": "seoulforest_c"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Seoul Forest",
+            "name_ko": "서울숲",
+            "lat": 37.54359,
+            "lng": 127.04474
+          }
         },
         {
           "time": "15:30–17:00",
@@ -2864,7 +3405,13 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Bring cash",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Goto Mall (Express Bus Terminal)",
+            "name_ko": "고투몰",
+            "lat": 37.50504,
+            "lng": 127.00492
+          }
         },
         {
           "time": "17:30–20:00",
@@ -2881,7 +3428,13 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Cable car: daily 10:00–23:00; adult RT ₩15,000 / one-way ₩12,000 (Visit Seoul / namsancablecar.com, as of 2026). Tower observatory: weekdays 10:00–22:30, weekends 10:00–23:00; last entry 30 min before close; adult ₩29,000 (Visit Seoul). Access from the stay: walk via Myeongdong to the cable car, or Line 4 one stop to Myeongdong Stn + walk. Alternatives: Seoul Sky at Lotte World Tower (adult ₩33,000; Sun–Thu 10:30–22:00, Fri–Sat to 23:00); Naksan Park (free); Banpo fountain off in winter.",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Namsan Seoul Tower",
+            "name_ko": "남산서울타워",
+            "lat": 37.55117,
+            "lng": 126.98823
+          }
         },
         {
           "time": "20:15",
@@ -2889,7 +3442,7 @@
           "place": "Korean BBQ dinner",
           "type": "meal",
           "description": "Dinner after Namsan — Korean BBQ in Myeongdong, a short walk from the cable car and from the Chungmuro stay. If you skip the tower, keep the earlier BBQ timing.",
-          "restaurant": "TBD (Korean BBQ, restaurant not chosen)",
+          "restaurant": "Wangbijib Myeongdong (staff grill for you), or a backup below",
           "cost_text": "Samgyeopsal 200 g ₩21,321 (S$20.56) (Seoul average)",
           "cost_krw": {
             "min": 21321,
@@ -2897,12 +3450,29 @@
           },
           "vs_singapore": "39% cheaper than Seorae SG, same 200 g, S$33.47 incl. service and GST",
           "booking_status": "TBD",
-          "booking_note": "Convenient now that the last-leg stay is in Myeongdong / Chungmuro.",
+          "booking_note": "Your one Korean BBQ of the trip. Wangbijib has several Myeongdong branches: pick the nearest on Naver.",
           "photos": [
             {
               "key": "kbbq"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Wangbijib Myeongdong",
+            "name_ko": "왕비집 명동"
+          },
+          "backups": [
+            {
+              "name": "Dookupsam Myeongdong",
+              "query": "두껍삼 명동",
+              "note": "Thick pork belly, staff grill; about 11:30–22:40."
+            },
+            {
+              "name": "Pork belly near Myeongdong",
+              "query": "명동 삼겹살",
+              "note": "Plenty of samgyeopsal places a short walk away."
+            }
+          ],
+          "nearby_query": "명동 고기집"
         }
       ],
       "map_pins": [
@@ -3069,12 +3639,12 @@
       "weekday": "Monday",
       "date_label": "Mon 21 Dec",
       "city": "Seoul",
-      "area": "Myeongdong / Chungmuro base → Mangwon, Hongdae, Hyundai Seoul, Yeouido + optional Noryangjin; farewell dinner back in Myeongdong",
-      "title": "Hongdae, river sunset, sashimi, farewell dinner",
+      "area": "Myeongdong / Chungmuro base → Mangwon, Hongdae, The Hyundai Seoul, Yeouido, Noryangjin",
+      "title": "Hongdae, river sunset, farewell sashimi",
       "walking": "About 6–7 km walking (estimate)",
       "rides": "4–5 subway rides (from Chungmuro, Line 3/4)",
-      "note": "Base: Myeongdong / Chungmuro Airbnb. Day 9 is a west-Seoul loop; you come back to Myeongdong for farewell dinner. At The Hyundai Seoul (Yeouido), collect the Korean Air free souvenir set at the Global Desk, 6F, before sunset. COEX / Lotte World Tower from old Day 6 can still swap in if you prefer Gangnam. Night-view alts: Namsan (very close to the stay), Seoul Sky, Seoullo, Naksan. Banpo fountain off in winter.",
-      "planning_summary": "Mangwon Market lunch → Yeonnam-dong cafés → Hongdae → The Hyundai Seoul (collect the KE souvenir set at the Global Desk, 6F) → sunset at Yeouido Hangang Park → Noryangjin Fish Market sashimi dinner (2 stops on Line 9). End with a farewell BBQ in Myeongdong (Wangbijib is now a short walk from the stay). Pack tonight for the 18:35 flight tomorrow. Night-view alternatives: Namsan Tower, Seoul Sky, Seoullo 7017, or Naksan (Banpo fountain off in winter).",
+      "note": "Base: Myeongdong / Chungmuro Airbnb. Day 9 is a west-Seoul loop; farewell dinner is sashimi at Noryangjin, then home. At The Hyundai Seoul (Yeouido), collect the Korean Air free souvenir set at the Global Desk, 6F, before sunset. COEX / Lotte World Tower from old Day 6 can still swap in if you prefer Gangnam. Night-view alts: Namsan (very close to the stay), Seoul Sky, Seoullo, Naksan. Banpo fountain off in winter.",
+      "planning_summary": "Mangwon Market lunch → Yeonnam-dong cafés → Hongdae → The Hyundai Seoul (collect the KE souvenir set at the Global Desk, 6F) → sunset at Yeouido Hangang Park → farewell sashimi dinner at Noryangjin Fish Market (2 stops on Line 9) → home to pack for the 18:35 flight tomorrow.",
       "hero_photo": {
         "key": "mangwon"
       },
@@ -3101,7 +3671,26 @@
             {
               "key": "tteokbokki"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Mangwon Market",
+            "name_ko": "망원시장",
+            "lat": 37.55662,
+            "lng": 126.90605
+          },
+          "backups": [
+            {
+              "name": "Mangwon Market kalguksu",
+              "query": "망원시장 칼국수",
+              "note": "Cheap knife-cut noodles inside the market."
+            },
+            {
+              "name": "Stuffed peppers & tteokbokki",
+              "query": "망원시장 고추튀김",
+              "note": "Fried stuffed peppers and spicy rice cakes."
+            }
+          ],
+          "nearby_query": "망원시장 맛집"
         },
         {
           "time": "13:00–14:15",
@@ -3118,7 +3707,24 @@
           "vs_singapore": "34% cheaper than Starbucks SG latte S$7.60",
           "booking_status": "No booking needed",
           "booking_note": null,
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Yeonnam-dong cafés",
+            "name_ko": "연남동 카페"
+          },
+          "backups": [
+            {
+              "name": "La Touchante",
+              "query": "La Touchante 망원",
+              "note": "Cake café by Mangwon Market west gate 2."
+            },
+            {
+              "name": "Deep Blue Lake",
+              "query": "딥블루레이크 망원",
+              "note": "Coffee in a blue building near Mangwon Stn."
+            }
+          ],
+          "nearby_query": "연남동 카페"
         },
         {
           "time": "14:15–15:30",
@@ -3136,7 +3742,13 @@
             {
               "key": "hongdae"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Hongdae (Hongik Univ. Stn)",
+            "name_ko": "홍대입구역",
+            "lat": 37.55749,
+            "lng": 126.92483
+          }
         },
         {
           "time": "15:45–17:00",
@@ -3154,7 +3766,13 @@
             {
               "key": "hyundai"
             }
-          ]
+          ],
+          "nav": {
+            "name": "The Hyundai Seoul",
+            "name_ko": "더현대 서울",
+            "lat": 37.5259,
+            "lng": 126.9284
+          }
         },
         {
           "time": "17:00–17:45",
@@ -3172,12 +3790,18 @@
             {
               "key": "yeouido"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Yeouido Hangang Park",
+            "name_ko": "여의도한강공원",
+            "lat": 37.52567,
+            "lng": 126.93606
+          }
         },
         {
           "time": "18:15–19:45",
           "emoji": "🐟",
-          "place": "Noryangjin Fish Market sashimi dinner",
+          "place": "Farewell dinner: Noryangjin Fish Market sashimi",
           "type": "meal",
           "description": "Pick a fish on the 1F/2F sales floor and agree the price first. The stall slices it and sends it to a 2F restaurant, where you pay a table charge per person. Add the spicy fish stew (maeuntang) from the leftover bones.",
           "restaurant": "Noryangjin Fisheries Wholesale Market: buy on 1F/2F, eat at a 2F restaurant (choose on the day)",
@@ -3188,33 +3812,26 @@
           },
           "vs_singapore": "no data for Singapore",
           "booking_status": "No booking needed",
-          "booking_note": "Agree the fish price before paying; check the restaurant's posted table charge before sitting. Market retail open daily (general section 01:30–22:00).",
+          "booking_note": "Agree the fish price before paying; check the restaurant's posted table charge before sitting. Market retail open daily (general section 01:30–22:00). Restaurants are on 2F and 5F; one review rates 5F better.",
           "photos": [
             {
               "key": "noryangjin"
             }
-          ]
-        },
-        {
-          "time": "20:00–21:30",
-          "emoji": "🥩",
-          "place": "Farewell dinner (Wangbijib Myeongdong or nearby)",
-          "type": "meal",
-          "description": "Celebratory BBQ. Wangbijib in Myeongdong is the old-plan pick and is now a short walk from the Chungmuro stay — no cross-town trip at the end of the day.",
-          "restaurant": "Wangbijib Myeongdong (alt: BBQ buffet near Hongdae)",
-          "cost_text": "BBQ buffet about S$14 (₩14,500) (friend's guide, unchecked)",
-          "cost_krw": {
-            "min": 14500,
-            "max": 14500
+          ],
+          "nav": {
+            "name": "Noryangjin Fisheries Wholesale Market",
+            "name_ko": "노량진수산시장",
+            "lat": 37.51472,
+            "lng": 126.93774
           },
-          "vs_singapore": "60% cheaper than SG BBQ buffet dinner S$28.90–29.90++",
-          "booking_status": "TBD",
-          "booking_note": "Last order 21:00. Price shown on page is the BBQ-buffet alternative (friend's guide, unchecked); Wangbijib price not on page. Convenient walk home to Chungmuro.",
-          "photos": [
+          "backups": [
             {
-              "key": "myeongdong"
+              "name": "5th-floor restaurants",
+              "query": "노량진수산시장",
+              "note": "Same building: one review rates 5F better than 2F. Agree prices first."
             }
-          ]
+          ],
+          "nearby_query": "노량진 맛집"
         }
       ],
       "map_pins": [
@@ -3244,11 +3861,11 @@
         },
         {
           "order": 4,
-          "key": "hyundaioutlet",
-          "name": "Hyundai City Outlet Dongdaemun",
-          "name_ko": "현대시티아울렛 동대문점",
-          "lat": 37.56879,
-          "lng": 127.00777
+          "key": "hyundai",
+          "name": "The Hyundai Seoul",
+          "name_ko": "더현대 서울",
+          "lat": 37.5259,
+          "lng": 126.9284
         },
         {
           "order": 5,
@@ -3348,7 +3965,7 @@
           "label": "E",
           "from": "Noryangjin",
           "from_ko": "노량진",
-          "to": "Myeongdong / Chungmuro stay (farewell dinner)",
+          "to": "Myeongdong / Chungmuro stay (home to pack)",
           "to_ko": "명동·충무로",
           "modes": [
             "Line 1 + Line 4",
@@ -3402,7 +4019,13 @@
           "vs_singapore": null,
           "booking_status": "Booked",
           "booking_note": "Checkout 11:00.",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
+            "name_ko": "명동·충무로 (충무로역 7번 출구)",
+            "lat": 37.56123,
+            "lng": 126.99454
+          }
         },
         {
           "time": "11:15–13:00",
@@ -3416,7 +4039,13 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "LOTTE perk valid until 31 Dec 2026 (KST). Only needed this morning if you skipped Day 7. Leave for the airport by about 13:15–13:30.",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Myeongdong",
+            "name_ko": "명동",
+            "lat": 37.5636,
+            "lng": 126.985
+          }
         },
         {
           "time": "13:15–14:30",
@@ -3437,7 +4066,13 @@
             {
               "key": "arex"
             }
-          ]
+          ],
+          "nav": {
+            "name": "Incheon Airport T2",
+            "name_ko": "인천국제공항 제2여객터미널",
+            "lat": 37.46804,
+            "lng": 126.43486
+          }
         },
         {
           "time": "15:30",
@@ -3451,7 +4086,13 @@
           "vs_singapore": null,
           "booking_status": "Booked",
           "booking_note": "KE645 ICN 18:35 → SIN 00:15 Wed 23 Dec.",
-          "photos": []
+          "photos": [],
+          "nav": {
+            "name": "Incheon Airport T2",
+            "name_ko": "인천국제공항 제2여객터미널",
+            "lat": 37.46804,
+            "lng": 126.43486
+          }
         },
         {
           "time": "18:35",
@@ -4478,5 +5119,47 @@
       "w_800": 800,
       "h_800": 600
     }
-  }
+  },
+  "first_timer": [
+    {
+      "emoji": "📱",
+      "title": "Install before you fly",
+      "text": "Naver Map (directions + public transport), Kakao T (taxis), Papago (translate menus with the camera). Sign in to Kakao T and add a card at home."
+    },
+    {
+      "emoji": "🇬🇧",
+      "title": "Naver Map in English",
+      "text": "Naver Map → menu → Settings → Language → English. Search still works best with the Korean names on this page."
+    },
+    {
+      "emoji": "💳",
+      "title": "T-money card",
+      "text": "Buy at any convenience store at Incheon (about ₩4,000) and top up with cash. Works on Seoul and Busan subways and buses. Tap in and out."
+    },
+    {
+      "emoji": "💵",
+      "title": "Carry some cash",
+      "text": "Markets (Gwangjang, Tongin, Mangwon, BIFF stalls) and some buses prefer cash. ATMs at convenience stores take foreign cards."
+    },
+    {
+      "emoji": "📶",
+      "title": "Data",
+      "text": "Set up your eSIM / roaming before landing. This page works offline once opened, but maps need data."
+    },
+    {
+      "emoji": "🚕",
+      "title": "Taxis",
+      "text": "Use Kakao T. Or show the driver the \"Taxi card\" on any stop here: it shows the place in big Korean text."
+    },
+    {
+      "emoji": "🚇",
+      "title": "Subway tips",
+      "text": "Follow exit numbers (e.g. Exit 7). Last trains are around midnight. Naver Map shows which car is nearest the exit."
+    },
+    {
+      "emoji": "🆘",
+      "title": "Help lines",
+      "text": "1330 is the 24h tourist helpline in English (free from Korean numbers). 112 police, 119 fire/ambulance."
+    }
+  ]
 }
