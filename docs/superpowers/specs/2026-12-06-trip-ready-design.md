@@ -13,7 +13,8 @@ James and a friend will use this page on their phones as the trip guide for Seou
 3. **Opens on today.** During 13–22 Dec (Korea time) the page opens on today's day and highlights the next stop.
 4. **First time in Seoul checklist** on the Overview: apps to install (Naver Map, Kakao T, Papago), T-money card, cash, Naver Map in English, and so on.
 5. **Plan fixes** (agreed in chat):
-   - Day 4: booked KTX 13:18 → 15:59 (Booked). Morning becomes relaxed: leave Seochon about 12:15. Huinnyeoul moves after check-in, for twilight (no sunset).
+   - Day 4: booked KTX 13:18 → 15:59 (Booked). Huinnyeoul moves after check-in, for twilight (no sunset).
+   - Day 4 morning (no lunch, so make breakfast count): 10:00–11:00 late breakfast near the Seochon stay → pack → **check out 11:30** → taxi about 11:45 → Seoul Station about 12:05 → grab train snacks → KTX 13:18. Main pick: Tosokchon Samgyetang (opens 10:00, so arrive at opening to beat the lunch queue). Backups: Leedorim Blot Coffee X Bake (bakery café, opens 08:00), PHAL (brunch 10:00–14:00), Hyoja Bakery (hours unconfirmed: check Naver). Each gets Naver buttons like other meals.
    - Day 4 dinner: Jagalchi becomes a Busan pork gukbap dinner near Nampo or Yeongdo, so there's only one fish market in the trip (Noryangjin).
    - Day 7 KTX Busan → Seoul stays "Needs booking", with a nudge to book soon (Saturday).
    - Day 1 dinner: fall back to whatever's open near Seochon or a convenience store (Tongin Market is closed by then).
