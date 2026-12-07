@@ -76,13 +76,29 @@ async function serve(ctx) {
   await page.waitForSelector('.dayhead');
   check('d2 Naksan is optional', (await page.locator('.tli.optional h4', { hasText: 'Naksan' }).count()) === 1);
   if (SHOTS) {
-    await page.locator('.tli').nth(2).locator('summary').click();
-    await page.locator('.tli').nth(2).scrollIntoViewIfNeeded();
+    await page.locator('.tli').nth(0).locator('summary').first().click();
+    await page.locator('.tli').nth(0).scrollIntoViewIfNeeded();
     await page.screenshot({ path: SHOTS + '/d2-lunch.png' });
   }
+  check('d2 starts with the hair salon', /Hair makeover/.test(await page.locator('.tli h4').first().textContent()));
+  check('d2 salon lists other salons', (await page.locator('.tli').first().locator('.bk').count()) === 2);
+  check('d2 has no Bukchon', (await page.locator('.tli h4', { hasText: 'Bukchon' }).count()) === 0);
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d3');
+  await page.waitForSelector('.dayhead');
+  check('d3 has Bukchon and Ikseon', (await page.locator('.tli h4', { hasText: /Bukchon|Ikseon/ }).count()) === 2);
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d7');
+  await page.waitForSelector('.dayhead');
+  check('d7 Namsan is optional', (await page.locator('.tli.optional h4', { hasText: 'Namsan' }).count()) === 1);
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d8');
+  await page.waitForSelector('.dayhead');
+  check('d8 has the Chiikawa spa', (await page.locator('.tlcard:not(.planbtl) .tli h4', { hasText: 'Chiikawa Winter Spa' }).count()) === 1);
+  check('d8 keeps Korean BBQ', (await page.locator('.tlcard:not(.planbtl) .tli h4', { hasText: 'Korean BBQ' }).count()) === 1);
+  check('d8 Plan B has Seongsu', (await page.locator('.planbtl .tli h4', { hasText: 'Seongsu' }).count()) === 1);
+  if (SHOTS) await page.screenshot({ path: SHOTS + '/d8.png' });
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d9');
   await page.waitForSelector('.dayhead');
   check('d9 has no Wangbijib stop', (await page.locator('.tli h4', { hasText: 'Wangbijib' }).count()) === 0);
+  check('d9 has the Chiikawa Clinic', (await page.locator('.tli h4', { hasText: 'Chiikawa Clinic' }).count()) === 1);
 
   // Every day renders, no broken hrefs, no JS errors; dark mode works.
   for (let i = 1; i <= 10; i++) {

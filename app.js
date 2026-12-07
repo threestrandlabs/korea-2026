@@ -184,7 +184,8 @@
       '<li class="bk bk-more">' + naverBtn(s.nearby_query, null, '🔍 More food nearby on Naver') + '</li>' : '';
     return '' +
       '<details class="planb backups">' +
-      '<summary>🍙 If it\'s crowded: ' + list.length + ' backup' + (list.length === 1 ? '' : 's') + ' nearby</summary>' +
+      '<summary>' + (s.backups_label ? '✨ ' + esc(s.backups_label) + ' (' + list.length + ')' :
+        '🍙 If it\'s crowded: ' + list.length + ' backup' + (list.length === 1 ? '' : 's') + ' nearby') + '</summary>' +
       '<ul class="bklist">' + items + nearby + '</ul>' +
       '</details>';
   }
