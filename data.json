@@ -822,7 +822,11 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Taxi fare is an estimate; meter + traffic.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "seoulstn"
+            }
+          ],
           "nav": {
             "name": "Seochon (Ogin-dong), near Gyeongbokgung Station",
             "name_ko": "경복궁역",
@@ -842,7 +846,11 @@
           "vs_singapore": null,
           "booking_status": "Booked",
           "booking_note": "Check-in 16:00 / check-out 12:00. Seochon (Ogin-dong), near Gyeongbokgung Station. 13–16 Dec (3 nights).",
-          "photos": [],
+          "photos": [
+            {
+              "key": "seochon_vil"
+            }
+          ],
           "nav": {
             "name": "Seochon (Ogin-dong), near Gyeongbokgung Station",
             "name_ko": "경복궁역",
@@ -865,7 +873,11 @@
           "vs_singapore": "about the same for cup ramyun vs FairPrice",
           "booking_status": "No booking needed",
           "booking_note": null,
-          "photos": [],
+          "photos": [
+            {
+              "key": "sejongfood"
+            }
+          ],
           "nav": {
             "name": "Gyeongbokgung Station",
             "name_ko": "경복궁역",
@@ -999,7 +1011,11 @@
           "vs_singapore": null,
           "booking_status": "Needs booking",
           "booking_note": "Pick one salon below and book a 10:00 slot; ask for an English-speaking designer. Deposits from ₩5,000.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "myeongdong"
+            }
+          ],
           "nav": {
             "name": "Park Jun Beauty Lab Myeongdong",
             "name_ko": "박준뷰티랩 명동"
@@ -1033,7 +1049,11 @@
           "vs_singapore": "23% pricier than SG bibimbap S$6.90–11.90",
           "booking_status": "No booking needed",
           "booking_note": null,
-          "photos": [],
+          "photos": [
+            {
+              "key": "bibimbap"
+            }
+          ],
           "backups": [
             {
               "name": "Tosokchon Samgyetang",
@@ -1223,7 +1243,11 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Park open 24h (Visit Seoul / Seoul parks). Exhibition hall separate hours; skip at night. From Gwangjang / Dongdaemun: walk or short taxi (~10–15 min) to Naksan-gil / wall trail.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "naksan"
+            }
+          ],
           "optional": true,
           "nav": {
             "name": "Naksan Park (city wall)",
@@ -1457,7 +1481,11 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Coin lunchbox café: 11:00 start, closed Mondays (2026 guides). Whole market closed 3rd Sunday.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "tongin"
+            }
+          ],
           "nav": {
             "name": "Tongin Traditional Market",
             "name_ko": "통인시장",
@@ -1493,7 +1521,11 @@
           "vs_singapore": null,
           "booking_status": "Needs booking",
           "booking_note": "Palace ticket usually on the day; Secret Garden timed entry often needs advance booking. Confirm hours for 15 Dec nearer the date.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "changdeokgung"
+            }
+          ],
           "nav": {
             "name": "Changdeokgung Palace",
             "name_ko": "창덕궁",
@@ -1516,7 +1548,11 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Estimate only.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "hansik"
+            }
+          ],
           "nav": {
             "name": "Anguk Station",
             "name_ko": "안국역",
@@ -1628,7 +1664,7 @@
           "emoji": "🥩",
           "place": "Dinner in Jongno / Seochon",
           "type": "meal",
-          "description": "Korean BBQ or a quiet Seochon restaurant. Pack in the evening — tomorrow you check out at 12:00 and take the KTX to Busan.",
+          "description": "Korean BBQ or a quiet Seochon restaurant. Pack in the evening — tomorrow you check out at 11:30 and take the KTX to Busan.",
           "restaurant": "TBD",
           "cost_text": "BBQ often ₩30,000–50,000 (S$28.93–S$48.22) pp estimate",
           "cost_krw": {
@@ -1640,7 +1676,7 @@
           "booking_note": "Restaurant not chosen. Cost is a typical estimate, not a quote.",
           "photos": [
             {
-              "key": "myeongdong"
+              "key": "sejongfood"
             }
           ],
           "nav": {
@@ -1680,7 +1716,11 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Pavilion / lookout free. Café hours often into late evening (confirm on the day). Taxi from Seochon ~20–30 min (estimate ₩12,000–20,000 each way). Mountain road; no bus to the pavilion itself.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "bugak"
+            }
+          ],
           "optional": true,
           "nav": {
             "name": "Bugak Skyway Pavilion",
@@ -1866,7 +1906,11 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Hours 10:00–22:00 daily (several guides). Check Naver on the day.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "samgyetang"
+            }
+          ],
           "nav": {
             "name": "Tosokchon Samgyetang",
             "name_ko": "토속촌삼계탕"
@@ -1902,7 +1946,11 @@
           "vs_singapore": null,
           "booking_status": "Booked",
           "booking_note": "Checkout 12:00.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "seochon_vil"
+            }
+          ],
           "nav": {
             "name": "Seochon (Ogin-dong), near Gyeongbokgung Station",
             "name_ko": "경복궁역",
@@ -1925,7 +1973,11 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Taxi estimate.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "seoulstn"
+            }
+          ],
           "nav": {
             "name": "Seoul Station",
             "name_ko": "서울역",
@@ -1975,7 +2027,14 @@
           "vs_singapore": null,
           "booking_status": "Booked",
           "booking_note": "Airbnb in Cheonghak-dong, Yeongdo. Check-in 15:00 / check-out 11:00, self check-in. 16–19 Dec (3 nights).",
-          "photos": [],
+          "photos": [
+            {
+              "key": "busanstn"
+            },
+            {
+              "key": "yeongdo"
+            }
+          ],
           "nav": {
             "name": "Cheonghak-dong, Yeongdo",
             "name_ko": "영도 청학동",
@@ -1995,7 +2054,11 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Free to walk; cafés extra. Some cafés close around 18:00.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "huinnyeoul"
+            }
+          ],
           "nav": {
             "name": "Huinnyeoul Culture Village",
             "name_ko": "흰여울문화마을",
@@ -2235,7 +2298,11 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": null,
-          "photos": [],
+          "photos": [
+            {
+              "key": "taejongdae"
+            }
+          ],
           "nav": {
             "name": "Taejongdae",
             "name_ko": "태종대",
@@ -2258,7 +2325,11 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Estimate.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "milmyeon_b"
+            }
+          ],
           "backups": [
             {
               "name": "Halmae Gaya Milmyeon",
@@ -2342,7 +2413,11 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Hours daily 10:00–22:00, last entry 21:30 (Busan Infrastructure Corp / Visit Korea, checked Nov 2026). From Nampo Stn Exit 7 ~7–10 min walk + escalators.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "busantower"
+            }
+          ],
           "nav": {
             "name": "Busan Tower (Yongdusan Park)",
             "name_ko": "부산타워",
@@ -2365,7 +2440,11 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Estimate.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "jagalchi"
+            }
+          ],
           "nav": {
             "name": "Nampo Station",
             "name_ko": "남포역",
@@ -2653,7 +2732,11 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Estimate.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "bokguk"
+            }
+          ],
           "nav": {
             "name": "Haeundae Beach",
             "name_ko": "해운대해수욕장",
@@ -2742,7 +2825,11 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Bridge lights nightly. Drone show typically Saturday — does not fit this itinerary. Taxi Haeundae→Gwangalli ~10–15 min (estimate ₩8,000–12,000).",
-          "photos": [],
+          "photos": [
+            {
+              "key": "gwangan"
+            }
+          ],
           "optional": true,
           "nav": {
             "name": "Gwangalli Beach",
@@ -2962,7 +3049,11 @@
           "vs_singapore": null,
           "booking_status": "Booked",
           "booking_note": "Checkout 11:00.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "yeongdo"
+            }
+          ],
           "nav": {
             "name": "Cheonghak-dong, Yeongdo",
             "name_ko": "영도 청학동",
@@ -2985,7 +3076,11 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Taxi estimate.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "busanstn"
+            }
+          ],
           "nav": {
             "name": "Busan Station",
             "name_ko": "부산역",
@@ -3035,7 +3130,11 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Myeongdong / Chungmuro Airbnb booked, 19–22 Dec. Check-in 16:00, check-out 11:00. Locker prices: confirm the board on the day.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "seoulstn"
+            }
+          ],
           "nav": {
             "name": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
             "name_ko": "충무로역 7번출구",
@@ -3055,7 +3154,11 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Valid until 31 Dec 2026 (KST). Desk: 1F Tax Refund Lounge, LOTTE Department Store Myeongdong Main Store, next to Gucci. Backup: Day 10 morning before leaving for ICN.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "lotte"
+            }
+          ],
           "nav": {
             "name": "LOTTE Department Store Main (Myeongdong)",
             "name_ko": "롯데백화점 본점",
@@ -3075,7 +3178,11 @@
           "vs_singapore": null,
           "booking_status": "Booked",
           "booking_note": "Booked 19–22 Dec. Check-in 16:00 / check-out 11:00.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "myeongdong"
+            }
+          ],
           "nav": {
             "name": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
             "name_ko": "충무로역 7번출구",
@@ -3098,7 +3205,11 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "Cable car: daily 10:00–23:00; adult RT ₩15,000 / one-way ₩12,000 (Visit Seoul / namsancablecar.com, as of 2026). Tower observatory: weekdays 10:00–22:30, weekends 10:00–23:00; last entry 30 min before close; adult ₩29,000 (Visit Seoul). Access from the stay: walk via Myeongdong to the cable car, or Line 4 one stop to Myeongdong Stn + walk. Alternatives: Seoul Sky at Lotte World Tower (adult ₩33,000; Sun–Thu 10:30–22:00, Fri–Sat to 23:00); Naksan Park (free); Banpo fountain off in winter.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "namsan"
+            }
+          ],
           "nav": {
             "name": "Namsan Seoul Tower",
             "name_ko": "남산서울타워",
@@ -3122,7 +3233,11 @@
           "vs_singapore": null,
           "booking_status": "TBD",
           "booking_note": "Pick a place near Myeongdong / Chungmuro on the day.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "kalguksu_b"
+            }
+          ],
           "nav": {
             "name": "Myeongdong",
             "name_ko": "명동",
@@ -3305,7 +3420,11 @@
           "vs_singapore": null,
           "booking_status": "Needs booking",
           "booking_note": "Book a round-trip Everland/Caribbean Bay shuttle (about ₩12,000 return; Creatrip / Pelago / KKday). Check the exact stop and return time on your ticket.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "myeongdong"
+            }
+          ],
           "nav": {
             "name": "Myeongdong Stn Exit 1",
             "name_ko": "명동역 1번출구"
@@ -3341,7 +3460,11 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": null,
-          "photos": [],
+          "photos": [
+            {
+              "key": "everland"
+            }
+          ],
           "nav": {
             "name": "Everland",
             "name_ko": "에버랜드"
@@ -3633,7 +3756,11 @@
             "vs_singapore": null,
             "booking_status": "No booking needed",
             "booking_note": "Bring cash",
-            "photos": [],
+            "photos": [
+              {
+                "key": "gotomall"
+              }
+            ],
             "nav": {
               "name": "Goto Mall (Express Bus Terminal)",
               "name_ko": "고투몰",
@@ -3656,7 +3783,11 @@
             "vs_singapore": null,
             "booking_status": "No booking needed",
             "booking_note": "Cable car: daily 10:00–23:00; adult RT ₩15,000 / one-way ₩12,000 (Visit Seoul / namsancablecar.com, as of 2026). Tower observatory: weekdays 10:00–22:30, weekends 10:00–23:00; last entry 30 min before close; adult ₩29,000 (Visit Seoul). Access from the stay: walk via Myeongdong to the cable car, or Line 4 one stop to Myeongdong Stn + walk. Alternatives: Seoul Sky at Lotte World Tower (adult ₩33,000; Sun–Thu 10:30–22:00, Fri–Sat to 23:00); Naksan Park (free); Banpo fountain off in winter.",
-            "photos": [],
+            "photos": [
+              {
+                "key": "namsan"
+              }
+            ],
             "nav": {
               "name": "Namsan Seoul Tower",
               "name_ko": "남산서울타워",
@@ -3851,7 +3982,11 @@
           "vs_singapore": "34% cheaper than Starbucks SG latte S$7.60",
           "booking_status": "No booking needed",
           "booking_note": null,
-          "photos": [],
+          "photos": [
+            {
+              "key": "yeonnam"
+            }
+          ],
           "nav": {
             "name": "Yeonnam-dong cafés",
             "name_ko": "연남동 카페"
@@ -4183,7 +4318,11 @@
           "vs_singapore": null,
           "booking_status": "Booked",
           "booking_note": "Checkout 11:00.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "myeongdong"
+            }
+          ],
           "nav": {
             "name": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
             "name_ko": "충무로역 7번출구",
@@ -4203,7 +4342,11 @@
           "vs_singapore": null,
           "booking_status": "No booking needed",
           "booking_note": "LOTTE perk valid until 31 Dec 2026 (KST). Only needed this morning if you skipped Day 7. Leave for the airport by about 13:15–13:30.",
-          "photos": [],
+          "photos": [
+            {
+              "key": "hotteok"
+            }
+          ],
           "nav": {
             "name": "Myeongdong",
             "name_ko": "명동",
@@ -5282,6 +5425,246 @@
       "src_800": "img/photos/noryangjin-800.webp",
       "w_800": 800,
       "h_800": 600
+    },
+    "seochon_vil": {
+      "caption": "Hanok alley in Seochon (Nuha-dong)",
+      "author": "An Yeonggwan",
+      "licence": "KOGL Type 1",
+      "licence_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Seochon_Village,_Nuha-dong.jpg",
+      "orig_w": 1920,
+      "orig_h": 1280,
+      "src_1800": "img/photos/seochon_vil-1800.webp",
+      "w_1800": 1800,
+      "h_1800": 1200,
+      "src_800": "img/photos/seochon_vil-800.webp",
+      "w_800": 800,
+      "h_800": 533
+    },
+    "sejongfood": {
+      "caption": "Sejong Village Food Street, by Gyeongbokgung Stn Exit 2",
+      "author": "An Yeonggwan",
+      "licence": "KOGL Type 1",
+      "licence_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sejong_Village_Food_Street.jpg",
+      "orig_w": 1920,
+      "orig_h": 1280,
+      "src_1800": "img/photos/sejongfood-1800.webp",
+      "w_1800": 1800,
+      "h_1800": 1200,
+      "src_800": "img/photos/sejongfood-800.webp",
+      "w_800": 800,
+      "h_800": 533
+    },
+    "bibimbap": {
+      "caption": "Bibimbap (example dish)",
+      "author": "Chloe Lim",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bibimbap_7.jpg",
+      "orig_w": 1920,
+      "orig_h": 1280,
+      "src_1800": "img/photos/bibimbap-1800.webp",
+      "w_1800": 1800,
+      "h_1800": 1200,
+      "src_800": "img/photos/bibimbap-800.webp",
+      "w_800": 800,
+      "h_800": 533
+    },
+    "naksan": {
+      "caption": "Seoul city wall at Naksan Park",
+      "author": "Rtflakfizer",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Seoul_Fortress_Wall,_Naksan.jpg",
+      "orig_w": 1920,
+      "orig_h": 1440,
+      "src_1800": "img/photos/naksan-1800.webp",
+      "w_1800": 1800,
+      "h_1800": 1350,
+      "src_800": "img/photos/naksan-800.webp",
+      "w_800": 800,
+      "h_800": 600
+    },
+    "tongin": {
+      "caption": "Coin lunchbox at Tongin Market",
+      "author": "Republic of Korea",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Korea_Tongin_Market_05_(12920990354).jpg",
+      "orig_w": 1920,
+      "orig_h": 1176,
+      "src_1800": "img/photos/tongin-1800.webp",
+      "w_1800": 1800,
+      "h_1800": 1102,
+      "src_800": "img/photos/tongin-800.webp",
+      "w_800": 800,
+      "h_800": 490
+    },
+    "changdeokgung": {
+      "caption": "Daejojeon Hall, Changdeokgung Palace",
+      "author": "Basile Morin",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Exterior_front_view_of_Daejojeon_Hall_of_Changdeokgung_Palace_with_blue_sky_in_Seoul.jpg",
+      "orig_w": 1920,
+      "orig_h": 960,
+      "src_1800": "img/photos/changdeokgung-1800.webp",
+      "w_1800": 1800,
+      "h_1800": 900,
+      "src_800": "img/photos/changdeokgung-800.webp",
+      "w_800": 800,
+      "h_800": 400
+    },
+    "hansik": {
+      "caption": "Hanjeongsik, a full Korean table set (example)",
+      "author": "Richy!",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Hanjeongsik-05.jpg",
+      "orig_w": 1920,
+      "orig_h": 1440,
+      "src_1800": "img/photos/hansik-1800.webp",
+      "w_1800": 1800,
+      "h_1800": 1350,
+      "src_800": "img/photos/hansik-800.webp",
+      "w_800": 800,
+      "h_800": 600
+    },
+    "bugak": {
+      "caption": "View over Seoul from Bugak Skyway",
+      "author": "H. Y. Shin",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Seoul_Bugak_20200720_163443.jpg",
+      "orig_w": 1920,
+      "orig_h": 1440,
+      "src_1800": "img/photos/bugak-1800.webp",
+      "w_1800": 1800,
+      "h_1800": 1350,
+      "src_800": "img/photos/bugak-800.webp",
+      "w_800": 800,
+      "h_800": 600
+    },
+    "samgyetang": {
+      "caption": "Samgyetang, ginseng chicken soup (example dish)",
+      "author": "Korea.net / KOCIS",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ginseng_Chicken_Soup.jpg",
+      "orig_w": 1920,
+      "orig_h": 1274,
+      "src_1800": "img/photos/samgyetang-1800.webp",
+      "w_1800": 1800,
+      "h_1800": 1194,
+      "src_800": "img/photos/samgyetang-800.webp",
+      "w_800": 800,
+      "h_800": 531
+    },
+    "yeongdo": {
+      "caption": "Yeongdo Bridge, Busan",
+      "author": "Mobius6",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yeongdo_Bridge_20200523_006.jpg",
+      "orig_w": 1920,
+      "orig_h": 1280,
+      "src_1800": "img/photos/yeongdo-1800.webp",
+      "w_1800": 1800,
+      "h_1800": 1200,
+      "src_800": "img/photos/yeongdo-800.webp",
+      "w_800": 800,
+      "h_800": 533
+    },
+    "huinnyeoul": {
+      "caption": "Huinnyeoul Culture Village cliff path, Yeongdo",
+      "author": "Choi2451",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Huinnyeoul_culture_village,_Busan_on_October_25th,_2019.jpg",
+      "orig_w": 1920,
+      "orig_h": 1440,
+      "src_1800": "img/photos/huinnyeoul-1800.webp",
+      "w_1800": 1800,
+      "h_1800": 1350,
+      "src_800": "img/photos/huinnyeoul-800.webp",
+      "w_800": 800,
+      "h_800": 600
+    },
+    "taejongdae": {
+      "caption": "Sea cliffs at Taejongdae",
+      "author": "Christophe95",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Taejongdae_in_2018.jpg",
+      "orig_w": 1920,
+      "orig_h": 1440,
+      "src_1800": "img/photos/taejongdae-1800.webp",
+      "w_1800": 1800,
+      "h_1800": 1350,
+      "src_800": "img/photos/taejongdae-800.webp",
+      "w_800": 800,
+      "h_800": 600
+    },
+    "busantower": {
+      "caption": "Busan Tower in Yongdusan Park",
+      "author": "Mobius6",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Busan_Tower_and_Yongdusan_Park_20200522_003.jpg",
+      "orig_w": 1920,
+      "orig_h": 1280,
+      "src_1800": "img/photos/busantower-1800.webp",
+      "w_1800": 1800,
+      "h_1800": 1200,
+      "src_800": "img/photos/busantower-800.webp",
+      "w_800": 800,
+      "h_800": 533
+    },
+    "bokguk": {
+      "caption": "Bokguk, pufferfish soup, a Haeundae speciality (example dish)",
+      "author": "Junho Jung",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Korea-Busan-Bokguk-Pufferfish_soup-01.jpg",
+      "orig_w": 1280,
+      "orig_h": 853,
+      "src_1800": "img/photos/bokguk-1800.webp",
+      "w_1800": 1280,
+      "h_1800": 853,
+      "src_800": "img/photos/bokguk-800.webp",
+      "w_800": 800,
+      "h_800": 533
+    },
+    "lotte": {
+      "caption": "Euljiro 1-ga at night, LOTTE Department Store Myeongdong",
+      "author": "서울연구원",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Night_view_of_Euljiro_1-ga_intersection_and_the_Sogong-dong_Lotte_town.jpg",
+      "orig_w": 1280,
+      "orig_h": 854,
+      "src_1800": "img/photos/lotte-1800.webp",
+      "w_1800": 1280,
+      "h_1800": 854,
+      "src_800": "img/photos/lotte-800.webp",
+      "w_800": 800,
+      "h_800": 534
+    },
+    "namsan": {
+      "caption": "N Seoul Tower on Namsan at sunset",
+      "author": "Rtflakfizer",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Namsan_Tower_sunset,_Seoul.jpg",
+      "orig_w": 1920,
+      "orig_h": 1435,
+      "src_1800": "img/photos/namsan-1800.webp",
+      "w_1800": 1800,
+      "h_1800": 1345,
+      "src_800": "img/photos/namsan-800.webp",
+      "w_800": 800,
+      "h_800": 598
     }
   },
   "first_timer": [
