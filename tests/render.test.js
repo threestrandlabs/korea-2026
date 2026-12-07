@@ -44,6 +44,17 @@ async function serve(ctx) {
   check('good-to-know is folded', (await page.locator('details.notice[open]').count()) === 0);
   if (SHOTS) await page.screenshot({ path: SHOTS + '/overview.png' });
 
+  // Packing checklist: folded, ticks survive a reload.
+  check('packing checklist is folded', (await page.locator('details.packing[open]').count()) === 0);
+  await page.locator('details.packing summary').click();
+  check('packing checklist has 26 items', (await page.locator('input[data-pack]').count()) === 26);
+  await page.locator('input[data-pack="hotpack"]').check();
+  check('tick count updates', /^1\/26/.test(await page.locator('.pkcount').textContent()));
+  await page.reload(); await page.waitForSelector('.packing');
+  check('tick survives reload', await page.locator('input[data-pack="hotpack"]').isChecked());
+  if (SHOTS) { await page.locator('details.packing summary').click(); await page.locator('details.packing').screenshot({ path: SHOTS + '/packing.png' }); }
+  await page.evaluate(() => localStorage.removeItem('kr2026-pack'));
+
   // During the trip: jumps to today, highlights next stop.
   await page.goto(ORIGIN + '/?now=2026-12-17T13:00');
   await page.waitForSelector('.dayhead');

@@ -419,6 +419,34 @@
       '</section>';
   }
 
+  // ---------- cold-weather / day-pack checklist (ticks saved per phone) ----------
+  var PACK_KEY = 'kr2026-pack';
+  function packTicks() {
+    try { return JSON.parse(localStorage.getItem(PACK_KEY) || '{}') || {}; } catch (e) { return {}; }
+  }
+
+  function renderPacking() {
+    var p = DATA.packing;
+    if (!p || !p.groups) return '';
+    var ticks = packTicks(), total = 0, done = 0;
+    var groups = p.groups.map(function (g) {
+      var items = g.items.map(function (it) {
+        total++; if (ticks[it[0]]) done++;
+        return '<li><label class="pk"><input type="checkbox" data-pack="' + esc(it[0]) + '"' + (ticks[it[0]] ? ' checked' : '') + '>' +
+          '<span>' + esc(it[1]) + '</span></label></li>';
+      }).join('');
+      return '<div class="pkgroup"><h3><span aria-hidden="true">' + esc(g.emoji) + '</span> ' + esc(g.title) + '</h3><ul>' + items + '</ul></div>';
+    }).join('');
+    return '' +
+      '<details class="card sec packing">' +
+      '<summary><img src="img/hachiware.png" alt=""><strong>' + esc(p.title) + '</strong> ' +
+      '<span class="note pkcount">' + done + '/' + total + ' ticked · tap to open</span></summary>' +
+      '<p class="pkintro">' + esc(p.intro) + '</p>' +
+      '<div class="pkgrid">' + groups + '</div>' +
+      (p.tip ? '<p class="note">' + esc(p.tip) + '</p>' : '') +
+      '</details>';
+  }
+
   function renderTodayCard() {
     var t = todayDay();
     if (!t) return '';
@@ -740,7 +768,7 @@
 
   // ---------- overview page ----------
   function renderOverview() {
-    return renderTodayCard() + renderFirstTimer() + renderSummary() + renderCaveats() + renderFlights() + renderHotels() + renderAllPlaces() + renderBoard() + renderPhrases() + renderPhotoCredits();
+    return renderTodayCard() + renderFirstTimer() + renderPacking() + renderSummary() + renderCaveats() + renderFlights() + renderHotels() + renderAllPlaces() + renderBoard() + renderPhrases() + renderPhotoCredits();
   }
 
   // ---------- day view ----------
@@ -1061,6 +1089,16 @@
     if (lightboxLastFocus && lightboxLastFocus.focus) lightboxLastFocus.focus();
     lightboxLastFocus = null;
   }
+
+  document.addEventListener('change', function (e) {
+    var id = e.target && e.target.getAttribute && e.target.getAttribute('data-pack');
+    if (!id) return;
+    var ticks = packTicks();
+    if (e.target.checked) ticks[id] = 1; else delete ticks[id];
+    try { localStorage.setItem(PACK_KEY, JSON.stringify(ticks)); } catch (err) { /* private mode */ }
+    var box = e.target.closest('.packing'), c = box && box.querySelector('.pkcount');
+    if (c) c.textContent = box.querySelectorAll('input[data-pack]:checked').length + '/' + box.querySelectorAll('input[data-pack]').length + ' ticked · tap to open';
+  });
 
   document.addEventListener('click', function (e) {
     var btn = e.target.closest ? e.target.closest('[data-action]') : null;
