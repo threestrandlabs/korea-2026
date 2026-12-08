@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Sanity checks for data.json: python3 tools/check_data.py (exit 1 on failure)."""
 import json
+import os
+import re
 import sys
 
 d = json.load(open('data.json', encoding='utf-8'))
@@ -65,6 +67,84 @@ if booked != ['Haircut at Bellarsi The Blue, Seochon', 'KTX Seoul → Busan']:
     err('unexpected Booked non-stay stops: %s' % booked)
 if not d.get('first_timer'):
     err('first_timer checklist missing')
+
+# must-eat by area
+me = d.get('must_eat')
+if not me:
+    err('must_eat missing')
+else:
+    def keys(o):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                yield k
+                yield from keys(v)
+        elif isinstance(o, list):
+            for v in o:
+                yield from keys(v)
+
+    txt = json.dumps(me, ensure_ascii=False)
+    for k in ('internal_notes', 'clashes'):
+        if k in set(keys(me)):
+            err('must_eat contains the internal key ' + k)
+    if 'INTERNAL' in txt:
+        err('must_eat contains INTERNAL')
+    for word in ('Airbnb', 'Ogin-dong'):  # Oginejip etc. are restaurant names and are fine
+        if word in txt:
+            err('must_eat contains private word: ' + word)
+    areas = me.get('areas') or []
+    if len(areas) != 12:
+        err('must_eat: %d areas, expected 12' % len(areas))
+    used, total = set(), 0
+    for a in areas:
+        aw = 'must_eat area %s' % a.get('slug')
+        for k in ('slug', 'area', 'itinerary_days'):
+            if not a.get(k):
+                err('%s: missing %s' % (aw, k))
+        if not a.get('days') or not all(isinstance(x, int) for x in a['days']):
+            err(aw + ': days must be a non-empty list of ints')
+        es = a.get('entries') or []
+        total += len(es)
+        if not 8 <= len(es) <= 10:
+            err('%s: %d entries, expected 8-10' % (aw, len(es)))
+        if [e.get('rank') for e in es] != list(range(1, len(es) + 1)):
+            err(aw + ': ranks are not 1..n in order')
+        if [e.get('rank') for e in es if e.get('highlight')] != [1, 2, 3]:
+            err(aw + ': highlight must be exactly ranks 1, 2, 3')
+        imgs = [e.get('image') for e in es]
+        if len(set(imgs)) != len(imgs):
+            err(aw + ': duplicate image within the area')
+        for e in es:
+            where = '%s #%s' % (aw, e.get('rank'))
+            for k in ('name_en', 'name_ko', 'category', 'tips', 'alt', 'image_note', 'pros', 'cons'):
+                if not e.get(k):
+                    err('%s: missing %s' % (where, k))
+            if not isinstance(e.get('dishes'), list):
+                err(where + ': dishes must be a list (may be empty)')
+            if not isinstance(e.get('review_sources'), list):
+                err(where + ': review_sources must be a list')
+            if len(e.get('ratings') or []) != 3:
+                err(where + ': expected 3 ratings')
+            for r in e.get('ratings') or []:
+                if r.get('score') == 0:
+                    err(where + ': score 0 (use null)')
+            if 'CLASH' in (e.get('tips') or ''):
+                err(where + ': tips contain internal CLASH marker')
+            if re.search(r'\b\d+호\b', e.get('tips') or ''):
+                err(where + ': tips contain a unit/floor/room number')
+            img = e.get('image', '')
+            used.add(img)
+            if not img.startswith('assets/must-eat/') or not os.path.exists(img):
+                err('%s: image missing or not under assets/must-eat/: %s' % (where, img))
+            c = e.get('credit') or {}
+            for k in ('author', 'licence', 'licence_url', 'source_url'):
+                if not c.get(k):
+                    err('%s: credit missing %s' % (where, k))
+    if total != 117:
+        err('must_eat: %d entries, expected 117' % total)
+    if os.path.isdir('assets/must-eat'):
+        for f in sorted(os.listdir('assets/must-eat')):
+            if 'assets/must-eat/' + f not in used:
+                err('orphan image not referenced by any entry: ' + f)
 
 if errors:
     print('\n'.join('FAIL ' + e for e in errors))

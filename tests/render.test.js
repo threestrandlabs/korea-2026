@@ -7,7 +7,7 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const ORIGIN = 'https://trip.test';
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json',
-  '.png': 'image/png', '.webp': 'image/webp', '.webmanifest': 'application/manifest+json' };
+  '.png': 'image/png', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.webmanifest': 'application/manifest+json' };
 const SHOTS = process.env.SHOTS;
 
 let failures = 0;
@@ -111,6 +111,218 @@ async function serve(ctx) {
   check('d9 has no Wangbijib stop', (await page.locator('.tli h4', { hasText: 'Wangbijib' }).count()) === 0);
   check('d9 has the Chiikawa Shop, no Clinic', (await page.locator('.tli h4', { hasText: 'Chiikawa Shop' }).count()) === 1 && (await page.locator('.tli h4', { hasText: 'Clinic' }).count()) === 0);
 
+  // Must-eat by area: structure, default-open group, chips, lazy photos, popovers (touch + desktop).
+  const DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'data.json'), 'utf8'));
+  const ME = DATA.must_eat, FIRST = ME.areas[0].slug;
+  const meReqs = [];
+  page.on('request', (r) => { if (r.url().includes('/assets/must-eat/')) meReqs.push(r.url()); });
+  const openSlugs = () => page.evaluate(() => [...document.querySelectorAll('details.me-area[open]')].map((d) => d.dataset.slug));
+  const openAll = () => page.evaluate(() => document.querySelectorAll('details.me-area').forEach((d) => { d.open = true; }));
+
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#overview');
+  await page.waitForSelector('#must-eat');
+  check('must-eat sits right after the trip summary', await page.evaluate(() => document.getElementById('must-eat').previousElementSibling.querySelector('h2').textContent === 'Trip summary'));
+  check('must-eat has 12 areas and 12 chips', (await page.locator('#must-eat details.me-area').count()) === 12 && (await page.locator('#must-eat nav.me-chips button.me-chip').count()) === 12);
+  check('outside the trip only the first area is open', JSON.stringify(await openSlugs()) === JSON.stringify([FIRST]));
+  check('must-eat footer shows the exchange rate', /Prices ₩1,037 = S\$1/.test(await page.locator('#must-eat .me-fx').textContent()));
+  const txt = await page.locator('#app').textContent();
+  check('no internal notes on the page', !txt.includes('INTERNAL') && !txt.includes('Restaurants only. Do not publish the stays'));
+  check('summary shows place count and itinerary days', await page.evaluate(() => { const s = document.querySelector('#must-eat details.me-area summary'); return /10 places/.test(s.textContent) && /Day 1 · Sun 13 Dec/.test(s.textContent); }));
+  check('first group: 3 hero cards, 7 compact', (await page.locator('#me-area-' + FIRST + ' .me-hero').count()) === 3 && (await page.locator('#me-area-' + FIRST + ' .me-compact').count()) === 7);
+
+  // Default group follows the trip day and time.
+  for (const [now, slug, why] of [['2026-12-14T12:00', 'seochon', 'day 2 lunch'], ['2026-12-21T19:00', 'noryangjin', 'day 9 sashimi dinner'], ['2026-12-16T15:00', 'busan-station', 'day 4 arrival']]) {
+    await page.goto(ORIGIN + '/?now=' + now + '#overview');
+    await page.waitForSelector('#must-eat');
+    check('during the trip (' + why + ') only ' + slug + ' is open', JSON.stringify(await openSlugs()) === JSON.stringify([slug]), JSON.stringify(await openSlugs()));
+  }
+  check('areas for day 9 are found in the data', ME.areas.filter((a) => a.days.includes(9)).length >= 3);
+
+  // Chips, re-render, open state.
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#overview');
+  await page.waitForSelector('#must-eat');
+  await page.locator('.me-chip[data-slug="haeundae"]').click();
+  await page.waitForFunction(() => { const r = document.getElementById('me-area-haeundae').getBoundingClientRect(); return r.top > -5 && r.top < innerHeight / 2; }, null, { timeout: 5000 })
+    .then(() => check('chip opens its group and scrolls it into view', true), () => check('chip opens its group and scrolls it into view', false));
+  check('chip click sets open state and aria-expanded', (await page.locator('#me-area-haeundae[open]').count()) === 1 && (await page.locator('.me-chip[data-slug="haeundae"]').getAttribute('aria-expanded')) === 'true');
+  await page.waitForTimeout(100);
+  await page.locator('[data-action="toggle-mode"]').click();
+  check('open groups survive a re-render (dark mode)', JSON.stringify((await openSlugs()).sort()) === JSON.stringify([FIRST, 'haeundae'].sort()) && (await page.locator('.me-chip[data-slug="haeundae"]').getAttribute('aria-expanded')) === 'true');
+  await page.evaluate((s) => document.querySelector('#me-area-' + s + ' summary').click(), FIRST);
+  await page.waitForTimeout(100);
+  await page.locator('[data-action="toggle-mode"]').click(); // back to light
+  check('a closed group stays closed after a re-render', JSON.stringify(await openSlugs()) === JSON.stringify(['haeundae']) && (await page.locator('#app.m-light').count()) === 1);
+
+  // Content rules, with every group open.
+  await openAll();
+  const nEntries = ME.areas.reduce((n, a) => n + a.entries.length, 0);
+  check('every group: 3 hero cards, the rest compact', await page.evaluate(() => [...document.querySelectorAll('details.me-area')].every((d) => d.querySelectorAll('.me-hero').length === 3 && d.querySelectorAll('.me-compact').length === d.querySelectorAll('.me-card').length - 3)));
+  check('all ' + nEntries + ' places render as cards', (await page.locator('#must-eat .me-card').count()) === nEntries);
+  check('every name is a button wired to a popover', await page.evaluate((n) => {
+    const b = [...document.querySelectorAll('#must-eat button.me-name')];
+    return b.length === n && b.every((x) => x.getAttribute('aria-expanded') === 'false' && document.getElementById(x.getAttribute('aria-controls')));
+  }, nEntries));
+  check('popovers have alt text and a credit link', await page.evaluate(() => [...document.querySelectorAll('#must-eat .me-pop')].every((x) => x.querySelector('img').alt.trim() && x.querySelector('figcaption a[href^="http"]'))));
+  check('a null score shows "not verified"', (await page.locator('#must-eat .me-rating', { hasText: 'not verified' }).count()) > 0);
+  check('an entry with no dishes shows "price not listed"', await page.evaluate(() => {
+    const c = [...document.querySelectorAll('#must-eat .me-card')].find((x) => x.querySelector('.me-en').textContent.startsWith('Haetaegia'));
+    return !!c && !c.querySelector('.me-dname') && /price not listed/.test(c.textContent);
+  }));
+  const rated = ME.areas.flatMap((a) => a.entries).flatMap((e) => e.ratings);
+  check('"Open" links exist only for ratings with a url', (await page.locator('#must-eat a.me-open').count()) === rated.filter((r) => r.url).length && (await page.locator('#must-eat .me-rating').count()) === rated.length && rated.some((r) => !r.url));
+  check('review sources are labelled by hostname', await page.evaluate(() => /^Sources: [a-z0-9.-]+\.[a-z]+/.test(document.querySelector('#must-eat .me-sources').textContent)));
+  await page.waitForTimeout(600);
+  check('no photo is requested on load, even with every group open', meReqs.length === 0 && (await page.evaluate(() => [...document.querySelectorAll('#must-eat .me-pop img')].every((i) => !i.getAttribute('src')))), meReqs.length);
+  for (const w of [360, 390]) {
+    await page.setViewportSize({ width: w, height: 740 });
+    check('must-eat no horizontal overflow at ' + w, await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth && [...document.querySelectorAll('#must-eat .me-card, #must-eat .me-chips')].every((c) => c.getBoundingClientRect().right <= innerWidth + 1)));
+  }
+  await page.setViewportSize({ width: 360, height: 740 });
+
+  // Touch: tap toggle, Esc, tap outside, context menu, hold, move-cancel.
+  const nm = (n) => 'me-name-' + FIRST + '-' + n, pp = (n) => 'me-pop-' + FIRST + '-' + n;
+  const meState = (n) => page.evaluate((k) => document.getElementById(k).getAttribute('aria-expanded'), nm(n));
+  const meCenter = async (n) => {
+    await page.evaluate((k) => document.getElementById(k).scrollIntoView({ block: 'center' }), nm(n));
+    const b = await page.locator('#' + nm(n)).boundingBox();
+    return { x: b.x + Math.min(20, b.width / 2), y: b.y + b.height / 2 };
+  };
+  const meInView = (n) => page.evaluate((k) => {
+    const r = document.getElementById(k).getBoundingClientRect();
+    return r.width > 0 && r.left >= 8 && r.right <= innerWidth - 8 && r.top >= 0 && r.bottom <= innerHeight;
+  }, pp(n));
+  await page.locator('#' + nm(4)).tap();
+  check('tap opens the popover and loads its photo', (await meState(4)) === 'true' && (await page.locator('#' + pp(4)).isVisible()) && meReqs.length >= 1);
+  await page.locator('#' + nm(4)).tap();
+  check('second tap closes it', (await meState(4)) === 'false' && (await page.locator('#' + pp(4)).isHidden()));
+  await page.locator('#' + nm(4)).tap();
+  await page.locator('#' + nm(5)).tap();
+  check('opening another closes the first', (await meState(4)) === 'false' && (await meState(5)) === 'true');
+  await page.keyboard.press('Escape');
+  check('Esc closes the popover', (await meState(5)) === 'false');
+  await page.locator('#' + nm(5)).tap();
+  await page.touchscreen.tap(4, 300);
+  check('tap outside closes the popover', (await meState(5)) === 'false');
+  check('contextmenu on a name is default-prevented', await page.evaluate((k) => {
+    const ev = new MouseEvent('contextmenu', { bubbles: true, cancelable: true });
+    document.getElementById(k).dispatchEvent(ev);
+    return ev.defaultPrevented;
+  }, nm(4)));
+  check('names block the touch callout and text selection', await page.evaluate((k) => { const s = getComputedStyle(document.getElementById(k)); return (s.webkitTouchCallout || s['-webkit-touch-callout'] || 'none') === 'none' && s.userSelect === 'none'; }, nm(4)));
+  await page.locator('#' + nm(6)).tap();
+  await page.evaluate((s) => document.querySelector('#me-area-' + s + ' summary').click(), FIRST);
+  await page.waitForTimeout(100);
+  check('closing a group closes its open popover', (await page.locator('#' + pp(6)).count()) === 1 && (await page.locator('#' + pp(6)).isHidden()) && (await page.locator('#' + nm(6)).evaluate((e) => e.getAttribute('aria-expanded'))) === 'false');
+  await page.evaluate((s) => { document.querySelector('#me-area-' + s + ' summary').click(); }, FIRST);
+  await page.waitForTimeout(100);
+
+  const cdp = await ctx.newCDPSession(page);
+  const touch = (type, pt) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: pt ? [{ x: pt.x, y: pt.y }] : [] });
+  let pt = await meCenter(1);
+  await touch('touchStart', pt);
+  await page.waitForTimeout(550);
+  check('touch hold opens the popover', (await meState(1)) === 'true' && (await page.locator('#' + nm(1)).evaluate((e) => e.parentElement.classList.contains('is-open'))));
+  check('held popover stays inside a 360px viewport', await meInView(1));
+  await touch('touchEnd');
+  await page.waitForTimeout(250);
+  check('releasing the hold closes it, and the click does not reopen it', (await meState(1)) === 'false' && (await page.locator('#' + pp(1)).isHidden()));
+  pt = await meCenter(2);
+  await touch('touchStart', pt);
+  await page.waitForTimeout(100);
+  await touch('touchMove', { x: pt.x, y: pt.y + 30 });
+  await page.waitForTimeout(500);
+  check('moving more than 10px before 400ms does not open it', (await meState(2)) === 'false');
+  await touch('touchEnd');
+
+  const scrollButtonTo = (p, k, y) => p.evaluate(([id, top]) => window.scrollBy(0, document.getElementById(id).getBoundingClientRect().top - top), [k, y]);
+  const popRectOk = (p, k, vw, vh) => p.evaluate(([id, w, h]) => {
+    const r = document.getElementById(id).getBoundingClientRect();
+    return { ok: r.width > 0 && r.left >= -1 && r.right <= w + 1 && r.top >= -1 && r.bottom <= h + 1, rect: [Math.round(r.left), Math.round(r.top), Math.round(r.right), Math.round(r.bottom)] };
+  }, [k, vw, vh]);
+
+  for (const [vw, vh] of [[390, 664], [360, 640]]) {
+    await page.setViewportSize({ width: vw, height: vh });
+    for (const n of [1, 4, 10]) {
+      for (const [label, targetY] of [['top', 100], ['mid', Math.round(vh / 2)], ['bot', vh - 80]]) {
+        await scrollButtonTo(page, nm(n), targetY);
+        const b = await page.locator('#' + nm(n)).boundingBox();
+        await touch('touchStart', { x: b.x + Math.min(20, b.width / 2), y: b.y + b.height / 2 });
+        await page.waitForTimeout(500);
+        const res = await popRectOk(page, pp(n), vw, vh);
+        check('touch ' + vw + 'x' + vh + ' #' + n + ' @ ' + label + ' stays in viewport', (await meState(n)) === 'true' && res.ok, JSON.stringify(res.rect));
+        await touch('touchEnd');
+        await page.waitForTimeout(200);
+        check('touch ' + vw + 'x' + vh + ' #' + n + ' @ ' + label + ' closes on release', (await meState(n)) === 'false' && (await page.locator('#' + pp(n)).isHidden()));
+      }
+    }
+  }
+  await cdp.detach();
+
+  // Tapping the popover body (not a link) closes it even when overlapping; links still work.
+  await page.setViewportSize({ width: 390, height: 664 });
+  await page.waitForTimeout(350);
+  await scrollButtonTo(page, nm(1), 332);
+  await page.locator('#' + nm(1)).tap();
+  await page.locator('#' + pp(1) + ' img').tap();
+  check('tapping popover body closes it', (await meState(1)) === 'false' && (await page.locator('#' + pp(1)).isHidden()));
+  await page.locator('#' + nm(1)).tap();
+  const linkWorks = await page.evaluate((k) => {
+    const a = document.querySelector('#' + k + ' figcaption a[href^="http"]');
+    a.addEventListener('click', (ev) => ev.preventDefault(), { once: true });
+    return a.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true })) === false;
+  }, pp(1));
+  check('clicking a link inside popover still works and does not swallow it', linkWorks && (await meState(1)) === 'true');
+  await page.keyboard.press('Escape');
+
+  // Popover caption: author, licence link, source link.
+  const c1 = ME.areas[0].entries[0].credit;
+  check('popover caption has author, licence link and Source link', await page.evaluate(([k, c]) => {
+    const f = document.getElementById(k).querySelector('figcaption');
+    const lic = [...f.querySelectorAll('a')].find((a) => a.textContent === c.licence && a.href === c.licence_url);
+    const src = [...f.querySelectorAll('a')].find((a) => /^Source/.test(a.textContent) && a.href === c.source_url);
+    return f.textContent.includes(c.author) && lic && src && lic.rel.includes('noopener');
+  }, [pp(1), c1]));
+
+  // Desktop: lazy photos, hover and keyboard focus (no touch).
+  const dctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, serviceWorkers: 'block' });
+  await serve(dctx);
+  const dp = await dctx.newPage();
+  const dreqs = [];
+  dp.on('request', (r) => { if (r.url().includes('/assets/must-eat/')) dreqs.push(r.url()); });
+  await dp.goto(ORIGIN + '/?now=2026-12-30T10:00#overview');
+  await dp.waitForSelector('#must-eat');
+  await dp.waitForTimeout(500);
+  check('desktop: no photo requested on load', dreqs.length === 0);
+  check('desktop: hero cards sit in three columns', await dp.evaluate((s) => { const x = [...document.querySelectorAll('#me-area-' + s + ' .me-hero')].map((e) => Math.round(e.getBoundingClientRect().top)); return x.length === 3 && x[0] === x[1] && x[1] === x[2]; }, FIRST));
+  await dp.keyboard.press('Shift'); // keyboard modality, so focus() counts as :focus-visible
+  await dp.focus('#' + nm(2));
+  check('desktop keyboard focus shows the popover', await dp.locator('#' + pp(2)).isVisible());
+  await dp.keyboard.press('Escape');
+  check('desktop Esc hides it and keeps focus on the name', (await dp.locator('#' + pp(2)).isHidden()) && (await dp.evaluate(() => document.activeElement.id)) === nm(2));
+  await dp.evaluate(() => document.activeElement.blur());
+  const before = dreqs.length;
+  await dp.hover('#' + nm(1));
+  check('desktop hover shows the popover', await dp.locator('#' + pp(1)).isVisible());
+  await dp.waitForFunction((k) => { const i = document.querySelector('#' + k + ' img'); return i.complete && i.naturalWidth > 0; }, pp(1), { timeout: 5000 }).then(() => check('popover photo loads', true), () => check('popover photo loads', false));
+  check('hovering a name requests its photo', dreqs.length > before && dreqs.some((u) => u.includes(ME.areas[0].entries[0].image)));
+  const pb = await dp.locator('#' + pp(1)).boundingBox();
+  await dp.mouse.move(pb.x + pb.width / 2, pb.y + pb.height / 2, { steps: 5 });
+  check('hover stays open when the mouse moves onto the popover', await dp.locator('#' + pp(1)).isVisible());
+  check('desktop popover stays inside 1440px', pb.x >= 8 && pb.x + pb.width <= 1440 - 8);
+  await dp.mouse.move(2, 2);
+  check('desktop popover hides when the mouse leaves', await dp.locator('#' + pp(1)).isHidden());
+  for (const n of [1, 4, 10]) {
+    for (const [label, targetY] of [['top', 100], ['mid', 450], ['bot', 900 - 80]]) {
+      await dp.mouse.move(2, 2);
+      await scrollButtonTo(dp, nm(n), targetY);
+      const b = await dp.locator('#' + nm(n)).boundingBox();
+      await dp.mouse.move(b.x + Math.min(20, b.width / 2), b.y + b.height / 2);
+      const res = await popRectOk(dp, pp(n), 1440, 900);
+      check('desktop 1440x900 #' + n + ' @ ' + label + ' hover stays in viewport', (await dp.locator('#' + pp(n)).isVisible()) && res.ok, JSON.stringify(res.rect));
+    }
+  }
+  await dctx.close();
+
   // Every day renders, no broken hrefs, no JS errors; dark mode works.
   for (let i = 1; i <= 10; i++) {
     await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d' + i);
@@ -134,6 +346,7 @@ async function serve(ctx) {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
+  check('sw is v9 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v9-2026-12-08'") && !pre.some((f) => f.includes('must-eat')));
 
   await browser.close();
   console.log(failures ? failures + ' failed' : 'all passed');

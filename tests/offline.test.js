@@ -4,7 +4,7 @@ process.env.PW_EXPERIMENTAL_SERVICE_WORKER_NETWORK_EVENTS = '1';
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..'), ORIGIN = 'https://trip.test';
-const T = { '.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.png':'image/png','.webp':'image/webp','.webmanifest':'application/manifest+json' };
+const T = { '.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.png':'image/png','.webp':'image/webp','.jpg':'image/jpeg','.webmanifest':'application/manifest+json' };
 let offline = false;
 (async () => {
   const b = await chromium.launch();
@@ -24,6 +24,11 @@ let offline = false;
   console.log('sw active', ok);
   await page.reload(); await page.waitForSelector('.firsttimer');  // now controlled by SW, data cached with timestamp
   console.log('controlled', await page.evaluate(() => !!navigator.serviceWorker.controller));
+  // A must-eat photo viewed online (hover) goes through the SW and must still show offline.
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#overview'); await page.waitForSelector('#must-eat');
+  const meName = '#' + await page.evaluate(() => document.querySelector('#must-eat .me-name').id);
+  await page.hover(meName);
+  await page.waitForFunction(() => { const i = document.querySelector('#must-eat .me-pop img'); return i.complete && i.naturalWidth > 0; }, null, { timeout: 5000 });
   offline = true; await ctx.setOffline(true);
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d4');
   await page.reload(); await page.waitForSelector('.dayhead', { timeout: 10000 });
@@ -33,6 +38,11 @@ let offline = false;
   if (!/No signal/.test(status) || n !== 7) { console.log('FAIL'); process.exit(1); }
   const img = await page.evaluate(() => { const i = [...document.images].find(x => x.src.includes('chiikawa')); return i && i.naturalWidth; });
   console.log('chiikawa img loaded offline:', img);
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#overview'); await page.waitForSelector('#must-eat');
+  await page.hover(meName);
+  const me = await page.waitForFunction(() => { const i = document.querySelector('#must-eat .me-pop img'); return i.complete && i.naturalWidth; }, null, { timeout: 5000 }).then((h) => h.jsonValue(), () => 0);
+  console.log('must-eat photo loaded offline:', me);
+  if (!me) { console.log('FAIL'); process.exit(1); }
   await b.close();
   console.log('offline ok');
 })().catch(e => { console.error('ERR', e.message); process.exit(1); });

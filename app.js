@@ -483,6 +483,133 @@
       '</section>';
   }
 
+  // ---------- overview: must-eat by area (photo shows on hover / focus / tap / hold) ----------
+  function meNum(n) { return Number(n).toLocaleString('en-US'); }
+
+  function meLink(url, text) {
+    return '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(text) + '</a>';
+  }
+
+  function meCreditMeta(c) {
+    return esc(c.author) + ' · ' + meLink(c.licence_url, c.licence) + ' · ' + meLink(c.source_url, 'Source ↗');
+  }
+
+  function meNone(v) { return v === null || v === undefined; }
+
+  function meDish(x) {
+    var price = meNone(x.price_krw) || meNone(x.price_sgd)
+      ? '<span class="me-price me-muted">price not listed</span>'
+      : '<span class="me-price">₩' + meNum(x.price_krw) + ' · S$' + Number(x.price_sgd).toFixed(2) + '</span>';
+    return '<li class="me-dish"><span class="me-dname">' + esc(x.name) + '</span>' + price +
+      (x.sg_comparison ? '<span class="me-muted">' + esc(x.sg_comparison) + '</span>' : '') + '</li>';
+  }
+
+  function meRating(r) {
+    var score = meNone(r.score) ? 'not verified' : '★ ' + r.score;
+    var count = meNone(r.review_count) ? 'not verified' : meNum(r.review_count) + (r.review_count === 1 ? ' review' : ' reviews');
+    return '<li class="me-rating"><span class="me-app">' + esc(String(r.app).split(' (')[0]) + '</span>' +
+      '<span class="me-score">' + esc(score) + ' · ' + esc(count) + '</span>' +
+      (r.url ? '<a class="me-open" href="' + esc(r.url) + '" target="_blank" rel="noopener">Open ↗</a>' : '') +
+      (r.note ? '<span class="me-muted">' + esc(r.note) + '</span>' : '') + '</li>';
+  }
+
+  function meList(cls, head, items) {
+    if (!items || !items.length) return '';
+    return '<div class="me-' + cls + '"><h4>' + head + '</h4><ul>' +
+      items.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></div>';
+  }
+
+  function meSources(urls) {
+    var seen = {}, out = [];
+    (urls || []).forEach(function (u) {
+      var host;
+      try { var p = new URL(u); if (!/^https?:$/.test(p.protocol)) return; host = p.hostname.replace(/^www\./, ''); } catch (err) { return; }
+      if (!seen[host]) { seen[host] = 1; out.push('<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(host) + '</a>'); }
+    });
+    return out.length ? '<p class="me-sources me-muted">Sources: ' + out.join(' · ') + '</p>' : '';
+  }
+
+  function meName(e, id) {
+    var ko = e.name_ko ? '<span class="me-ko" lang="ko">' + esc(e.name_ko) + '</span>' : '';
+    if (!e.image) return '<span class="me-name-plain"><span class="me-en">' + esc(e.name_en) + '</span>' + ko + '</span>';
+    // The img has no src until the popover is needed (see mePrepare): 117 photos must not load with the page.
+    return '<span class="me-namewrap">' +
+      '<button type="button" class="me-name" id="me-name-' + id + '" aria-expanded="false" aria-controls="me-pop-' + id + '">' +
+      '<span class="me-en">' + esc(e.name_en) + '</span><span class="me-cam" aria-hidden="true">📷</span>' + ko + '</button>' +
+      '<figure class="me-pop" id="me-pop-' + id + '" role="group" aria-label="Photo: ' + esc(e.name_en) + '">' +
+      '<img data-src="' + esc(e.image) + '" width="' + e.image_w + '" height="' + e.image_h + '" style="aspect-ratio:' + e.image_w + '/' + e.image_h + '" decoding="async" alt="' + esc(e.alt) + '">' +
+      '<figcaption class="photo-credit">Photo: ' + meCreditMeta(e.credit) +
+      '<span class="me-imgnote">' + esc(e.image_note) + '</span></figcaption></figure></span>';
+  }
+
+  function meCard(e, slug) {
+    var id = slug + '-' + e.rank;
+    return '' +
+      '<article class="me-card ' + (e.highlight ? 'me-hero' : 'me-compact') + '">' +
+      '<div class="me-head"><span class="me-rank"><span class="me-sr">Rank </span>' + e.rank + '</span>' +
+      '<h3 class="me-title">' + meName(e, id) + '</h3>' +
+      (e.category ? '<span class="badge badge-neutral me-cat">' + esc(e.category) + '</span>' : '') + '</div>' +
+      '<ul class="me-dishes">' + ((e.dishes || []).length ? e.dishes.map(meDish).join('') :
+        '<li class="me-dish"><span class="me-price me-muted">price not listed</span></li>') + '</ul>' +
+      '<ul class="me-ratings">' + (e.ratings || []).map(meRating).join('') + '</ul>' +
+      '<div class="me-procon">' + meList('pros', '👍 Pros', e.pros) + meList('cons', '👎 Cons', e.cons) + '</div>' +
+      (e.tips ? '<p class="me-tips">' + esc(e.tips) + '</p>' : '') +
+      meSources(e.review_sources) +
+      '</article>';
+  }
+
+  // Open groups survive render() (hashchange, theme toggle): slug -> true, kept up to date by the 'toggle' listener below.
+  var meOpen = null;
+
+  // Today's area: the itinerary slot (times in the itinerary_days text) happening now or next; else the first area for today; else the first area.
+  function meDefaultOpen(areas) {
+    var t = todayDay(), now = kstParts(nowKST()).minutes, first = null, best = null, bestStart = Infinity, open = {};
+    areas.forEach(function (a) {
+      if (!t) return;
+      if (!first && a.days.indexOf(t.day) >= 0) first = a;
+      a.itinerary_days.forEach(function (s) {
+        var d = /^Days? (\d+)(?:[–-](\d+))?/.exec(s), re = /(\d{1,2}):(\d{2})(?:[–-](\d{1,2}):(\d{2}))?/g, x;
+        if (!d || t.day < +d[1] || t.day > +(d[2] || d[1])) return;
+        while ((x = re.exec(s))) {
+          var st = +x[1] * 60 + +x[2], en = x[3] ? +x[3] * 60 + +x[4] : st + 60;
+          if (now < en && st < bestStart) { bestStart = st; best = a; }
+        }
+      });
+    });
+    open[(best || first || areas[0]).slug] = true;
+    return open;
+  }
+
+  function renderMustEat() {
+    var me = DATA.must_eat;
+    if (!me || !me.areas || !me.areas.length) return '';
+    if (!meOpen) meOpen = meDefaultOpen(me.areas);
+    var chips = me.areas.map(function (a) {
+      return '<button type="button" class="chip me-chip" data-action="me-jump" data-slug="' + esc(a.slug) + '" aria-controls="me-area-' + esc(a.slug) +
+        '" aria-expanded="' + !!meOpen[a.slug] + '">' + esc(a.area) + '</button>';
+    }).join('');
+    var groups = me.areas.map(function (a) {
+      var list = a.entries.slice().sort(function (x, y) { return x.rank - y.rank; });
+      var heroes = list.filter(function (e) { return e.highlight; }), rest = list.filter(function (e) { return !e.highlight; });
+      return '<details class="me-area" id="me-area-' + esc(a.slug) + '" data-slug="' + esc(a.slug) + '"' + (meOpen[a.slug] ? ' open' : '') + '>' +
+        '<summary><span class="me-sum"><span class="me-aname">' + esc(a.area) + '</span>' +
+        '<span class="me-count">' + list.length + ' places</span>' +
+        '<span class="me-days">' + a.itinerary_days.map(function (d) { return '<span>' + esc(d) + '</span>'; }).join('') + '</span></span></summary>' +
+        (a.note ? '<p class="note me-areanote">' + esc(a.note) + '</p>' : '') +
+        '<div class="me-heroes">' + heroes.map(function (e) { return meCard(e, a.slug); }).join('') + '</div>' +
+        '<div class="me-grid">' + rest.map(function (e) { return meCard(e, a.slug); }).join('') + '</div></details>';
+    }).join('');
+    return '' +
+      '<section class="card sec me-section" id="must-eat">' +
+      '<div class="sec-chars" aria-hidden="true"><img src="img/chiikawa.png" alt=""><img src="img/hachiware.png" alt=""></div>' +
+      '<h2>' + esc(me.title) + '</h2>' +
+      (me.notes || []).map(function (t) { return '<p class="note">' + esc(t) + '</p>'; }).join('') +
+      '<nav class="me-chips" aria-label="Must-eat areas">' + chips + '</nav>' +
+      groups +
+      '<p class="note me-fx">Prices ' + esc(me.fx) + '</p>' +
+      '</section>';
+  }
+
   function renderFlights() {
     var fl = DATA.flights;
     if (!fl) return '';
@@ -768,7 +895,7 @@
 
   // ---------- overview page ----------
   function renderOverview() {
-    return renderTodayCard() + renderFirstTimer() + renderPacking() + renderSummary() + renderCaveats() + renderFlights() + renderHotels() + renderAllPlaces() + renderBoard() + renderPhrases() + renderPhotoCredits();
+    return renderTodayCard() + renderFirstTimer() + renderPacking() + renderSummary() + renderMustEat() + renderCaveats() + renderFlights() + renderHotels() + renderAllPlaces() + renderBoard() + renderPhrases() + renderPhotoCredits();
   }
 
   // ---------- day view ----------
@@ -1153,6 +1280,161 @@
     if (lightboxEl && !lightboxEl.hidden) closeLightbox();
     closeTaxi();
   });
+
+  // ---------- must-eat photo popovers + area groups (delegated: the page re-renders via innerHTML) ----------
+  // Desktop hover / keyboard focus is pure CSS; this handles loading, tap, touch-hold, Esc, outside-tap and placement.
+  var ME_HOLD_MS = 400, ME_MOVE_PX = 10;
+  var meHold = null;           // touch hold in progress: { wrap, x, y, timer, held }
+  var meSwallowClick = false;  // the click that follows a hold release must not toggle
+
+  function meWrapOf(el) { return el && el.closest ? el.closest('.me-namewrap') : null; }
+
+  // Keep the popover inside the viewport: shift sideways, flip above the name if it would run off the bottom, clamp vertically.
+  function mePlace(wrap) {
+    var pop = wrap.querySelector('.me-pop');
+    pop.style.display = 'block'; // measurable even while closed
+    wrap.classList.remove('me-up');
+    pop.style.setProperty('--me-shift', '0px');
+    pop.style.setProperty('--me-dy', '0px');
+    var r = pop.getBoundingClientRect();
+    var vw = document.documentElement.clientWidth, vh = window.innerHeight;
+    var shift = 0;
+    if (r.right > vw - 8) shift = vw - 8 - r.right;
+    if (r.left + shift < 8) shift = 8 - r.left;
+    pop.style.setProperty('--me-shift', shift + 'px');
+    if (r.bottom > vh - 8 && wrap.getBoundingClientRect().top - 6 - r.height >= 8) {
+      wrap.classList.add('me-up');
+      r = pop.getBoundingClientRect();
+    }
+    var dy = 0;
+    if (r.bottom > vh - 8) dy = vh - 8 - r.bottom;
+    if (r.top + dy < 8) dy = 8 - r.top;
+    pop.style.setProperty('--me-dy', dy + 'px');
+    pop.style.display = '';
+  }
+
+  function mePrepare(wrap) {
+    var img = wrap.querySelector('.me-pop img');
+    if (img && !img.getAttribute('src')) img.src = img.getAttribute('data-src'); // first need: the photo loads now
+    mePlace(wrap);
+  }
+
+  function meSetOpen(wrap, open) {
+    wrap.classList.toggle('is-open', open);
+    wrap.querySelector('.me-name').setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (open) { wrap.classList.remove('is-dismissed'); mePrepare(wrap); } else { wrap.classList.add('is-dismissed'); }
+  }
+
+  function meCloseAll(except) {
+    Array.prototype.forEach.call(document.querySelectorAll('.me-namewrap.is-open'), function (w) {
+      if (w !== except) meSetOpen(w, false);
+    });
+  }
+
+  function meEnter(e) { // pointer or focus arrives on a name: prepare, and let hover/focus show it again
+    var wrap = meWrapOf(e.target);
+    if (!wrap || wrap.contains(e.relatedTarget)) return;
+    wrap.classList.remove('is-dismissed');
+    mePrepare(wrap);
+  }
+
+  document.addEventListener('pointerover', function (e) { if (e.pointerType === 'mouse') meEnter(e); });
+  document.addEventListener('focusin', meEnter);
+
+  document.addEventListener('pointerdown', function (e) {
+    var wrap = meWrapOf(e.target);
+    if (!wrap) { meCloseAll(); return; }
+    if (!e.target.closest('.me-name')) return;
+    mePrepare(wrap);
+    if ((e.pointerType === 'touch' || e.pointerType === 'pen') && !wrap.classList.contains('is-open')) {
+      var h = meHold = { wrap: wrap, x: e.clientX, y: e.clientY, held: false };
+      h.timer = setTimeout(function () {
+        h.held = true;
+        meCloseAll(wrap);
+        meSetOpen(wrap, true);
+      }, ME_HOLD_MS);
+    }
+  });
+
+  document.addEventListener('pointermove', function (e) {
+    if (!meHold || meHold.held) return;
+    if (Math.hypot(e.clientX - meHold.x, e.clientY - meHold.y) > ME_MOVE_PX) { clearTimeout(meHold.timer); meHold = null; }
+  });
+
+  function meRelease() {
+    if (!meHold) return;
+    clearTimeout(meHold.timer);
+    if (meHold.held) {
+      meSetOpen(meHold.wrap, false); // releasing a hold hides the photo again
+      meSwallowClick = true;
+      setTimeout(function () { meSwallowClick = false; }, 500);
+    }
+    meHold = null;
+  }
+  document.addEventListener('pointerup', meRelease);
+  document.addEventListener('pointercancel', meRelease);
+
+  // Long-press must not raise the browser's context menu on a name.
+  document.addEventListener('contextmenu', function (e) {
+    if (e.target.closest && e.target.closest('.me-name')) e.preventDefault();
+  }, true);
+
+  document.addEventListener('load', function (e) {
+    var img = e.target;
+    if (!img || !img.matches || !img.matches('.me-pop img')) return;
+    var wrap = meWrapOf(img), pop = wrap && wrap.querySelector('.me-pop');
+    if (pop && getComputedStyle(pop).display !== 'none') mePlace(wrap);
+  }, true);
+
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest) return;
+    var pop = e.target.closest('.me-pop');
+    if (pop) {
+      if (!e.target.closest('a')) meSetOpen(meWrapOf(pop), false);
+      return;
+    }
+    var btn = e.target.closest('.me-name');
+    if (!btn) return;
+    if (meSwallowClick) { meSwallowClick = false; return; }
+    var wrap = meWrapOf(btn), wasOpen = wrap.classList.contains('is-open');
+    meCloseAll(wrap);
+    meSetOpen(wrap, !wasOpen);
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    Array.prototype.forEach.call(document.querySelectorAll('.me-namewrap'), function (w) {
+      var inside = w.contains(document.activeElement);
+      if (!inside && !w.classList.contains('is-open') && !w.matches(':hover')) return;
+      meSetOpen(w, false);
+      if (inside) w.querySelector('.me-name').focus();
+    });
+  });
+
+  window.addEventListener('resize', function () {
+    Array.prototype.forEach.call(document.querySelectorAll('.me-namewrap.is-open'), mePlace);
+  });
+
+  // Area chips: open that group and scroll to it.
+  document.addEventListener('click', function (e) {
+    var chip = e.target.closest ? e.target.closest('[data-action="me-jump"]') : null;
+    var d = chip && document.getElementById('me-area-' + chip.getAttribute('data-slug'));
+    if (!d) return;
+    d.open = true;
+    meOpen[chip.getAttribute('data-slug')] = true;
+    chip.setAttribute('aria-expanded', 'true');
+    d.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  });
+
+  // 'toggle' does not bubble, so listen in the capture phase; this keeps meOpen (and the chips) true to the page.
+  document.addEventListener('toggle', function (e) {
+    var d = e.target;
+    if (!d.classList || !d.classList.contains('me-area')) return;
+    var slug = d.getAttribute('data-slug'), chip = document.querySelector('.me-chip[data-slug="' + slug + '"]');
+    if (d.open) meOpen[slug] = true; else delete meOpen[slug];
+    if (chip) chip.setAttribute('aria-expanded', d.open ? 'true' : 'false');
+    if (!d.open) Array.prototype.forEach.call(d.querySelectorAll('.me-namewrap.is-open'), function (w) { meSetOpen(w, false); });
+  }, true);
 
   window.addEventListener('hashchange', render);
   // Coming back to the app later in the day: refresh "Next up".
