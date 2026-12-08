@@ -22,7 +22,8 @@
     ],
     "photos_note": "Photos are from Wikimedia Commons under free licences (CC0, public domain, KOGL Type 1, CC BY, CC BY-SA). Each photo lists its author, licence and source page. Resized and converted to WebP for this page; no other changes. Dish photos are examples, not the exact restaurant.",
     "trip_ready_edit": "2026-12-06",
-    "chiikawa_day_edit": "2026-12-07"
+    "chiikawa_day_edit": "2026-12-07",
+    "salon_booked": true
   },
   "overview": {
     "travellers": 2,
@@ -989,57 +990,79 @@
       "weekday": "Monday",
       "date_label": "Mon 14 Dec",
       "city": "Seoul",
-      "area": "Myeongdong salon → Gyeongbokgung → Gwanghwamun → Cheonggyecheon → Gwangjang",
-      "title": "Hair makeover, palace in hanbok, lanterns",
+      "area": "Gyeongbokgung → Seochon salon → Gwanghwamun → Cheonggyecheon → Gwangjang",
+      "title": "Palace in hanbok, new hair, lanterns",
       "walking": "About 5–6 km walking (estimate)",
-      "rides": "1–3 short subway/taxi hops (incl. Naksan return)",
+      "rides": "1–2 short subway/taxi hops (Gwangjang, Naksan return)",
       "note": "Base: Seochon hanok. Gyeongbokgung is a short walk from your door. Closed Tuesdays — do it today (Monday). Night view: Naksan Park after Gwangjang. Alternatives for other Seoul evenings: Namsan Tower, Bugak Skyway, Seoullo 7017, Seoul Sky (see later days).",
-      "planning_summary": "Morning hair makeover in Myeongdong → lunch near the palace → hanbok → Gyeongbokgung (14:00 guard change) → Gwanghwamun Square lights → Cheonggyecheon lanterns → Gwangjang Market dinner (cash) → optional Naksan night walk. Bukchon and Ikseon moved to Day 3, next to Changdeokgung.",
+      "planning_summary": "Hanbok at 9:00 → Gyeongbokgung (10:00 guard change) → lunch near the palace → 14:00 hair at Bellarsi The Blue, Seochon (booked) → Gwanghwamun Square lights → Cheonggyecheon lanterns → Gwangjang Market dinner (cash) → optional Naksan night walk. Everything until 17:30 is a short walk from the hanok.",
       "hero_photo": {
         "key": "gyeongbokgung"
       },
       "stops": [
         {
-          "time": "10:00–12:30",
-          "emoji": "💇",
-          "place": "Hair makeover in Myeongdong",
+          "time": "9:00",
+          "emoji": "👘",
+          "place": "Hanbok rental near Gyeongbokgung Stn",
           "type": "activity",
-          "description": "Fresh start for the trip. Book an English-speaking stylist ahead (Creatrip or the salon's own booking). From the hanok: Line 3 Gyeongbokgung → Chungmuro (4 stops) or a 15–20 min taxi.",
-          "restaurant": "Park Jun Beauty Lab (main pick) or a backup below",
-          "cost_text": null,
-          "cost_krw": null,
-          "vs_singapore": null,
-          "booking_status": "Needs booking",
-          "booking_note": "Pick one salon below and book a 10:00 slot; ask for an English-speaking designer. Deposits from ₩5,000.",
+          "description": "Walk in when the shops open (about 9:00) near Gyeongbokgung Stn: a weekday morning in December is quiet. Pick a 4-hour rental so you can wear it until about 12:30. Ask for a warm inner layer or fur shawl; wear your thermals underneath. Hanbok gets you into the palace free.",
+          "restaurant": null,
+          "cost_text": "₩15,000–30,000 (S$14.46–28.93) for 4 hours, estimate; hair styling extra",
+          "cost_krw": {
+            "min": 15000,
+            "max": 30000
+          },
+          "vs_singapore": "no data for Singapore",
+          "booking_status": "No booking needed",
+          "booking_note": "Walk-in is fine. Booking online (Klook / Creatrip) is optional and often a bit cheaper.",
           "photos": [
             {
-              "key": "myeongdong"
+              "key": "hanbok"
             }
           ],
           "nav": {
-            "name": "Park Jun Beauty Lab Myeongdong",
-            "name_ko": "박준뷰티랩 명동"
+            "name": "Gyeongbokgung Station",
+            "name_ko": "경복궁역",
+            "lat": 37.5759,
+            "lng": 126.9735
+          }
+        },
+        {
+          "time": "9:30–12:30",
+          "emoji": "🏯",
+          "place": "Gyeongbokgung Palace",
+          "type": "activity",
+          "description": "In hanbok, before the hair appointment. Catch the 10:00 guard change at the main gate (Gwanghwamun), then walk the big halls and Gyeonghoeru pavilion. Winter hours 9:00–17:00.",
+          "restaurant": null,
+          "cost_text": "₩3,000 (S$2.89), free in hanbok",
+          "cost_krw": {
+            "min": 3000,
+            "max": 3000
           },
-          "backups": [
+          "vs_singapore": "no data for Singapore",
+          "booking_status": "No booking needed",
+          "booking_note": "Closed Tuesdays",
+          "photos": [
             {
-              "name": "JUNO Hair Myeongdong",
-              "query": "준오헤어 명동",
-              "note": "English-speaking designers at many branches; deposit from ₩5,000."
+              "key": "gyeongbokgung"
             },
             {
-              "name": "LEEKAJA Hair Myeongdong",
-              "query": "이가자헤어비스 명동",
-              "note": "Consultation + scalp spa; ₩5,000 deposit."
+              "key": "guard"
             }
           ],
-          "backups_label": "Other salons nearby"
+          "nav": {
+            "name": "Gyeongbokgung Palace",
+            "name_ko": "경복궁",
+            "lat": 37.5786,
+            "lng": 126.977
+          }
         },
         {
           "time": "12:45",
           "emoji": "🍲",
           "place": "Lunch",
           "type": "meal",
-          "description": "Head back toward the palace (taxi ~15 min) and eat near Gyeongbokgung. A bibimbap is a safe first meal.",
+          "description": "Return the hanbok, then eat near Gyeongbokgung Stn. A bibimbap is a safe first meal. Leave by 13:50 for the salon (3 min walk).",
           "restaurant": "TBD (near the palace)",
           "cost_text": "Bibimbap ₩12,000 (S$11.57) (Seoul average)",
           "cost_krw": {
@@ -1074,64 +1097,29 @@
           "nearby_query": "경복궁 맛집"
         },
         {
-          "time": "13:45",
-          "emoji": "👘",
-          "place": "Hanbok rental near Gyeongbokgung Stn",
+          "time": "14:00–17:30",
+          "emoji": "💇",
+          "place": "Hair at Bellarsi The Blue, Seochon",
           "type": "activity",
-          "description": "Pick a hanbok near Gyeongbokgung Stn. Wear it to get into the palace free (and show off the new hair in photos).",
+          "description": "Booked for 2: men's down perm + cut + colour, and men's iron perm. On the 2nd floor, 3 min walk from Gyeongbokgung Stn Exit 2 (and close to the hanok). Perm + colour can take 3–3.5 hours, so the evening starts around 17:30.",
           "restaurant": null,
-          "cost_text": "₩10,000–20,000 (S$9.64–19.29) for 2 hours",
-          "cost_krw": {
-            "min": 10000,
-            "max": 20000
-          },
-          "vs_singapore": "no data for Singapore",
-          "booking_status": "TBD",
-          "booking_note": "Rental shop not chosen",
+          "cost_text": null,
+          "cost_krw": null,
+          "vs_singapore": null,
+          "booking_status": "Booked",
+          "booking_note": "Confirmed for Mon 14 Dec 14:00, 2 people. Request number is in the booking email.",
           "photos": [
             {
-              "key": "hanbok"
+              "key": "seochon_vil"
             }
           ],
           "nav": {
-            "name": "Gyeongbokgung Station",
-            "name_ko": "경복궁역",
-            "lat": 37.5759,
-            "lng": 126.9735
+            "name": "Bellarsi The Blue, Seochon (2F, 19-1 Jahamun-ro)",
+            "name_ko": "서울 종로구 자하문로 19-1"
           }
         },
         {
-          "time": "14:00–16:30",
-          "emoji": "🏯",
-          "place": "Gyeongbokgung Palace",
-          "type": "activity",
-          "description": "Catch the 14:00 guard change at the main gate, then walk the big halls. Winter last entry is about an hour before closing: be inside by 16:00.",
-          "restaurant": null,
-          "cost_text": "₩3,000 (S$2.89), free in hanbok",
-          "cost_krw": {
-            "min": 3000,
-            "max": 3000
-          },
-          "vs_singapore": "no data for Singapore",
-          "booking_status": "No booking needed",
-          "booking_note": "Closed Tuesdays",
-          "photos": [
-            {
-              "key": "gyeongbokgung"
-            },
-            {
-              "key": "guard"
-            }
-          ],
-          "nav": {
-            "name": "Gyeongbokgung Palace",
-            "name_ko": "경복궁",
-            "lat": 37.5786,
-            "lng": 126.977
-          }
-        },
-        {
-          "time": "17:00–18:30",
+          "time": "17:45–18:45",
           "emoji": "🎄",
           "place": "Gwanghwamun Square",
           "type": "activity",
@@ -1155,7 +1143,7 @@
           }
         },
         {
-          "time": "18:30–19:30",
+          "time": "18:45–19:30",
           "emoji": "🏮",
           "place": "Cheonggyecheon lanterns",
           "type": "activity",
@@ -1179,7 +1167,7 @@
           }
         },
         {
-          "time": "19:30–21:00",
+          "time": "19:45–21:00",
           "emoji": "🥞",
           "place": "Gwangjang Market dinner",
           "type": "meal",
@@ -1312,54 +1300,51 @@
           "label": "A",
           "from": "Seochon hanok",
           "from_ko": "",
-          "to": "Myeongdong salon",
-          "to_ko": "",
+          "to": "Hanbok shop and Gyeongbokgung",
+          "to_ko": "경복궁",
           "modes": [
-            "Subway",
-            "Taxi"
+            "Walk"
           ],
           "steps": [
-            "Walk to Gyeongbokgung Stn → Line 3 toward Ogeum, 4 stops to Chungmuro, then walk into Myeongdong.",
-            "Or taxi, about 15–20 min. Use the 🚇 Go (Naver) button on the salon stop for the exact route."
+            "Walk to Gyeongbokgung Stn; the hanbok shops are around the station exits, the palace a few minutes east."
           ],
-          "time": "20–25 min",
-          "fare": "Subway about ₩1,550; taxi estimate",
+          "time": "5–10 min",
+          "fare": "Free",
           "check": null,
           "kakao_url": null,
           "naver_url": null
         },
         {
           "label": "B",
-          "from": "Myeongdong",
+          "from": "Lunch near the palace",
           "from_ko": "",
-          "to": "Gyeongbokgung (lunch + hanbok)",
-          "to_ko": "",
+          "to": "Bellarsi The Blue (salon)",
+          "to_ko": "자하문로 19-1",
           "modes": [
-            "Taxi",
-            "Subway"
+            "Walk"
           ],
           "steps": [
-            "Taxi about 15 min, or Line 4 Myeongdong → Chungmuro, then Line 3 to Gyeongbokgung."
+            "Go to Gyeongbokgung Stn Exit 2 and walk about 3 min up Jahamun-ro. The salon is on the 2nd floor."
           ],
-          "time": "15–25 min",
-          "fare": null,
+          "time": "3–10 min",
+          "fare": "Free",
           "check": null,
           "kakao_url": null,
           "naver_url": null
         },
         {
           "label": "C",
-          "from": "Gyeongbokgung",
-          "from_ko": "인사동·익선동",
+          "from": "Salon (Seochon)",
+          "from_ko": "서촌",
           "to": "Gwanghwamun Square",
           "to_ko": "광화문광장",
           "modes": [
             "Walk"
           ],
           "steps": [
-            "Walk out of the palace main gate (Gwanghwamun) straight onto Gwanghwamun Square, about 5 min."
+            "Walk down Jahamun-ro / Sajik-ro to Gwanghwamun Square, about 10 min."
           ],
-          "time": "5 min",
+          "time": "10 min",
           "fare": "Free",
           "check": null,
           "kakao_url": null,

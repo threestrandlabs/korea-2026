@@ -87,12 +87,14 @@ async function serve(ctx) {
   await page.waitForSelector('.dayhead');
   check('d2 Naksan is optional', (await page.locator('.tli.optional h4', { hasText: 'Naksan' }).count()) === 1);
   if (SHOTS) {
-    await page.locator('.tli').nth(0).locator('summary').first().click();
-    await page.locator('.tli').nth(0).scrollIntoViewIfNeeded();
+    await page.locator('.tli', { hasText: 'Lunch' }).first().locator('summary').first().click();
+    await page.locator('.tli', { hasText: 'Lunch' }).first().scrollIntoViewIfNeeded();
     await page.screenshot({ path: SHOTS + '/d2-lunch.png' });
   }
-  check('d2 starts with the hair salon', /Hair makeover/.test(await page.locator('.tli h4').first().textContent()));
-  check('d2 salon lists other salons', (await page.locator('.tli').first().locator('.bk').count()) === 2);
+  const d2 = await page.locator('.tli h4').allTextContents();
+  check('d2 starts with hanbok, then palace', /Hanbok/.test(d2[0]) && /Gyeongbokgung/.test(d2[1]), d2.slice(0, 2).join(' | '));
+  const salon = page.locator('.tli', { hasText: 'Bellarsi' });
+  check('d2 salon booked at 14:00', (await salon.count()) === 1 && /14:00/.test(await salon.textContent()) && /Booked/.test(await salon.textContent()));
   check('d2 has no Bukchon', (await page.locator('.tli h4', { hasText: 'Bukchon' }).count()) === 0);
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d3');
   await page.waitForSelector('.dayhead');
