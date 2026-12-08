@@ -18,11 +18,12 @@
       "Day maps: use the Google Maps route link on each day to explore pins and directions.",
       "Booking status legend: Booked / Not booked / Needs booking / No booking needed / TBD.",
       "Night views added 10 Nov 2026 (SGT): Naksan (D2), Bugak Skyway (D3), Huinnyeoul sunset (D4), Busan Tower + Hwangnyeongsan alt (D5), Gwangalli bridge lights + alts (D6), Seoullo 7017 (D7), Namsan Tower (D8, now close to the Chungmuro stay), last-leg alts (D9). Banpo rainbow fountain off in winter. Tower hours/prices verified Nov 2026 from Visit Seoul / operators; confirm nearer the date.",
-      "Chiikawa: Day 8 is the Chiikawa Winter Spa (Caribbean Bay) + Everland Chiikawa festival; Day 9 has the Chiikawa Clinic pop-up at The Hyundai Seoul (booked slot)."
+      "Chiikawa: Day 8 is the Chiikawa Winter Spa (Caribbean Bay) + Everland Chiikawa festival; Day 9 has the permanent Chiikawa Shop at Yongsan I'Park Mall (no booking needed)."
     ],
     "photos_note": "Photos are from Wikimedia Commons under free licences (CC0, public domain, KOGL Type 1, CC BY, CC BY-SA). Each photo lists its author, licence and source page. Resized and converted to WebP for this page; no other changes. Dish photos are examples, not the exact restaurant.",
     "trip_ready_edit": "2026-12-06",
-    "chiikawa_day_edit": "2026-12-07"
+    "chiikawa_day_edit": "2026-12-07",
+    "beachtrain_shop": true
   },
   "overview": {
     "travellers": 2,
@@ -418,6 +419,18 @@
               "Day 9"
             ],
             "on_map": "city"
+          },
+          {
+            "no": 27,
+            "key": "yongsan",
+            "name": "Chiikawa Shop, Yongsan I'Park Mall",
+            "name_ko": "아이파크몰 용산점",
+            "lat": 37.5294,
+            "lng": 126.9649,
+            "days": [
+              "Day 9"
+            ],
+            "on_map": "city"
           }
         ]
       },
@@ -563,7 +576,7 @@
           {
             "no": 12,
             "key": "blueline",
-            "name": "Cheongsapo sky capsule stop",
+            "name": "Cheongsapo (Beach Train stop)",
             "name_ko": "청사포정거장",
             "lat": 35.16124,
             "lng": 129.19138,
@@ -1106,9 +1119,9 @@
           "emoji": "💇‍♂️",
           "place": "Haircut at Bellarsi The Blue, Seochon",
           "type": "activity",
-          "description": "Both of you: men's cut, down perm and men's colour (dark chocolate brown, no bleach). Show the reference photo and say: 투블럭, 가르마, 다운펌, 다크 브라운. On the 2nd floor, 3 min walk from Gyeongbokgung Stn Exit 2.",
+          "description": "Booked for 2. As booked: one of you gets a men's down perm, cut and colour, the other a men's iron perm (you can change it on the day). Show reference photos; handy words: 투블럭, 가르마, 다운펌, 다크 브라운. On the 2nd floor, 3 min walk from Gyeongbokgung Stn Exit 2. Perm + colour can run to about 17:00.",
           "restaurant": null,
-          "cost_text": "About ₩165,000–187,000 (S$159.11–S$180.33) per person, as quoted on the booking page",
+          "cost_text": "About ₩165,000–187,000 (S$159.11–S$180.33) for perm + cut + colour, as quoted on the booking page; iron perm priced separately",
           "cost_krw": {
             "min": 165000,
             "max": 187000
@@ -2620,12 +2633,12 @@
       "weekday": "Friday",
       "date_label": "Fri 18 Dec",
       "city": "Busan",
-      "area": "East Busan coast (Haedong Yonggungsa → Blueline → Haeundae → Centum Spa Land optional)",
-      "title": "Sea temple, sky capsule, Haeundae night",
+      "area": "East Busan coast (Haedong Yonggungsa → Beach Train → Haeundae → Centum Spa Land optional)",
+      "title": "Sea temple, Beach Train, Haeundae night",
       "walking": "About 5–6 km walking (estimate)",
       "rides": "Taxi to/from Yeongdo + Line 2 coastal hops",
       "note": "Base: Yeongdo. Furthest day from the stay. Gwangalli drone show is typically Saturday evenings; you leave Busan Saturday morning, so it is not on this plan — bridge lights still run nightly.",
-      "planning_summary": "East-coast day from Yeongdo: Haedong Yonggungsa → Blueline Park sky capsule → Haeundae beach & market → optional Spa Land → evening at Gwangalli for Gwangan Bridge lights → taxi/subway home to Yeongdo. Alts: Blueline evening ride, The Bay 101 (Marine City), Songdo Cloud Trail/Skywalk, or Hwangnyeongsan.",
+      "planning_summary": "East-coast day from Yeongdo: Haedong Yonggungsa → Blueline Beach Train (Songjeong → Mipo) → Haeundae beach & market → optional Spa Land → evening at Gwangalli for Gwangan Bridge lights → taxi/subway home to Yeongdo. Alts: Blueline evening ride, The Bay 101 (Marine City), Songdo Cloud Trail/Skywalk, or Hwangnyeongsan.",
       "hero_photo": {
         "key": "yonggungsa"
       },
@@ -2655,40 +2668,28 @@
           }
         },
         {
-          "time": "12:00–13:00",
+          "time": "11:45–12:45",
           "emoji": "🚃",
-          "place": "Blueline Park sky capsule",
+          "place": "Blueline Park Beach Train (Songjeong → Mipo)",
           "type": "activity",
-          "description": "A tiny pod on rails above the sea, Cheongsapo to Mipo.",
+          "description": "Short taxi from the temple to Songjeong Station (about 10 min), then ride the seaside train all the way to Mipo at the Haeundae end, with sea-facing seats. Optional: hop off at Cheongsapo for the red and white lighthouses and the skywalk, then catch the next train. You end right by Haeundae for lunch.",
           "restaurant": null,
-          "cost_text": "₩50,000 (S$48.22) for 2, one way",
+          "cost_text": "About ₩7,000 pp one ride; multi-ride passes cost more (confirm at the booth)",
           "cost_krw": {
-            "min": 50000,
-            "max": 50000
+            "min": 7000,
+            "max": 16000
           },
-          "vs_singapore": "no data for Singapore",
-          "booking_status": "Needs booking",
-          "booking_note": "Book a 12:00-ish slot on the official site (bluelinepark.com); Klook / KKday resell if sold out. Check the price on the official site.",
+          "vs_singapore": null,
+          "booking_status": "No booking needed",
+          "booking_note": "Buy at the station booth for the next train (every 30–40 min). The sky capsule above it was sold out; if a capsule ticket turns up, it runs Cheongsapo → Mipo on the same stretch.",
           "photos": [
             {
               "key": "blueline"
             }
           ],
-          "booking_links": [
-            {
-              "label": "Official site",
-              "url": "https://www.bluelinepark.com"
-            },
-            {
-              "label": "Klook",
-              "url": "https://www.klook.com/activity/133293-haeundae-blueline-park-ticket-in-busan/"
-            }
-          ],
           "nav": {
-            "name": "Cheongsapo sky capsule stop",
-            "name_ko": "청사포정거장",
-            "lat": 35.16124,
-            "lng": 129.19138
+            "name": "Blueline Park Songjeong Station",
+            "name_ko": "블루라인파크 송정정거장"
           }
         },
         {
@@ -2856,7 +2857,7 @@
         {
           "order": 3,
           "key": "blueline",
-          "name": "Cheongsapo sky capsule stop",
+          "name": "Cheongsapo (Beach Train stop)",
           "name_ko": "청사포정거장",
           "lat": 35.16124,
           "lng": 129.19138
@@ -2911,17 +2912,18 @@
           "label": "B",
           "from": "Haedong Yonggungsa",
           "from_ko": "해동용궁사",
-          "to": "Blueline / Haeundae",
-          "to_ko": "블루라인·해운대",
+          "to": "Beach Train / Haeundae",
+          "to_ko": "송정정거장·해운대",
           "modes": [
             "Taxi",
-            "Blueline Park"
+            "Beach Train"
           ],
           "steps": [
-            "Follow the coastal route toward Cheongsapo / Mipo sky capsule, then into Haeundae."
+            "Kakao T from the temple to Blueline Park Songjeong Station (about 10 min).",
+            "Beach Train to Mipo (Haeundae end); walk 5–10 min to the beach and lunch."
           ],
-          "time": "30–50 min",
-          "fare": "Blueline ticket + short taxi (confirm Blueline price on site)",
+          "time": "40–60 min with the ride",
+          "fare": "Taxi estimate ₩6,000–10,000 + train about ₩7,000 pp",
           "check": null,
           "kakao_url": null,
           "naver_url": null
@@ -3888,12 +3890,12 @@
       "weekday": "Monday",
       "date_label": "Mon 21 Dec",
       "city": "Seoul",
-      "area": "Myeongdong / Chungmuro base → Mangwon, Hongdae, The Hyundai Seoul, Yeouido, Noryangjin",
-      "title": "Hongdae, Chiikawa Clinic, river sunset, farewell sashimi",
+      "area": "Myeongdong / Chungmuro base → Mangwon, Hongdae, The Hyundai Seoul, Yeouido, Yongsan, Noryangjin",
+      "title": "Hongdae, river sunset, Chiikawa Shop, farewell sashimi",
       "walking": "About 6–7 km walking (estimate)",
       "rides": "4–5 subway rides (from Chungmuro, Line 3/4)",
       "note": "Base: Myeongdong / Chungmuro Airbnb. Day 9 is a west-Seoul loop; farewell dinner is sashimi at Noryangjin, then home. At The Hyundai Seoul (Yeouido), collect the Korean Air free souvenir set at the Global Desk, 6F, before sunset. COEX / Lotte World Tower from old Day 6 can still swap in if you prefer Gangnam. Night-view alts: Namsan (very close to the stay), Seoul Sky, Seoullo, Naksan. Banpo fountain off in winter.",
-      "planning_summary": "Mangwon Market lunch → Yeonnam-dong cafés → Hongdae → The Hyundai Seoul (collect the KE souvenir set at the Global Desk, 6F) → sunset at Yeouido Hangang Park → farewell sashimi dinner at Noryangjin Fish Market (2 stops on Line 9) → home to pack for the 18:35 flight tomorrow.",
+      "planning_summary": "Mangwon Market lunch → Yeonnam-dong cafés → Hongdae → The Hyundai Seoul (collect the KE souvenir set at the Global Desk, 6F) → sunset at Yeouido Hangang Park → Chiikawa Shop at Yongsan I'Park Mall → farewell sashimi at Noryangjin (1 stop on Line 1) → home to pack for the 18:35 flight tomorrow.",
       "hero_photo": {
         "key": "mangwon"
       },
@@ -3980,7 +3982,7 @@
           "nearby_query": "연남동 카페"
         },
         {
-          "time": "14:15–15:30",
+          "time": "14:15–15:15",
           "emoji": "👕",
           "place": "Hongdae shops",
           "type": "activity",
@@ -4004,11 +4006,11 @@
           }
         },
         {
-          "time": "15:15–17:00",
+          "time": "15:30–16:45",
           "emoji": "🏬",
           "place": "The Hyundai Seoul",
           "type": "activity",
-          "description": "Global Desk 6F first for the free Korean Air souvenir set, then your Chiikawa Clinic slot on 5F. Big, bright mall with a great food hall. Go to the Global Desk on 6F first for the free Korean Air souvenir set (pen, sticky notes, stickers, luggage sticker), then browse. Leave enough time to walk to Yeouido Hangang Park for sunset (~17:15). Korean Air international-passenger perk (non-Korean nationals only). The ticket must have been bought via the Korean Air website, app, service centre, or a regional office. Bring your foreign passport, your Korean Air boarding pass (keep the KE648 arrival boarding pass), and the Korean Air app. At the desk, complete the consent form and email verification. Valid until 31 Dec 2026 (KST).",
+          "description": "Big, bright mall with a great food hall. Go to the Global Desk on 6F first for the free Korean Air souvenir set (pen, sticky notes, stickers, luggage sticker), then browse. Leave enough time to walk to Yeouido Hangang Park for sunset (~17:15). Korean Air international-passenger perk (non-Korean nationals only). The ticket must have been bought via the Korean Air website, app, service centre, or a regional office. Bring your foreign passport, your Korean Air boarding pass (keep the KE648 arrival boarding pass), and the Korean Air app. At the desk, complete the consent form and email verification. Valid until 31 Dec 2026 (KST).",
           "restaurant": null,
           "cost_text": null,
           "cost_krw": null,
@@ -4020,26 +4022,6 @@
               "key": "hyundai"
             }
           ],
-          "nav": {
-            "name": "The Hyundai Seoul",
-            "name_ko": "더현대 서울",
-            "lat": 37.5259,
-            "lng": 126.9284
-          }
-        },
-        {
-          "time": "16:00–16:30",
-          "emoji": "🏥",
-          "place": "Chiikawa Clinic pop-up (Wave Seoul, 5F)",
-          "type": "activity",
-          "description": "Hospital-themed Chiikawa pop-up: plush toys, stationery, random items, tableware and clothes. Runs 27 Nov 2026 – 10 Jan 2027.",
-          "restaurant": null,
-          "cost_text": null,
-          "cost_krw": null,
-          "vs_singapore": null,
-          "booking_status": "Needs booking",
-          "booking_note": "Reservation only, no walk-ins. Round 2 opens 7 Dec 14:00 KST on PopcornD Play (web/app) for entry 11 Dec – 10 Jan. Book a 15:30 or 16:00 slot. Late by 10+ min = cancelled.",
-          "photos": [],
           "nav": {
             "name": "The Hyundai Seoul",
             "name_ko": "더현대 서울",
@@ -4072,7 +4054,27 @@
           }
         },
         {
-          "time": "18:15–19:45",
+          "time": "18:00–19:00",
+          "emoji": "🐹",
+          "place": "Chiikawa Shop, Yongsan I'Park Mall",
+          "type": "activity",
+          "description": "Korea's first official permanent Chiikawa store (opened Feb 2026), inside I'Park Mall right at Yongsan Station. Plush toys and goods without the pop-up's booking rules. From Yeouido: taxi about 15 min. Afterwards Noryangjin is just 1 stop on Line 1.",
+          "restaurant": null,
+          "cost_text": null,
+          "cost_krw": null,
+          "vs_singapore": null,
+          "booking_status": "No booking needed",
+          "booking_note": "Normally walk-in. On some busy dates it has used Naver reservations only: check I'Park Mall / Chiikawa Korea notices a few days before. Ask the mall info desk for the floor.",
+          "photos": [],
+          "nav": {
+            "name": "I'Park Mall Yongsan (Chiikawa Shop)",
+            "name_ko": "아이파크몰 용산점",
+            "lat": 37.5294,
+            "lng": 126.9649
+          }
+        },
+        {
+          "time": "19:15–20:45",
           "emoji": "🐟",
           "place": "Farewell dinner: Noryangjin Fish Market sashimi",
           "type": "meal",
@@ -4150,6 +4152,14 @@
         },
         {
           "order": 6,
+          "key": "yongsan",
+          "name": "Chiikawa Shop, Yongsan I'Park Mall",
+          "name_ko": "아이파크몰 용산점",
+          "lat": 37.5294,
+          "lng": 126.9649
+        },
+        {
+          "order": 7,
           "key": "noryangjin",
           "name": "Noryangjin Fisheries Wholesale Market",
           "name_ko": "노량진수산시장",
@@ -4217,25 +4227,44 @@
         },
         {
           "label": "D",
-          "from": "Yeouido",
-          "from_ko": "여의도",
+          "from": "Yeouido Hangang Park",
+          "from_ko": "여의도한강공원",
+          "to": "Yongsan I'Park Mall",
+          "to_ko": "아이파크몰 용산점",
+          "modes": [
+            "Taxi",
+            "or subway"
+          ],
+          "steps": [
+            "Kakao T across the river to Yongsan Station / I'Park Mall, about 15 min.",
+            "Or subway via Naver Map (Line 5 / Line 1), about 25–30 min."
+          ],
+          "time": "15–30 min",
+          "fare": "Taxi estimate ₩8,000–12,000; subway ~₩1,550",
+          "check": "Taxi estimate.",
+          "kakao_url": null,
+          "naver_url": null
+        },
+        {
+          "label": "E",
+          "from": "Yongsan",
+          "from_ko": "용산",
           "to": "Noryangjin Fish Market",
           "to_ko": "노량진수산시장",
           "modes": [
-            "Line 5 + Line 9",
-            "or Line 1"
+            "Line 1"
           ],
           "steps": [
-            "Line 5 to Yeouido then Line 9 to Noryangjin Exit 7 — same path as the old plan."
+            "Line 1 from Yongsan, 1 stop to Noryangjin, then follow the signs / overpass to the fish market."
           ],
-          "time": "15–25 min",
+          "time": "10–15 min",
           "fare": "~₩1,550 (S$1.49)",
           "check": null,
           "kakao_url": null,
           "naver_url": null
         },
         {
-          "label": "E",
+          "label": "F",
           "from": "Noryangjin",
           "from_ko": "노량진",
           "to": "Myeongdong / Chungmuro stay (home to pack)",
@@ -5261,7 +5290,7 @@
       "h_800": 533
     },
     "blueline": {
-      "caption": "Blueline Park sky capsule",
+      "caption": "Blueline Park, Haeundae: sky capsules above, the Beach Train track below",
       "author": "VN.NguyenDucDuy",
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",

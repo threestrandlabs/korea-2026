@@ -109,7 +109,7 @@ async function serve(ctx) {
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d9');
   await page.waitForSelector('.dayhead');
   check('d9 has no Wangbijib stop', (await page.locator('.tli h4', { hasText: 'Wangbijib' }).count()) === 0);
-  check('d9 has the Chiikawa Clinic', (await page.locator('.tli h4', { hasText: 'Chiikawa Clinic' }).count()) === 1);
+  check('d9 has the Chiikawa Shop, no Clinic', (await page.locator('.tli h4', { hasText: 'Chiikawa Shop' }).count()) === 1 && (await page.locator('.tli h4', { hasText: 'Clinic' }).count()) === 0);
 
   // Every day renders, no broken hrefs, no JS errors; dark mode works.
   for (let i = 1; i <= 10; i++) {
