@@ -163,6 +163,7 @@
             "lng": 126.97,
             "days": [
               "Day 1",
+              "Day 2",
               "Day 3"
             ],
             "on_map": "city"
@@ -199,7 +200,7 @@
             "lat": 37.58239,
             "lng": 126.98586,
             "days": [
-              "Day 2"
+              "Day 3"
             ],
             "on_map": "city"
           },
@@ -211,7 +212,6 @@
             "lat": 37.57426,
             "lng": 126.98482,
             "days": [
-              "Day 2",
               "Day 3"
             ],
             "on_map": "city"
@@ -224,7 +224,6 @@
             "lat": 37.57436,
             "lng": 126.98978,
             "days": [
-              "Day 2",
               "Day 3"
             ],
             "on_map": "city"
@@ -236,7 +235,9 @@
             "name_ko": "광화문광장",
             "lat": 37.57278,
             "lng": 126.97686,
-            "days": [],
+            "days": [
+              "Day 2"
+            ],
             "on_map": "city"
           },
           {
@@ -246,7 +247,9 @@
             "name_ko": "청계광장",
             "lat": 37.56921,
             "lng": 126.97798,
-            "days": [],
+            "days": [
+              "Day 2"
+            ],
             "on_map": "city"
           },
           {
@@ -989,96 +992,22 @@
       "weekday": "Monday",
       "date_label": "Mon 14 Dec",
       "city": "Seoul",
-      "area": "Myeongdong salon → Gyeongbokgung → Gwanghwamun → Cheonggyecheon → Gwangjang",
-      "title": "Hair makeover, palace in hanbok, lanterns",
-      "walking": "About 5–6 km walking (estimate)",
+      "area": "Seochon base → Gyeongbokgung, Seochon salon, Gwanghwamun, Gwangjang",
+      "title": "Palace in hanbok, Korean haircut, lanterns",
+      "walking": "About 7–8 km walking (estimate); less subway than before because you start in Seochon",
       "rides": "1–3 short subway/taxi hops (incl. Naksan return)",
-      "note": "Base: Seochon hanok. Gyeongbokgung is a short walk from your door. Closed Tuesdays — do it today (Monday). Night view: Naksan Park after Gwangjang. Alternatives for other Seoul evenings: Namsan Tower, Bugak Skyway, Seoullo 7017, Seoul Sky (see later days).",
-      "planning_summary": "Morning hair makeover in Myeongdong → lunch near the palace → hanbok → Gyeongbokgung (14:00 guard change) → Gwanghwamun Square lights → Cheonggyecheon lanterns → Gwangjang Market dinner (cash) → optional Naksan night walk. Bukchon and Ikseon moved to Day 3, next to Changdeokgung.",
+      "note": "Base: Seochon hanok. Gyeongbokgung is a short walk from your door. Closed Tuesdays — do it today (Monday). Night view: Naksan Park after Gwangjang. Alternatives for other Seoul evenings: Namsan Tower, Bugak Skyway, Seoullo 7017, Seoul Sky (see later days). Bukchon and Ikseon-dong moved to Tue 15 Dec to make room for the 14:00 haircut.",
+      "planning_summary": "Palace morning from Seochon. Hanbok near Gyeongbokgung Stn → Gyeongbokgung (₩3,000, free in hanbok) → lunch in Seochon → 14:00 haircut at Bellarsi The Blue (booked) → dusk at Gwanghwamun Square and Cheonggyecheon lanterns → dinner at Gwangjang Market (cash) → Naksan Park night walk, then taxi home.",
       "hero_photo": {
         "key": "gyeongbokgung"
       },
       "stops": [
         {
-          "time": "10:00–12:30",
-          "emoji": "💇",
-          "place": "Hair makeover in Myeongdong",
-          "type": "activity",
-          "description": "Fresh start for the trip. Book an English-speaking stylist ahead (Creatrip or the salon's own booking). From the hanok: Line 3 Gyeongbokgung → Chungmuro (4 stops) or a 15–20 min taxi.",
-          "restaurant": "Park Jun Beauty Lab (main pick) or a backup below",
-          "cost_text": null,
-          "cost_krw": null,
-          "vs_singapore": null,
-          "booking_status": "Needs booking",
-          "booking_note": "Pick one salon below and book a 10:00 slot; ask for an English-speaking designer. Deposits from ₩5,000.",
-          "photos": [
-            {
-              "key": "myeongdong"
-            }
-          ],
-          "nav": {
-            "name": "Park Jun Beauty Lab Myeongdong",
-            "name_ko": "박준뷰티랩 명동"
-          },
-          "backups": [
-            {
-              "name": "JUNO Hair Myeongdong",
-              "query": "준오헤어 명동",
-              "note": "English-speaking designers at many branches; deposit from ₩5,000."
-            },
-            {
-              "name": "LEEKAJA Hair Myeongdong",
-              "query": "이가자헤어비스 명동",
-              "note": "Consultation + scalp spa; ₩5,000 deposit."
-            }
-          ],
-          "backups_label": "Other salons nearby"
-        },
-        {
-          "time": "12:45",
-          "emoji": "🍲",
-          "place": "Lunch",
-          "type": "meal",
-          "description": "Head back toward the palace (taxi ~15 min) and eat near Gyeongbokgung. A bibimbap is a safe first meal.",
-          "restaurant": "TBD (near the palace)",
-          "cost_text": "Bibimbap ₩12,000 (S$11.57) (Seoul average)",
-          "cost_krw": {
-            "min": 12000,
-            "max": 12000
-          },
-          "vs_singapore": "23% pricier than SG bibimbap S$6.90–11.90",
-          "booking_status": "No booking needed",
-          "booking_note": null,
-          "photos": [
-            {
-              "key": "bibimbap"
-            }
-          ],
-          "backups": [
-            {
-              "name": "Tosokchon Samgyetang",
-              "query": "토속촌삼계탕",
-              "note": "Ginseng chicken soup. Queues at lunch; 10:00–22:00."
-            },
-            {
-              "name": "Busan Sikdang",
-              "query": "부산식당 안국",
-              "note": "Simple Korean set meals, ~₩7,000–14,000 (older listing); near Anguk Exit 6."
-            },
-            {
-              "name": "Insa Dodam",
-              "query": "인사도담",
-              "note": "Hanok restaurant near Anguk; namul bibimbap at lunch."
-            }
-          ],
-          "nearby_query": "경복궁 맛집"
-        },
-        {
-          "time": "13:45",
+          "time": "9:30",
           "emoji": "👘",
           "place": "Hanbok rental near Gyeongbokgung Stn",
           "type": "activity",
-          "description": "Pick a hanbok near Gyeongbokgung Stn. Wear it to get into the palace free (and show off the new hair in photos).",
+          "description": "Pick a hanbok near Gyeongbokgung Stn. Wear it to get into the palace free.",
           "restaurant": null,
           "cost_text": "₩10,000–20,000 (S$9.64–19.29) for 2 hours",
           "cost_krw": {
@@ -1101,11 +1030,11 @@
           }
         },
         {
-          "time": "14:00–16:30",
+          "time": "10:00–12:30",
           "emoji": "🏯",
           "place": "Gyeongbokgung Palace",
           "type": "activity",
-          "description": "Catch the 14:00 guard change at the main gate, then walk the big halls. Winter last entry is about an hour before closing: be inside by 16:00.",
+          "description": "Watch the guard change at the main gate at 10:00. Then walk the big halls.",
           "restaurant": null,
           "cost_text": "₩3,000 (S$2.89), free in hanbok",
           "cost_krw": {
@@ -1131,11 +1060,74 @@
           }
         },
         {
-          "time": "17:00–18:30",
+          "time": "12:30–13:45",
+          "emoji": "🍲",
+          "place": "Lunch in Seochon (Tongin Market area)",
+          "type": "meal",
+          "description": "Return the hanbok, then walk back into Seochon for lunch near Tongin Market, a few minutes from the salon.",
+          "restaurant": "TBD (Tongin Market area / Seochon)",
+          "cost_text": "Bibimbap ₩12,000 (S$11.57) (Seoul average)",
+          "cost_krw": {
+            "min": 12000,
+            "max": 12000
+          },
+          "vs_singapore": "23% pricier than SG bibimbap S$6.90–11.90",
+          "booking_status": "No booking needed",
+          "booking_note": null,
+          "photos": [
+            {
+              "key": "bibimbap"
+            },
+            {
+              "key": "tongin"
+            }
+          ],
+          "backups": [
+            {
+              "name": "Tosokchon Samgyetang",
+              "query": "토속촌삼계탕",
+              "note": "Ginseng chicken soup. Queues at lunch; 10:00–22:00."
+            },
+            {
+              "name": "Seochon Gyedan-jip",
+              "query": "서촌계단집",
+              "note": "Seafood and drinks, open late."
+            },
+            {
+              "name": "Sejong Village Food Street",
+              "query": "세종마을음식문화거리",
+              "note": "Small restaurants by Gyeongbokgung Stn Exit 2."
+            }
+          ],
+          "nearby_query": "통인시장 맛집"
+        },
+        {
+          "time": "14:00–16:30",
+          "emoji": "💇‍♂️",
+          "place": "Haircut at Bellarsi The Blue, Seochon",
+          "type": "activity",
+          "description": "Both of you: men's cut, down perm and men's colour (dark chocolate brown, no bleach). Show the reference photo and say: 투블럭, 가르마, 다운펌, 다크 브라운.",
+          "restaurant": null,
+          "cost_text": "About ₩165,000–187,000 (S$159.11–S$180.33) per person, as quoted on the booking page",
+          "cost_krw": {
+            "min": 165000,
+            "max": 187000
+          },
+          "vs_singapore": "Similar cut, down perm and colour in Singapore: about S$218–278 at a neighbourhood salon, S$230 at ProTrim, about S$397 at J. Seoul",
+          "booking_status": "Booked",
+          "booking_note": "14:00, Mon 14 Dec, requested on Bellarsi's site. Keep the confirmation email.",
+          "photos": [],
+          "nav": {
+            "name": "Bellarsi The Blue",
+            "name_ko": "벨라르시 더 블루"
+          }
+        },
+        {
+          "time": "16:45–18:30",
           "emoji": "🎄",
           "place": "Gwanghwamun Square",
           "type": "activity",
-          "description": "See the light show and the Christmas market.",
+          "description": "Walk down from Seochon (about 15 min). See the light show and the Christmas market.",
           "restaurant": null,
           "cost_text": null,
           "cost_krw": null,
@@ -1276,6 +1268,14 @@
         },
         {
           "order": 3,
+          "key": "tongin",
+          "name": "Tongin Traditional Market",
+          "name_ko": "통인시장",
+          "lat": 37.58076,
+          "lng": 126.97
+        },
+        {
+          "order": 4,
           "key": "gwhsq",
           "name": "Gwanghwamun Square",
           "name_ko": "광화문광장",
@@ -1283,7 +1283,7 @@
           "lng": 126.97686
         },
         {
-          "order": 4,
+          "order": 5,
           "key": "cgplaza",
           "name": "Cheonggye Plaza (lanterns)",
           "name_ko": "청계광장",
@@ -1291,7 +1291,7 @@
           "lng": 126.97798
         },
         {
-          "order": 5,
+          "order": 6,
           "key": "gwangjang",
           "name": "Gwangjang Market",
           "name_ko": "광장시장",
@@ -1299,7 +1299,7 @@
           "lng": 126.9995
         },
         {
-          "order": 6,
+          "order": 7,
           "key": "naksan",
           "name": "Naksan Park (city wall)",
           "name_ko": "낙산공원",
@@ -1312,54 +1312,51 @@
           "label": "A",
           "from": "Seochon hanok",
           "from_ko": "",
-          "to": "Myeongdong salon",
-          "to_ko": "",
+          "to": "Gyeongbokgung / hanbok shops",
+          "to_ko": "경복궁역·경복궁",
           "modes": [
-            "Subway",
-            "Taxi"
+            "Walk"
           ],
           "steps": [
-            "Walk to Gyeongbokgung Stn → Line 3 toward Ogeum, 4 stops to Chungmuro, then walk into Myeongdong.",
-            "Or taxi, about 15–20 min. Use the 🚇 Go (Naver) button on the salon stop for the exact route."
+            "Walk east toward Gyeongbokgung Station / the palace. Hanbok shops cluster around Gyeongbokgung Stn Exit 5 and the palace approaches. Wear the hanbok into the palace for free entry."
           ],
-          "time": "20–25 min",
-          "fare": "Subway about ₩1,550; taxi estimate",
+          "time": "10–20 min",
+          "fare": "Free",
           "check": null,
           "kakao_url": null,
           "naver_url": null
         },
         {
           "label": "B",
-          "from": "Myeongdong",
-          "from_ko": "",
-          "to": "Gyeongbokgung (lunch + hanbok)",
-          "to_ko": "",
+          "from": "Gyeongbokgung",
+          "from_ko": "경복궁",
+          "to": "Lunch in Seochon (Tongin Market area)",
+          "to_ko": "통인시장",
           "modes": [
-            "Taxi",
-            "Subway"
+            "Walk"
           ],
           "steps": [
-            "Taxi about 15 min, or Line 4 Myeongdong → Chungmuro, then Line 3 to Gyeongbokgung."
+            "Return the hanbok, then walk back into Seochon for lunch near Tongin Market, a few minutes from the salon."
           ],
-          "time": "15–25 min",
-          "fare": null,
+          "time": "A few minutes",
+          "fare": "Free",
           "check": null,
           "kakao_url": null,
           "naver_url": null
         },
         {
           "label": "C",
-          "from": "Gyeongbokgung",
-          "from_ko": "인사동·익선동",
+          "from": "Bellarsi The Blue / Seochon",
+          "from_ko": "서촌",
           "to": "Gwanghwamun Square",
           "to_ko": "광화문광장",
           "modes": [
             "Walk"
           ],
           "steps": [
-            "Walk out of the palace main gate (Gwanghwamun) straight onto Gwanghwamun Square, about 5 min."
+            "Walk down from Seochon to the square for the light show and Christmas market."
           ],
-          "time": "5 min",
+          "time": "About 15 min",
           "fare": "Free",
           "check": null,
           "kakao_url": null,
@@ -1461,7 +1458,7 @@
       "walking": "About 5–6 km walking (estimate)",
       "rides": "2–3 taxi/subway hops (incl. Bugak return)",
       "note": "Base: Seochon hanok. Shopping-heavy days moved to 20–21 Dec after Busan. Night view: Bugak Skyway by taxi. Gyeongbokgung is closed today (Tuesday).",
-      "planning_summary": "Tongin Market breakfast → Changdeokgung (+ Secret Garden optional) → lunch near Anguk → Bukchon Hanok Village → Ikseon-dong cafés → Insadong craft shops → dinner in Seochon / Jongno → optional Bugak Skyway night view.",
+      "planning_summary": "Tongin Market breakfast → Changdeokgung (+ Secret Garden optional) → lunch near Anguk → Bukchon and Ikseon-dong afternoon → light Insadong crafts → dinner in Seochon / Jongno → optional Bugak Skyway night view.",
       "hero_photo": {
         "key": "gyeongbokgung"
       },
@@ -1579,20 +1576,23 @@
           "nearby_query": "안국역 맛집"
         },
         {
-          "time": "14:30–15:45",
+          "time": "14:30–16:30",
           "emoji": "🏘️",
-          "place": "Bukchon Hanok Village",
+          "place": "Bukchon Hanok Village and Ikseon-dong",
           "type": "activity",
-          "description": "Right next to Changdeokgung. Old wooden houses on a hill. People live here: talk quietly. Visitors allowed 10:00–17:00.",
+          "description": "Moved from Mon 14 Dec. Old wooden houses on a hill next to Anguk (people live here, so talk quietly), then the tiny café lanes of Ikseon-dong.",
           "restaurant": null,
-          "cost_text": null,
+          "cost_text": "Free",
           "cost_krw": null,
           "vs_singapore": null,
           "booking_status": "No booking needed",
-          "booking_note": null,
+          "booking_note": "Bukchon residential lanes have visitor hours, roughly 10:00–17:00; confirm on the day.",
           "photos": [
             {
               "key": "bukchon"
+            },
+            {
+              "key": "ikseon"
             }
           ],
           "nav": {
@@ -1600,36 +1600,6 @@
             "name_ko": "북촌한옥마을",
             "lat": 37.58239,
             "lng": 126.98586
-          }
-        },
-        {
-          "time": "16:00–17:00",
-          "emoji": "☕",
-          "place": "Ikseon-dong cafés",
-          "type": "activity",
-          "description": "Tiny hanok lanes full of cafés. A good warm-up stop before Insadong.",
-          "restaurant": null,
-          "cost_text": "Latte ₩5,500–7,500 (S$5.30–7.23) at a café",
-          "cost_krw": {
-            "min": 5500,
-            "max": 7500
-          },
-          "vs_singapore": "about the same (-4%) than SG café latte S$6–7",
-          "booking_status": "No booking needed",
-          "booking_note": null,
-          "photos": [
-            {
-              "key": "ikseon"
-            },
-            {
-              "key": "insadong"
-            }
-          ],
-          "nav": {
-            "name": "Ikseon-dong",
-            "name_ko": "익선동",
-            "lat": 37.57436,
-            "lng": 126.98978
           }
         },
         {

@@ -91,12 +91,12 @@ async function serve(ctx) {
     await page.locator('.tli').nth(0).scrollIntoViewIfNeeded();
     await page.screenshot({ path: SHOTS + '/d2-lunch.png' });
   }
-  check('d2 starts with the hair salon', /Hair makeover/.test(await page.locator('.tli h4').first().textContent()));
-  check('d2 salon lists other salons', (await page.locator('.tli').first().locator('.bk').count()) === 2);
+  check('d2 starts with hanbok', /Hanbok/.test(await page.locator('.tli h4').first().textContent()));
+  check('d2 has the Bellarsi haircut, not first', (await page.locator('.tli h4', { hasText: 'Bellarsi' }).count()) === 1 && !/Bellarsi/.test(await page.locator('.tli h4').first().textContent()));
   check('d2 has no Bukchon', (await page.locator('.tli h4', { hasText: 'Bukchon' }).count()) === 0);
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d3');
   await page.waitForSelector('.dayhead');
-  check('d3 has Bukchon and Ikseon', (await page.locator('.tli h4', { hasText: /Bukchon|Ikseon/ }).count()) === 2);
+  check('d3 has one Bukchon and Ikseon heading', (await page.locator('.tli h4', { hasText: /Bukchon|Ikseon/ }).count()) === 1);
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d7');
   await page.waitForSelector('.dayhead');
   check('d7 Namsan is optional', (await page.locator('.tli.optional h4', { hasText: 'Namsan' }).count()) === 1);
