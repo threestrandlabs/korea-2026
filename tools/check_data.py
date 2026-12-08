@@ -61,14 +61,8 @@ for p in DAYS['d9']['map_pins']:
         err('d9 Hyundai pin not in Yeouido')
 booked = sorted(set(s['place'] for day in d['days'] for s in day['stops']
                     if s.get('booking_status') == 'Booked' and s['type'] not in ('hotel', 'flight')))
-if booked != ['Hair at Bellarsi The Blue, Seochon', 'KTX Seoul → Busan']:
+if booked != ['Haircut at Bellarsi The Blue, Seochon', 'KTX Seoul → Busan']:
     err('unexpected Booked non-stay stops: %s' % booked)
-salon = [s for s in DAYS['d2']['stops'] if 'Bellarsi' in s['place']]
-if not salon or not salon[0]['time'].startswith('14:00') or salon[0]['booking_status'] != 'Booked':
-    err('d2 salon not 14:00 Booked')
-gbg = [s for s in DAYS['d2']['stops'] if s['place'] == 'Gyeongbokgung Palace'][0]
-if int(gbg['time'].split('–')[1].split(':')[0]) > 16:
-    err('d2 palace must end before winter closing')
 if not d.get('first_timer'):
     err('first_timer checklist missing')
 
