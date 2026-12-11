@@ -346,7 +346,7 @@ async function serve(ctx) {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
-  check('sw is v9 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v9-2026-12-08'") && !pre.some((f) => f.includes('must-eat')));
+  check('sw is v10 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v10-2026-12-12'") && !pre.some((f) => f.includes('must-eat')));
 
   await browser.close();
   console.log(failures ? failures + ' failed' : 'all passed');

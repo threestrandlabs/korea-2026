@@ -771,7 +771,7 @@
       "walking": "About 1–2 km walking (estimate)",
       "rides": "1 airport train + 1 taxi (or Line 3)",
       "note": "Base: Seochon hanok (booked). Check-in window starts 16:00; you land 18:10 so arrive ~20:45.",
-      "planning_summary": "KE648 lands ICN T2 at 18:10. AREX Express to Seoul Station (₩13,000, 51 min). Taxi or Line 3 to the booked Seochon hanok near Gyeongbokgung Station. Easy dinner by Tongin Market, early night.",
+      "planning_summary": "KE648 lands ICN T2 at 18:10. AREX Express to Seoul Station (₩13,000, 51 min). Taxi or Line 3 to the booked Seochon hanok near Gyeongbokgung Station. Dinner: Tosokchon Samgyetang if you arrive by ~20:30 (closes 22:00), plus late-night Korean fried chicken at Mirak Chicken Hof in Seochon (until 02:00) or Kkanbu / BBQ Star in Myeongdong.",
       "hero_photo": {
         "key": "seoulstn"
       },
@@ -875,20 +875,20 @@
           }
         },
         {
-          "time": "21:15",
-          "emoji": "🍜",
-          "place": "Late, easy dinner near the hanok",
+          "time": "20:45–22:30",
+          "emoji": "🍗",
+          "place": "Ginseng chicken soup & Korean fried chicken (Seochon / Myeongdong)",
           "type": "meal",
-          "description": "Tongin Market itself is closed by now. Eat whatever is open near Gyeongbokgung Station (Sejong Village Food Street alley by Exit 2), or grab a convenience-store meal and sleep. Tomorrow is the palace day.",
-          "restaurant": "Whatever is open near Gyeongbokgung Stn (see backups)",
-          "cost_text": "Cup ramyun ₩1,300–2,000 (S$1.25–S$1.93) or a simple market meal",
+          "description": "First-night comfort food right near your hanok. If you drop bags by ~20:30, walk straight to Tosokchon Samgyetang (토속촌삼계탕, open Sun until 22:00) for ginseng chicken soup—much quieter than Monday lunch. For Korean fried chicken afterwards (or if your flight lands late), walk to Mirak Chicken Hof (미락치킨호프) on Jahamun-ro in Seochon (open Sun until 02:00), or take a 10–15 min taxi to Kkanbu Chicken Myeongdong (until 00:00) or BBQ Chicken Myeongdong Star (until 01:30).",
+          "restaurant": "Tosokchon Samgyetang (토속촌삼계탕) · Mirak Chicken Hof (미락치킨호프) / Kkanbu Chicken Myeongdong",
+          "cost_text": "Samgyetang ₩20,000 (S$19.29)/bowl; fried chicken ₩20,000–25,000 (S$19.29–S$24.11) to share",
           "cost_krw": {
-            "min": 1300,
-            "max": 15000
+            "min": 20000,
+            "max": 45000
           },
-          "vs_singapore": "about the same for cup ramyun vs FairPrice",
+          "vs_singapore": "samgyetang is similar to SG herbal chicken soup; fried chicken is cheaper than SG S$30–40",
           "booking_status": "No booking needed",
-          "booking_note": null,
+          "booking_note": "Tosokchon closes 22:00 on Sun (aim to arrive by 20:30–20:45; if delayed past 21:00, move it to Day 2 lunch). Mirak Chicken Hof open until 02:00; Kkanbu Myeongdong until 00:00; BBQ Star until 01:30.",
           "photos": [
             {
               "key": "sejongfood"
@@ -1077,7 +1077,7 @@
           "emoji": "🍲",
           "place": "Lunch in Seochon (Tongin Market area)",
           "type": "meal",
-          "description": "Return the hanbok, then walk back into Seochon for lunch near Tongin Market, a few minutes from the salon.",
+          "description": "Return the hanbok, then walk back into Seochon for lunch near Tongin Market, a few minutes from the salon. If you missed Tosokchon Samgyetang on arrival night, do it here—head over around 11:30 or call 02-737-7444 to beat the lunch queue before your 14:00 haircut.",
           "restaurant": "TBD (Tongin Market area / Seochon)",
           "cost_text": "Bibimbap ₩12,000 (S$11.57) (Seoul average)",
           "cost_krw": {
