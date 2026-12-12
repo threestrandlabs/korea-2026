@@ -802,6 +802,30 @@ async function serve(ctx) {
   check('Generic TBD restaurant line on d9 Yeonnam-dong cafés gets no trigger',
     (await page.locator('.tli').nth(1).locator('.restaurant .me-name').count()) === 0);
 
+  // 3b) Restaurant lines with alternatives always show the primary restaurant's photo (not an alt's).
+  const restCases = [
+    ['d1', 'Ginseng chicken soup', 'seochon-9-tosokchonsamgyetang.jpg'],
+    ['d2', 'Lunch in Seochon', 'seochon-2-ongsimi-gyeongbokgungjeom.jpg'],
+    ['d5', 'Dinner near Nampo', 'nampo-jagalchi-8-18beonwandangjip.jpg'],
+    ['d6', 'Lunch near Haeundae', 'haeundae-6-geumsubokguk-haeundaebonjeom.jpg'],
+    ['d6', 'Dinner in Gwangalli', 'gwangalli-3-ojingeoranghaemurirang.jpg'],
+    ['d7', 'Dinner in Myeongdong', 'myeongdong-8-myeongdonggyoja-bonjeom.jpg'],
+    ['d8', 'Korean BBQ dinner', 'myeongdong-7-wangbijip-myeongdongjungangjeom.jpg'],
+    ['d9', 'Mangwon Market lunch', 'mangwon-6-basakmacha.jpg']
+  ];
+  for (const [dayId, stopText, wantFile] of restCases) {
+    await page.goto(ORIGIN + '/?now=2026-12-30T10:00#' + dayId);
+    await page.waitForSelector('.dayhead');
+    const src = await page.locator('.tli', { hasText: stopText }).locator('.restaurant .me-pop img').getAttribute('data-src');
+    check(dayId + ' restaurant line (' + stopText + ') picks primary photo ' + wantFile,
+      Boolean(src && src.endsWith('/' + wantFile)), src);
+  }
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d6');
+  await page.waitForSelector('.dayhead');
+  const d6HeadSrc = await page.locator('.tli', { hasText: 'Dinner in Gwangalli' }).locator('h4 .me-pop img').getAttribute('data-src');
+  check('d6 Gwangalli dinner heading picks primary Ojingeoranghaemurirang',
+    Boolean(d6HeadSrc && d6HeadSrc.endsWith('/gwangalli-3-ojingeoranghaemurirang.jpg')), d6HeadSrc);
+
   // 4) Day wet view: d8/wet Ramura has preview; d7/wet generic "Dinner in Myeongdong" gets none.
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d8/wet');
   await page.waitForSelector('.wetcard');
@@ -914,6 +938,37 @@ async function serve(ctx) {
     }
   }
   await page.evaluate(() => { localStorage.removeItem('kr2026-mode'); localStorage.removeItem('kr2026-pal'); });
+
+  // 7) Desktop 1280x800 popover placement: directly above when no room below, directly below when scrolled into view.
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await page.goto(ORIGIN + '/?now=2026-12-14T13:00#overview');
+  await page.waitForSelector('#right-now .rn-picks .me-name');
+  for (const scrolled of [false, true]) {
+    await page.evaluate((s) => {
+      if (s) document.getElementById('right-now').scrollIntoView({ block: 'start' });
+      else window.scrollTo(0, 0);
+    }, scrolled);
+    const btn = page.locator('#right-now .rn-picks .me-name').first();
+    const popId = await btn.getAttribute('aria-controls');
+    await btn.click();
+    await page.waitForFunction((id) => {
+      const img = document.querySelector('#' + id + ' img');
+      return img && img.complete && img.naturalWidth > 0;
+    }, popId, { timeout: 5000 });
+    const adj = await page.evaluate((id) => {
+      const pop = document.getElementById(id);
+      const btn = pop.closest('.me-namewrap').querySelector('.me-name');
+      const wr = btn.getBoundingClientRect();
+      const pr = pop.getBoundingClientRect();
+      const vGap = pr.top >= wr.bottom ? pr.top - wr.bottom : (wr.top >= pr.bottom ? wr.top - pr.bottom : -1);
+      const hOverlap = Math.min(pr.right, wr.right) - Math.max(pr.left, wr.left);
+      return { vGap, hOverlap, up: pop.closest('.me-namewrap').classList.contains('me-up'), inView: pr.top >= 0 && pr.bottom <= innerHeight };
+    }, popId);
+    check('desktop 1280x800 popover adjacent to trigger (' + (scrolled ? 'below' : 'above') + ')',
+      adj.vGap >= 0 && adj.vGap <= 16 && adj.hOverlap > 0 && adj.inView && adj.up === !scrolled, JSON.stringify(adj));
+    await page.keyboard.press('Escape');
+  }
+
   await page.setViewportSize({ width: 390, height: 844 });
 
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#overview');

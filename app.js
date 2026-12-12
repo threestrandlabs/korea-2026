@@ -804,6 +804,11 @@
     return out;
   }
 
+  // Strip trailing alternatives ("· Alts:", "Alts:", " · ", " / ", ", or ", " or ") so previews match only the primary pick.
+  function primaryFoodText(text) {
+    return String(text || '').split(/\s*(?:[·,;]\s*Alts?:|\(?\bAlts?:)|\s+(?:·|\/|or)\s+|,\s+or\s+/i)[0].trim();
+  }
+
   // Resolve a food photo: stop's own photos[0] in photo_library first, else a conservative match in must_eat.
   function foodPhotoFor(placeText, stop) {
     if (stop && stop.photos && stop.photos.length) {
@@ -820,8 +825,10 @@
         };
       }
     }
-    var raw = String(placeText || '') + (stop && stop.nav && stop.nav.name_ko ? ' ' + stop.nav.name_ko : '');
-    if (!raw.trim()) return null;
+    var primary = primaryFoodText(placeText);
+    var navKo = stop && stop.nav && stop.nav.name_ko ? primaryFoodText(stop.nav.name_ko) : '';
+    var raw = primary ? (primary + (navKo ? ' ' + navKo : '')) : '';
+    if (!raw) return null;
     var normEn = raw.toLowerCase().replace(/\([^)]*\)/g, ' ').replace(/[^a-z0-9]/g, '');
     // Keep Korean substrings inside parentheses too (e.g. "Tosokchon Samgyetang (토속촌삼계탕)")
     var normEnAll = raw.toLowerCase().replace(/[^a-z0-9]/g, '');
