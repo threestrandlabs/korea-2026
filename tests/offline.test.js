@@ -19,13 +19,13 @@ let offline = false;
   });
   const page = await ctx.newPage();
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00');
-  await page.waitForSelector('.firsttimer');
+  await page.waitForSelector('.firsttimer', { state: 'attached' });
   const ok = await page.evaluate(async () => { const r = await navigator.serviceWorker.ready; return !!r.active; });
   console.log('sw active', ok);
-  await page.reload(); await page.waitForSelector('.firsttimer');  // now controlled by SW, data cached with timestamp
+  await page.reload(); await page.waitForSelector('.firsttimer', { state: 'attached' });  // now controlled by SW, data cached with timestamp
   console.log('controlled', await page.evaluate(() => !!navigator.serviceWorker.controller));
   // A must-eat photo viewed online (hover) goes through the SW and must still show offline.
-  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#overview'); await page.waitForSelector('#must-eat');
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#overview/food'); await page.waitForSelector('#must-eat');
   const meName = '#' + await page.evaluate(() => document.querySelector('#must-eat .me-name').id);
   await page.hover(meName);
   await page.waitForFunction(() => { const i = document.querySelector('#must-eat .me-pop img'); return i.complete && i.naturalWidth > 0; }, null, { timeout: 5000 });
@@ -38,7 +38,7 @@ let offline = false;
   if (!/No signal/.test(status) || n !== 7) { console.log('FAIL'); process.exit(1); }
   const img = await page.evaluate(() => { const i = [...document.images].find(x => x.src.includes('chiikawa')); return i && i.naturalWidth; });
   console.log('chiikawa img loaded offline:', img);
-  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#overview'); await page.waitForSelector('#must-eat');
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#overview/food'); await page.waitForSelector('#must-eat');
   await page.hover(meName);
   const me = await page.waitForFunction(() => { const i = document.querySelector('#must-eat .me-pop img'); return i.complete && i.naturalWidth; }, null, { timeout: 5000 }).then((h) => h.jsonValue(), () => 0);
   console.log('must-eat photo loaded offline:', me);

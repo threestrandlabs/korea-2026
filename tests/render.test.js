@@ -38,13 +38,15 @@ async function serve(ctx) {
 
   // Outside trip dates: overview, no jump.
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00');
-  await page.waitForSelector('.firsttimer');
+  await page.waitForSelector('.ov-tabs');
   check('overview opens outside trip dates', !(await page.evaluate(() => location.hash)));
-  check('first-timer checklist has 8 items', (await page.locator('.ft').count()) === 8);
   check('good-to-know is folded', (await page.locator('details.notice[open]').count()) === 0);
   if (SHOTS) await page.screenshot({ path: SHOTS + '/overview.png' });
 
-  // Packing checklist: folded, ticks survive a reload.
+  // Before you go subsection: first-timer checklist + packing checklist (ticks survive reload).
+  await page.locator('#ov-tab-before').click();
+  await page.waitForSelector('.firsttimer');
+  check('first-timer checklist has 8 items', (await page.locator('.ft').count()) === 8);
   check('packing checklist is folded', (await page.locator('details.packing[open]').count()) === 0);
   await page.locator('details.packing summary').click();
   check('packing checklist has 26 items', (await page.locator('input[data-pack]').count()) === 26);
@@ -119,9 +121,9 @@ async function serve(ctx) {
   const openSlugs = () => page.evaluate(() => [...document.querySelectorAll('details.me-area[open]')].map((d) => d.dataset.slug));
   const openAll = () => page.evaluate(() => document.querySelectorAll('details.me-area').forEach((d) => { d.open = true; }));
 
-  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#overview');
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#overview/food');
   await page.waitForSelector('#must-eat');
-  check('must-eat sits right after the trip summary', await page.evaluate(() => document.getElementById('must-eat').previousElementSibling.querySelector('h2').textContent === 'Trip summary'));
+  check('must-eat is inside the Food & places panel', await page.evaluate(() => document.getElementById('must-eat').closest('#ov-panel-food') !== null));
   check('must-eat has 12 areas and 12 chips', (await page.locator('#must-eat details.me-area').count()) === 12 && (await page.locator('#must-eat nav.me-chips button.me-chip').count()) === 12);
   check('outside the trip only the first area is open', JSON.stringify(await openSlugs()) === JSON.stringify([FIRST]));
   check('must-eat footer shows the exchange rate', /Prices ₩1,037 = S\$1/.test(await page.locator('#must-eat .me-fx').textContent()));
@@ -132,14 +134,14 @@ async function serve(ctx) {
 
   // Default group follows the trip day and time.
   for (const [now, slug, why] of [['2026-12-14T12:00', 'seochon', 'day 2 lunch'], ['2026-12-21T19:00', 'noryangjin', 'day 9 sashimi dinner'], ['2026-12-16T15:00', 'busan-station', 'day 4 arrival']]) {
-    await page.goto(ORIGIN + '/?now=' + now + '#overview');
+    await page.goto(ORIGIN + '/?now=' + now + '#overview/food');
     await page.waitForSelector('#must-eat');
     check('during the trip (' + why + ') only ' + slug + ' is open', JSON.stringify(await openSlugs()) === JSON.stringify([slug]), JSON.stringify(await openSlugs()));
   }
   check('areas for day 9 are found in the data', ME.areas.filter((a) => a.days.includes(9)).length >= 3);
 
   // Chips, re-render, open state.
-  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#overview');
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#overview/food');
   await page.waitForSelector('#must-eat');
   await page.locator('.me-chip[data-slug="haeundae"]').click();
   await page.waitForFunction(() => { const r = document.getElementById('me-area-haeundae').getBoundingClientRect(); return r.top > -5 && r.top < innerHeight / 2; }, null, { timeout: 5000 })
@@ -289,7 +291,7 @@ async function serve(ctx) {
   const dp = await dctx.newPage();
   const dreqs = [];
   dp.on('request', (r) => { if (r.url().includes('/assets/must-eat/')) dreqs.push(r.url()); });
-  await dp.goto(ORIGIN + '/?now=2026-12-30T10:00#overview');
+  await dp.goto(ORIGIN + '/?now=2026-12-30T10:00#overview/food');
   await dp.waitForSelector('#must-eat');
   await dp.waitForTimeout(500);
   check('desktop: no photo requested on load', dreqs.length === 0);
@@ -330,6 +332,106 @@ async function serve(ctx) {
     const bad = await page.locator('a[href*="undefined"], a[href*="null"], [data-ko=""]').count();
     check('d' + i + ' no broken links', bad === 0, bad);
   }
+  // Overview subsection tabs: roles, labels, switching, deep links, keyboard, all 12 sections, no overflow.
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#overview');
+  await page.waitForSelector('.ov-tabs');
+  const expectedSubtabs = [
+    ['trip', 'Trip'],
+    ['before', 'Before you go'],
+    ['flights', 'Flights & stays'],
+    ['food', 'Food & places'],
+    ['help', 'Help']
+  ];
+  check('5 subsection tabs render with right labels and ARIA roles', await page.evaluate((exp) => {
+    const tl = document.querySelector('.ov-tabs[role="tablist"]');
+    const tabs = [...document.querySelectorAll('.ov-tabs [role="tab"]')];
+    const panels = [...document.querySelectorAll('.ov-panel[role="tabpanel"]')];
+    return !!tl && !!tl.getAttribute('aria-label') &&
+      tabs.length === 5 && panels.length === 5 &&
+      exp.every(([id, label], i) => tabs[i].id === 'ov-tab-' + id &&
+        tabs[i].textContent.trim() === label &&
+        tabs[i].getAttribute('aria-controls') === 'ov-panel-' + id &&
+        panels[i].id === 'ov-panel-' + id &&
+        panels[i].getAttribute('aria-labelledby') === 'ov-tab-' + id);
+  }, expectedSubtabs));
+  check('only Trip is selected by default', await page.evaluate(() => {
+    const sel = [...document.querySelectorAll('.ov-tabs [role="tab"]')].filter((t) => t.getAttribute('aria-selected') === 'true');
+    const vis = [...document.querySelectorAll('.ov-panel')].filter((p) => !p.hidden);
+    return sel.length === 1 && sel[0].id === 'ov-tab-trip' && vis.length === 1 && vis[0].id === 'ov-panel-trip';
+  }));
+
+  const sectionChecks = {
+    trip: (p) => !!p.querySelector('h2') && p.textContent.includes('Trip summary') && !!p.querySelector('details.notice'),
+    before: (p) => !!p.querySelector('.firsttimer') && !!p.querySelector('details.packing'),
+    flights: (p) => p.textContent.includes('Flights') && p.textContent.includes('Stays'),
+    food: (p) => !!p.querySelector('#must-eat') && p.textContent.includes('All places') && p.textContent.includes('food, shopping & sightseeing map'),
+    help: (p) => p.textContent.includes('Phrases & emergency numbers') && p.textContent.includes('Photo credits')
+  };
+  for (const [id] of expectedSubtabs) {
+    await page.locator('#ov-tab-' + id).click();
+    const okPanel = await page.evaluate((sub) => {
+      const sel = [...document.querySelectorAll('.ov-tabs [role="tab"]')].filter((t) => t.getAttribute('aria-selected') === 'true');
+      const vis = [...document.querySelectorAll('.ov-panel')].filter((p) => !p.hidden);
+      return sel.length === 1 && sel[0].id === 'ov-tab-' + sub && vis.length === 1 && vis[0].id === 'ov-panel-' + sub;
+    }, id);
+    const okSec = await page.evaluate(({ sub, fnStr }) => {
+      const p = document.getElementById('ov-panel-' + sub);
+      return eval('(' + fnStr + ')')(p);
+    }, { sub: id, fnStr: sectionChecks[id].toString() });
+    check('clicking ' + id + ' shows only its panel and sections', okPanel && okSec);
+  }
+
+  // Deep link #overview/<sub>, top Overview tab active, back/forward, palette/dark-mode survival.
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#overview/food');
+  await page.waitForSelector('#must-eat');
+  check('deep link #overview/food opens Food & places and keeps top Overview tab active',
+    (await page.locator('.tabs a.tab[href="#overview"]').getAttribute('aria-pressed')) === 'true' &&
+    (await page.locator('#ov-tab-food').getAttribute('aria-selected')) === 'true' &&
+    await page.locator('#ov-panel-food').isVisible());
+  await page.locator('[data-action="set-pal"][data-pal="winter"]').click();
+  check('palette switch preserves active subsection',
+    (await page.locator('#ov-tab-food').getAttribute('aria-selected')) === 'true' &&
+    (await page.locator('#app.p-winter').count()) === 1);
+  await page.locator('#ov-tab-help').click();
+  await page.goBack();
+  check('browser back returns to #overview/food',
+    (await page.evaluate(() => location.hash)) === '#overview/food' &&
+    (await page.locator('#ov-tab-food').getAttribute('aria-selected')) === 'true');
+
+  // Keyboard navigation (ArrowRight / ArrowLeft).
+  await page.locator('#ov-tab-trip').click();
+  await page.locator('#ov-tab-trip').focus();
+  await page.keyboard.press('ArrowRight');
+  check('ArrowRight activates next subsection tab and moves focus',
+    (await page.locator('#ov-tab-before').getAttribute('aria-selected')) === 'true' &&
+    (await page.evaluate(() => document.activeElement.id)) === 'ov-tab-before');
+  await page.keyboard.press('ArrowLeft');
+  check('ArrowLeft returns to Trip tab and moves focus',
+    (await page.locator('#ov-tab-trip').getAttribute('aria-selected')) === 'true' &&
+    (await page.evaluate(() => document.activeElement.id)) === 'ov-tab-trip');
+
+  // During trip: today card (12th section) appears in Trip subsection; Back to overview works from day page.
+  await page.goto(ORIGIN + '/?now=2026-12-17T13:00#overview');
+  await page.waitForSelector('.todaycard');
+  check('during trip, todaycard renders in Trip panel', (await page.locator('#ov-panel-trip .todaycard').count()) === 1);
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d4');
+  await page.waitForSelector('.hdc-home');
+  await page.locator('.hdc-home').click();
+  await page.waitForSelector('.ov-tabs');
+  check('Back to overview returns to Trip overview', (await page.locator('#ov-tab-trip').getAttribute('aria-selected')) === 'true');
+
+  // All 12 overview sections reachable and zero horizontal overflow at 390px and 1280px on every subsection.
+  for (const vw of [390, 1280]) {
+    await page.setViewportSize({ width: vw, height: 800 });
+    for (const [id] of expectedSubtabs) {
+      await page.goto(ORIGIN + '/?now=2026-12-17T13:00#overview/' + id);
+      await page.waitForSelector('#ov-panel-' + id);
+      const noOverflow = await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth);
+      check('no horizontal overflow at ' + vw + 'px on ' + id, noOverflow);
+    }
+  }
+  await page.setViewportSize({ width: 390, height: 844 });
+
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#overview');
   await page.locator('[data-action="toggle-mode"]').click();
   await page.goto(ORIGIN + '/?now=2026-12-17T13:00#d5');
@@ -346,7 +448,7 @@ async function serve(ctx) {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
-  check('sw is v10 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v10-2026-12-12'") && !pre.some((f) => f.includes('must-eat')));
+  check('sw is v11 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v11-2026-12-12'") && !pre.some((f) => f.includes('must-eat')));
 
   await browser.close();
   console.log(failures ? failures + ' failed' : 'all passed');

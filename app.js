@@ -15,11 +15,20 @@
     meal: { label: 'Food', cls: 'tg-food' }
   };
 
+  var OVERVIEW_TABS = [
+    { id: 'trip', label: 'Trip' },
+    { id: 'before', label: 'Before you go' },
+    { id: 'flights', label: 'Flights & stays' },
+    { id: 'food', label: 'Food & places' },
+    { id: 'help', label: 'Help' }
+  ];
+
   var state = {
     pal: 'pastel',
     mode: 'light',
     filter: 'all',
-    tab: 'overview'
+    tab: 'overview',
+    subtab: 'trip'
   };
   var DATA = null;
 
@@ -895,7 +904,27 @@
 
   // ---------- overview page ----------
   function renderOverview() {
-    return renderTodayCard() + renderFirstTimer() + renderPacking() + renderSummary() + renderMustEat() + renderCaveats() + renderFlights() + renderHotels() + renderAllPlaces() + renderBoard() + renderPhrases() + renderPhotoCredits();
+    var panels = {
+      trip: renderTodayCard() + renderSummary() + renderCaveats(),
+      before: renderFirstTimer() + renderPacking(),
+      flights: renderFlights() + renderHotels(),
+      food: renderMustEat() + renderAllPlaces() + renderBoard(),
+      help: renderPhrases() + renderPhotoCredits()
+    };
+    var tabsHtml = OVERVIEW_TABS.map(function (t) {
+      var on = state.subtab === t.id;
+      return '<button type="button" class="tab ov-tab" role="tab" id="ov-tab-' + t.id + '"' +
+        ' aria-selected="' + on + '" aria-controls="ov-panel-' + t.id + '"' +
+        ' tabindex="' + (on ? '0' : '-1') + '" data-action="set-subtab" data-subtab="' + t.id + '">' +
+        esc(t.label) + '</button>';
+    }).join('');
+    var panelsHtml = OVERVIEW_TABS.map(function (t) {
+      var on = state.subtab === t.id;
+      return '<div class="ov-panel" role="tabpanel" id="ov-panel-' + t.id + '"' +
+        ' aria-labelledby="ov-tab-' + t.id + '"' + (on ? '' : ' hidden') + '>' +
+        panels[t.id] + '</div>';
+    }).join('');
+    return '<div class="tabs ov-tabs" role="tablist" aria-label="Overview sections">' + tabsHtml + '</div>' + panelsHtml;
   }
 
   // ---------- day view ----------
@@ -1140,15 +1169,55 @@
     return DATA.days.find(function (d) { return d.id === state.tab; });
   }
 
-  function render() {
-    var hash = (location.hash || '').replace('#', '');
-    if (hash === 'overview' || !hash) {
-      state.tab = 'overview';
-    } else if (/^d([1-9]|10)$/.test(hash) && DATA.days.some(function (d) { return d.id === hash; })) {
-      state.tab = hash;
-    } else {
-      state.tab = 'overview';
+  function parseHash() {
+    var hash = (location.hash || '').replace(/^#/, '');
+    if (/^d([1-9]|10)$/.test(hash) && DATA.days.some(function (d) { return d.id === hash; })) {
+      return { tab: hash, subtab: state.subtab || 'trip' };
     }
+    var m = /^overview(?:\/([a-z]+))?$/.exec(hash);
+    if (m) {
+      var sub = m[1] && OVERVIEW_TABS.some(function (t) { return t.id === m[1]; }) ? m[1] : 'trip';
+      return { tab: 'overview', subtab: sub };
+    }
+    return { tab: 'overview', subtab: 'trip' };
+  }
+
+  function syncSubtabDom(focusTab) {
+    if (state.subtab !== 'food') meCloseAll();
+    OVERVIEW_TABS.forEach(function (t) {
+      var on = state.subtab === t.id;
+      var tab = document.getElementById('ov-tab-' + t.id);
+      var panel = document.getElementById('ov-panel-' + t.id);
+      if (tab) {
+        tab.setAttribute('aria-selected', on ? 'true' : 'false');
+        tab.setAttribute('tabindex', on ? '0' : '-1');
+        if (on && focusTab) {
+          tab.focus();
+          if (tab.scrollIntoView) tab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+        }
+      }
+      if (panel) panel.hidden = !on;
+    });
+  }
+
+  function setSubtab(subId, focusTab) {
+    if (!OVERVIEW_TABS.some(function (t) { return t.id === subId; })) subId = 'trip';
+    state.subtab = subId;
+    var targetHash = '#overview/' + subId;
+    if (location.hash !== targetHash) {
+      history.pushState(null, '', targetHash);
+    }
+    syncSubtabDom(focusTab);
+  }
+
+  var lastRenderedTab = null;
+  function render() {
+    var route = parseHash();
+    var sameTab = (lastRenderedTab === route.tab);
+    var scrollY = sameTab ? window.scrollY : 0;
+    state.tab = route.tab;
+    state.subtab = route.subtab;
+    lastRenderedTab = state.tab;
 
     var app = document.getElementById('app');
     app.className = 'kp p-' + state.pal + ' m-' + state.mode;
@@ -1157,6 +1226,7 @@
     var main = state.tab === 'overview' ? renderOverview() : renderDay(currentDay());
 
     app.innerHTML = '<div class="wrap">' + renderHeader() + renderTabs() + main + renderFooter() + '</div>';
+    if (sameTab && scrollY) window.scrollTo(0, scrollY);
   }
 
   // ---------- lightbox ----------
@@ -1239,6 +1309,8 @@
       state.pal = btn.getAttribute('data-pal');
       saveTheme();
       render();
+    } else if (action === 'set-subtab') {
+      setSubtab(btn.getAttribute('data-subtab'), false);
     } else if (action === 'set-filter') {
       var f = btn.getAttribute('data-filter');
       state.filter = (f === 'all' || state.filter === f) ? 'all' : f;
@@ -1276,9 +1348,24 @@
   });
 
   document.addEventListener('keydown', function (e) {
-    if (e.key !== 'Escape') return;
-    if (lightboxEl && !lightboxEl.hidden) closeLightbox();
-    closeTaxi();
+    if (e.key === 'Escape') {
+      if (lightboxEl && !lightboxEl.hidden) closeLightbox();
+      closeTaxi();
+      return;
+    }
+    var tab = e.target && e.target.closest ? e.target.closest('.ov-tab[role="tab"]') : null;
+    if (!tab) return;
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.ov-tab[role="tab"]'));
+    var idx = tabs.indexOf(tab);
+    if (idx < 0) return;
+    var nextIdx = -1;
+    if (e.key === 'ArrowRight') nextIdx = (idx + 1) % tabs.length;
+    else if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + tabs.length) % tabs.length;
+    else if (e.key === 'Home') nextIdx = 0;
+    else if (e.key === 'End') nextIdx = tabs.length - 1;
+    if (nextIdx < 0) return;
+    e.preventDefault();
+    setSubtab(tabs[nextIdx].getAttribute('data-subtab'), true);
   });
 
   // ---------- must-eat photo popovers + area groups (delegated: the page re-renders via innerHTML) ----------
@@ -1436,7 +1523,20 @@
     if (!d.open) Array.prototype.forEach.call(d.querySelectorAll('.me-namewrap.is-open'), function (w) { meSetOpen(w, false); });
   }, true);
 
-  window.addEventListener('hashchange', render);
+  function onRouteChange() {
+    if (!DATA) return;
+    var next = parseHash();
+    if (next.tab === 'overview' && state.tab === 'overview' && document.querySelector('.ov-tabs')) {
+      if (state.subtab === next.subtab) return;
+      state.subtab = next.subtab;
+      syncSubtabDom(false);
+      return;
+    }
+    if (next.tab === state.tab && next.tab !== 'overview') return;
+    render();
+  }
+  window.addEventListener('hashchange', onRouteChange);
+  window.addEventListener('popstate', onRouteChange);
   // Coming back to the app later in the day: refresh "Next up".
   document.addEventListener('visibilitychange', function () {
     if (!document.hidden && DATA) render();
