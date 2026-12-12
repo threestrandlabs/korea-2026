@@ -2825,7 +2825,7 @@
           }
         },
         {
-          "time": "19:00–20:15",
+          "time": "19:45–21:00",
           "emoji": "🍲",
           "place": "Dinner in Gwangalli (by Gwangan Bridge)",
           "type": "meal",
@@ -3702,7 +3702,7 @@
         "title": "Skip Everland: Seongsu, Seoul Forest, Goto Mall, Namsan",
         "summary": "If the spa is sold out, it pours, or you would rather shop: the original Day 8 city day.",
         "booking_status": "Optional",
-        "area": "Seongsu → Seoul Forest → Goto Mall → Myeongdong",
+        "area": "Seongsu → Seoul Forest → Goto Mall → Gangnam (MAPLE AGIT) → Namsan",
         "walking": "About 7 km walking (estimate)",
         "rides": "Subway hops",
         "stops": [
@@ -3812,7 +3812,27 @@
             }
           },
           {
-            "time": "17:30–20:00",
+            "time": "17:00–18:00",
+            "emoji": "🍁",
+            "place": "MAPLE AGIT (메이플 아지트) — Gangnam Station Exit 4",
+            "type": "activity",
+            "description": "Nexon's permanent MapleStory flagship space (364 Gangnam-daero, 1F, right outside Gangnam Station Exit 4). Goods shop (10:00–21:00, free entry) has Orange Mushroom & Pink Bean displays, plushies, job keyrings, gaming gear, and a DIY custom keycap zone. A 24h Maple-themed PC bang inside serves themed drinks (Slime Green Grape Ade, Pink Bean Strawberry Latte, Orange Mushroom Ade) and snacks. From Goto Mall (Express Bus Terminal) take Line 3 one stop to Gyodae, then Line 2 one stop to Gangnam (about 10 min).",
+            "restaurant": null,
+            "cost_text": "Goods shop free to enter · Themed drinks ₩5,500–6,500 (S$5.30–S$6.27); snacks ₩7,500–9,500 (S$7.23–S$9.16); non-member PC ₩3,000 (S$2.89) per 50 min",
+            "cost_krw": null,
+            "vs_singapore": "themed drinks are similar to S$6–8 café drinks in Singapore",
+            "booking_status": "No booking needed",
+            "booking_note": "Goods shop closes 21:00; PC bang is 24h. Taxi address: 서울특별시 강남구 강남대로 364 1층 (강남역 4번 출구 메이플 아지트).",
+            "photos": [],
+            "nav": {
+              "name": "MAPLE AGIT, Gangnam Station Exit 4",
+              "name_ko": "메이플 아지트",
+              "lat": 37.498,
+              "lng": 127.0276
+            }
+          },
+          {
+            "time": "18:15–20:15",
             "emoji": "🗼",
             "place": "Namsan Seoul Tower + cable car at dusk",
             "type": "activity",
@@ -3901,6 +3921,24 @@
             "label": "D",
             "from": "Goto Mall / Express Bus Terminal",
             "from_ko": "고투몰·고속터미널",
+            "to": "MAPLE AGIT (Gangnam Station Exit 4)",
+            "to_ko": "메이플 아지트 (강남역 4번 출구)",
+            "modes": [
+              "Line 3 + Line 2"
+            ],
+            "steps": [
+              "From Express Bus Terminal take Line 3 one stop to Gyodae, change to Line 2 one stop to Gangnam Station, then head right outside Exit 4 (364 Gangnam-daero, 1F). Or a short taxi (~10 min)."
+            ],
+            "time": "~10 min",
+            "fare": "~₩1,550 (S$1.49)",
+            "check": "Confirm exit on Naver or Kakao Map.",
+            "kakao_url": null,
+            "naver_url": null
+          },
+          {
+            "label": "E",
+            "from": "MAPLE AGIT (Gangnam Station Exit 4)",
+            "from_ko": "메이플 아지트 (강남역 4번 출구)",
             "to": "Namsan cable car / Seoul Tower",
             "to_ko": "남산케이블카·서울타워",
             "modes": [
@@ -3908,18 +3946,18 @@
               "or taxi"
             ],
             "steps": [
-              "Subway to Myeongdong Station (Line 4) or Chungmuro, then walk 10–15 min to the Namsan cable car lower station.",
+              "Subway from Gangnam (e.g. Line 3 / Line 2 toward Chungmuro or Euljiro, then Line 4 to Myeongdong Station or Chungmuro), then walk 10–15 min to the Namsan cable car lower station.",
               "Or taxi toward the cable car lower station (~20–30 min depending on traffic).",
               "Ride the cable car up at dusk; the observatory ticket is separate if you want the tower deck."
             ],
-            "time": "25–40 min",
+            "time": "30–45 min",
             "fare": "Subway ~₩1,550 (S$1.49); taxi estimate ₩12,000–20,000",
             "check": "Taxi estimate.",
             "kakao_url": null,
             "naver_url": null
           },
           {
-            "label": "E",
+            "label": "F",
             "from": "Namsan cable car lower station",
             "from_ko": "남산케이블카 하부인",
             "to": "Myeongdong / Chungmuro stay",
@@ -4401,7 +4439,7 @@
           }
         },
         {
-          "time": "11:15–13:00",
+          "time": "11:15–12:15",
           "emoji": "🛒",
           "place": "Myeongdong snack haul (LOTTE perk backup)",
           "type": "activity",

@@ -107,6 +107,19 @@ async function serve(ctx) {
   check('d8 has the Chiikawa spa', (await page.locator('.tlcard:not(.planbtl) .tli h4', { hasText: 'Chiikawa Winter Spa' }).count()) === 1);
   check('d8 keeps Korean BBQ', (await page.locator('.tlcard:not(.planbtl) .tli h4', { hasText: 'Korean BBQ' }).count()) === 1);
   check('d8 Plan B has Seongsu', (await page.locator('.planbtl .tli h4', { hasText: 'Seongsu' }).count()) === 1);
+  const pbStops = await page.locator('.planbtl .tli h4').allTextContents();
+  const iGoto = pbStops.findIndex((t) => t.includes('Goto Mall'));
+  const iMaple = pbStops.findIndex((t) => t.includes('MAPLE AGIT'));
+  const iNamsan = pbStops.findIndex((t) => t.includes('Namsan'));
+  check('d8 Plan B has MAPLE AGIT between Goto Mall and Namsan', iGoto >= 0 && iMaple === iGoto + 1 && iNamsan === iMaple + 1, JSON.stringify(pbStops));
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d6');
+  await page.waitForSelector('.dayhead');
+  check('d6 Gwangalli dinner shows 19:45–21:00',
+    (await page.locator('.tli', { hasText: 'Dinner in Gwangalli' }).locator('.ttime').textContent()) === '19:45–21:00');
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d10');
+  await page.waitForSelector('.dayhead');
+  check('d10 snack haul shows 11:15–12:15',
+    (await page.locator('.tli', { hasText: 'Myeongdong snack haul' }).locator('.ttime').textContent()) === '11:15–12:15');
   if (SHOTS) await page.screenshot({ path: SHOTS + '/d8.png' });
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d9');
   await page.waitForSelector('.dayhead');
@@ -548,8 +561,10 @@ async function serve(ctx) {
     (await page.locator('.cl-tile').count()) === 2 && (await page.locator('.cl-tile.is-visited').count()) === 2);
   await page.locator('.cl-filter[data-cl-filter="unvisited"]').click();
   check('To revisit filter hides visited tiles',
-    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 96);
+    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 97);
   await page.locator('.cl-filter[data-cl-filter="all"]').click();
+  check('Checklist contains a MAPLE AGIT tile',
+    (await page.locator('.cl-day[data-day-id="d8"] .cl-tile', { hasText: 'MAPLE AGIT' }).count()) === 1);
 
   // Toggle on Checklist syncs back to Day view (and Day 4 remembers Wet mode from kr2026-daymode).
   await page.locator('.cl-tile[data-visit-id="d4-normal-0"]').click();
@@ -987,7 +1002,7 @@ async function serve(ctx) {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
-  check('sw is v14 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v14-2026-12-12'") && !pre.some((f) => f.includes('must-eat')));
+  check('sw is v15 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v15-2026-12-12'") && !pre.some((f) => f.includes('must-eat')));
 
   await browser.close();
   console.log(failures ? failures + ' failed' : 'all passed');
