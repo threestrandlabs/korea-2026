@@ -713,6 +713,205 @@ async function serve(ctx) {
   }
   await page.setViewportSize({ width: 390, height: 844 });
 
+  // Food photo preview popovers across Right now, Day timelines (normal + wet + backups + restaurant), All places, 10-day board, and dark-mode contrast.
+  await page.evaluate(() => { localStorage.removeItem('kr2026-mode'); localStorage.removeItem('kr2026-pal'); });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(ORIGIN + '/?now=2026-12-14T13:00#overview');
+  await page.waitForSelector('#right-now .rn-picks .me-name');
+  // 1) "What to eat nearby" tap opens popover, image loads, stays inside 390px viewport.
+  const rnPickBtn = page.locator('#right-now .rn-picks .me-name').first();
+  const rnPickPopId = await rnPickBtn.getAttribute('aria-controls');
+  await rnPickBtn.tap();
+  await page.waitForFunction((id) => {
+    const img = document.querySelector('#' + id + ' img');
+    return img && img.complete && img.naturalWidth > 0;
+  }, rnPickPopId, { timeout: 5000 });
+  const rnPickRectOk = await page.evaluate((id) => {
+    const r = document.getElementById(id).getBoundingClientRect();
+    return r.width > 0 && r.left >= 0 && r.right <= innerWidth && r.top >= 0 && r.bottom <= innerHeight &&
+      document.documentElement.scrollWidth <= document.documentElement.clientWidth;
+  }, rnPickPopId);
+  check('Right now "What to eat nearby" tap opens popover with loaded img inside 390px',
+    (await rnPickBtn.getAttribute('aria-expanded')) === 'true' && rnPickRectOk);
+  await page.keyboard.press('Escape');
+
+  // 2) Right now "Next itinerary stop" meal stop has preview; generic non-meal stop does not.
+  const rnNowBtn = page.locator('#right-now .rn-stop-place .me-name').first();
+  const rnNowPopId = await rnNowBtn.getAttribute('aria-controls');
+  await rnNowBtn.tap();
+  await page.waitForFunction((id) => {
+    const img = document.querySelector('#' + id + ' img');
+    return img && img.complete && img.naturalWidth > 0;
+  }, rnNowPopId, { timeout: 5000 });
+  check('Right now meal stop trigger opens popover with loaded img',
+    (await rnNowBtn.getAttribute('aria-expanded')) === 'true');
+  await page.keyboard.press('Escape');
+  await page.goto(ORIGIN + '/?now=2026-12-12T12:00#overview');
+  await page.waitForSelector('#right-now');
+  check('Non-meal stop in Right now gets no trigger', (await page.locator('#right-now .rn-stop-place .me-name').count()) === 0);
+
+  // 3) Day normal view: meal heading, restaurant line, backup item open popovers; non-meal & generic get none.
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d4');
+  await page.waitForSelector('.dayhead');
+  const d4MealBtn = page.locator('.tli h4 .me-name').first();
+  const d4MealPopId = await d4MealBtn.getAttribute('aria-controls');
+  await d4MealBtn.tap();
+  await page.waitForFunction((id) => {
+    const img = document.querySelector('#' + id + ' img');
+    return img && img.complete && img.naturalWidth > 0;
+  }, d4MealPopId, { timeout: 5000 });
+  check('Day normal meal stop heading opens popover with loaded img',
+    (await d4MealBtn.getAttribute('aria-expanded')) === 'true');
+  await page.keyboard.press('Escape');
+
+  const d4RestBtn = page.locator('.tli .restaurant .me-name').first();
+  const d4RestPopId = await d4RestBtn.getAttribute('aria-controls');
+  await d4RestBtn.tap();
+  await page.waitForFunction((id) => {
+    const img = document.querySelector('#' + id + ' img');
+    return img && img.complete && img.naturalWidth > 0;
+  }, d4RestPopId, { timeout: 5000 });
+  check('Day normal restaurant line opens popover with loaded img',
+    (await d4RestBtn.getAttribute('aria-expanded')) === 'true');
+  await page.keyboard.press('Escape');
+
+  // Backup inside <details class="planb backups"> must not be clipped.
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d2');
+  await page.waitForSelector('.dayhead');
+  await page.locator('.tli').nth(2).locator('details.backups summary').click();
+  const d2BkBtn = page.locator('.tli').nth(2).locator('.bk .me-name').first();
+  const d2BkPopId = await d2BkBtn.getAttribute('aria-controls');
+  await d2BkBtn.tap();
+  await page.waitForFunction((id) => {
+    const img = document.querySelector('#' + id + ' img');
+    return img && img.complete && img.naturalWidth > 0;
+  }, d2BkPopId, { timeout: 5000 });
+  const bkUnclipped = await page.evaluate((id) => {
+    const r = document.getElementById(id).getBoundingClientRect();
+    const det = document.getElementById(id).closest('details.backups');
+    return r.height > 80 && getComputedStyle(det).overflow !== 'hidden';
+  }, d2BkPopId);
+  check('Day backup item opens unclipped popover with loaded img', bkUnclipped);
+  await page.keyboard.press('Escape');
+  check('Generic TBD restaurant line on d2 lunch gets no trigger',
+    (await page.locator('.tli').nth(2).locator('.restaurant .me-name').count()) === 0);
+  check('Non-meal stop (Hanbok on d2) gets no trigger',
+    (await page.locator('.tli').first().locator('h4 .me-name').count()) === 0);
+
+  // 4) Day wet view: d8/wet Ramura has preview; d7/wet generic "Dinner in Myeongdong" gets none.
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d8/wet');
+  await page.waitForSelector('.wetcard');
+  const d8WetBtn = page.locator('#day-panel-wet .tli h4 .me-name').first();
+  const d8WetPopId = await d8WetBtn.getAttribute('aria-controls');
+  await d8WetBtn.tap();
+  await page.waitForFunction((id) => {
+    const img = document.querySelector('#' + id + ' img');
+    return img && img.complete && img.naturalWidth > 0;
+  }, d8WetPopId, { timeout: 5000 });
+  check('Wet day meal stop (Ramura on d8/wet) opens popover with loaded img',
+    (await d8WetBtn.getAttribute('aria-expanded')) === 'true');
+  await page.keyboard.press('Escape');
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d7/wet');
+  await page.waitForSelector('.wetcard');
+  check('Generic wet meal stop (Dinner in Myeongdong on d7/wet) gets no trigger',
+    (await page.locator('#day-panel-wet .tli .me-name').count()) === 0);
+
+  // 5) Overview All places + 10-day board: food items open popovers with loaded images, non-food get none.
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#overview/food');
+  await page.waitForSelector('.pinlist');
+  const pinCount = await page.locator('.pinlist .me-name').count();
+  check('All places wires food pins and skips non-food pins', pinCount === 7, pinCount);
+  const pinBtn = page.locator('.pinlist .me-name').first();
+  const pinPopId = await pinBtn.getAttribute('aria-controls');
+  await pinBtn.tap();
+  await page.waitForFunction((id) => {
+    const img = document.querySelector('#' + id + ' img');
+    return img && img.complete && img.naturalWidth > 0;
+  }, pinPopId, { timeout: 5000 });
+  check('All places food pin opens popover with loaded img',
+    (await pinBtn.getAttribute('aria-expanded')) === 'true');
+  await page.keyboard.press('Escape');
+
+  const boardBtn = page.locator('.board .csname .me-name').first();
+  const boardPopId = await boardBtn.getAttribute('aria-controls');
+  await boardBtn.tap();
+  await page.waitForFunction((id) => {
+    const img = document.querySelector('#' + id + ' img');
+    return img && img.complete && img.naturalWidth > 0;
+  }, boardPopId, { timeout: 5000 });
+  const boardRectOk = await page.evaluate((id) => {
+    const pop = document.getElementById(id);
+    const r = pop.getBoundingClientRect();
+    return r.width > 150 && r.left >= 0 && r.right <= innerWidth && r.top >= 0 && r.bottom <= innerHeight;
+  }, boardPopId);
+  check('10-day board meal item opens unclipped popover with loaded img inside viewport', boardRectOk);
+  await page.keyboard.press('Escape');
+
+  // Unique IDs across the whole food overview page.
+  const dupIds = await page.evaluate(() => {
+    const ids = [...document.querySelectorAll('[id]')].map((x) => x.id);
+    return ids.length - new Set(ids).size;
+  });
+  check('all element IDs on food overview are unique', dupIds === 0, dupIds);
+
+  // 6) Dark-mode contrast across all 3 dark themes + zero horizontal overflow at 390px and 1280px.
+  for (const pal of ['pastel', 'winter', 'hanok']) {
+    await page.evaluate((p) => {
+      localStorage.setItem('kr2026-mode', 'dark');
+      localStorage.setItem('kr2026-pal', p);
+    }, pal);
+    for (const vw of [390, 1280]) {
+      await page.setViewportSize({ width: vw, height: 844 });
+      await page.goto(ORIGIN + '/?now=2026-12-14T13:00#overview/food');
+      await page.waitForSelector('#right-now .rn-picks .me-name');
+      const btn = page.locator('#right-now .rn-picks .me-name').first();
+      const popId = await btn.getAttribute('aria-controls');
+      await btn.tap();
+      await page.waitForFunction((id) => {
+        const img = document.querySelector('#' + id + ' img');
+        return img && img.complete && img.naturalWidth > 0;
+      }, popId, { timeout: 5000 });
+      const metrics = await page.evaluate((id) => {
+        function parseRgb(str) {
+          const m = str.match(/\d+(\.\d+)?/g);
+          const vals = m ? m.slice(0, 3).map(Number) : [0, 0, 0];
+          return str.startsWith('color(srgb') ? vals.map((v) => v * 255) : vals;
+        }
+        function lum(rgb) {
+          const c = rgb.map((v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); });
+          return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+        }
+        function cr(a, b) {
+          const la = lum(a), lb = lum(b);
+          return (Math.max(la, lb) + 0.05) / (Math.min(la, lb) + 0.05);
+        }
+        const pop = document.getElementById(id);
+        const cap = pop.querySelector('figcaption');
+        const note = pop.querySelector('.me-imgnote');
+        const card = pop.closest('.rn-pick') || pop.closest('.card');
+        const popBg = parseRgb(getComputedStyle(pop).backgroundColor);
+        const popBorder = parseRgb(getComputedStyle(pop).borderTopColor);
+        const capInk = parseRgb(getComputedStyle(cap).color);
+        const noteInk = parseRgb(getComputedStyle(note).color);
+        const surrBg = parseRgb(getComputedStyle(card).backgroundColor);
+        const r = pop.getBoundingClientRect();
+        return {
+          capCr: cr(capInk, popBg),
+          noteCr: cr(noteInk, popBg),
+          borderVsBgCr: cr(popBorder, popBg),
+          borderVsSurrCr: cr(popBorder, surrBg),
+          inView: r.left >= 0 && r.right <= innerWidth && r.top >= 0 && r.bottom <= innerHeight,
+          noOverflow: document.documentElement.scrollWidth <= document.documentElement.clientWidth
+        };
+      }, popId);
+      check('dark ' + pal + ' @ ' + vw + 'px popover contrast & overflow',
+        metrics.capCr >= 4.5 && metrics.noteCr >= 4.5 && metrics.borderVsBgCr >= 3 && metrics.borderVsSurrCr >= 3 && metrics.inView && metrics.noOverflow,
+        JSON.stringify(metrics));
+    }
+  }
+  await page.evaluate(() => { localStorage.removeItem('kr2026-mode'); localStorage.removeItem('kr2026-pal'); });
+  await page.setViewportSize({ width: 390, height: 844 });
+
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#overview');
   await page.locator('[data-action="toggle-mode"]').click();
   await page.goto(ORIGIN + '/?now=2026-12-17T13:00#d5');
@@ -729,7 +928,7 @@ async function serve(ctx) {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
-  check('sw is v13 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v13-2026-12-12'") && !pre.some((f) => f.includes('must-eat')));
+  check('sw is v14 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v14-2026-12-12'") && !pre.some((f) => f.includes('must-eat')));
 
   await browser.close();
   console.log(failures ? failures + ' failed' : 'all passed');

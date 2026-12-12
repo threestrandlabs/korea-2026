@@ -23,7 +23,7 @@ let offline = false;
   const ok = await page.evaluate(async () => { const r = await navigator.serviceWorker.ready; return !!r.active; });
   const cacheKeys = await page.evaluate(async () => await caches.keys());
   console.log('sw active', ok, 'caches', cacheKeys);
-  if (!ok || !cacheKeys.includes('kr2026-v13-2026-12-12')) { console.log('FAIL version'); process.exit(1); }
+  if (!ok || !cacheKeys.includes('kr2026-v14-2026-12-12')) { console.log('FAIL version'); process.exit(1); }
   await page.reload(); await page.waitForSelector('.firsttimer', { state: 'attached' });  // now controlled by SW, data cached with timestamp
   console.log('controlled', await page.evaluate(() => !!navigator.serviceWorker.controller));
   // A must-eat photo viewed online (hover) goes through the SW and must still show offline.

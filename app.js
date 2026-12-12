@@ -206,13 +206,17 @@
       '</div>';
   }
 
-  function backupsHtml(s) {
+  var FOOD_PIN_KEYS = { tongin: 1, gwangjang: 1, mangwon: 1, noryangjin: 1, jagalchi: 1, biff: 1, gukje: 1 };
+
+  function backupsHtml(s, stopPrefix) {
     var list = s.backups || [];
     if (!list.length && !s.nearby_query) return '';
-    var items = list.map(function (x) {
+    var items = list.map(function (x, bi) {
+      var bkPhoto = foodPhotoFor(x.name + (x.query ? ' ' + x.query : ''), null);
+      var nameHtml = bkPhoto ? mePopoverHtml(stopPrefix + '-bk-' + bi, x.name, null, bkPhoto) : '<b>' + esc(x.name) + '</b>';
       return '' +
         '<li class="bk">' +
-        '<span class="bk-txt"><b>' + esc(x.name) + '</b><span class="bk-note">' + esc(x.note || '') + '</span></span>' +
+        '<span class="bk-txt">' + nameHtml + '<span class="bk-note">' + esc(x.note || '') + '</span></span>' +
         naverBtn(x.query, null, '🚇 Naver') +
         '</li>';
     }).join('');
@@ -259,17 +263,23 @@
     return -1;
   }
 
-  function renderPinList(pins) {
+  function renderPinList(pins, cityPrefix) {
     if (!pins || !pins.length) return '';
     var items = pins.map(function (p) {
       var dayChips = (p.days || []).map(function (dd) {
         return '<span class="daychip">' + esc(dd) + '</span>';
       }).join('');
       var onMap = p.on_map === 'region' ? '<span class="onmap">on region map</span>' : '';
+      var pinPhoto = (p.key && FOOD_PIN_KEYS[p.key] && photoLib(p.key))
+        ? foodPhotoFor(p.name, { photos: [{ key: p.key }] })
+        : foodPhotoFor(p.name + ' ' + (p.name_ko || ''), null);
+      var namesHtml = pinPhoto
+        ? mePopoverHtml('pin-' + (cityPrefix || 'x') + '-' + p.no, p.name, p.name_ko || '', pinPhoto)
+        : ('<b>' + esc(p.name) + '</b><span class="pinko">' + esc(p.name_ko || '') + '</span>');
       return '' +
         '<li class="pinitem">' +
         '<span class="pinno">' + esc(p.no) + '</span>' +
-        '<span class="pinnames"><b>' + esc(p.name) + '</b><span class="pinko">' + esc(p.name_ko || '') + '</span></span>' +
+        '<span class="pinnames">' + namesHtml + '</span>' +
         '<span class="pindays">' + dayChips + onMap + '</span>' +
         '<span class="pinlinks">' +
         '<a class="pinlink" href="' + esc(pinKakaoUrl(p)) + '" target="_blank" rel="noopener">Kakao</a>' +
@@ -695,7 +705,10 @@
   }
 
   function meCreditMeta(c) {
-    return esc(c.author) + ' · ' + meLink(c.licence_url, c.licence) + ' · ' + meLink(c.source_url, 'Source ↗');
+    if (!c) return '';
+    var lic = c.licence_url ? meLink(c.licence_url, c.licence) : esc(c.licence || '');
+    var src = c.source_url ? (' · ' + meLink(c.source_url, 'Source ↗')) : '';
+    return esc(c.author || '') + (lic ? ' · ' + lic : '') + src;
   }
 
   function meNone(v) { return v === null || v === undefined; }
@@ -733,17 +746,115 @@
     return out.length ? '<p class="me-sources me-muted">Sources: ' + out.join(' · ') + '</p>' : '';
   }
 
-  function meName(e, id) {
-    var ko = e.name_ko ? '<span class="me-ko" lang="ko">' + esc(e.name_ko) + '</span>' : '';
-    if (!e.image) return '<span class="me-name-plain"><span class="me-en">' + esc(e.name_en) + '</span>' + ko + '</span>';
-    // The img has no src until the popover is needed (see mePrepare): 117 photos must not load with the page.
+  function mePopoverHtml(id, nameEn, nameKo, photo) {
+    var ko = nameKo ? '<span class="me-ko" lang="ko">' + esc(nameKo) + '</span>' : '';
+    if (!photo || !photo.src) return '<span class="me-name-plain"><span class="me-en">' + esc(nameEn) + '</span>' + ko + '</span>';
+    var safeId = esc(id);
+    // The img has no src until the popover is needed (see mePrepare): photos must not load with the page.
     return '<span class="me-namewrap">' +
-      '<button type="button" class="me-name" id="me-name-' + id + '" aria-expanded="false" aria-controls="me-pop-' + id + '">' +
-      '<span class="me-en">' + esc(e.name_en) + '</span><span class="me-cam" aria-hidden="true">📷</span>' + ko + '</button>' +
-      '<figure class="me-pop" id="me-pop-' + id + '" role="group" aria-label="Photo: ' + esc(e.name_en) + '">' +
-      '<img data-src="' + esc(e.image) + '" width="' + e.image_w + '" height="' + e.image_h + '" style="aspect-ratio:' + e.image_w + '/' + e.image_h + '" decoding="async" alt="' + esc(e.alt) + '">' +
-      '<figcaption class="photo-credit">Photo: ' + meCreditMeta(e.credit) +
-      '<span class="me-imgnote">' + esc(e.image_note) + '</span></figcaption></figure></span>';
+      '<button type="button" class="me-name" id="me-name-' + safeId + '" aria-expanded="false" aria-controls="me-pop-' + safeId + '">' +
+      '<span class="me-en">' + esc(nameEn) + '</span><span class="me-cam" aria-hidden="true">📷</span>' + ko + '</button>' +
+      '<figure class="me-pop" id="me-pop-' + safeId + '" role="group" aria-label="Photo: ' + esc(nameEn) + '">' +
+      '<img data-src="' + esc(photo.src) + '" width="' + photo.w + '" height="' + photo.h + '" style="aspect-ratio:' + photo.w + '/' + photo.h + '" decoding="async" alt="' + esc(photo.alt) + '">' +
+      '<figcaption class="photo-credit">Photo: ' + photo.creditHtml +
+      (photo.note ? '<span class="me-imgnote">' + esc(photo.note) + '</span>' : '') +
+      '</figcaption></figure></span>';
+  }
+
+  function meName(e, id) {
+    var photo = e.image ? {
+      src: e.image, w: e.image_w, h: e.image_h, alt: e.alt,
+      creditHtml: meCreditMeta(e.credit), note: e.image_note
+    } : null;
+    return mePopoverHtml(id, e.name_en, e.name_ko, photo);
+  }
+
+  var meIndexCache = null;
+  var ME_KO_BRANCH_RE = /(본점|\d+호점|명동중앙점|명동점|성수점|성수본점|성수직영점|해운대본점|해운대점|경복궁점|인사동점|종로인사동점|익선점|광장시장점|서울숲점|서울망원본점|노량진본점|노량진점|망원본점|부산역점|남포본점|을지로입구역\s*본점)$/;
+
+  function meMatchIndex() {
+    if (meIndexCache) return meIndexCache;
+    var areas = (DATA && DATA.must_eat && DATA.must_eat.areas) || [];
+    var out = [];
+    areas.forEach(function (a) {
+      (a.entries || []).forEach(function (e) {
+        if (!e.image) return;
+        var enHead = String(e.name_en || '').replace(/\([^)]*\)/g, '').split(',')[0].trim();
+        var koHead = String(e.name_ko || '').replace(/\([^)]*\)/g, '').trim();
+        var enKeys = [];
+        var k1 = enHead.toLowerCase().replace(/[^a-z0-9]/g, '');
+        if (k1.length >= 5) enKeys.push({ key: k1, word: null });
+        var k2 = k1.replace(/^original/, '');
+        if (k2.length >= 5 && k2 !== k1) enKeys.push({ key: k2, word: null });
+        var words = enHead.split(/\s+/);
+        if (words.length >= 2 && /^(seongsu|myeongdong|seochon|nampo|haeundae|noryangjin)$/i.test(words[words.length - 1])) {
+          var prefix = words.slice(0, -1).join(' ');
+          var k3 = prefix.toLowerCase().replace(/[^a-z0-9]/g, '');
+          if (k3.length >= 5 && k3 !== k1) enKeys.push({ key: k3, word: prefix });
+        }
+        var koKeys = [];
+        var kk1 = koHead.replace(/[^가-힣0-9]/g, '');
+        if (kk1.length >= 3) koKeys.push(kk1);
+        var kk2 = koHead.replace(ME_KO_BRANCH_RE, '').trim().replace(/[^가-힣0-9]/g, '');
+        if (kk2.length >= 3 && kk2 !== kk1) koKeys.push(kk2);
+        out.push({ entry: e, enKeys: enKeys, koKeys: koKeys });
+      });
+    });
+    meIndexCache = out;
+    return out;
+  }
+
+  // Resolve a food photo: stop's own photos[0] in photo_library first, else a conservative match in must_eat.
+  function foodPhotoFor(placeText, stop) {
+    if (stop && stop.photos && stop.photos.length) {
+      var ph = stop.photos[0];
+      var p = ph && ph.key && photoLib(ph.key);
+      if (p) {
+        return {
+          src: p.src_800,
+          w: p.w_800,
+          h: p.h_800,
+          alt: p.caption || '',
+          creditHtml: meCreditMeta(p),
+          note: p.caption || ''
+        };
+      }
+    }
+    var raw = String(placeText || '') + (stop && stop.nav && stop.nav.name_ko ? ' ' + stop.nav.name_ko : '');
+    if (!raw.trim()) return null;
+    var normEn = raw.toLowerCase().replace(/\([^)]*\)/g, ' ').replace(/[^a-z0-9]/g, '');
+    // Keep Korean substrings inside parentheses too (e.g. "Tosokchon Samgyetang (토속촌삼계탕)")
+    var normEnAll = raw.toLowerCase().replace(/[^a-z0-9]/g, '');
+    var normKo = raw.replace(/[^가-힣0-9]/g, '');
+    var best = null, bestLen = 0;
+    meMatchIndex().forEach(function (item) {
+      item.koKeys.forEach(function (kk) {
+        if (normKo.indexOf(kk) >= 0 && kk.length > bestLen) {
+          best = item.entry;
+          bestLen = kk.length;
+        }
+      });
+      item.enKeys.forEach(function (ek) {
+        var hit = normEn.indexOf(ek.key) >= 0 || normEnAll.indexOf(ek.key) >= 0;
+        if (hit && ek.word) {
+          var re = new RegExp('\\b' + ek.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i');
+          hit = re.test(raw);
+        }
+        if (hit && ek.key.length > bestLen) {
+          best = item.entry;
+          bestLen = ek.key.length;
+        }
+      });
+    });
+    if (!best) return null;
+    return {
+      src: best.image,
+      w: best.image_w,
+      h: best.image_h,
+      alt: best.alt || best.name_en || '',
+      creditHtml: meCreditMeta(best.credit),
+      note: best.image_note || ''
+    };
   }
 
   function meCard(e, slug) {
@@ -1001,13 +1112,13 @@
       '<h3>Seoul</h3>' +
       (seoul.note ? '<p class="note">' + esc(seoul.note) + '</p>' : '') +
       seoulLink +
-      renderPinList(seoul.pins) +
+      renderPinList(seoul.pins, 'seoul') +
       '</div>' +
       '<div class="placesblock">' +
       '<h3>Busan</h3>' +
       (busan.note ? '<p class="note">' + esc(busan.note) + '</p>' : '') +
       busanLink +
-      renderPinList(busan.pins) +
+      renderPinList(busan.pins, 'busan') +
       '</div>' +
       '</section>';
   }
@@ -1034,11 +1145,13 @@
         var info = typeInfo(s.type);
         var dim = (state.filter !== 'all' && state.filter !== s.type) ? ' dim' : '';
         var conn = i > 0 ? '<span class="cconn" aria-hidden="true"></span>' : '';
+        var boardPhoto = s.type === 'meal' ? foodPhotoFor(s.place, s) : null;
+        var csNameHtml = boardPhoto ? mePopoverHtml('board-' + d.id + '-' + i, s.place, null, boardPhoto) : esc(s.place);
         return '' +
           conn +
           '<div class="cstop' + dim + '">' +
           '<span class="node ' + info.cls + '" aria-hidden="true">' + (s.emoji || '') + '</span>' +
-          '<span class="csname">' + esc(s.place) + '</span>' +
+          '<span class="csname">' + csNameHtml + '</span>' +
           '<span class="csmeta"><b>' + esc(s.time || '') + '</b></span>' +
           (s.cost_text ? '<span class="csmeta">' + esc(s.cost_text) + '</span>' : '') +
           '<span class="tag ' + info.cls + '">' + esc(info.label) + '</span>' +
@@ -1276,6 +1389,9 @@
   function rnStopBlock(label, badgeCls, stop, dayLabel) {
     if (!stop) return '';
     var note = rnShortNote(stop.description);
+    var stopPhoto = stop.type === 'meal' ? foodPhotoFor(stop.place, stop) : null;
+    var stopId = 'rn-' + String(label).toLowerCase().replace(/[^a-z0-9]+/g, '-');
+    var placeHtml = stopPhoto ? mePopoverHtml(stopId, stop.place, null, stopPhoto) : esc(stop.place);
     return '' +
       '<div class="rn-stop">' +
       '<div class="rn-stop-head">' +
@@ -1283,7 +1399,7 @@
       (dayLabel ? '<span class="rn-stop-day">' + esc(dayLabel) + '</span>' : '') +
       (stop.time ? '<span class="rn-stop-time">' + esc(stop.time) + '</span>' : '') +
       '</div>' +
-      '<div class="rn-stop-place">' + (stop.emoji ? '<span aria-hidden="true">' + stop.emoji + '</span> ' : '') + esc(stop.place) + '</div>' +
+      '<div class="rn-stop-place">' + (stop.emoji ? '<span aria-hidden="true">' + stop.emoji + '</span> ' : '') + placeHtml + '</div>' +
       (note ? '<p class="rn-stop-note">' + esc(note) + '</p>' : '') +
       rnStopNavLinks(stop) +
       '</div>';
@@ -1392,8 +1508,7 @@
           '<li class="rn-pick">' +
           '<span class="rn-pick-rank">' + e.rank + '</span>' +
           '<div class="rn-pick-main">' +
-          '<div class="rn-pick-names"><b>' + esc(e.name_en) + '</b>' +
-          (e.name_ko ? ' <span class="rn-pick-ko" lang="ko">' + esc(e.name_ko) + '</span>' : '') + '</div>' +
+          '<div class="rn-pick-names">' + meName(e, 'rn-' + activeArea.slug + '-' + e.rank) + '</div>' +
           '<div class="rn-pick-meta"><span>' + esc(price) + '</span> · <span>' + esc(rating) + '</span></div>' +
           '</div>' +
           '<div class="rn-pick-links">' +
@@ -1575,11 +1690,17 @@
       '</button></div>';
   }
 
-  function renderStop(s, i, isLast, isNext, visitId) {
+  function renderStop(s, i, isLast, isNext, visitId, stopPrefix) {
     var info = typeInfo(s.type);
+    var prefix = stopPrefix || visitId;
     var links = (s.booking_links || []).map(function (l) {
       return '<a class="extlink" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + ' ↗</a>';
     }).join(' · ');
+    var placePhoto = s.type === 'meal' ? foodPhotoFor(s.place, s) : null;
+    var placeHtml = placePhoto ? mePopoverHtml(prefix + '-place', s.place, null, placePhoto) : esc(s.place);
+    var restPhoto = s.restaurant ? foodPhotoFor(s.restaurant, null) : null;
+    var restHtml = s.restaurant ?
+      ('<span class="restaurant">' + (restPhoto ? '<span aria-hidden="true">🍽️</span>' + mePopoverHtml(prefix + '-rest', s.restaurant, null, restPhoto) : '🍽️ ' + esc(s.restaurant)) + '</span>') : '';
     return '' +
       '<div class="tli' + (isLast ? ' last' : '') + (s.optional ? ' optional' : '') + (isNext ? ' is-next' : '') + '"' + (isNext ? ' id="next-stop"' : '') + '>' +
       '<div class="ttime">' + esc(s.time || '') + '</div>' +
@@ -1587,8 +1708,8 @@
       '<div class="tcard">' +
       (isNext ? '<span class="nextpill"><img src="img/chiikawa.png" alt="">Next up</span>' : '') +
       (s.optional ? '<span class="optpill">⭐ Optional — skip if tired</span>' : '') +
-      '<div class="trow"><span class="node sm ' + info.cls + '" aria-hidden="true">' + (s.emoji || '') + '</span><h4>' + esc(s.place) + '</h4>' + badgeHtml(s.booking_status) + '</div>' +
-      (s.restaurant ? '<span class="restaurant">🍽️ ' + esc(s.restaurant) + '</span>' : '') +
+      '<div class="trow"><span class="node sm ' + info.cls + '" aria-hidden="true">' + (s.emoji || '') + '</span><h4>' + placeHtml + '</h4>' + badgeHtml(s.booking_status) + '</div>' +
+      restHtml +
       stopPhotosHtml(s) +
       (s.description ? '<p class="note">' + esc(s.description) + '</p>' : '') +
       '<div class="trow2">' +
@@ -1600,7 +1721,7 @@
       (links ? '<span class="bnote">Book: ' + links + '</span>' : '') +
       navRowHtml(s.nav) +
       visitBtnHtml(visitId) +
-      backupsHtml(s) +
+      backupsHtml(s, prefix) +
       renderContingency(s.contingency) +
       '</div>' +
       '</div>';
@@ -1691,7 +1812,7 @@
     var risk = wd.rain_risk || 'low';
     var riskLabel = risk.charAt(0).toUpperCase() + risk.slice(1) + ' rain risk';
     var stopsHtml = (wd.stops && wd.stops.length) ?
-      wd.stops.map(function (s, i) { return renderStop(s, i, i === wd.stops.length - 1, false, wetStopVisitId(day, i)); }).join('') :
+      wd.stops.map(function (s, i) { return renderStop(s, i, i === wd.stops.length - 1, false, wetStopVisitId(day, i), day.id + '-wet-' + i); }).join('') :
       emptyState('No wet stops', 'No wet-weather stops for this day.', day.day - 1);
 
     return '' +
@@ -2303,12 +2424,35 @@
   // Keep the popover inside the viewport: shift sideways, flip above the name if it would run off the bottom, clamp vertically.
   function mePlace(wrap) {
     var pop = wrap.querySelector('.me-pop');
+    var isFixed = getComputedStyle(pop).position === 'fixed';
     pop.style.display = 'block'; // measurable even while closed
     wrap.classList.remove('me-up');
     pop.style.setProperty('--me-shift', '0px');
     pop.style.setProperty('--me-dy', '0px');
-    var r = pop.getBoundingClientRect();
+    if (isFixed) {
+      pop.style.left = '0px';
+      pop.style.top = '0px';
+    }
     var vw = document.documentElement.clientWidth, vh = window.innerHeight;
+    if (isFixed) {
+      var wr = wrap.getBoundingClientRect();
+      var pr = pop.getBoundingClientRect();
+      var x = wr.left;
+      if (x + pr.width > vw - 8) x = vw - 8 - pr.width;
+      if (x < 8) x = 8;
+      var y = wr.bottom + 6;
+      if (y + pr.height > vh - 8 && wr.top - 6 - pr.height >= 8) {
+        wrap.classList.add('me-up');
+        y = wr.top - 6 - pr.height;
+      }
+      if (y + pr.height > vh - 8) y = vh - 8 - pr.height;
+      if (y < 8) y = 8;
+      pop.style.left = Math.round(x) + 'px';
+      pop.style.top = Math.round(y) + 'px';
+      pop.style.display = '';
+      return;
+    }
+    var r = pop.getBoundingClientRect();
     var shift = 0;
     if (r.right > vw - 8) shift = vw - 8 - r.right;
     if (r.left + shift < 8) shift = 8 - r.left;
@@ -2425,6 +2569,16 @@
   window.addEventListener('resize', function () {
     Array.prototype.forEach.call(document.querySelectorAll('.me-namewrap.is-open'), mePlace);
   });
+
+  document.addEventListener('scroll', function () {
+    Array.prototype.forEach.call(document.querySelectorAll('.board .me-namewrap.is-open'), function (w) {
+      var board = w.closest('.board');
+      var br = board && board.getBoundingClientRect();
+      var wr = w.getBoundingClientRect();
+      if (br && (wr.right < br.left || wr.left > br.right)) meSetOpen(w, false);
+      else mePlace(w);
+    });
+  }, { capture: true, passive: true });
 
   // Area chips: open that group and scroll to it.
   document.addEventListener('click', function (e) {

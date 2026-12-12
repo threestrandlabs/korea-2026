@@ -201,6 +201,7 @@ body { background: #FFF6E8; }
 .night-views summary { font-size: 15px; }
 
 .planb { margin-top: var(--s1); border: 1px solid var(--edge); border-radius: 12px; background: var(--card2); overflow: hidden; }
+.planb.backups[open] { overflow: visible; }
 .planb summary { cursor: pointer; padding: var(--s2) var(--s3); font-size: 15px; font-weight: 600; color: var(--ink); list-style: none; min-height: 36px; display: flex; align-items: center; }
 .planb summary::-webkit-details-marker { display: none; }
 .planb summary::marker { content: ''; }
@@ -517,6 +518,18 @@ details.notice summary img { width: 36px; height: 36px; }
 .me-pop figcaption { margin-top: 6px; }
 .me-imgnote { display: block; margin-top: 4px; }
 .me-namewrap.is-open .me-pop { display: block; }
+.board .me-name { text-align: center; padding: 2px 0; }
+.board .me-pop { position: fixed; top: 0; left: 0; z-index: 40; }
+.trow h4 .me-name, .restaurant .me-name, .rn-stop-place .me-name, .pinnames .me-name, .bk-txt .me-name { padding: 2px 0; }
+.restaurant:has(.me-namewrap), .rn-stop-place:has(.me-namewrap) { display: flex; align-items: baseline; gap: 6px; }
+.restaurant .me-namewrap, .rn-stop-place .me-namewrap { flex: 1 1 auto; min-width: 0; }
+.m-dark .me-pop {
+  box-shadow: 0 4px 0 var(--shadow), 0 12px 28px rgba(0, 0, 0, .65);
+}
+.p-pastel.m-dark .me-pop { background: #221A16; border-color: #D4BAA3; }
+.p-winter.m-dark .me-pop { background: #101A25; border-color: #AAC2DF; }
+.p-hanok.m-dark .me-pop { background: #181511; border-color: #C7B89E; }
+.m-dark .me-pop img { background: var(--bg); }
 @media (hover: hover) and (pointer: fine) {
   .me-namewrap:not(.is-dismissed):hover .me-pop,
   .me-namewrap:not(.is-dismissed):has(:focus-visible) .me-pop { display: block; }
