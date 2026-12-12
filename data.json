@@ -1077,14 +1077,14 @@
           "emoji": "🍲",
           "place": "Lunch in Seochon (Tongin Market area)",
           "type": "meal",
-          "description": "Return the hanbok, then walk back into Seochon for lunch near Tongin Market, a few minutes from the salon. If you missed Tosokchon Samgyetang on arrival night, do it here—head over around 11:30 or call 02-737-7444 to beat the lunch queue before your 14:00 haircut.",
-          "restaurant": "TBD (Tongin Market area / Seochon)",
-          "cost_text": "Bibimbap ₩12,000 (S$11.57) (Seoul average)",
+          "description": "Warm potato-dough kalguksu (옹심이칼국수) right by Gyeongbokgung—fast and comforting before your 14:00 haircut. Alts: Tongin Market coin lunchbox (open Mon; closed Tue!) or Tosokchon Samgyetang if you missed it on Day 1.",
+          "restaurant": "Ongsimi (옹시미 경복궁점) · Alts: Tongin Market coin lunchbox (통인시장 엽전도시락) or Tosokchon Samgyetang (if missed Day 1)",
+          "cost_text": "₩10,000/bowl (S$9.64) · Alt coin lunchbox ₩5,000–8,000 (S$4.82–S$7.71)",
           "cost_krw": {
             "min": 12000,
             "max": 12000
           },
-          "vs_singapore": "23% pricier than SG bibimbap S$6.90–11.90",
+          "vs_singapore": "Korean kalguksu in Singapore is about S$14–18",
           "booking_status": "No booking needed",
           "booking_note": null,
           "photos": [
@@ -1140,7 +1140,43 @@
           }
         },
         {
-          "time": "16:45–18:30",
+          "time": "16:45–17:30",
+          "emoji": "🥐",
+          "place": "Paris Baguette Gwanghwamun 1945 (flagship K-Paba store)",
+          "type": "meal",
+          "description": "Paris Baguette's Seoul flagship store right by Gwanghwamun (116 seats, 17m media wall). Try flagship-only K-Paba bakes: Isigny Butter Cream Bread, Golden Cream Bread, Yugwa Donut, Jeju Green Barley Bread, or K-Paba cakes.",
+          "restaurant": "Paris Baguette Gwanghwamun 1945 (파리바게뜨 광화문1945점)",
+          "cost_text": "Pastries ₩3,500–7,000 (S$3.38–S$6.75); coffee ~₩5,000 (S$4.82)",
+          "cost_krw": {
+            "min": 8000,
+            "max": 18000
+          },
+          "vs_singapore": "similar to or slightly cheaper than Paris Baguette Singapore (S$4–8 per pastry)",
+          "booking_status": "No booking needed",
+          "booking_note": "Walk-in café right on the way from Seochon to Gwanghwamun Square.",
+          "photos": [],
+          "nav": {
+            "name": "Paris Baguette Gwanghwamun 1945",
+            "name_ko": "파리바게뜨 광화문1945점",
+            "lat": 37.57278,
+            "lng": 126.97686
+          },
+          "backups": [
+            {
+              "name": "Gwanghwamun cafés & bakeries",
+              "query": "광화문 카페 베이커리",
+              "note": "If the 1945 flagship is full, cafés and bakeries line Sejong-daero nearby."
+            },
+            {
+              "name": "FourB Roasters Gwanghwamun",
+              "query": "포비 광화문",
+              "note": "Popular bagel & coffee shop nearby in Gwanghwamun."
+            }
+          ],
+          "nearby_query": "광화문 카페"
+        },
+        {
+          "time": "17:30–18:30",
           "emoji": "🎄",
           "place": "Gwanghwamun Square",
           "type": "activity",
@@ -1485,7 +1521,7 @@
           "emoji": "🥐",
           "place": "Tongin Market breakfast (oil tteokbokki)",
           "type": "meal",
-          "description": "The famous coin-lunchbox café only opens at 11:00 (coins on sale 11:00–15:00; café closed Mondays), so at 9:30 go for the oil tteokbokki (gireum tteokbokki) stalls and snacks, or a bakery nearby. Cash helps.",
+          "description": "Quick morning bite at Tongin Market street stalls (gimbap, tteokbokki) or a nearby Seochon bakery/café. Note: Tongin's coin lunchbox café (Dosirak Cafe Tong) is closed on Tuesdays—do that on Mon Day 2 lunch if you want the coin experience.",
           "restaurant": "Tongin Market oil tteokbokki stalls",
           "cost_text": "About ₩5,000–12,000 (S$4.82–S$11.57) pp estimate",
           "cost_krw": {
@@ -1552,14 +1588,14 @@
           "emoji": "🍲",
           "place": "Lunch near Anguk / Insadong",
           "type": "meal",
-          "description": "Kal-guksu, bibimbap or a café lunch around Anguk Station / Insadong after the palace.",
-          "restaurant": "TBD near Anguk",
-          "cost_text": "About ₩10,000–18,000 (S$9.64–S$17.36) pp estimate",
+          "description": "Garlicky boiled pork belly wraps (마늘보쌈) in a hanok-style Insadong spot—great for two to share. Alts: Sotnaeeum for individual hot-pot rice sets (떡갈비 솥밥) or Jonggamandu for warming dumpling hot pot.",
+          "restaurant": "Insadongmaneulbossam (인사동마늘보쌈) · Alts: Sotnaeeum (솥내음 종로인사동점) or Jonggamandu (종가만두)",
+          "cost_text": "₩32,000 small bossam to share (S$30.86, ~S$15.43/person) · Alts ₩13,000–15,800/person (S$12.54–S$15.24)",
           "cost_krw": {
             "min": 10000,
             "max": 18000
           },
-          "vs_singapore": null,
+          "vs_singapore": "bossam sharing plate in Singapore is about S$35–55",
           "booking_status": "No booking needed",
           "booking_note": "Estimate only.",
           "photos": [
@@ -1651,14 +1687,14 @@
           "emoji": "🥩",
           "place": "Dinner in Jongno / Seochon",
           "type": "meal",
-          "description": "Korean BBQ or a quiet Seochon restaurant. Pack in the evening — tomorrow you check out at 11:30 and take the KTX to Busan.",
-          "restaurant": "TBD",
-          "cost_text": "BBQ often ₩30,000–50,000 (S$28.93–S$48.22) pp estimate",
+          "description": "Seochon's top-rated thick-cut pork belly & pork neck BBQ right near your hanok. Alts: Doryang for braised dongpo pork & Chinese dishes, or Kandasoba for rich mazesoba ramen if you want something faster.",
+          "restaurant": "Gimjinmoksam (김진목삼) · Alts: Doryang (도량) or Kandasoba (칸다소바 경복궁점)",
+          "cost_text": "₩19,000/plate (S$18.32) · Alts: Kandasoba ₩11,000 (S$10.61), Doryang ₩35,000–40,000/sharing dish (S$33.75–S$38.57)",
           "cost_krw": {
             "min": 30000,
             "max": 50000
           },
-          "vs_singapore": null,
+          "vs_singapore": "Korean BBQ pork in Singapore is about S$18–30 per plate",
           "booking_status": "TBD",
           "booking_note": "Restaurant not chosen. Cost is a typical estimate, not a quote.",
           "photos": [
@@ -2302,14 +2338,14 @@
           "emoji": "🍲",
           "place": "Lunch on Yeongdo or Nampo",
           "type": "meal",
-          "description": "Seafood or a simple Korean lunch. If heading toward Gamcheon next, eat near Nampo after crossing the bridge.",
-          "restaurant": "TBD",
-          "cost_text": "About ₩12,000–25,000 (S$11.57–S$24.11) pp estimate",
+          "description": "Classic Busan pork-bone soup with rice (돼지국밥) on Yeongdo—warming, cheap, and ideal on a rainy Thursday. Alts: Tonseom for crispy tenderloin tonkatsu or Oginejip for boiled pork rice sets (수육백반).",
+          "restaurant": "Geumyeongdwaejigukbap (금영돼지국밥) · Alts: Tonseom (톤섬) or Oginejip (옥이네집)",
+          "cost_text": "₩9,000/bowl (S$8.68) · Alt Tonseom ₩16,000 (S$15.43)",
           "cost_krw": {
             "min": 12000,
             "max": 25000
           },
-          "vs_singapore": null,
+          "vs_singapore": "bak kut teh in Singapore is S$8–12; Korean soup-and-rice is S$15–20",
           "booking_status": "No booking needed",
           "booking_note": "Estimate.",
           "photos": [
@@ -2417,14 +2453,14 @@
           "emoji": "🍜",
           "place": "Dinner near Nampo, taxi home to Yeongdo",
           "type": "meal",
-          "description": "Dinner around Nampo/Jagalchi after Busan Tower, then Kakao T back across Yeongdo Bridge to Cheonghak-dong. Alternative night view instead of (or after) the tower: Hwangnyeongsan by taxi for the best city-wide lights (~30–40 min from Nampo; estimate ₩15,000–25,000).",
-          "restaurant": "TBD Nampo",
-          "cost_text": "Meal estimate ₩15,000–35,000 (S$14.46–S$33.75) pp",
+          "description": "Busan institution famous for paper-thin wonton soup (완당) and warm sides—light and comforting after Nampo street snacks. Alts: Halmaegayamilmyeon for Busan's signature milmyeon noodles, or Hongganeyanggopchang for grilled gopchang.",
+          "restaurant": "18beonwandangjip (18번완당집) · Alts: Halmaegayamilmyeon (할매가야밀면) or Hongganeyanggopchang (홍가네양곱창)",
+          "cost_text": "₩10,000–12,000/bowl (S$9.64–S$11.57) · Alt milmyeon ₩8,000 (S$7.71)",
           "cost_krw": {
             "min": 15000,
             "max": 35000
           },
-          "vs_singapore": null,
+          "vs_singapore": "Korean noodle/soup dishes in Singapore are about S$14–18",
           "booking_status": "No booking needed",
           "booking_note": "Estimate.",
           "photos": [
@@ -2697,14 +2733,14 @@
           "emoji": "🍜",
           "place": "Lunch near Haeundae",
           "type": "meal",
-          "description": "Seafood or café lunch by the beach.",
-          "restaurant": "TBD Haeundae",
-          "cost_text": "About ₩12,000–25,000 (S$11.57–S$24.11) pp estimate",
+          "description": "Busan's iconic clear silver pufferfish soup (은복국)—light, piping hot, and a winter Haeundae staple. Alts: Haemok for charcoal-grilled eel rice (hitsumabushi) or Haeundaeamsogalbijip for splurge-worthy charcoal beef galbi.",
+          "restaurant": "Geumsubokguk (금수복국 해운대본점) · Alts: Haemok (해목 해운대점) or Haeundaeamsogalbijip (해운대암소갈비집)",
+          "cost_text": "₩15,000–24,000/bowl (S$14.46–S$23.14) · Alts: Haemok ₩39,000 (S$37.61), beef galbi ₩64,000–68,000 (S$61.72–S$65.57)",
           "cost_krw": {
             "min": 12000,
             "max": 25000
           },
-          "vs_singapore": null,
+          "vs_singapore": "sliced fish soup in Singapore is S$6–10; pufferfish soup is a Busan specialty",
           "booking_status": "No booking needed",
           "booking_note": "Estimate.",
           "photos": [
@@ -2787,6 +2823,37 @@
             "lat": 35.1689,
             "lng": 129.1295
           }
+        },
+        {
+          "time": "19:00–20:15",
+          "emoji": "🍲",
+          "place": "Dinner in Gwangalli (by Gwangan Bridge)",
+          "type": "meal",
+          "description": "Fresh squid & seasonal seafood platter right by Gwangalli Beach before or after the Gwangan Bridge lights. Alts: Sikbok Dwaejigukbap for a quick hot pork soup, or Geumsinjeonseon Sangyusibi for buckwheat noodles & giant dumplings.",
+          "restaurant": "Ojingeoranghaemurirang (오징어랑해물이랑) · Alts: Sikbok Dwaejigukbap (식복 돼지국밥) or Geumsinjeonseon Sangyusibi (금신전선 상유십이)",
+          "cost_text": "₩40,000/platter for 2 (S$38.57, ~S$19.29/person) · Alts ₩10,000–12,000/person (S$9.64–S$11.57)",
+          "vs_singapore": "a 2-person sashimi/seafood platter in Singapore is about S$50–80",
+          "booking_status": "No booking needed",
+          "photos": [],
+          "nav": {
+            "name": "Ojingeoranghaemurirang (Gwangalli)",
+            "name_ko": "오징어랑해물이랑",
+            "lat": 35.15089,
+            "lng": 129.11678
+          },
+          "backups": [
+            {
+              "name": "Sikbok Dwaejigukbap",
+              "query": "식복 돼지국밥",
+              "note": "Quick hot pork soup near Gwangalli."
+            },
+            {
+              "name": "Geumsinjeonseon Sangyusibi",
+              "query": "금신전선 상유십이",
+              "note": "Buckwheat noodles & giant dumplings."
+            }
+          ],
+          "nearby_query": "광안리 맛집"
         },
         {
           "time": "19:30–21:00",
@@ -3199,14 +3266,14 @@
           "emoji": "🍜",
           "place": "Dinner in Myeongdong",
           "type": "meal",
-          "description": "Easy neighbourhood dinner a short walk from the stay. No need to cross town after the transfer day.",
-          "restaurant": "TBD (Myeongdong)",
-          "cost_text": "Estimate ₩15,000–35,000 (S$14.46–S$33.75) pp",
+          "description": "Michelin Bib Gourmand chicken-broth kalguksu & garlicky mandu—fast, zero-fuss dinner after the KTX ride back from Busan. Alts: Sogongbajirakkalguksu for clam kalguksu + gimbap, or Yunseul Sutbulgui for aged pork BBQ.",
+          "restaurant": "Myeongdong Kyoja main branch (명동교자 본점) · Alts: Sogongbajirakkalguksu (소공바지락칼국수) or Yunseul Sutbulgui (윤슬 숯불구이 명동점)",
+          "cost_text": "₩12,000–13,000/dish (S$11.57–S$12.54) · Alt BBQ ₩18,000/plate (S$17.36)",
           "cost_krw": {
             "min": 15000,
             "max": 35000
           },
-          "vs_singapore": null,
+          "vs_singapore": "Korean kalguksu in Singapore is about S$14–18",
           "booking_status": "TBD",
           "booking_note": "Pick a place near Myeongdong / Chungmuro on the day.",
           "photos": [
@@ -4356,6 +4423,41 @@
             "lat": 37.5636,
             "lng": 126.985
           }
+        },
+        {
+          "time": "12:15–13:15",
+          "emoji": "🍜",
+          "place": "Pre-airport lunch in Myeongdong",
+          "type": "meal",
+          "description": "Quick, hot clam kalguksu + gimbap before grabbing bags and heading to Seoul Station for AREX. Alts: Myeongdong Kyoja (if you skipped it Day 7) or Lotte Department Store B1 food hall for fast grab-and-go.",
+          "restaurant": "Sogongbajirakkalguksu (소공바지락칼국수) · Alts: Myeongdong Kyoja (명동교자 본점) or Lotte Dept Store B1 food hall",
+          "cost_text": "₩12,000/set (S$11.57)",
+          "vs_singapore": "Korean noodle + gimbap set in Singapore is about S$16–22",
+          "booking_status": "No booking needed",
+          "photos": [
+            {
+              "key": "kalguksu_b"
+            }
+          ],
+          "nav": {
+            "name": "Sogongbajirakkalguksu (Myeongdong)",
+            "name_ko": "소공바지락칼국수",
+            "lat": 37.5636,
+            "lng": 126.985
+          },
+          "backups": [
+            {
+              "name": "Myeongdong Kyoja",
+              "query": "명동교자 본점",
+              "note": "Kalguksu & dumplings (if you skipped it on Day 7)."
+            },
+            {
+              "name": "Lotte Department Store B1 food hall",
+              "query": "롯데백화점 본점 지하1층 푸드코트",
+              "note": "Fast grab-and-go before heading to Seoul Station."
+            }
+          ],
+          "nearby_query": "명동 맛집"
         },
         {
           "time": "13:15–14:30",

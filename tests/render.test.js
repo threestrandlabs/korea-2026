@@ -548,7 +548,7 @@ async function serve(ctx) {
     (await page.locator('.cl-tile').count()) === 2 && (await page.locator('.cl-tile.is-visited').count()) === 2);
   await page.locator('.cl-filter[data-cl-filter="unvisited"]').click();
   check('To revisit filter hides visited tiles',
-    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 93);
+    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 96);
   await page.locator('.cl-filter[data-cl-filter="all"]').click();
 
   // Toggle on Checklist syncs back to Day view (and Day 4 remembers Wet mode from kr2026-daymode).
@@ -637,9 +637,9 @@ async function serve(ctx) {
     return /Kyobo Book Centre/.test(txt) && /Dongdaemun Design Plaza/.test(txt);
   }));
   await page.locator('.rn-modebtn[data-daymode="normal"]').click();
-  check('switching back to Normal at 17:00 shows Gwanghwamun Square and Cheonggyecheon', await page.evaluate(() => {
+  check('switching back to Normal at 17:00 shows Paris Baguette and Gwanghwamun Square', await page.evaluate(() => {
     const txt = document.querySelector('#right-now .rn-next-card').textContent;
-    return /Gwanghwamun Square/.test(txt) && /Cheonggyecheon/.test(txt) &&
+    return /Paris Baguette Gwanghwamun 1945/.test(txt) && /Gwanghwamun Square/.test(txt) &&
       document.querySelector('#right-now .rn-open-day').getAttribute('href') === '#d2';
   }));
   await page.evaluate(() => localStorage.removeItem('kr2026-daymode'));
@@ -793,10 +793,14 @@ async function serve(ctx) {
   }, d2BkPopId);
   check('Day backup item opens unclipped popover with loaded img', bkUnclipped);
   await page.keyboard.press('Escape');
-  check('Generic TBD restaurant line on d2 lunch gets no trigger',
-    (await page.locator('.tli').nth(2).locator('.restaurant .me-name').count()) === 0);
+  check('Unphotographed meal stop (Paris Baguette on d2) gets no trigger',
+    (await page.locator('.tli').nth(4).locator('.me-name').count()) === 0);
   check('Non-meal stop (Hanbok on d2) gets no trigger',
     (await page.locator('.tli').first().locator('h4 .me-name').count()) === 0);
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d9');
+  await page.waitForSelector('.dayhead');
+  check('Generic TBD restaurant line on d9 Yeonnam-dong cafés gets no trigger',
+    (await page.locator('.tli').nth(1).locator('.restaurant .me-name').count()) === 0);
 
   // 4) Day wet view: d8/wet Ramura has preview; d7/wet generic "Dinner in Myeongdong" gets none.
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d8/wet');
