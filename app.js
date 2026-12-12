@@ -27,8 +27,10 @@
     pal: 'pastel',
     mode: 'light',
     filter: 'all',
+    clFilter: 'all',
     tab: 'overview',
-    subtab: 'trip'
+    subtab: 'trip',
+    dayMode: 'normal'
   };
   var DATA = null;
 
@@ -389,11 +391,94 @@
       '</header>';
   }
 
+  // ---------- visited checklist persistence ----------
+  var VISITED_KEY = 'kr2026-visited';
+  var visitedMemory = {};
+
+  function loadVisited() {
+    try {
+      var raw = localStorage.getItem(VISITED_KEY);
+      var parsed = raw ? JSON.parse(raw) : {};
+      if (parsed && typeof parsed === 'object') {
+        visitedMemory = parsed;
+        return visitedMemory;
+      }
+    } catch (e) { /* localStorage unavailable */ }
+    return visitedMemory;
+  }
+
+  function saveVisited(map) {
+    visitedMemory = map;
+    try {
+      localStorage.setItem(VISITED_KEY, JSON.stringify(map));
+    } catch (e) { /* localStorage unavailable */ }
+  }
+
+  function isVisited(visitId) {
+    return !!loadVisited()[visitId];
+  }
+
+  function wetDayFor(dayId) {
+    var ww = DATA && DATA.wet_weather;
+    if (!ww || !ww.days) return null;
+    return ww.days.find(function (d) { return d.id === dayId; }) || null;
+  }
+
+  function stopCity(day, stop) {
+    if (day.city === 'Busan') return 'Busan';
+    if (day.city === 'Seoul' || day.city === 'Seoul → Incheon') return 'Seoul';
+    var p = (stop && stop.place) || '';
+    if (/→\s*Busan/i.test(p)) return 'Busan';
+    if (/→\s*Seoul/i.test(p)) return 'Seoul';
+    if (/yeongdo|busan|huinnyeoul|arte museum|jagalchi/i.test(p) && !/seoul station/i.test(p)) return 'Busan';
+    return 'Seoul';
+  }
+
+  function checklistItemsForDay(day) {
+    var items = [];
+    (day.stops || []).forEach(function (s, i) {
+      items.push({ id: day.id + '-normal-' + i, stop: s, kind: 'normal', city: stopCity(day, s) });
+    });
+    if (day.plan_b && day.plan_b.stops) {
+      day.plan_b.stops.forEach(function (s, i) {
+        items.push({ id: day.id + '-planb-' + i, stop: s, kind: 'planb', city: stopCity(day, s) });
+      });
+    }
+    var wd = wetDayFor(day.id);
+    if (wd && wd.stops) {
+      wd.stops.forEach(function (s, i) {
+        items.push({ id: day.id + '-wet-' + i, stop: s, kind: 'wet', city: stopCity(day, s) });
+      });
+    }
+    return items;
+  }
+
+  function visitedStats() {
+    var map = loadVisited();
+    var all = { done: 0, total: 0 };
+    var seoul = { done: 0, total: 0 };
+    var busan = { done: 0, total: 0 };
+    (DATA && DATA.days || []).forEach(function (day) {
+      checklistItemsForDay(day).forEach(function (it) {
+        var on = !!map[it.id];
+        all.total++;
+        if (on) all.done++;
+        var bucket = it.city === 'Busan' ? busan : seoul;
+        bucket.total++;
+        if (on) bucket.done++;
+      });
+    });
+    return { all: all, seoul: seoul, busan: busan };
+  }
+
   // ---------- tabs ----------
   function renderTabs() {
+    var vc = visitedStats().all;
     var out = '<nav class="tabs" aria-label="Trip days">';
     out += '<a class="tab" href="#overview" aria-pressed="' + (state.tab === 'overview') + '">' +
       '<span class="tslot solid">🗺️</span><span class="tt"><b>Overview</b><span>' + DATA.days.length + ' days</span></span></a>';
+    out += '<a class="tab tab-checklist" href="#checklist" aria-pressed="' + (state.tab === 'checklist') + '">' +
+      '<span class="tslot solid">✅</span><span class="tt"><b>Checklist</b><span class="cl-tab-cnt">' + vc.done + '/' + vc.total + ' visited</span></span></a>';
     var today = todayDay();
     DATA.days.forEach(function (d) {
       var on = state.tab === d.id;
@@ -962,7 +1047,16 @@
       '</details>';
   }
 
-  function renderStop(s, i, isLast, isNext) {
+  function visitBtnHtml(visitId) {
+    if (!visitId) return '';
+    var on = isVisited(visitId);
+    return '<div class="stop-visit-row">' +
+      '<button type="button" class="visit-btn" data-action="toggle-visited" data-visit-id="' + esc(visitId) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' +
+      (on ? '✓ Visited' : 'Mark visited') +
+      '</button></div>';
+  }
+
+  function renderStop(s, i, isLast, isNext, visitId) {
     var info = typeInfo(s.type);
     var links = (s.booking_links || []).map(function (l) {
       return '<a class="extlink" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + ' ↗</a>';
@@ -986,6 +1080,7 @@
       (s.booking_note ? '<span class="bnote">' + esc(s.booking_note) + '</span>' : '') +
       (links ? '<span class="bnote">Book: ' + links + '</span>' : '') +
       navRowHtml(s.nav) +
+      visitBtnHtml(visitId) +
       backupsHtml(s) +
       renderContingency(s.contingency) +
       '</div>' +
@@ -1015,6 +1110,87 @@
       '</details>';
   }
 
+  function renderDayNormalBody(day) {
+    var today = todayDay();
+    var isToday = today && today.id === day.id;
+    var nextIdx = isToday ? nextStopIndex(day.stops, kstParts(nowKST()).minutes) : -1;
+
+    var stopsHtml = day.stops.length ?
+      day.stops.map(function (s, i) { return renderStop(s, i, i === day.stops.length - 1, i === nextIdx, day.id + '-normal-' + i); }).join('') :
+      emptyState('Nothing planned yet', 'Stops for ' + day.date_label + ' will show up here.', day.day - 1);
+
+    var dirsHtml = (day.directions && day.directions.length) ?
+      day.directions.map(renderDirection).join('') :
+      emptyState('No directions yet', 'Getting-around steps for ' + day.date_label + ' will show up here.', day.day - 1);
+
+    var mapRouteUrl = googleRouteUrl(day.map_pins);
+    var dayMapLink = mapRouteUrl ?
+      '<div class="maplink-row"><a class="btn" href="' + esc(mapRouteUrl) + '" target="_blank" rel="noopener">🗺️ See all pins (Google, overview only) ↗</a></div>' +
+      '<p class="note">For directions use the 🚇 Go (Naver) button on each stop: Google Maps can\'t route public transport in Korea.</p>' : '';
+
+    return '' +
+      (day.planning_summary ? '<section class="card sec"><h3>Planning notes</h3><p>' + esc(day.planning_summary) + '</p></section>' : '') +
+      '<section class="card tlcard">' +
+      '<h3>Timeline</h3>' +
+      '<div>' + stopsHtml + '</div>' +
+      renderNightViewAlternatives(day.night_view_alternatives) +
+      '</section>' +
+      '<section class="card dircard">' +
+      '<h3>Getting around</h3>' +
+      dayMapLink +
+      '<div>' + dirsHtml + '</div>' +
+      '</section>' +
+      renderPlanB(day.plan_b, day.id);
+  }
+
+  function wetForecastHtml(wetDay) {
+    var fs = DATA && DATA.wet_weather && DATA.wet_weather.forecast_summary;
+    if (!fs || !wetDay) return '';
+    var rows = [];
+    function addCity(cityName, list) {
+      var hit = (list || []).find(function (x) { return x.date === wetDay.date; });
+      if (!hit) return;
+      var bits = [hit.condition, hit.rain_prob + ' rain'];
+      if (hit.precip_mm > 0) bits.push(hit.precip_mm + ' mm');
+      if (hit.snow_cm > 0) bits.push(hit.snow_cm + ' cm snow');
+      if (hit.temp_c) bits.push(hit.temp_c);
+      rows.push('<div class="wet-fc-row"><b>' + esc(cityName) + ':</b> <span>' + esc(bits.join(' · ')) + '</span></div>');
+    }
+    addCity('Seoul', fs.seoul);
+    addCity('Busan', fs.busan);
+    if (!rows.length) return '';
+    return '' +
+      '<div class="wet-fc">' +
+      rows.join('') +
+      (fs.checked_at ? '<span class="note wet-checked">Forecast checked: ' + esc(fs.checked_at) + '</span>' : '') +
+      '</div>';
+  }
+
+  function renderDayWetBody(day) {
+    var wd = wetDayFor(day.id);
+    if (!wd) return emptyState('No wet-weather plan', 'Indoor backup stops for Day ' + day.day + ' are not listed.', day.day - 1);
+    var risk = wd.rain_risk || 'low';
+    var riskLabel = risk.charAt(0).toUpperCase() + risk.slice(1) + ' rain risk';
+    var stopsHtml = (wd.stops && wd.stops.length) ?
+      wd.stops.map(function (s, i) { return renderStop(s, i, i === wd.stops.length - 1, false, day.id + '-wet-' + i); }).join('') :
+      emptyState('No wet stops', 'No wet-weather stops for this day.', day.day - 1);
+
+    return '' +
+      '<section class="card sec wetcard">' +
+      '<div class="wet-head">' +
+      '<h3>☔ Wet-weather plan</h3>' +
+      '<span class="wet-risk wet-risk-' + esc(risk) + '">☔ ' + esc(riskLabel) + '</span>' +
+      '</div>' +
+      '<p>' + esc(wd.summary) + '</p>' +
+      wetForecastHtml(wd) +
+      (wd.note ? '<div class="daynote">' + esc(wd.note) + '</div>' : '') +
+      '</section>' +
+      '<section class="card tlcard">' +
+      '<h3>Wet-weather timeline</h3>' +
+      '<div>' + stopsHtml + '</div>' +
+      '</section>';
+  }
+
   function renderDay(day) {
     var rate = DATA.meta.exchange_rate.krw_per_sgd;
     var total = sumCost(day.stops);
@@ -1031,20 +1207,31 @@
       (nextIdx >= 0 ? 'Today! Next up: ' + day.stops[nextIdx].place + ' (' + day.stops[nextIdx].time + ')' : 'All done for today. Rest well!') :
       day.title;
 
-    var stopsHtml = day.stops.length ?
-      day.stops.map(function (s, i) { return renderStop(s, i, i === day.stops.length - 1, i === nextIdx); }).join('') :
-      emptyState('Nothing planned yet', 'Stops for ' + day.date_label + ' will show up here.', day.day - 1);
+    var wd = wetDayFor(day.id);
+    var isWet = wd && state.dayMode === 'wet';
+    var risk = wd && wd.rain_risk ? wd.rain_risk : '';
+    var dayTabsHtml = wd ? (
+      '<div class="tabs ov-tabs day-tabs" role="tablist" aria-label="Day plan">' +
+      '<button type="button" class="tab ov-tab day-tab" role="tab" id="day-tab-normal"' +
+      ' aria-selected="' + (!isWet) + '" aria-controls="day-panel-normal"' +
+      ' tabindex="' + (!isWet ? '0' : '-1') + '" data-action="set-daymode" data-daymode="normal">Normal plan</button>' +
+      '<button type="button" class="tab ov-tab day-tab" role="tab" id="day-tab-wet"' +
+      ' aria-selected="' + (!!isWet) + '" aria-controls="day-panel-wet"' +
+      ' tabindex="' + (isWet ? '0' : '-1') + '" data-action="set-daymode" data-daymode="wet">Wet weather' +
+      (risk ? ' <span class="wet-risk wet-risk-' + esc(risk) + '">☔ ' + esc(risk) + '</span>' : '') +
+      '</button>' +
+      '</div>'
+    ) : '';
 
-    var dirsHtml = (day.directions && day.directions.length) ?
-      day.directions.map(renderDirection).join('') :
-      emptyState('No directions yet', 'Getting-around steps for ' + day.date_label + ' will show up here.', day.day - 1);
-
-    var mapRouteUrl = googleRouteUrl(day.map_pins);
-    var dayMapLink = mapRouteUrl ?
-      '<div class="maplink-row"><a class="btn" href="' + esc(mapRouteUrl) + '" target="_blank" rel="noopener">🗺️ See all pins (Google, overview only) ↗</a></div>' +
-      '<p class="note">For directions use the 🚇 Go (Naver) button on each stop: Google Maps can\'t route public transport in Korea.</p>' : '';
+    var normalPanel = '<div class="ov-panel day-panel" role="tabpanel" id="day-panel-normal" aria-labelledby="day-tab-normal"' +
+      (isWet ? ' hidden' : '') + '>' + (isWet ? '' : renderDayNormalBody(day)) + '</div>';
+    var wetPanel = wd ? (
+      '<div class="ov-panel day-panel" role="tabpanel" id="day-panel-wet" aria-labelledby="day-tab-wet"' +
+      (isWet ? '' : ' hidden') + '>' + (isWet ? renderDayWetBody(day) : '') + '</div>'
+    ) : '';
 
     return '' +
+      dayTabsHtml +
       '<section class="card dayhead' + (isToday ? ' is-today' : '') + '">' +
       '<div class="speech"><div class="slot slot-dayhero"><img class="charimg" src="img/' + charFor(day.day) + '" alt=""></div>' +
       '<p class="bubble">' + esc(bubble) + (isToday && nextIdx >= 0 ? ' <a href="#next-stop" data-action="jump-next">Show me ↓</a>' : '') + '</p></div>' +
@@ -1063,25 +1250,15 @@
       (next ? '<a class="btn" href="#' + next.id + '">Day ' + next.day + ' →</a>' : '') +
       '</div>' +
       '</section>' +
-      (day.planning_summary ? '<section class="card sec"><h3>Planning notes</h3><p>' + esc(day.planning_summary) + '</p></section>' : '') +
-      '<section class="card tlcard">' +
-      '<h3>Timeline</h3>' +
-      '<div>' + stopsHtml + '</div>' +
-      renderNightViewAlternatives(day.night_view_alternatives) +
-      '</section>' +
-      '<section class="card dircard">' +
-      '<h3>Getting around</h3>' +
-      dayMapLink +
-      '<div>' + dirsHtml + '</div>' +
-      '</section>' +
-      renderPlanB(day.plan_b);
+      normalPanel +
+      wetPanel;
   }
 
   // ---------- day view: Plan B (alternative whole-day plan) ----------
-  function renderPlanB(pb) {
+  function renderPlanB(pb, dayId) {
     if (!pb) return '';
     var stopsHtml = (pb.stops && pb.stops.length) ?
-      pb.stops.map(function (s, i) { return renderStop(s, i, i === pb.stops.length - 1, false); }).join('') :
+      pb.stops.map(function (s, i) { return renderStop(s, i, i === pb.stops.length - 1, false, (dayId || 'd8') + '-planb-' + i); }).join('') :
       '';
     var dirsHtml = (pb.directions && pb.directions.length) ? pb.directions.map(renderDirection).join('') : '';
     var subline = [pb.area, pb.walking, pb.rides].filter(Boolean).map(esc).join(' · ');
@@ -1112,6 +1289,115 @@
       '</section>' +
       tlSection +
       dirSection;
+  }
+
+  // ---------- checklist page ----------
+  function pctOf(done, total) {
+    return total ? Math.round((done / total) * 100) : 0;
+  }
+
+  function renderChecklist() {
+    var map = loadVisited();
+    var stats = visitedStats();
+    var allPct = pctOf(stats.all.done, stats.all.total);
+    var seoulPct = pctOf(stats.seoul.done, stats.seoul.total);
+    var busanPct = pctOf(stats.busan.done, stats.busan.total);
+    var unvisitedCount = stats.all.total - stats.all.done;
+
+    var filters = [
+      { id: 'all', label: 'All', cnt: stats.all.total },
+      { id: 'visited', label: 'Visited', cnt: stats.all.done },
+      { id: 'unvisited', label: 'To revisit', cnt: unvisitedCount }
+    ];
+    var filterHtml = filters.map(function (f) {
+      return '<button type="button" class="chip cl-filter" data-action="set-cl-filter" data-cl-filter="' + f.id + '" aria-pressed="' + (state.clFilter === f.id) + '">' +
+        esc(f.label) + '<span class="cnt">' + f.cnt + '</span></button>';
+    }).join('');
+
+    var summaryHtml = '' +
+      '<section class="card sec cl-summary">' +
+      '<div class="sec-chars" aria-hidden="true"><img src="img/chiikawa.png" alt=""><img src="img/hachiware.png" alt=""></div>' +
+      '<h2>Trip Checklist</h2>' +
+      '<div class="cl-overall">' +
+      '<div class="cl-prog-head"><span class="cl-stat-label"><b>' + stats.all.done + ' / ' + stats.all.total + '</b> places visited</span><span class="cl-pct">' + allPct + '%</span></div>' +
+      '<div class="cl-bar" role="progressbar" aria-valuenow="' + stats.all.done + '" aria-valuemin="0" aria-valuemax="' + stats.all.total + '" aria-label="Overall places visited">' +
+      '<div class="cl-bar-fill" style="width:' + allPct + '%"></div></div>' +
+      '</div>' +
+      '<div class="cl-cities">' +
+      '<div class="cl-city">' +
+      '<div class="cl-prog-head"><span>🗼 <b>Seoul</b></span><span>' + stats.seoul.done + ' / ' + stats.seoul.total + '</span></div>' +
+      '<div class="cl-bar cl-bar-sm" role="progressbar" aria-valuenow="' + stats.seoul.done + '" aria-valuemin="0" aria-valuemax="' + stats.seoul.total + '" aria-label="Seoul places visited">' +
+      '<div class="cl-bar-fill" style="width:' + seoulPct + '%"></div></div>' +
+      '</div>' +
+      '<div class="cl-city">' +
+      '<div class="cl-prog-head"><span>🌊 <b>Busan</b></span><span>' + stats.busan.done + ' / ' + stats.busan.total + '</span></div>' +
+      '<div class="cl-bar cl-bar-sm" role="progressbar" aria-valuenow="' + stats.busan.done + '" aria-valuemin="0" aria-valuemax="' + stats.busan.total + '" aria-label="Busan places visited">' +
+      '<div class="cl-bar-fill" style="width:' + busanPct + '%"></div></div>' +
+      '</div>' +
+      '</div>' +
+      '<div class="chips cl-filters" role="group" aria-label="Filter checklist">' + filterHtml + '</div>' +
+      '</section>';
+
+    var dayCards = DATA.days.map(function (day) {
+      var allItems = checklistItemsForDay(day);
+      var dayDone = allItems.filter(function (it) { return !!map[it.id]; }).length;
+      var dayTotal = allItems.length;
+      var dayPct = pctOf(dayDone, dayTotal);
+      var shown = allItems.filter(function (it) {
+        var on = !!map[it.id];
+        if (state.clFilter === 'visited') return on;
+        if (state.clFilter === 'unvisited') return !on;
+        return true;
+      });
+      if (!shown.length) return '';
+
+      var tiles = shown.map(function (it) {
+        var on = !!map[it.id];
+        var kindBadge = it.kind === 'wet' ? '<span class="cl-kind cl-kind-wet">☔ Wet</span>' :
+          (it.kind === 'planb' ? '<span class="cl-kind cl-kind-planb">🔀 Plan B</span>' : '');
+        return '' +
+          '<button type="button" class="cl-tile' + (on ? ' is-visited' : '') + (it.kind === 'wet' ? ' is-wet' : '') + '" ' +
+          'data-action="toggle-visited" data-visit-id="' + esc(it.id) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' +
+          '<span class="cl-tile-top">' +
+          '<span class="cl-emoji" aria-hidden="true">' + (it.stop.emoji || '📍') + '</span>' +
+          kindBadge +
+          '<span class="cl-stamp">' + (on ? '✓ Visited' : 'Tap') + '</span>' +
+          '</span>' +
+          '<span class="cl-place">' + esc(it.stop.place) + '</span>' +
+          (it.stop.time ? '<span class="cl-time">' + esc(it.stop.time) + '</span>' : '') +
+          '</button>';
+      }).join('');
+
+      return '' +
+        '<section class="card cl-day" data-day-id="' + esc(day.id) + '">' +
+        '<div class="cl-day-head">' +
+        '<div class="cl-day-titlewrap">' +
+        '<img class="cl-day-char" src="img/' + charFor(day.day) + '" alt="">' +
+        '<div>' +
+        '<h3>Day ' + day.day + ': ' + esc(day.title) + '</h3>' +
+        '<p class="note">' + esc(day.date_label) + ' · ' + esc(day.city) + (day.area ? ' · ' + esc(day.area) : '') + '</p>' +
+        '</div>' +
+        '</div>' +
+        '<a class="btn cl-day-link" href="#' + esc(day.id) + '">Day ' + day.day + ' →</a>' +
+        '</div>' +
+        '<div class="cl-day-prog">' +
+        '<span class="cl-day-cnt"><b>' + dayDone + ' / ' + dayTotal + '</b> visited</span>' +
+        '<div class="cl-bar cl-bar-sm" role="progressbar" aria-valuenow="' + dayDone + '" aria-valuemin="0" aria-valuemax="' + dayTotal + '" aria-label="Day ' + day.day + ' visited">' +
+        '<div class="cl-bar-fill" style="width:' + dayPct + '%"></div></div>' +
+        '</div>' +
+        '<div class="cl-grid">' + tiles + '</div>' +
+        '</section>';
+    }).join('');
+
+    if (!dayCards) {
+      var emptyTitle = state.clFilter === 'visited' ? 'No visited places yet' : 'Every place visited!';
+      var emptyMsg = state.clFilter === 'visited' ?
+        'Tap any stop tile or use "Mark visited" on a day page to start collecting stamps.' :
+        'Amazing — every stop on the normal and wet-weather plans is ticked off!';
+      dayCards = '<section class="card sec">' + emptyState(emptyTitle, emptyMsg, 0) + '</section>';
+    }
+
+    return '<div class="cl-wrap">' + summaryHtml + dayCards + '</div>';
   }
 
   // ---------- footer ----------
@@ -1171,15 +1457,22 @@
 
   function parseHash() {
     var hash = (location.hash || '').replace(/^#/, '');
-    if (/^d([1-9]|10)$/.test(hash) && DATA.days.some(function (d) { return d.id === hash; })) {
-      return { tab: hash, subtab: state.subtab || 'trip' };
+    if (hash === 'checklist') {
+      return { tab: 'checklist', subtab: state.subtab || 'trip', dayMode: 'normal' };
+    }
+    var dm = /^d([1-9]|10)(?:\/(normal|wet))?$/.exec(hash);
+    if (dm) {
+      var did = 'd' + dm[1];
+      if (DATA.days.some(function (d) { return d.id === did; })) {
+        return { tab: did, subtab: state.subtab || 'trip', dayMode: dm[2] || 'normal' };
+      }
     }
     var m = /^overview(?:\/([a-z]+))?$/.exec(hash);
     if (m) {
       var sub = m[1] && OVERVIEW_TABS.some(function (t) { return t.id === m[1]; }) ? m[1] : 'trip';
-      return { tab: 'overview', subtab: sub };
+      return { tab: 'overview', subtab: sub, dayMode: 'normal' };
     }
-    return { tab: 'overview', subtab: 'trip' };
+    return { tab: 'overview', subtab: 'trip', dayMode: 'normal' };
   }
 
   function syncSubtabDom(focusTab) {
@@ -1210,6 +1503,45 @@
     syncSubtabDom(focusTab);
   }
 
+  function syncDayModeDom(focusTab) {
+    var day = currentDay();
+    if (!day) return;
+    var scrollY = window.scrollY;
+    var isWet = state.dayMode === 'wet';
+    var modes = [
+      { id: 'normal', on: !isWet, html: !isWet ? renderDayNormalBody(day) : '' },
+      { id: 'wet', on: isWet, html: isWet ? renderDayWetBody(day) : '' }
+    ];
+    modes.forEach(function (m) {
+      var tab = document.getElementById('day-tab-' + m.id);
+      var panel = document.getElementById('day-panel-' + m.id);
+      if (tab) {
+        tab.setAttribute('aria-selected', m.on ? 'true' : 'false');
+        tab.setAttribute('tabindex', m.on ? '0' : '-1');
+        if (m.on && focusTab) {
+          tab.focus();
+          if (tab.scrollIntoView) tab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+        }
+      }
+      if (panel) {
+        panel.innerHTML = m.html;
+        panel.hidden = !m.on;
+      }
+    });
+    if (!focusTab && window.scrollY !== scrollY) window.scrollTo(0, scrollY);
+  }
+
+  function setDayMode(mode, focusTab) {
+    mode = (mode === 'wet') ? 'wet' : 'normal';
+    state.dayMode = mode;
+    var base = '#' + state.tab;
+    var targetHash = mode === 'wet' ? base + '/wet' : base;
+    if (mode === 'wet' ? location.hash !== targetHash : (location.hash !== base && location.hash !== base + '/normal')) {
+      history.pushState(null, '', targetHash);
+    }
+    syncDayModeDom(focusTab);
+  }
+
   var lastRenderedTab = null;
   function render() {
     var route = parseHash();
@@ -1217,13 +1549,15 @@
     var scrollY = sameTab ? window.scrollY : 0;
     state.tab = route.tab;
     state.subtab = route.subtab;
+    state.dayMode = route.dayMode;
     lastRenderedTab = state.tab;
 
     var app = document.getElementById('app');
     app.className = 'kp p-' + state.pal + ' m-' + state.mode;
     document.body.className = 'p-' + state.pal + ' m-' + state.mode;
 
-    var main = state.tab === 'overview' ? renderOverview() : renderDay(currentDay());
+    var main = state.tab === 'overview' ? renderOverview() :
+      (state.tab === 'checklist' ? renderChecklist() : renderDay(currentDay()));
 
     app.innerHTML = '<div class="wrap">' + renderHeader() + renderTabs() + main + renderFooter() + '</div>';
     if (sameTab && scrollY) window.scrollTo(0, scrollY);
@@ -1311,6 +1645,39 @@
       render();
     } else if (action === 'set-subtab') {
       setSubtab(btn.getAttribute('data-subtab'), false);
+    } else if (action === 'set-daymode') {
+      setDayMode(btn.getAttribute('data-daymode'), false);
+    } else if (action === 'set-cl-filter') {
+      state.clFilter = btn.getAttribute('data-cl-filter') || 'all';
+      render();
+    } else if (action === 'toggle-visited') {
+      var vid = btn.getAttribute('data-visit-id');
+      if (vid) {
+        var vmap = Object.assign({}, loadVisited());
+        if (vmap[vid]) delete vmap[vid]; else vmap[vid] = 1;
+        saveVisited(vmap);
+        var vc = visitedStats().all;
+        Array.prototype.forEach.call(document.querySelectorAll('.cl-tab-cnt'), function (el) {
+          el.textContent = vc.done + '/' + vc.total + ' visited';
+        });
+        if (state.tab === 'checklist') {
+          var y = window.scrollY;
+          var refocus = document.activeElement === btn;
+          var cl = document.querySelector('.cl-wrap');
+          if (cl) cl.outerHTML = renderChecklist();
+          if (refocus) {
+            var nb = document.querySelector('.cl-tile[data-visit-id="' + vid + '"]');
+            if (nb) nb.focus();
+          }
+          if (window.scrollY !== y) window.scrollTo(0, y);
+        } else {
+          var isOn = !!vmap[vid];
+          Array.prototype.forEach.call(document.querySelectorAll('.visit-btn[data-visit-id="' + vid + '"]'), function (b) {
+            b.setAttribute('aria-pressed', isOn ? 'true' : 'false');
+            b.textContent = isOn ? '✓ Visited' : 'Mark visited';
+          });
+        }
+      }
     } else if (action === 'set-filter') {
       var f = btn.getAttribute('data-filter');
       state.filter = (f === 'all' || state.filter === f) ? 'all' : f;
@@ -1355,7 +1722,8 @@
     }
     var tab = e.target && e.target.closest ? e.target.closest('.ov-tab[role="tab"]') : null;
     if (!tab) return;
-    var tabs = Array.prototype.slice.call(document.querySelectorAll('.ov-tab[role="tab"]'));
+    var tablist = tab.closest('[role="tablist"]');
+    var tabs = Array.prototype.slice.call((tablist || document).querySelectorAll('.ov-tab[role="tab"]'));
     var idx = tabs.indexOf(tab);
     if (idx < 0) return;
     var nextIdx = -1;
@@ -1365,7 +1733,9 @@
     else if (e.key === 'End') nextIdx = tabs.length - 1;
     if (nextIdx < 0) return;
     e.preventDefault();
-    setSubtab(tabs[nextIdx].getAttribute('data-subtab'), true);
+    var nextTab = tabs[nextIdx];
+    if (nextTab.getAttribute('data-subtab')) setSubtab(nextTab.getAttribute('data-subtab'), true);
+    else if (nextTab.getAttribute('data-daymode')) setDayMode(nextTab.getAttribute('data-daymode'), true);
   });
 
   // ---------- must-eat photo popovers + area groups (delegated: the page re-renders via innerHTML) ----------
@@ -1530,6 +1900,12 @@
       if (state.subtab === next.subtab) return;
       state.subtab = next.subtab;
       syncSubtabDom(false);
+      return;
+    }
+    if (next.tab === state.tab && next.tab !== 'overview' && next.tab !== 'checklist' && document.querySelector('.day-tabs')) {
+      if (state.dayMode === next.dayMode) return;
+      state.dayMode = next.dayMode;
+      syncDayModeDom(false);
       return;
     }
     if (next.tab === state.tab && next.tab !== 'overview') return;

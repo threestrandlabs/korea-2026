@@ -432,6 +432,146 @@ async function serve(ctx) {
   }
   await page.setViewportSize({ width: 390, height: 844 });
 
+  // Wet-weather toggle, deep links, back/forward, keyboard nav, all 10 days, privacy.
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d1');
+  await page.waitForSelector('.day-tabs');
+  check('d1 has Normal plan and Wet weather toggle tabs with ARIA roles', await page.evaluate(() => {
+    const tl = document.querySelector('.day-tabs[role="tablist"]');
+    const tabs = [...document.querySelectorAll('.day-tabs [role="tab"]')];
+    return !!tl && tabs.length === 2 &&
+      tabs[0].id === 'day-tab-normal' && tabs[0].textContent.trim() === 'Normal plan' &&
+      tabs[0].getAttribute('aria-selected') === 'true' && tabs[0].getAttribute('tabindex') === '0' &&
+      tabs[1].id === 'day-tab-wet' && /Wet weather/.test(tabs[1].textContent) &&
+      tabs[1].getAttribute('aria-selected') === 'false' && tabs[1].getAttribute('tabindex') === '-1';
+  }));
+  await page.locator('#day-tab-wet').click();
+  await page.waitForSelector('.wetcard');
+  check('clicking Wet weather switches hash to #d1/wet and keeps Day 1 tab pressed',
+    (await page.evaluate(() => location.hash)) === '#d1/wet' &&
+    (await page.locator('.tabs a.tab[href="#d1"]').getAttribute('aria-pressed')) === 'true' &&
+    (await page.locator('#day-tab-wet').getAttribute('aria-selected')) === 'true');
+  await page.goBack();
+  check('browser back returns from #d1/wet to #d1 normal plan',
+    (await page.evaluate(() => location.hash)) === '#d1' &&
+    (await page.locator('#day-tab-normal').getAttribute('aria-selected')) === 'true' &&
+    (await page.locator('.wetcard').count()) === 0);
+  await page.goForward();
+  check('browser forward returns to #d1/wet',
+    (await page.evaluate(() => location.hash)) === '#d1/wet' &&
+    (await page.locator('#day-tab-wet').getAttribute('aria-selected')) === 'true' &&
+    (await page.locator('.wetcard').count()) === 1);
+
+  // Keyboard navigation on day toggle (ArrowLeft / ArrowRight / Home / End).
+  await page.locator('#day-tab-wet').focus();
+  await page.keyboard.press('ArrowLeft');
+  check('ArrowLeft on day toggle activates Normal plan and moves focus',
+    (await page.locator('#day-tab-normal').getAttribute('aria-selected')) === 'true' &&
+    (await page.evaluate(() => document.activeElement.id)) === 'day-tab-normal');
+  await page.keyboard.press('ArrowRight');
+  check('ArrowRight on day toggle activates Wet weather and moves focus',
+    (await page.locator('#day-tab-wet').getAttribute('aria-selected')) === 'true' &&
+    (await page.evaluate(() => document.activeElement.id)) === 'day-tab-wet');
+  await page.keyboard.press('Home');
+  check('Home on day toggle returns to Normal plan', (await page.locator('#day-tab-normal').getAttribute('aria-selected')) === 'true');
+  await page.keyboard.press('End');
+  check('End on day toggle moves to Wet weather', (await page.locator('#day-tab-wet').getAttribute('aria-selected')) === 'true');
+
+  // Deep links #d4/wet and #d1/normal.
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d1/normal');
+  await page.waitForSelector('.dayhead');
+  check('#d1/normal shows normal plan', (await page.locator('#day-tab-normal').getAttribute('aria-selected')) === 'true' && (await page.locator('.wetcard').count()) === 0);
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d4/wet');
+  await page.waitForSelector('.wetcard');
+  check('#d4/wet shows high rain risk, forecast context, and wet stops',
+    (await page.locator('.wetcard .wet-risk-high').count()) === 1 &&
+    (await page.locator('.wet-fc-row').count()) === 2 &&
+    (await page.locator('.tli h4', { hasText: 'Arte Museum Busan' }).count()) === 1 &&
+    (await page.locator('.tabs a.tab[href="#d4"]').getAttribute('aria-pressed')) === 'true');
+
+  // All 10 days have wet-weather stops and pass privacy checks.
+  for (let i = 1; i <= 10; i++) {
+    await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d' + i + '/wet');
+    await page.waitForSelector('.wetcard');
+    const okWet = await page.evaluate(() => {
+      const t = document.getElementById('app').textContent;
+      const badLinks = document.querySelectorAll('a[href*="undefined"], a[href*="null"]').length;
+      const stops = document.querySelectorAll('#day-panel-wet .tli').length;
+      const leak = /internal_notes|INTERNAL|airbnb\.com|ogin[-a-z0-9 ]*gil|옥인길|\bSoy(?!ang\b)[a-z]{2,}\b/i.test(t);
+      return badLinks === 0 && stops > 0 && !leak;
+    });
+    check('d' + i + '/wet renders wet stops cleanly with no privacy leaks', okWet);
+  }
+
+  // Checklist tab, progress bars, Day->Checklist sync, reload persistence, filters, Checklist->Day sync.
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d4');
+  await page.waitForSelector('.dayhead');
+  check('Checklist tab sits beside Overview in top tab bar', await page.evaluate(() => {
+    const tabs = [...document.querySelectorAll('.tabs a.tab')];
+    return tabs.length >= 2 && tabs[0].getAttribute('href') === '#overview' && tabs[1].getAttribute('href') === '#checklist';
+  }));
+  const d4FirstVisit = page.locator('.visit-btn[data-visit-id="d4-normal-0"]');
+  await d4FirstVisit.click();
+  check('Day stop Mark visited toggles to Visited and updates Checklist tab count',
+    (await d4FirstVisit.getAttribute('aria-pressed')) === 'true' &&
+    /Visited/.test(await d4FirstVisit.textContent()) &&
+    /^1\//.test(await page.locator('.cl-tab-cnt').textContent()));
+  await page.locator('#day-tab-wet').click();
+  await page.waitForSelector('.visit-btn[data-visit-id="d4-wet-4"]');
+  await page.locator('.visit-btn[data-visit-id="d4-wet-4"]').click();
+  check('Wet stop Mark visited toggles to Visited and updates count to 2',
+    (await page.locator('.visit-btn[data-visit-id="d4-wet-4"]').getAttribute('aria-pressed')) === 'true' &&
+    /^2\//.test(await page.locator('.cl-tab-cnt').textContent()));
+
+  await page.locator('.tabs a.tab[href="#checklist"]').click();
+  await page.waitForSelector('.cl-summary');
+  check('Checklist shows 2 visited, Seoul+Busan breakdown, and 10 day cards', await page.evaluate(() => {
+    const overall = document.querySelector('.cl-stat-label').textContent;
+    const cities = document.querySelectorAll('.cl-city').length;
+    const days = document.querySelectorAll('.cl-day').length;
+    const wetMarkers = document.querySelectorAll('.cl-kind-wet').length;
+    const visitedTiles = document.querySelectorAll('.cl-tile.is-visited').length;
+    return /^2 \/ \d+/.test(overall) && cities === 2 && days === 10 && wetMarkers === 60 && visitedTiles === 2 &&
+      document.querySelector('.cl-tile[data-visit-id="d4-normal-0"]').classList.contains('is-visited') &&
+      document.querySelector('.cl-tile[data-visit-id="d4-wet-4"]').classList.contains('is-visited');
+  }));
+
+  await page.reload();
+  await page.waitForSelector('.cl-summary');
+  check('Checklist visited state survives reload',
+    (await page.locator('.cl-tile.is-visited').count()) === 2 &&
+    /^2 \/ \d+/.test(await page.locator('.cl-stat-label').textContent()));
+
+  // Filter chips: Visited, To revisit, All.
+  await page.locator('.cl-filter[data-cl-filter="visited"]').click();
+  check('Visited filter shows only the 2 visited tiles',
+    (await page.locator('.cl-tile').count()) === 2 && (await page.locator('.cl-tile.is-visited').count()) === 2);
+  await page.locator('.cl-filter[data-cl-filter="unvisited"]').click();
+  check('To revisit filter hides visited tiles',
+    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) > 100);
+  await page.locator('.cl-filter[data-cl-filter="all"]').click();
+
+  // Toggle on Checklist syncs back to Day view.
+  await page.locator('.cl-tile[data-visit-id="d4-normal-0"]').click();
+  check('Toggling tile on Checklist updates count to 1', /^1 \/ \d+/.test(await page.locator('.cl-stat-label').textContent()));
+  await page.locator('.cl-day[data-day-id="d4"] .cl-day-link').click();
+  await page.waitForSelector('.visit-btn[data-visit-id="d4-normal-0"]');
+  check('Checklist untoggle reflects in Day 4 view',
+    (await page.locator('.visit-btn[data-visit-id="d4-normal-0"]').getAttribute('aria-pressed')) === 'false');
+  await page.evaluate(() => localStorage.removeItem('kr2026-visited'));
+
+  // Zero horizontal overflow at 390px and 1280px on day normal, day wet, and checklist.
+  for (const vw of [390, 1280]) {
+    await page.setViewportSize({ width: vw, height: 800 });
+    for (const h of ['#d1', '#d1/wet', '#d4', '#d4/wet', '#checklist']) {
+      await page.goto(ORIGIN + '/?now=2026-12-30T10:00' + h);
+      await page.waitForSelector(h === '#checklist' ? '.cl-summary' : '.day-tabs');
+      const noOverflow = await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth);
+      check('no horizontal overflow at ' + vw + 'px on ' + h, noOverflow);
+    }
+  }
+  await page.setViewportSize({ width: 390, height: 844 });
+
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#overview');
   await page.locator('[data-action="toggle-mode"]').click();
   await page.goto(ORIGIN + '/?now=2026-12-17T13:00#d5');
@@ -448,7 +588,7 @@ async function serve(ctx) {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
-  check('sw is v11 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v11-2026-12-12'") && !pre.some((f) => f.includes('must-eat')));
+  check('sw is v12 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v12-2026-12-12'") && !pre.some((f) => f.includes('must-eat')));
 
   await browser.close();
   console.log(failures ? failures + ' failed' : 'all passed');

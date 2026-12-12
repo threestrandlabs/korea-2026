@@ -146,6 +146,53 @@ else:
             if 'assets/must-eat/' + f not in used:
                 err('orphan image not referenced by any entry: ' + f)
 
+# wet-weather plan
+ww = d.get('wet_weather')
+if not ww:
+    err('wet_weather missing')
+else:
+    fs = ww.get('forecast_summary') or {}
+    for k in ('checked_at', 'source', 'seoul', 'busan'):
+        if not fs.get(k):
+            err('wet_weather.forecast_summary missing ' + k)
+    ww_days = ww.get('days') or []
+    if [x.get('id') for x in ww_days] != ['d%d' % i for i in range(1, 11)]:
+        err('wet_weather.days must be d1..d10 in order')
+    for wd in ww_days:
+        wid = wd.get('id', '?')
+        if wd.get('rain_risk') not in ('low', 'medium', 'high'):
+            err('%s: invalid rain_risk %r' % (wid, wd.get('rain_risk')))
+        if not wd.get('summary'):
+            err('%s: missing wet summary' % wid)
+        if not wd.get('stops'):
+            err('%s: missing wet stops' % wid)
+        for i, s in enumerate(wd.get('stops') or []):
+            for k in ('place', 'type', 'time'):
+                if not s.get(k):
+                    err('%s wet stop %d: missing %s' % (wid, i, k))
+
+    def all_keys(o):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                yield k
+                yield from all_keys(v)
+        elif isinstance(o, list):
+            for v in o:
+                yield from all_keys(v)
+
+    wtxt = json.dumps(ww, ensure_ascii=False)
+    for k in ('internal_notes', 'clashes'):
+        if k in set(all_keys(ww)):
+            err('wet_weather contains internal key ' + k)
+    if 'INTERNAL' in wtxt:
+        err('wet_weather contains INTERNAL')
+    if re.search(r'https?://(?:www\.)?airbnb\.', wtxt, re.I):
+        err('wet_weather contains airbnb listing URL')
+    if re.search(r'ogin[-a-z0-9 ]*gil|옥인길', wtxt, re.I):
+        err('wet_weather contains Ogin-gil street address')
+    if re.search(r'\bSoy(?!ang\b)[a-z]{2,}\b', wtxt):
+        err('wet_weather contains potential host name Soy*')
+
 if errors:
     print('\n'.join('FAIL ' + e for e in errors))
     sys.exit(1)

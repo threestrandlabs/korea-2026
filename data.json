@@ -14517,5 +14517,1201 @@
         ]
       }
     ]
+  },
+  "wet_weather": {
+    "forecast_summary": {
+      "checked_at": "2026-12-12 12:45 SGT (Sat)",
+      "source": "Open-Meteo daily forecast (Seoul 37.57,126.98; Busan 35.18,129.08)",
+      "seoul": [
+        {
+          "date": "2026-12-13",
+          "label": "Sun 13 Dec",
+          "condition": "Overcast",
+          "rain_prob": "13%",
+          "precip_mm": 0,
+          "snow_cm": 0,
+          "temp_c": "-0.1°C to 6.1°C"
+        },
+        {
+          "date": "2026-12-14",
+          "label": "Mon 14 Dec",
+          "condition": "Partly cloudy",
+          "rain_prob": "16%",
+          "precip_mm": 0,
+          "snow_cm": 0,
+          "temp_c": "2.4°C to 7.6°C"
+        },
+        {
+          "date": "2026-12-15",
+          "label": "Tue 15 Dec",
+          "condition": "Light drizzle",
+          "rain_prob": "16%",
+          "precip_mm": 0.1,
+          "snow_cm": 0,
+          "temp_c": "3.1°C to 7.4°C"
+        },
+        {
+          "date": "2026-12-16",
+          "label": "Wed 16 Dec",
+          "condition": "Steady drizzle / rain",
+          "rain_prob": "96%",
+          "precip_mm": 11.2,
+          "snow_cm": 0,
+          "temp_c": "3.8°C to 5.4°C"
+        },
+        {
+          "date": "2026-12-19",
+          "label": "Sat 19 Dec",
+          "condition": "Light snow flurries",
+          "rain_prob": "18%",
+          "precip_mm": 0.2,
+          "snow_cm": 0.14,
+          "temp_c": "-4.2°C to 1.6°C"
+        },
+        {
+          "date": "2026-12-20",
+          "label": "Sun 20 Dec",
+          "condition": "Light snow flurries",
+          "rain_prob": "24%",
+          "precip_mm": 0.4,
+          "snow_cm": 0.28,
+          "temp_c": "-3.3°C to 3.2°C"
+        },
+        {
+          "date": "2026-12-21",
+          "label": "Mon 21 Dec",
+          "condition": "Overcast",
+          "rain_prob": "15%",
+          "precip_mm": 0,
+          "snow_cm": 0,
+          "temp_c": "-3.6°C to 3.5°C"
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Tue 22 Dec",
+          "condition": "Light drizzle",
+          "rain_prob": "6%",
+          "precip_mm": 0.2,
+          "snow_cm": 0,
+          "temp_c": "-0.7°C to 6.4°C"
+        }
+      ],
+      "busan": [
+        {
+          "date": "2026-12-16",
+          "label": "Wed 16 Dec",
+          "condition": "Steady drizzle / rain",
+          "rain_prob": "90%",
+          "precip_mm": 7.4,
+          "snow_cm": 0,
+          "temp_c": "7.1°C to 10.8°C"
+        },
+        {
+          "date": "2026-12-17",
+          "label": "Thu 17 Dec",
+          "condition": "Steady drizzle / rain",
+          "rain_prob": "84%",
+          "precip_mm": 2.8,
+          "snow_cm": 0,
+          "temp_c": "3.5°C to 11.7°C"
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Fri 18 Dec",
+          "condition": "Overcast",
+          "rain_prob": "0%",
+          "precip_mm": 0,
+          "snow_cm": 0,
+          "temp_c": "-2.6°C to 8.2°C"
+        },
+        {
+          "date": "2026-12-19",
+          "label": "Sat 19 Dec",
+          "condition": "Rain showers",
+          "rain_prob": "59%",
+          "precip_mm": 9.4,
+          "snow_cm": 0,
+          "temp_c": "-2.6°C to 8.6°C"
+        }
+      ],
+      "headline": "Wettest: Wed 16 Dec (Seoul 96% / ~11 mm in the morning, Busan 90% / ~7 mm when you arrive) and Thu 17 Dec (Busan 84% / ~3 mm). Sat 19 Dec has ~59% rain in Busan (KTX morning) and flurries in Seoul. Sun 20 Dec has ~24% light snow in Seoul. Everything else is dry but cold (Seoul lows to -4°C on 19-21 Dec, Busan -2.6°C on 18-19 Dec). Forecasts this far out shift, so treat this as a toggle, not a prediction."
+    },
+    "days": [
+      {
+        "day": 1,
+        "id": "d1",
+        "date": "2026-12-13",
+        "rain_risk": "low",
+        "summary": "Dry-ish arrival night (Seoul 13%, about 0 to 6°C). Nothing to swap: the whole evening is indoors or door-to-door by train and taxi.",
+        "note": "Same as the main plan. If it is wet, take a taxi from Seoul Station straight to the hanok door, and eat Tosokchon's indoor hanok-style rooms or the fried chicken places (all roofed).",
+        "stops": [
+          {
+            "time": "18:10",
+            "emoji": "✈️",
+            "place": "Land at Incheon, Terminal 2 (KE648)",
+            "type": "flight",
+            "description": "Get your bags. Buy a T-money or WOWPASS card and pick up your SIM before you leave the airport. Korean Air uses Terminal 2.",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "Booked",
+            "booking_note": "KE648 SIN 10:30 → ICN 18:10. Party of 2. 1 checked bag each.",
+            "photos": []
+          },
+          {
+            "time": "19:15",
+            "emoji": "🚆",
+            "place": "AREX Express to Seoul Station",
+            "type": "transport",
+            "description": "Non-stop Express from T2 to Seoul Station, assigned seat. Buy at the AREX counter or machine (or app). All-stop is cheaper but slower.",
+            "restaurant": null,
+            "cost_text": "₩13,000 (S$12.54) adult Express",
+            "cost_krw": {
+              "min": 13000,
+              "max": 13000
+            },
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": "AREX official adult Express ₩13,000; 51 min T2→Seoul Station. Confirm on the day.",
+            "photos": []
+          },
+          {
+            "time": "20:15",
+            "emoji": "🚕",
+            "place": "Seoul Station → Seochon hanok",
+            "type": "transport",
+            "description": "With bags, take a taxi (Kakao T) to Seochon near Gyeongbokgung. Or Line 3 (orange) from Seoul Station to Gyeongbokgung, then a short walk or taxi into the lanes. Narrow alleys — taxi may drop you on Jahamun-ro. In rain, skip the subway and take the taxi.",
+            "restaurant": null,
+            "cost_text": "Taxi estimate ₩12,000–18,000 (S$11.57–S$17.36); or subway about ₩1,550 (S$1.49)",
+            "cost_krw": {
+              "min": 1550,
+              "max": 18000
+            },
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": "Taxi fare is an estimate; meter + traffic.",
+            "photos": []
+          },
+          {
+            "time": "20:45",
+            "emoji": "🏨",
+            "place": "Check in at Seochon hanok",
+            "type": "hotel",
+            "description": "Airbnb hanok in Seochon, near Gyeongbokgung Station on Line 3. Official check-in is 16:00; you arrive after that from the flight.",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "Booked",
+            "booking_note": "Check-in 16:00 / check-out 12:00. 13–16 Dec (3 nights). Address is in your Airbnb booking (not shown here).",
+            "photos": []
+          },
+          {
+            "time": "20:45–22:30",
+            "emoji": "🍗",
+            "place": "Ginseng chicken soup & Korean fried chicken (Seochon / Myeongdong)",
+            "type": "meal",
+            "description": "First-night comfort food right near your hanok. If you drop bags by ~20:30, walk straight to Tosokchon Samgyetang (토속촌삼계탕, open Sun until 22:00) for ginseng chicken soup—much quieter than Monday lunch. For Korean fried chicken afterwards (or if your flight lands late), walk to Mirak Chicken Hof (미락치킨호프) on Jahamun-ro in Seochon (open Sun until 02:00), or take a 10–15 min taxi to Kkanbu Chicken Myeongdong (until 00:00) or BBQ Chicken Myeongdong Star (until 01:30). Tosokchon and the chicken places are all indoors; Mirak Chicken Hof is a 2-minute walk if it is wet.",
+            "restaurant": "Tosokchon Samgyetang (토속촌삼계탕) · Mirak Chicken Hof (미락치킨호프) / Kkanbu Chicken Myeongdong",
+            "cost_text": "Samgyetang ₩20,000 (S$19.29)/bowl; fried chicken ₩20,000–25,000 (S$19.29–S$24.11) to share",
+            "cost_krw": {
+              "min": 20000,
+              "max": 45000
+            },
+            "vs_singapore": "samgyetang is similar to SG herbal chicken soup; fried chicken is cheaper than SG S$30–40",
+            "booking_status": "No booking needed",
+            "booking_note": "Tosokchon closes 22:00 on Sun (aim to arrive by 20:30–20:45; if delayed past 21:00, move it to Day 2 lunch). Mirak Chicken Hof open until 02:00; Kkanbu Myeongdong until 00:00; BBQ Star until 01:30.",
+            "photos": []
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "id": "d2",
+        "date": "2026-12-14",
+        "rain_risk": "low",
+        "summary": "Dry-ish (Seoul 16%, 2–8°C). Wet version swaps the open-air palace and Naksan night walk for two free national museums, a bookstore and DDP, while the 14:00 haircut stays.",
+        "note": "Monday: Sejong Story (under Gwanghwamun Sq) is CLOSED Mondays, so skipped. National Folk Museum and National Palace Museum are open Mondays (Palace Museum closes only on the last Monday of each month, which is 28 Dec). The museums sit in the Gyeongbokgung grounds, so check at the gate whether the ₩3,000 palace ticket is needed to reach them. Gwangjang market is mostly covered, but bring an umbrella for the walk between stalls.",
+        "stops": [
+          {
+            "time": "10:00–12:00",
+            "emoji": "🏛️",
+            "place": "National Folk Museum + National Palace Museum (Gyeongbokgung grounds)",
+            "type": "activity",
+            "description": "Two free indoor museums, a few minutes' walk from your hanok. Folk Museum: how Koreans lived, seasons and festivals. Palace Museum: royal thrones, seals and court costumes. Hanbok rental is skipped on the wet version (long skirts and mud do not mix). Keep the hanbok for a dry day if the forecast changes.",
+            "restaurant": null,
+            "cost_text": "Free general admission (special exhibits extra); palace gate ticket ₩3,000 (S$2.89) if required",
+            "cost_krw": {
+              "min": 0,
+              "max": 3000
+            },
+            "vs_singapore": "A comparable national museum in Singapore (National Museum) is about S$15 for foreigners",
+            "booking_status": "No booking needed",
+            "booking_note": "Mon 14 Dec: Folk Museum 09:00–17:00 (Nov–Feb), Palace Museum 09:30–17:30; both open Mondays. Confirm gate access on the day.",
+            "photos": []
+          },
+          {
+            "time": "12:30–13:45",
+            "emoji": "🍲",
+            "place": "Lunch in Seochon (Tongin Market area)",
+            "type": "meal",
+            "description": "Return the hanbok, then walk back into Seochon for lunch near Tongin Market, a few minutes from the salon. If you missed Tosokchon Samgyetang on arrival night, do it here—head over around 11:30 or call 02-737-7444 to beat the lunch queue before your 14:00 haircut. Indoor restaurant; Tosokchon is already done on Sunday, so try a bibimbap or mandu place off Jahamun-ro.",
+            "restaurant": "TBD (near the palace)",
+            "cost_text": "Bibimbap ₩12,000 (S$11.57) (Seoul average)",
+            "cost_krw": {
+              "min": 12000,
+              "max": 12000
+            },
+            "vs_singapore": "23% pricier than SG bibimbap S$6.90–11.90",
+            "booking_status": "No booking needed",
+            "booking_note": null,
+            "photos": []
+          },
+          {
+            "time": "14:00–16:30",
+            "emoji": "💇‍♂️",
+            "place": "Haircut at Bellarsi The Blue, Seochon",
+            "type": "activity",
+            "description": "Both of you: men's cut, down perm and men's colour (dark chocolate brown, no bleach). Show the reference photo and say: 투블럭, 가르마, 다운펌, 다크 브라운.",
+            "restaurant": null,
+            "cost_text": "About ₩165,000–187,000 (S$159.11–S$180.33) per person, as quoted on the booking page",
+            "cost_krw": {
+              "min": 165000,
+              "max": 187000
+            },
+            "vs_singapore": "Similar cut, down perm and colour in Singapore: about S$218–278 at a neighbourhood salon, S$230 at ProTrim, about S$397 at J. Seoul",
+            "booking_status": "Booked",
+            "booking_note": "14:00, Mon 14 Dec, requested on Bellarsi's site. Keep the confirmation email.",
+            "photos": []
+          },
+          {
+            "time": "16:45–17:45",
+            "emoji": "📚",
+            "place": "Kyobo Book Centre, Gwanghwamun (replaces Gwanghwamun Square)",
+            "type": "activity",
+            "description": "Korea's flagship bookstore with a big stationery and gadget floor (B1), a good place to hunt for Chiikawa/Sanrio stationery, photo books and camera straps while it rains. Sit in the café afterwards. Sejong Story underground is closed on Mondays.",
+            "restaurant": null,
+            "cost_text": "Free to browse; a café drink about ₩6,500 (S$6.27)",
+            "cost_krw": {
+              "min": 0,
+              "max": 6500
+            },
+            "vs_singapore": "Cafe drink about S$6–8 in a Singapore bookstore café",
+            "booking_status": "No booking needed",
+            "booking_note": "Hours not re-checked; usually open late (about 22:00).",
+            "photos": []
+          },
+          {
+            "time": "17:45–19:00",
+            "emoji": "🏢",
+            "place": "Dongdaemun Design Plaza (DDP) (replaces Cheonggyecheon lanterns)",
+            "type": "activity",
+            "description": "Zaha Hadid's building has indoor exhibitions, design shops and photogenic curves; the free exhibitions are the rainy-day pick. Last entry 19:00. You can still see the lanterns on a dry evening.",
+            "restaurant": null,
+            "cost_text": "Free exhibitions; ticketed shows ₩23,000 (S$22.18)",
+            "cost_krw": {
+              "min": 0,
+              "max": 23000
+            },
+            "vs_singapore": "Singapore's ArtScience Museum exhibitions are typically S$20–35",
+            "booking_status": "No booking needed",
+            "booking_note": "Indoor spaces 10:00–20:00 daily, last entry 19:00. Baby Shark exhibit ends 19 Dec.",
+            "photos": []
+          },
+          {
+            "time": "19:30–21:00",
+            "emoji": "🥞",
+            "place": "Gwangjang Market dinner",
+            "type": "meal",
+            "description": "Bring cash. Try the mung bean pancake and mayak gimbap. Covered market, just 10 minutes from DDP. Bring an umbrella for the open lanes.",
+            "restaurant": "Gwangjang Market stalls (bindaetteok, mayak gimbap; friend's picks incl. Buchon Yukhoe)",
+            "cost_text": "Gimbap ₩2,000–5,000 (S$1.93–4.82)",
+            "cost_krw": {
+              "min": 2000,
+              "max": 5000
+            },
+            "vs_singapore": "56% cheaper than SG gimbap S$4.90–10.50",
+            "booking_status": "No booking needed",
+            "booking_note": "Bring cash",
+            "photos": []
+          },
+          {
+            "time": "21:00–22:00",
+            "emoji": "🛍️",
+            "place": "Optional: Dongdaemun fashion malls, then taxi home (replaces Naksan night walk)",
+            "type": "activity",
+            "description": "Doota and the Dongdaemun fashion malls stay open late and are fully indoors. Or call it a night and taxi home after dinner, relaxed.",
+            "restaurant": null,
+            "cost_text": "Free to browse",
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": "Optional.",
+            "photos": []
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "id": "d3",
+        "date": "2026-12-15",
+        "rain_risk": "low",
+        "summary": "Dry-ish (Seoul 16%, 3–7°C). Wet version: National Museum of Korea, then the Yongsan I'Park Mall with the Chiikawa Shop, then indoor Insadong. No Bukchon alleys or Bugak Skyway.",
+        "note": "Tuesday: Gyeongbokgung is closed (not in the wet plan anyway). Tongin coin lunchbox is closed Tuesdays, so breakfast at Tongin is bakery/tteok only. The Yongsan Chiikawa Shop is walk-in today, but from 18 Dec to 25 Dec it becomes Naver-booking-only (reservations open 14 Dec, 3pm). Do Yongsan today rather than on 19–21 Dec. Subway Seochon → Ichon is about 30–35 minutes (Line 3 to Chungmuro, then Line 4).",
+        "stops": [
+          {
+            "time": "9:30–10:30",
+            "emoji": "🥐",
+            "place": "Tongin Traditional Market breakfast",
+            "type": "meal",
+            "description": "Leafy Seochon market near the hanok. Oil bread, hotteok, kimbap, or a simple sit-down breakfast. Cash helps. Covered market; fine in the rain.",
+            "restaurant": "Tongin Market stalls",
+            "cost_text": "About ₩5,000–12,000 (S$4.82–S$11.57) pp estimate",
+            "cost_krw": {
+              "min": 5000,
+              "max": 12000
+            },
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": "Price range is an estimate from typical market snacks; not a quoted menu.",
+            "photos": []
+          },
+          {
+            "time": "10:45–13:45",
+            "emoji": "🏛️",
+            "place": "National Museum of Korea (replaces Changdeokgung)",
+            "type": "activity",
+            "description": "Korea's biggest museum and fully indoor: the Silla gold crown, celadon, Buddhist art, plus a big museum shop and café. You can drift through the best 2–3 halls at a relaxed pace. Ichon Station exit leads straight inside.",
+            "restaurant": null,
+            "cost_text": "Free (permanent galleries); special exhibitions extra",
+            "cost_krw": {
+              "min": 0,
+              "max": 15000
+            },
+            "vs_singapore": "Singapore's National Museum is about S$15–18 for non-residents",
+            "booking_status": "No booking needed",
+            "booking_note": "Tue 15 Dec: 09:30–17:30, last entry 17:00. Closed 1 Jan, Lunar New Year, Chuseok only.",
+            "photos": []
+          },
+          {
+            "time": "14:00–15:00",
+            "emoji": "🍜",
+            "place": "Lunch at I'Park Mall, Yongsan",
+            "type": "meal",
+            "description": "Roofed food floors with Korean, Japanese and cafés. Easy and warm after the museum (one stop on the Gyeongui-Jungang Line or a short taxi).",
+            "restaurant": "I'Park Mall food floors (pick on the day)",
+            "cost_text": "About ₩10,000 (S$9.64)–₩18,000 (S$17.36) pp estimate",
+            "cost_krw": {
+              "min": 10000,
+              "max": 18000
+            },
+            "vs_singapore": "Similar to a Singapore mall food court meal (about S$8–14), a bit more filling",
+            "booking_status": "No booking needed",
+            "booking_note": "Open late; no booking.",
+            "photos": []
+          },
+          {
+            "time": "15:00–17:00",
+            "emoji": "🐹",
+            "place": "Chiikawa Shop + I'Park Mall + Yongsan Electronics Market",
+            "type": "activity",
+            "description": "Permanent official Chiikawa Shop (Living Park 3F, Dopamine Station), open 10:30–22:00. Walk-in today. Also browse the I'Park Mall camera, gaming and POP MART floors and the adjoining Yongsan Electronics Market for tech gear.",
+            "restaurant": null,
+            "cost_text": "Free to browse; merch about ₩5,000 (S$4.82)–₩30,000 (S$28.93) per item",
+            "cost_krw": {
+              "min": 0,
+              "max": 30000
+            },
+            "vs_singapore": "Chiikawa merch in Singapore usually sells at a mark-up of about S$10–20 per item",
+            "booking_status": "No booking needed",
+            "booking_note": "From 18 Dec the shop is Naver-booking-only; today should be walk-in. Verify queue on arrival.",
+            "photos": []
+          },
+          {
+            "time": "17:30–19:00",
+            "emoji": "🛍️",
+            "place": "Insadong Ssamziegil and indoor craft shops (replaces Bukchon / Ikseon-dong)",
+            "type": "activity",
+            "description": "Ssamziegil is a spiral indoor mall of craft and stationery shops, covered from the weather. Add a warm traditional tea house in Insadong. Ikseon-dong's tiny hanok cafés are the one-stop optional extra if you want them, but the lanes are open-air.",
+            "restaurant": null,
+            "cost_text": "Traditional tea ₩8,000 (S$7.71)–₩10,000 (S$9.64); shopping optional",
+            "cost_krw": {
+              "min": 8000,
+              "max": 10000
+            },
+            "vs_singapore": "A Singapore tea house cup is about S$6–10, similar",
+            "booking_status": "No booking needed",
+            "booking_note": "Shops typically 10:30–20:00.",
+            "photos": []
+          },
+          {
+            "time": "19:00",
+            "emoji": "🥩",
+            "place": "Dinner in Jongno / Seochon",
+            "type": "meal",
+            "description": "Korean BBQ or a quiet Seochon restaurant. Pack in the evening — tomorrow you check out at 12:00 and take the KTX to Busan. Pick an indoor BBQ or stew restaurant.",
+            "restaurant": "TBD",
+            "cost_text": "BBQ often ₩30,000–50,000 (S$28.93–S$48.22) pp estimate",
+            "cost_krw": {
+              "min": 30000,
+              "max": 50000
+            },
+            "vs_singapore": null,
+            "booking_status": "TBD",
+            "booking_note": "Restaurant not chosen. Cost is a typical estimate, not a quote.",
+            "photos": []
+          },
+          {
+            "time": "20:30–21:30",
+            "emoji": "☕",
+            "place": "Hanok café or cozy bar near your Seochon hanok (replaces Bugak Skyway)",
+            "type": "activity",
+            "description": "Bugak Skyway is a cold, windy, outdoor viewpoint and often closes in wet or icy conditions. Wind down in a warm Seochon café or tea bar a short walk from your hanok instead.",
+            "restaurant": null,
+            "cost_text": "About ₩6,000 (S$5.79)–₩9,000 (S$8.68) a drink",
+            "cost_krw": {
+              "min": 6000,
+              "max": 9000
+            },
+            "vs_singapore": "Roughly the same as a Singapore café (S$6–9)",
+            "booking_status": "No booking needed",
+            "booking_note": "Optional.",
+            "photos": []
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "id": "d4",
+        "date": "2026-12-16",
+        "rain_risk": "high",
+        "summary": "WETTEST DAY. Seoul 96% rain (~11 mm, 4–5°C) in the morning, Busan 90% (~7 mm) when you arrive. Keep everything door-to-door by taxi, then Arte Museum Busan instead of the hilltop village, and an indoor seafood dinner.",
+        "note": "Take taxis Seochon → Seoul Station and Busan Station → Yeongdo, not buses. Carry a compact umbrella and a waterproof layer. Huinnyeoul Culture Village is a cliff-edge outdoor walk and slippery in rain; skip it and do it only on a dry day. Arte Museum Busan is on Yeongdo itself, so you stay near your stay.",
+        "stops": [
+          {
+            "time": "10:30",
+            "emoji": "🧳",
+            "place": "Check out Seochon hanok (by 12:00)",
+            "type": "hotel",
+            "description": "Check out by 12:00. Keep bags with you for the KTX.",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "Booked",
+            "booking_note": "Checkout 12:00.",
+            "photos": []
+          },
+          {
+            "time": "11:00",
+            "emoji": "🚇",
+            "place": "Seochon → Seoul Station",
+            "type": "transport",
+            "description": "Taxi with bags is easiest. Or walk to Gyeongbokgung Stn → Line 3 to Seoul Station. Taxi, not subway, in heavy rain.",
+            "restaurant": null,
+            "cost_text": "Taxi estimate ₩12,000–18,000; subway ~₩1,550 (S$1.49)",
+            "cost_krw": {
+              "min": 1550,
+              "max": 18000
+            },
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": "Taxi estimate.",
+            "photos": []
+          },
+          {
+            "time": "12:00",
+            "emoji": "🚄",
+            "place": "KTX Seoul → Busan",
+            "type": "transport",
+            "description": "Aim for a midday departure so you reach Busan Station ~14:30–15:00 and still make the 15:00 Yeongdo check-in. Fastest trains about 2 h 18 min; typical 2 h 30–50 min. Book Korail+ / korail.com. Book the KTX if you have not; wet days fill up.",
+            "restaurant": null,
+            "cost_text": "₩54,400 (S$52.46) pp standard adult (reference fare from 1 Sep 2026)",
+            "cost_krw": {
+              "min": 54400,
+              "max": 54400
+            },
+            "vs_singapore": null,
+            "booking_status": "Needs booking",
+            "booking_note": "KTX Seoul–Busan reference ₩54,400 since 1 Sep 2026 (Korail). Pick a specific train nearer the date.",
+            "photos": []
+          },
+          {
+            "time": "15:00",
+            "emoji": "🚕",
+            "place": "Busan Station → Yeongdo check-in",
+            "type": "hotel",
+            "description": "Kakao T is easiest with bags: about 5 km across Yeongdo Bridge to Cheonghak-dong, Yeongdo. Typically 15–20 min in traffic (sometimes ~10 min in light traffic); estimate ₩10,000–18,000 (S$9.64–S$17.36). Bus option: city bus 88 or 101 toward Taejongdae from Busan Station (Yeongdo-gu Office also lists 88-1); get off at Cheonghak Market or Yeongdo-gu Office, then a short walk; about 15–25 min; adult ₩1,550 card / ₩1,700 cash (S$1.49 / S$1.64). Confirm the stop on Kakao Map. Yeongdo has no subway. Check-in from 15:00; self check-in (host sends a door code). Taxi from Busan Station; you arrive in the rain.",
+            "restaurant": null,
+            "cost_text": "Taxi estimate ₩10,000–18,000 (S$9.64–S$17.36); bus ₩1,550 card / ₩1,700 cash (S$1.49 / S$1.64)",
+            "cost_krw": {
+              "min": 1550,
+              "max": 18000
+            },
+            "vs_singapore": null,
+            "booking_status": "Booked",
+            "booking_note": "Airbnb in Cheonghak-dong, Yeongdo-gu. Public itinerary shows neighbourhood only (no building, street number, or unit). Check-in 15:00 / check-out 11:00, self check-in (door code from the host). 16–19 Dec (3 nights).",
+            "photos": []
+          },
+          {
+            "time": "16:15–18:00",
+            "emoji": "🎨",
+            "place": "Arte Museum Busan, Yeongdo (replaces Huinnyeoul Culture Village)",
+            "type": "activity",
+            "description": "Immersive media-art rooms (flowers, waves, lanterns) that photograph beautifully and are fully indoor. It sits on Yeongdo's Haeyang-ro, a short taxi from your neighbourhood, with a café inside. A good photography and videography stop.",
+            "restaurant": null,
+            "cost_text": "₩19,000 (S$18.32) adult weekday ticket",
+            "cost_krw": {
+              "min": 19000,
+              "max": 19000
+            },
+            "vs_singapore": "Similar immersive shows in Singapore (ArtScience Museum, teamLab-style) run about S$28–40",
+            "booking_status": "Optional – book online",
+            "booking_note": "Open daily 10:00–20:00, last entry 19:00. Naver booking available. Wed 16 Dec weekday price.",
+            "photos": []
+          },
+          {
+            "time": "18:30–20:00",
+            "emoji": "🐟",
+            "place": "Dinner at Jagalchi Market building (2nd-floor indoor sit-down restaurants)",
+            "type": "meal",
+            "description": "Choose a roofed 2nd-floor raw-fish or grilled-fish restaurant inside the Jagalchi building instead of outdoor stalls. If the market is too far in the rain, taxi to a Nampo / Yeongdo restaurant.",
+            "restaurant": "Jagalchi building 2F sit-down restaurants",
+            "cost_text": "Raw fish meal ₩30,000 (S$28.93)–₩50,000 (S$48.22) per person",
+            "cost_krw": {
+              "min": 30000,
+              "max": 50000
+            },
+            "vs_singapore": "A comparable sashimi set in Singapore is about S$35–60 pp",
+            "booking_status": "No booking needed",
+            "booking_note": "Heavy rain may thin out outdoor stalls; the indoor 2F restaurants stay open.",
+            "photos": []
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "id": "d5",
+        "date": "2026-12-17",
+        "rain_risk": "high",
+        "summary": "Wet Busan day (84% rain, ~3 mm, 4–12°C). Swap the cliff walk at Taejongdae and the open-air hill village of Gamcheon for the National Maritime Museum, Lotte Gwangbok and covered Nampo.",
+        "note": "Thursday: all indoor options are open. Gwangbok Underground Shopping Center is open 10:00–22:00 (closed 2nd Tuesday of the month only). Gamcheon's alleys are steep and slippery in rain, so I'd do it only on a dry day. If it clears in the afternoon, Taejongdae is still the stronger view.",
+        "stops": [
+          {
+            "time": "10:00–12:00",
+            "emoji": "🚢",
+            "place": "National Maritime Museum of Korea, Yeongdo (replaces Taejongdae Park)",
+            "type": "activity",
+            "description": "A large, modern indoor museum on Yeongdo with ships, ocean exhibits and a café, only a short taxi from your stay. A good relaxed morning and a dry replacement for the Taejongdae cliffs.",
+            "restaurant": null,
+            "cost_text": "General admission low or free (confirm on the day)",
+            "cost_krw": {
+              "min": 0,
+              "max": 5000
+            },
+            "vs_singapore": "Roughly the same as Singapore's maritime museums (about S$8–10)",
+            "booking_status": "No booking needed",
+            "booking_note": "Closed Mondays; Thu 17 Dec open Tue–Fri 09:00–18:00, last entry 17:30.",
+            "photos": []
+          },
+          {
+            "time": "12:30",
+            "emoji": "🍲",
+            "place": "Lunch on Yeongdo or Nampo",
+            "type": "meal",
+            "description": "Seafood or a simple Korean lunch. If heading toward Gamcheon next, eat near Nampo after crossing the bridge. Indoor café or restaurant on Yeongdo or Nampo.",
+            "restaurant": "TBD",
+            "cost_text": "About ₩12,000–25,000 (S$11.57–S$24.11) pp estimate",
+            "cost_krw": {
+              "min": 12000,
+              "max": 25000
+            },
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": "Estimate.",
+            "photos": []
+          },
+          {
+            "time": "14:00–16:30",
+            "emoji": "🏬",
+            "place": "Lotte Department Store Gwangbok + Gwangbok Underground Shopping Center (replaces Gamcheon)",
+            "type": "activity",
+            "description": "Warm, fully indoor shopping on the Gwangbok street and the connected underground arcade. Browse fashion, gifts and beauty, with a rooftop-style café break.",
+            "restaurant": null,
+            "cost_text": "Free to browse",
+            "cost_krw": null,
+            "vs_singapore": "Prices similar to Singapore department stores",
+            "booking_status": "No booking needed",
+            "booking_note": "Dept store 10:30–20:00 weekdays; underground arcade 10:00–22:00.",
+            "photos": []
+          },
+          {
+            "time": "16:30–18:30",
+            "emoji": "🛍️",
+            "place": "Nampo · BIFF Square · Gukje Market (covered lanes)",
+            "type": "activity",
+            "description": "Gukje Market and the Nampo food lanes are partly covered; grab seed hotteok and tteokbokki under the arcades. Keep this short if rain is heavy.",
+            "restaurant": null,
+            "cost_text": "Seed hotteok ₩2,000 (S$1.93); snacks ₩2,000 (S$1.93)–₩6,000 (S$5.79)",
+            "cost_krw": {
+              "min": 2000,
+              "max": 6000
+            },
+            "vs_singapore": "A Singapore street-snack stall is around S$3–6",
+            "booking_status": "No booking needed",
+            "booking_note": "Take umbrella for open streets.",
+            "photos": []
+          },
+          {
+            "time": "19:30",
+            "emoji": "🍜",
+            "place": "Dinner near Nampo, taxi home to Yeongdo",
+            "type": "meal",
+            "description": "Dinner around Nampo/Jagalchi after Busan Tower, then Kakao T back across Yeongdo Bridge to Cheonghak-dong. Alternative night view instead of (or after) the tower: Hwangnyeongsan by taxi for the best city-wide lights (~30–40 min from Nampo; estimate ₩15,000–25,000). Taxi to a restaurant under cover; skip Busan Tower (open-air, windy, foggy in rain).",
+            "restaurant": "TBD Nampo",
+            "cost_text": "Meal estimate ₩15,000–35,000 (S$14.46–S$33.75) pp",
+            "cost_krw": {
+              "min": 15000,
+              "max": 35000
+            },
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": "Estimate.",
+            "photos": []
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "id": "d6",
+        "date": "2026-12-18",
+        "rain_risk": "low",
+        "summary": "Dry but cold (Busan 0% rain, -3 to 8°C). The indoor version trades the temple and sky capsule for Busan Museum of Art, Shinsegae Centum City and Spa Land, so the whole day is warm.",
+        "note": "Friday: all open. Haedong Yonggungsa and Blueline Park are windy and cold; Blueline's sky capsule can pause in bad weather. Spa Land is 08:00–23:00, last admission 22:00, with a 4-hour limit per entry. The Shinsegae Centum City department store opens 10:30.",
+        "stops": [
+          {
+            "time": "10:30–12:30",
+            "emoji": "🖼️",
+            "place": "Busan Museum of Art (replaces Haedong Yonggungsa)",
+            "type": "activity",
+            "description": "A modern art museum in Haeundae by the BEXCO / Centum area. Indoor, peaceful, and an easy start. Taxi or subway from Yeongdo is about 40–50 minutes, so leave by 09:45.",
+            "restaurant": null,
+            "cost_text": "Low-cost or free general admission (confirm)",
+            "cost_krw": {
+              "min": 0,
+              "max": 5000
+            },
+            "vs_singapore": "Similar to Singapore's smaller galleries (S$0–15)",
+            "booking_status": "No booking needed",
+            "booking_note": "Closed Mondays; Fri is open 10:00–18:00.",
+            "photos": []
+          },
+          {
+            "time": "12:45–13:45",
+            "emoji": "🍜",
+            "place": "Lunch around Centum City / BEXCO",
+            "type": "meal",
+            "description": "Pick a restaurant in Shinsegae Centum City or the Centum area, all under cover.",
+            "restaurant": "Shinsegae Centum City food floors",
+            "cost_text": "About ₩12,000 (S$11.57)–₩25,000 (S$24.11) pp",
+            "cost_krw": {
+              "min": 12000,
+              "max": 25000
+            },
+            "vs_singapore": "Similar to a Singapore mall lunch (S$12–25)",
+            "booking_status": "No booking needed",
+            "booking_note": "No booking.",
+            "photos": []
+          },
+          {
+            "time": "14:00–16:30",
+            "emoji": "🛍️",
+            "place": "Shinsegae Centum City department store",
+            "type": "activity",
+            "description": "The world's largest department store: shops, a bookshop, an ice rink and a cinema. Perfect for gadgets, shoes and bags. Opens 10:30; closes 20:00 Mon–Thu, 20:30 Fri–Sun.",
+            "restaurant": null,
+            "cost_text": "Free to browse",
+            "cost_krw": null,
+            "vs_singapore": "Brand prices similar to Singapore; Korean labels are cheaper",
+            "booking_status": "No booking needed",
+            "booking_note": "Fri hours 10:30–20:30.",
+            "photos": []
+          },
+          {
+            "time": "16:30–19:30",
+            "emoji": "♨️",
+            "place": "Spa Land, Shinsegae Centum City",
+            "type": "activity",
+            "description": "The best rainy or cold-day plan in Busan: indoor onsen-style pools, saunas and jjimjilbang rooms. 4-hour limit per entry. Doing it after the shops lets you finish warm.",
+            "restaurant": null,
+            "cost_text": "₩26,000 (S$25.07)",
+            "cost_krw": {
+              "min": 26000,
+              "max": 26000
+            },
+            "vs_singapore": "Singapore has no true equivalent; a premium spa session is typically S$60+",
+            "booking_status": "No booking needed",
+            "booking_note": "Open 08:00–23:00, last admission 22:00.",
+            "photos": []
+          },
+          {
+            "time": "19:45–21:00",
+            "emoji": "🌉",
+            "place": "Dinner and a window-seat café with Gwangan Bridge view (Gwangalli)",
+            "type": "meal",
+            "description": "Choose a café or restaurant on the upper floors facing the bridge instead of walking the beach. The bridge lights come on at dusk.",
+            "restaurant": "Gwangalli upper-floor café/restaurant",
+            "cost_text": "Café drink ₩6,500 (S$6.27)–₩8,500 (S$8.20); dinner ₩15,000 (S$14.46)–₩35,000 (S$33.75)",
+            "cost_krw": {
+              "min": 6500,
+              "max": 35000
+            },
+            "vs_singapore": "A Singapore waterfront dinner with a view is about S$25–50",
+            "booking_status": "No booking needed",
+            "booking_note": "No booking, but window seats fill after dark.",
+            "photos": []
+          },
+          {
+            "time": "21:15",
+            "emoji": "🚕",
+            "place": "Taxi (or subway+taxi) back to Yeongdo",
+            "type": "transport",
+            "description": "Kakao T from Gwangalli back to Cheonghak-dong (longer ride, ~35–50 min; estimate ₩25,000–35,000), or Line 2 toward Seomyeon/Nampo then taxi across Yeongdo Bridge. Taxi from Gwangalli.",
+            "restaurant": null,
+            "cost_text": "Subway+taxi estimate ₩10,000–18,000; direct taxi higher (estimate ₩25,000–40,000)",
+            "cost_krw": {
+              "min": 10000,
+              "max": 40000
+            },
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": "Fares are estimates.",
+            "photos": []
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "id": "d7",
+        "date": "2026-12-19",
+        "rain_risk": "medium",
+        "summary": "Busan morning 59% rain (~9 mm) for checkout and the KTX, then Seoul flurries (-4 to 2°C). Take a taxi to the station; the afternoon is already indoors. Seoullo 7017 night stroll becomes a warm Myeongdong / Shinsegae evening.",
+        "note": "Sat 19 Dec: the Seoullo skygarden is open-air and icy, so skipped. Keep the Lotte Department Store perk. Yongsan Chiikawa Shop is Naver-booking-only now (booking opens 14 Dec at 3pm), so only plan it if you reserve.",
+        "stops": [
+          {
+            "time": "10:00",
+            "emoji": "🧳",
+            "place": "Check out Yeongdo stay (by 11:00)",
+            "type": "hotel",
+            "description": "Checkout by 11:00. Kakao T to Busan Station with bags is easiest; bus 88/101 is the cheaper option.",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "Booked",
+            "booking_note": "Checkout 11:00.",
+            "photos": []
+          },
+          {
+            "time": "10:30",
+            "emoji": "🚕",
+            "place": "Yeongdo → Busan Station",
+            "type": "transport",
+            "description": "Kakao T typically 15–20 min (sometimes ~10 min in light traffic); estimate ₩10,000–18,000 (S$9.64–S$17.36). Bus option in reverse: Cheonghak Market or Yeongdo-gu Office, bus 88 or 101 (or 88-1) toward Busan Station (not Taejongdae); about 15–25 min; ₩1,550 card / ₩1,700 cash. Confirm direction on Kakao Map. Allow a buffer before the KTX. Taxi, not bus, in the rain.",
+            "restaurant": null,
+            "cost_text": "Taxi estimate ₩10,000–18,000 (S$9.64–S$17.36); bus ₩1,550 card / ₩1,700 cash (S$1.49 / S$1.64)",
+            "cost_krw": {
+              "min": 1550,
+              "max": 18000
+            },
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": "Taxi estimate.",
+            "photos": []
+          },
+          {
+            "time": "11:30",
+            "emoji": "🚄",
+            "place": "KTX Busan → Seoul",
+            "type": "transport",
+            "description": "Late-morning KTX so you arrive Seoul Station early afternoon. Check-in at Chungmuro is only at 16:00, so there is a relaxed gap for luggage storage and a light Myeongdong afternoon. ~2.5 h.",
+            "restaurant": null,
+            "cost_text": "₩54,400 (S$52.46) pp standard adult reference",
+            "cost_krw": {
+              "min": 54400,
+              "max": 54400
+            },
+            "vs_singapore": null,
+            "booking_status": "Needs booking",
+            "booking_note": "Same Korail reference fare as outbound. Book a specific train.",
+            "photos": []
+          },
+          {
+            "time": "14:30",
+            "emoji": "🚄",
+            "place": "Arrive Seoul Station — bags, then Chungmuro",
+            "type": "transport",
+            "description": "Check-in is 16:00, so leave bags first. At Seoul Station: staffed T-Luggage on B1 near Exit 1 (typically 09:00–22:00, Seoul Metropolitan Government / operator) or coin lockers / T-Locker (05:00–24:00; weekend first 4 hours about ₩3,100–6,100 / S$2.99–S$5.88 for S/M/L — confirm the posted rate; T-money or card). There is also T-Luggage at Myeong-dong Station B1 near Exits 9–10 if you would rather wander Myeongdong bag-free. Then Line 4 from Seoul Station to Chungmuro — 3 stops (Hoehyeon, Myeongdong, Chungmuro), about 6–8 min, standard subway fare ~₩1,550 (S$1.49). Use Exit 7; the stay is a 3-minute walk (public notes: neighbourhood and station only). Or a short taxi, estimate ₩8,000–12,000 (S$7.71–S$11.57), about 10–15 min.",
+            "restaurant": null,
+            "cost_text": "Subway ~₩1,550 (S$1.49); taxi estimate ₩8,000–12,000 (S$7.71–S$11.57); lockers extra",
+            "cost_krw": {
+              "min": 1550,
+              "max": 12000
+            },
+            "vs_singapore": null,
+            "booking_status": "Booked",
+            "booking_note": "Myeongdong / Chungmuro Airbnb booked, 19–22 Dec. Check-in 16:00, check-out 11:00. Public site: 'Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)' only — no street address. Locker prices: confirm the board on the day.",
+            "photos": []
+          },
+          {
+            "time": "14:45–15:45",
+            "emoji": "🛍️",
+            "place": "LOTTE Department Store Myeongdong — Korean Air perk",
+            "type": "activity",
+            "description": "A short walk from the Chungmuro stay, and a relaxed way to use the gap before 16:00 check-in. Collect at the 1F Tax Refund Lounge next to Gucci; you get a LOTTE Tourist Membership Card. Perks: (a) an extra 7% shopping coupon on a single purchase of ₩300,000 or more (S$289) — some brands excluded; show the coupon before paying; (b) a ₩5,000 (S$4.82) food voucher for the Main Store Food Hall on spends of ₩20,000 or more (S$19.29); (c) a free OSULLOC matcha and milk soft-serve, redeemed at OSULLOC in the Main Building B1 Food Market. Korean Air international-passenger perk (non-Korean nationals only). The ticket must have been bought via the Korean Air website, app, service centre, or a regional office. Bring your foreign passport, your Korean Air boarding pass (keep the KE648 arrival boarding pass), and the Korean Air app. At the desk, complete the consent form and email verification. Valid until 31 Dec 2026 (KST). If this afternoon feels tight after the KTX, collect on Day 10 morning instead (backup) — you are still next door.",
+            "restaurant": null,
+            "cost_text": "Free to collect; shopping/food vouchers have spend thresholds",
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": "Valid until 31 Dec 2026 (KST). Desk: 1F Tax Refund Lounge, LOTTE Department Store Myeongdong Main Store, next to Gucci. Backup: Day 10 morning before leaving for ICN.",
+            "photos": []
+          },
+          {
+            "time": "16:00",
+            "emoji": "🏨",
+            "place": "Check in — Myeongdong / Chungmuro Airbnb",
+            "type": "hotel",
+            "description": "Check-in from 16:00. 3-minute walk from Chungmuro Station Exit 7 (Line 3/4). Public itinerary shows neighbourhood and station only (no street address).",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "Booked",
+            "booking_note": "Booked 19–22 Dec. Check-in 16:00 / check-out 11:00.",
+            "photos": []
+          },
+          {
+            "time": "17:30–19:00",
+            "emoji": "🎄",
+            "place": "Shinsegae Main Store (Hoehyeon) and Myeongdong Underground (replaces Seoullo 7017)",
+            "type": "activity",
+            "description": "Walk to the Shinsegae Main Store, which has a famous Christmas facade display and a food hall, and the connected underground passage. Warm and 10 minutes from your stay. Skip the open-air Seoullo night stroll in cold snow and ice.",
+            "restaurant": null,
+            "cost_text": "Free to browse",
+            "cost_krw": null,
+            "vs_singapore": "Similar to Orchard Road at Christmas, but without the crowds",
+            "booking_status": "No booking needed",
+            "booking_note": "Department store hours usually about 10:30–20:00.",
+            "photos": []
+          },
+          {
+            "time": "19:00",
+            "emoji": "🍜",
+            "place": "Dinner in Myeongdong",
+            "type": "meal",
+            "description": "Easy neighbourhood dinner a short walk from the stay. No need to cross town after the transfer day.",
+            "restaurant": "TBD (Myeongdong)",
+            "cost_text": "Estimate ₩15,000–35,000 (S$14.46–S$33.75) pp",
+            "cost_krw": {
+              "min": 15000,
+              "max": 35000
+            },
+            "vs_singapore": null,
+            "booking_status": "TBD",
+            "booking_note": "Pick a place near Myeongdong / Chungmuro on the day.",
+            "photos": []
+          }
+        ]
+      },
+      {
+        "day": 8,
+        "id": "d8",
+        "date": "2026-12-20",
+        "rain_risk": "low",
+        "summary": "Seoul about 24% light snow flurries, -3 to 3°C. Wet version keeps Seongsu's shops and Ramura (all indoor), then swaps Seoul Forest, Goto Mall and Namsan for Lotte World Aquarium and Seoul Sky.",
+        "note": "Sunday: everything open. Seongsu to Jamsil is about 15 minutes on Line 2. Seoul Sky opens 10:30 and closes 22:00 Sun–Thu; last entry one hour before. Goto Mall is dropped to keep the day relaxed; swap it back if you prefer shopping to the Aquarium.",
+        "stops": [
+          {
+            "time": "10:30–12:30",
+            "emoji": "🛍️",
+            "place": "Seongsu cafés and concept stores",
+            "type": "activity",
+            "description": "Olive Young N Seongsu, Musinsa and small Korean brands. Cafés and concept stores are indoors; hop between them by taxi.",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": null,
+            "photos": []
+          },
+          {
+            "time": "12:30",
+            "emoji": "🍜",
+            "place": "Lunch at Ramura (a friend's pick)",
+            "type": "meal",
+            "description": "Book on CatchTable first. Check the branch and hours.",
+            "restaurant": "Ramura",
+            "cost_text": "Kalguksu ₩10,038 (S$9.68) (Seoul average)",
+            "cost_krw": {
+              "min": 10038,
+              "max": 10038
+            },
+            "vs_singapore": "63% cheaper than Seorae kalguksu in SG S$25.90 before service and GST",
+            "booking_status": "Needs booking",
+            "booking_note": "Book on CatchTable; branch and hours not confirmed",
+            "photos": []
+          },
+          {
+            "time": "14:00–16:00",
+            "emoji": "🐠",
+            "place": "Lotte World Aquarium, Jamsil (replaces Seoul Forest)",
+            "type": "activity",
+            "description": "Large indoor aquarium inside Lotte World Mall with the long tunnel and shark tank. Warm and photogenic. It is 15 minutes from Seongsu on Line 2.",
+            "restaurant": null,
+            "cost_text": "₩37,000 (S$35.68) adult",
+            "cost_krw": {
+              "min": 37000,
+              "max": 37000
+            },
+            "vs_singapore": "S.E.A. Aquarium in Singapore is about S$40+ for adults",
+            "booking_status": "No booking needed",
+            "booking_note": "Sun: 10:00–22:00, last entry one hour before closing. Online tickets can be cheaper.",
+            "photos": []
+          },
+          {
+            "time": "16:15–18:30",
+            "emoji": "🌆",
+            "place": "Seoul Sky, Lotte World Tower at dusk (replaces Goto Mall and Namsan Tower)",
+            "type": "activity",
+            "description": "Indoor observatory on floors 117–123, with a sunset view of Seoul and the Han River. Better than the open-air Namsan cable car in snow and wind. Combined with the Aquarium costs less.",
+            "restaurant": null,
+            "cost_text": "₩33,000 (S$31.82); Aquarium + Sky combo ₩62,000 (S$59.79) (saves ₩8,000 (S$7.71))",
+            "cost_krw": {
+              "min": 33000,
+              "max": 62000
+            },
+            "vs_singapore": "Singapore Flyer is about S$40",
+            "booking_status": "No booking needed",
+            "booking_note": "Opens 10:30; Sun last entry 21:00. Visibility can be poor in snow, so check the day-of forecast.",
+            "photos": []
+          },
+          {
+            "time": "18:45–20:15",
+            "emoji": "🍖",
+            "place": "Korean BBQ dinner in Lotte World Mall / Jamsil (replaces dinner near Namsan)",
+            "type": "meal",
+            "description": "Eat BBQ at a restaurant in Lotte World Mall, then taxi or subway back to Myeongdong. Alternatively go back to Myeongdong and eat there if you prefer.",
+            "restaurant": "Lotte World Mall restaurants",
+            "cost_text": "Samgyeopsal 200 g ₩21,321 (S$20.56)",
+            "cost_krw": {
+              "min": 21321,
+              "max": 21321
+            },
+            "vs_singapore": "Singapore Korean BBQ is about S$25–40 pp",
+            "booking_status": "No booking needed",
+            "booking_note": "Book ahead on a weekend evening.",
+            "photos": []
+          }
+        ]
+      },
+      {
+        "day": 9,
+        "id": "d9",
+        "date": "2026-12-21",
+        "rain_risk": "low",
+        "summary": "Dry-ish Seoul (15%, -4 to 4°C). Almost all the day is indoors already; only the cold Yeouido sunset is swapped for more time at The Hyundai Seoul and IFC Mall.",
+        "note": "Monday: Sejong Story is closed Mondays. The Hyundai Seoul is open 10:30–20:00 Mon–Thu. Chiikawa Clinic popup at The Hyundai (5F) is reservation-only via PopcornD Play. Sounds Forest Christmas Village needs booking or an on-site waitlist. Noryangjin Fish Market is under a roof.",
+        "stops": [
+          {
+            "time": "11:30–12:45",
+            "emoji": "🥢",
+            "place": "Mangwon Market lunch",
+            "type": "meal",
+            "description": "Pork cutlet, tteokbokki and hotteok. A real local market. Market lanes are partly covered; bring an umbrella.",
+            "restaurant": "Mangwon Market (Basak Macha pork cutlet)",
+            "cost_text": "Tteokbokki ₩3,000–5,000 (S$2.89–4.82)",
+            "cost_krw": {
+              "min": 3000,
+              "max": 5000
+            },
+            "vs_singapore": "40% cheaper than SG tteokbokki S$5.90–6.90",
+            "booking_status": "No booking needed",
+            "booking_note": null,
+            "photos": []
+          },
+          {
+            "time": "13:00–14:15",
+            "emoji": "☕",
+            "place": "Yeonnam-dong cafés",
+            "type": "meal",
+            "description": "Walk the old railway park. Stop for a coffee. Pick indoor cafés rather than walking the lanes.",
+            "restaurant": "TBD (Yeonnam-dong café)",
+            "cost_text": "Starbucks latte ₩5,200 (S$5.01)",
+            "cost_krw": {
+              "min": 5200,
+              "max": 5200
+            },
+            "vs_singapore": "34% cheaper than Starbucks SG latte S$7.60",
+            "booking_status": "No booking needed",
+            "booking_note": null,
+            "photos": []
+          },
+          {
+            "time": "14:15–15:30",
+            "emoji": "👕",
+            "place": "Hongdae shops",
+            "type": "activity",
+            "description": "Indie fashion, vintage and stationery.",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": null,
+            "photos": []
+          },
+          {
+            "time": "15:45–19:00",
+            "emoji": "🏬",
+            "place": "The Hyundai Seoul + IFC Mall, Yeouido (replaces Yeouido Hangang sunset)",
+            "type": "activity",
+            "description": "The Hyundai Seoul has the Sounds Forest indoor garden, brand stores and a good food hall. If you booked a slot, do the Chiikawa Clinic popup on 5F. IFC Mall is a short walk for extra shops. Skip the freezing river sunset.",
+            "restaurant": null,
+            "cost_text": "Free to browse; café ₩6,500 (S$6.27)–₩9,000 (S$8.68)",
+            "cost_krw": {
+              "min": 0,
+              "max": 9000
+            },
+            "vs_singapore": "Similar to a Singapore mall café (S$6–9)",
+            "booking_status": "Optional – reserve popup",
+            "booking_note": "Chiikawa Clinic 100% reservation via PopcornD Play; Sounds Forest Christmas Village booking or waitlist. Mon hours 10:30–20:00.",
+            "photos": []
+          },
+          {
+            "time": "18:15–19:45",
+            "emoji": "🐟",
+            "place": "Noryangjin Fish Market sashimi dinner",
+            "type": "meal",
+            "description": "Pick a fish on the 1F/2F sales floor and agree the price first. The stall slices it and sends it to a 2F restaurant, where you pay a table charge per person. Add the spicy fish stew (maeuntang) from the leftover bones. Indoor market building; taxi from Yeouido is about 15 minutes.",
+            "restaurant": "Noryangjin Fisheries Wholesale Market: buy on 1F/2F, eat at a 2F restaurant (choose on the day)",
+            "cost_text": "Sashimi about ₩65,000 (S$62.68) for 450 g (reported, varies) + table charge ₩5,000 (S$4.82) pp (₩6,000 (S$5.79) without stew) + stew ₩10,000 (S$9.64) for 2",
+            "cost_krw": {
+              "min": 65000,
+              "max": 65000
+            },
+            "vs_singapore": "no data for Singapore",
+            "booking_status": "No booking needed",
+            "booking_note": "Agree the fish price before paying; check the restaurant's posted table charge before sitting. Market retail open daily (general section 01:30–22:00).",
+            "photos": []
+          },
+          {
+            "time": "20:00–21:30",
+            "emoji": "🥩",
+            "place": "Farewell dinner (Wangbijib Myeongdong or nearby)",
+            "type": "meal",
+            "description": "Celebratory BBQ. Wangbijib in Myeongdong is the old-plan pick and is now a short walk from the Chungmuro stay — no cross-town trip at the end of the day.",
+            "restaurant": "Wangbijib Myeongdong (alt: BBQ buffet near Hongdae)",
+            "cost_text": "BBQ buffet about S$14 (₩14,500) (friend's guide, unchecked)",
+            "cost_krw": {
+              "min": 14500,
+              "max": 14500
+            },
+            "vs_singapore": "60% cheaper than SG BBQ buffet dinner S$28.90–29.90++",
+            "booking_status": "TBD",
+            "booking_note": "Last order 21:00. Price shown on page is the BBQ-buffet alternative (friend's guide, unchecked); Wangbijib price not on page. Convenient walk home to Chungmuro.",
+            "photos": []
+          }
+        ]
+      },
+      {
+        "day": 10,
+        "id": "d10",
+        "date": "2026-12-22",
+        "rain_risk": "low",
+        "summary": "Checkout day, Seoul about 6% rain, -1 to 6°C. Only the Myeongdong street-snack haul changes: it becomes covered shopping and a food hall.",
+        "note": "Same flights and transport. Allow time for AREX; an umbrella is not needed for the train or airport. Lotte perk for Korean Air passengers still applies.",
+        "stops": [
+          {
+            "time": "11:00",
+            "emoji": "🧳",
+            "place": "Check out Myeongdong / Chungmuro stay (by 11:00)",
+            "type": "hotel",
+            "description": "Checkout by 11:00. Keep bags with you. There is a relaxed late-morning in Myeongdong before you need to leave for the airport around 13:15–13:30.",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "Booked",
+            "booking_note": "Checkout 11:00.",
+            "photos": []
+          },
+          {
+            "time": "11:15–13:00",
+            "emoji": "🛒",
+            "place": "Lotte Department Store food hall + Myeongdong underground snack haul (replaces street snack haul)",
+            "type": "activity",
+            "description": "Do the last gift shopping inside the Lotte department store and its basement food hall, which is warm and dry, using any Korean Air perk. Take the Myeongdong street snacks only if it is dry.",
+            "restaurant": null,
+            "cost_text": "Snacks ₩3,000 (S$2.89)–₩8,000 (S$7.71) each",
+            "cost_krw": {
+              "min": 3000,
+              "max": 8000
+            },
+            "vs_singapore": "Similar to a Singapore snack stall",
+            "booking_status": "No booking needed",
+            "booking_note": "Department store typically opens 10:30.",
+            "photos": []
+          },
+          {
+            "time": "13:15–14:30",
+            "emoji": "🚆",
+            "place": "To ICN T2 — AREX Express or airport bus 6015",
+            "type": "transport",
+            "description": "Aim to be at ICN T2 ~15:30 for KE645 at 18:35. Two options: A) Walk 3 min to Chungmuro Station, Line 4 three stops to Seoul Station (~6–8 min, ~₩1,550 / S$1.49), then AREX Express from Seoul Station B2, ₩13,000 (S$12.54), 51 min non-stop to T2. Leave the stay by about 13:15–13:30 so you are on a train by ~14:00–14:15. More punctual than the road. B) Airport limousine 6015 (Airport Limousine Co.): board at Chungmuro Station · the Chungmuro Station stop, opposite Daehan Theater near Chungmuro Exit 8, or at Myeongdong Station · Sejong Hotel. Adult ₩17,000 (S$16.39); from the city, pay on board with cash or a transit card. To T2 about 80 min; allow ~95 min in traffic. Official first/last from Ibis Ambassador Seoul Myeongdong 04:24–19:40; the Chungmuro stop is a few minutes later — afternoon is well inside the window. For a 15:30 T2 arrival, board by ~13:30. Confirm the stop and time on Kakao Map or airportlimousine.co.kr the morning of. Easier with bags; slightly less predictable than AREX.",
+            "restaurant": null,
+            "cost_text": "AREX Express ₩13,000 (S$12.54) + subway ~₩1,550; or bus 6015 ₩17,000 (S$16.39)",
+            "cost_krw": {
+              "min": 13000,
+              "max": 17000
+            },
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": "Target airport arrival ~15:30 for 18:35 flight. AREX Express adult ₩13,000 / 51 min (official). 6015 adult ₩17,000 (Airport Limousine / Incheon Airport bus data, checked Dec 2026). No advance booking needed for either.",
+            "photos": []
+          },
+          {
+            "time": "15:30",
+            "emoji": "🛂",
+            "place": "Incheon T2 — check in KE645",
+            "type": "flight",
+            "description": "Korean Air check-in and security. 1 checked bag each (as booked).",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "Booked",
+            "booking_note": "KE645 ICN 18:35 → SIN 00:15 Wed 23 Dec.",
+            "photos": []
+          },
+          {
+            "time": "18:35",
+            "emoji": "✈️",
+            "place": "Fly home KE645",
+            "type": "flight",
+            "description": "Depart ICN 18:35, land SIN 00:15 Wed 23 Dec.",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "Booked",
+            "booking_note": null,
+            "photos": []
+          }
+        ]
+      }
+    ]
   }
 }
