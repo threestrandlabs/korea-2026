@@ -32,7 +32,32 @@
     subtab: 'trip',
     dayMode: 'normal'
   };
+  var rnState = {
+    manualArea: null,
+    cat: 'all',
+    gpsStatus: 'idle', // idle | loading | ok | outside | denied | unavailable
+    gpsNote: '',
+    gpsKorea: null,    // { lat, lng } when inside Korea
+    gpsArea: null,
+    gpsDistKm: null
+  };
   var DATA = null;
+
+  // Neighbourhood centres (WGS84) + short UI labels + Korean search names for the 12 must_eat areas.
+  var AREA_META = {
+    'seochon':               { lat: 37.57850, lng: 126.97150, short: 'Seochon',            ko: '서촌' },
+    'anguk-insadong-ikseon': { lat: 37.57650, lng: 126.98540, short: 'Anguk · Insadong',   ko: '안국 인사동' },
+    'gwangjang':             { lat: 37.57019, lng: 126.99950, short: 'Gwangjang Market',   ko: '광장시장' },
+    'myeongdong':            { lat: 37.56360, lng: 126.98500, short: 'Myeongdong',         ko: '명동' },
+    'seongsu':               { lat: 37.54398, lng: 127.05400, short: 'Seongsu',            ko: '성수' },
+    'mangwon':               { lat: 37.55662, lng: 126.90605, short: 'Mangwon Market',     ko: '망원' },
+    'noryangjin':            { lat: 37.51472, lng: 126.93774, short: 'Noryangjin',         ko: '노량진' },
+    'busan-station':         { lat: 35.11510, lng: 129.04220, short: 'Busan Station',      ko: '부산역' },
+    'nampo-jagalchi':        { lat: 35.09800, lng: 129.02850, short: 'Nampo · Jagalchi',   ko: '남포 자갈치' },
+    'yeongdo':               { lat: 35.08300, lng: 129.06000, short: 'Yeongdo',            ko: '영도' },
+    'haeundae':              { lat: 35.15929, lng: 129.15861, short: 'Haeundae',           ko: '해운대' },
+    'gwangalli':             { lat: 35.15089, lng: 129.11678, short: 'Gwangalli',          ko: '광안리' }
+  };
 
   function esc(s) {
     if (s === null || s === undefined) return '';
@@ -391,9 +416,36 @@
       '</header>';
   }
 
-  // ---------- visited checklist persistence ----------
+  // ---------- visited checklist & day-mode persistence ----------
   var VISITED_KEY = 'kr2026-visited';
+  var DAYMODE_KEY = 'kr2026-daymode';
   var visitedMemory = {};
+  var dayModeMemory = {};
+
+  function loadDayModes() {
+    try {
+      var raw = localStorage.getItem(DAYMODE_KEY);
+      var parsed = raw ? JSON.parse(raw) : {};
+      if (parsed && typeof parsed === 'object') {
+        dayModeMemory = parsed;
+        return dayModeMemory;
+      }
+    } catch (e) { /* localStorage unavailable */ }
+    return dayModeMemory;
+  }
+
+  function savedDayMode(dayId) {
+    return loadDayModes()[dayId] === 'wet' ? 'wet' : 'normal';
+  }
+
+  function saveDayMode(dayId, mode) {
+    var map = Object.assign({}, loadDayModes());
+    map[dayId] = mode === 'wet' ? 'wet' : 'normal';
+    dayModeMemory = map;
+    try {
+      localStorage.setItem(DAYMODE_KEY, JSON.stringify(map));
+    } catch (e) { /* localStorage unavailable */ }
+  }
 
   function loadVisited() {
     try {
@@ -434,23 +486,81 @@
     return 'Seoul';
   }
 
-  function checklistItemsForDay(day) {
+  function normStopPlace(place) {
+    var p = String(place || '');
+    if (/\(replaces\b/i.test(p)) return 'replaces::' + p.toLowerCase().trim();
+    return p.toLowerCase()
+      .replace(/\([^)]*\)/g, ' ')
+      .replace(/^(pack and |farewell dinner:\s*)/, '')
+      .replace(/\btraditional\b/g, ' ')
+      .replace(/\bdinner$/, '')
+      .replace(/[·.,:;!?'"()\[\]{}—–\-→\/\\+&]+/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  function buildDayChecklist(day) {
+    var seen = {};
     var items = [];
+    var wetVisitIds = {};
+    var wetLegacyMap = {};
+
     (day.stops || []).forEach(function (s, i) {
-      items.push({ id: day.id + '-normal-' + i, stop: s, kind: 'normal', city: stopCity(day, s) });
+      var vid = day.id + '-normal-' + i;
+      var k = normStopPlace(s.place);
+      if (!seen[k]) seen[k] = vid;
+      items.push({ id: vid, stop: s, kind: 'normal', city: stopCity(day, s) });
     });
     if (day.plan_b && day.plan_b.stops) {
       day.plan_b.stops.forEach(function (s, i) {
-        items.push({ id: day.id + '-planb-' + i, stop: s, kind: 'planb', city: stopCity(day, s) });
+        var vid = day.id + '-planb-' + i;
+        var k = normStopPlace(s.place);
+        if (!seen[k]) seen[k] = vid;
+        items.push({ id: vid, stop: s, kind: 'planb', city: stopCity(day, s) });
       });
     }
     var wd = wetDayFor(day.id);
     if (wd && wd.stops) {
       wd.stops.forEach(function (s, i) {
-        items.push({ id: day.id + '-wet-' + i, stop: s, kind: 'wet', city: stopCity(day, s) });
+        var legacyId = day.id + '-wet-' + i;
+        var k = normStopPlace(s.place);
+        if (seen[k]) {
+          wetVisitIds[i] = seen[k];
+          wetLegacyMap[legacyId] = seen[k];
+        } else {
+          seen[k] = legacyId;
+          wetVisitIds[i] = legacyId;
+          items.push({ id: legacyId, stop: s, kind: 'wet', city: stopCity(day, s) });
+        }
       });
     }
-    return items;
+    return { items: items, wetVisitIds: wetVisitIds, wetLegacyMap: wetLegacyMap };
+  }
+
+  function checklistItemsForDay(day) {
+    return buildDayChecklist(day).items;
+  }
+
+  function wetStopVisitId(day, idx) {
+    var info = buildDayChecklist(day);
+    return info.wetVisitIds[idx] || (day.id + '-wet-' + idx);
+  }
+
+  function migrateVisitedKeys() {
+    if (!DATA || !DATA.days) return;
+    var map = Object.assign({}, loadVisited());
+    var changed = false;
+    DATA.days.forEach(function (day) {
+      var legacy = buildDayChecklist(day).wetLegacyMap;
+      Object.keys(legacy).forEach(function (oldId) {
+        if (map[oldId]) {
+          map[legacy[oldId]] = 1;
+          delete map[oldId];
+          changed = true;
+        }
+      });
+    });
+    if (changed) saveVisited(map);
   }
 
   function visitedStats() {
@@ -987,6 +1097,415 @@
       '</section>';
   }
 
+  // ---------- overview: Right now quick panel ----------
+  function inKorea(lat, lng) {
+    return lat >= 33 && lat <= 39 && lng >= 124 && lng <= 132;
+  }
+
+  function haversineKm(lat1, lng1, lat2, lng2) {
+    var R = 6371;
+    var toRad = Math.PI / 180;
+    var dLat = (lat2 - lat1) * toRad;
+    var dLng = (lng2 - lng1) * toRad;
+    var a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+      Math.cos(lat1 * toRad) * Math.cos(lat2 * toRad) *
+      Math.sin(dLng / 2) * Math.sin(dLng / 2);
+    return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+  }
+
+  function nearestAreaByCoords(lat, lng) {
+    var areas = (DATA.must_eat && DATA.must_eat.areas) || [];
+    var best = null, bestDist = Infinity;
+    areas.forEach(function (a) {
+      var m = AREA_META[a.slug];
+      if (!m) return;
+      var d = haversineKm(lat, lng, m.lat, m.lng);
+      if (d < bestDist) { bestDist = d; best = a; }
+    });
+    return best ? { area: best, distKm: bestDist } : null;
+  }
+
+  function stopsForDayMode(day, mode) {
+    if (mode === 'wet') {
+      var wd = wetDayFor(day.id);
+      if (wd && wd.stops && wd.stops.length) return wd.stops;
+    }
+    return day.stops || [];
+  }
+
+  function rightNowPlan() {
+    var now = nowKST();
+    var parts = kstParts(now);
+    var iso = parts.iso, minutes = parts.minutes;
+    var days = DATA.days || [];
+    var firstDate = days[0].date, lastDate = days[days.length - 1].date;
+
+    if (iso < firstDate) {
+      var d1 = days[0];
+      var m1 = savedDayMode(d1.id);
+      var s1 = stopsForDayMode(d1, m1);
+      return { status: 'pre', day: d1, mode: m1, current: null, next: s1[0] || null, nextDay: d1, kst: parts };
+    }
+    if (iso > lastDate) {
+      return { status: 'post', day: null, mode: 'normal', current: null, next: null, nextDay: null, kst: parts };
+    }
+
+    var idx = days.findIndex(function (d) { return d.date === iso; });
+    var day = days[idx];
+    var mode = savedDayMode(day.id);
+    var stops = stopsForDayMode(day, mode);
+
+    var current = null, next = null, nextDay = day;
+    for (var i = 0; i < stops.length; i++) {
+      var st = startMinutes(stops[i].time);
+      if (st == null) continue;
+      if (minutes < st) {
+        next = stops[i];
+        break;
+      }
+      var en = endMinutes(stops[i].time);
+      var nextSt = (i + 1 < stops.length) ? startMinutes(stops[i + 1].time) : null;
+      var effEn = en != null ? en : (nextSt != null ? Math.max(st, nextSt) : st + 60);
+      if (minutes < effEn) {
+        current = stops[i];
+        if (i + 1 < stops.length) {
+          next = stops[i + 1];
+        } else if (idx + 1 < days.length) {
+          nextDay = days[idx + 1];
+          next = stopsForDayMode(nextDay, savedDayMode(nextDay.id))[0] || null;
+        }
+        break;
+      }
+    }
+
+    if (!current && !next && idx + 1 < days.length) {
+      nextDay = days[idx + 1];
+      next = stopsForDayMode(nextDay, savedDayMode(nextDay.id))[0] || null;
+    }
+
+    return { status: 'in', day: day, mode: mode, current: current, next: next, nextDay: nextDay, kst: parts };
+  }
+
+  function areaFromText(text) {
+    var t = String(text || '');
+    if (/seochon|tongin|gyeongbokgung|gwanghwamun|kyobo|bugak|tosokchon/i.test(t)) return 'seochon';
+    if (/anguk|insadong|ikseon|bukchon|changdeokgung|ssamziegil/i.test(t)) return 'anguk-insadong-ikseon';
+    if (/gwangjang|cheonggyecheon|dongdaemun|naksan/i.test(t)) return 'gwangjang';
+    if (/myeongdong|chungmuro|namsan|shinsegae main|hoehyeon|seoullo|lotte department store myeongdong/i.test(t)) return 'myeongdong';
+    if (/seongsu|seoul forest|ramura/i.test(t)) return 'seongsu';
+    if (/mangwon|yeonnam|hongdae/i.test(t)) return 'mangwon';
+    if (/noryangjin|hyundai seoul|yeouido|yongsan|i'park/i.test(t)) return 'noryangjin';
+    if (/busan station|ktx.*busan/i.test(t)) return 'busan-station';
+    if (/nampo|jagalchi|biff|gukje|gamcheon|busan tower|gwangbok/i.test(t)) return 'nampo-jagalchi';
+    if (/yeongdo|taejongdae|huinnyeoul|arte museum|maritime museum/i.test(t)) return 'yeongdo';
+    if (/haeundae|yonggungsa|blueline|centum|bexco|spa land/i.test(t)) return 'haeundae';
+    if (/gwangalli|gwangan/i.test(t)) return 'gwangalli';
+    return null;
+  }
+
+  function fallbackEatArea(plan) {
+    var areas = (DATA.must_eat && DATA.must_eat.areas) || [];
+    if (!areas.length) return { area: null, reason: '' };
+    var refStop = plan.current || plan.next;
+    if (refStop && refStop.nav && refStop.nav.lat != null && inKorea(refStop.nav.lat, refStop.nav.lng)) {
+      var near = nearestAreaByCoords(refStop.nav.lat, refStop.nav.lng);
+      if (near && near.distKm < 15) {
+        return { area: near.area, reason: 'Near ' + (AREA_META[near.area.slug] ? AREA_META[near.area.slug].short : near.area.area) + ' stop' };
+      }
+    }
+    var byText = refStop ? areaFromText(refStop.place + ' ' + (refStop.description || '')) : null;
+    if (!byText && plan.day) byText = areaFromText(plan.day.area || '');
+    if (byText) {
+      var hit = areas.find(function (a) { return a.slug === byText; });
+      if (hit) return { area: hit, reason: 'Matched to itinerary area' };
+    }
+    var defSlug = Object.keys(meDefaultOpen(areas))[0];
+    var defArea = areas.find(function (a) { return a.slug === defSlug; }) || areas[0];
+    return { area: defArea, reason: plan.status === 'in' ? 'Today\'s itinerary area' : 'Day 1 arrival area' };
+  }
+
+  function resolveEatArea(plan) {
+    var areas = (DATA.must_eat && DATA.must_eat.areas) || [];
+    if (rnState.manualArea) {
+      var man = areas.find(function (a) { return a.slug === rnState.manualArea; });
+      if (man) return { area: man, source: 'manual', note: 'Selected area' };
+    }
+    if (rnState.gpsStatus === 'ok' && rnState.gpsArea) {
+      var gpsA = areas.find(function (a) { return a.slug === rnState.gpsArea; });
+      if (gpsA) {
+        var dist = rnState.gpsDistKm != null ? ' (~' + rnState.gpsDistKm.toFixed(1) + ' km)' : '';
+        return { area: gpsA, source: 'gps', note: 'Nearest to your GPS' + dist };
+      }
+    }
+    var fb = fallbackEatArea(plan);
+    return { area: fb.area, source: 'fallback', note: rnState.gpsNote || fb.reason };
+  }
+
+  function classifyMustEat(e) {
+    var cat = String(e.category || '').toLowerCase();
+    var name = (String(e.name_en || '') + ' ' + String(e.name_ko || '')).toLowerCase();
+    var dishes = (e.dishes || []).map(function (x) { return String(x.name || ''); }).join(' ').toLowerCase();
+    if (/caf[eé]|bakery|dessert|coffee|bingsu|patbingsu|tea\s*house/.test(cat) ||
+        (cat !== 'lunchbox' && /\b(caf[eé]|bakery|dessert|coffee|bingsu|patbingsu|tea\s*house)\b/.test(name))) {
+      return 'cafe';
+    }
+    if (/snack|street\s*food|tteokbokki|hotteok|bungeoppang|bindaetteok|gimbap|kimbap|lunchbox|dumpling/.test(cat) ||
+        /tteokbokki|hotteok|bungeoppang|bindaetteok|gimbap|kimbap|market-entrance|coin lunchbox|떡볶이|호떡|붕어빵|빈대떡|김밥|분식|만두/.test(name) ||
+        /tteokbokki|hotteok|bungeoppang|bindaetteok|gimbap|kimbap|떡볶이|호떡|붕어빵|빈대떡|김밥/.test(dishes)) {
+      return 'snack';
+    }
+    return 'main';
+  }
+
+  function rnShortNote(text) {
+    var s = String(text || '').trim();
+    if (s.length <= 125) return s;
+    var cut = s.slice(0, 122);
+    var sp = cut.lastIndexOf(' ');
+    return (sp > 60 ? cut.slice(0, sp) : cut) + '…';
+  }
+
+  function rnStopNavLinks(stop) {
+    if (!stop || !stop.nav || !stop.nav.name_ko) return '';
+    return '<div class="rn-stop-links">' +
+      naverBtn(stop.nav.name_ko, stop.nav, 'Naver') +
+      '<a class="navbtn nb-kakao" href="' + esc(kakaoUrl(stop.nav)) + '" target="_blank" rel="noopener">Kakao</a>' +
+      '</div>';
+  }
+
+  function rnStopBlock(label, badgeCls, stop, dayLabel) {
+    if (!stop) return '';
+    var note = rnShortNote(stop.description);
+    return '' +
+      '<div class="rn-stop">' +
+      '<div class="rn-stop-head">' +
+      '<span class="rn-badge ' + badgeCls + '">' + esc(label) + '</span>' +
+      (dayLabel ? '<span class="rn-stop-day">' + esc(dayLabel) + '</span>' : '') +
+      (stop.time ? '<span class="rn-stop-time">' + esc(stop.time) + '</span>' : '') +
+      '</div>' +
+      '<div class="rn-stop-place">' + (stop.emoji ? '<span aria-hidden="true">' + stop.emoji + '</span> ' : '') + esc(stop.place) + '</div>' +
+      (note ? '<p class="rn-stop-note">' + esc(note) + '</p>' : '') +
+      rnStopNavLinks(stop) +
+      '</div>';
+  }
+
+  function rnPickPrice(e) {
+    var priced = (e.dishes || []).filter(function (d) { return !meNone(d.price_krw) && !meNone(d.price_sgd); });
+    if (!priced.length) return 'price not listed';
+    var d0 = priced[0];
+    return '₩' + meNum(d0.price_krw) + ' · S$' + Number(d0.price_sgd).toFixed(2);
+  }
+
+  function rnPickRating(e) {
+    var vr = (e.ratings || []).find(function (r) { return !meNone(r.score); });
+    if (!vr) return 'not verified';
+    var app = String(vr.app || '').split(' (')[0].replace(/ Map$/i, '');
+    return app + ' ★ ' + vr.score;
+  }
+
+  function renderRightNow() {
+    if (!DATA || !DATA.days || !DATA.days.length) return '';
+    var plan = rightNowPlan();
+    var kstHH = ('0' + Math.floor(plan.kst.minutes / 60)).slice(-2);
+    var kstMM = ('0' + (plan.kst.minutes % 60)).slice(-2);
+    var clockText = plan.status === 'in'
+      ? ('Day ' + plan.day.day + ' · ' + fmtDateLong(plan.day.date) + ' · ' + kstHH + ':' + kstMM + ' KST')
+      : (plan.status === 'pre' ? 'Pre-trip · Starts Sun 13 Dec' : 'Post-trip · Wrapped 22 Dec');
+
+    // Card 1: Next stop
+    var nextBody = '', modeSwitch = '', openCta = '';
+    if (plan.status === 'pre') {
+      var d1Href = '#' + plan.day.id + (plan.mode === 'wet' ? '/wet' : '');
+      nextBody = '<p class="rn-lead">Starts Sun 13 Dec — First up:</p>' +
+        rnStopBlock('First up', 'rn-badge-next', plan.next, 'Day 1');
+      openCta = '<a class="btn rn-open-day" href="' + d1Href + '">Open Day 1 →</a>';
+    } else if (plan.status === 'post') {
+      nextBody = '<p class="rn-empty">Trip wrapped up on Tue 22 Dec — browse your stamps in Checklist or revisit any day above.</p>';
+      openCta = '<a class="btn rn-open-day" href="#checklist">Open Checklist →</a>';
+    } else {
+      var wd = wetDayFor(plan.day.id);
+      if (wd) {
+        modeSwitch = '' +
+          '<div class="rn-modeseg" role="group" aria-label="Day ' + plan.day.day + ' plan mode">' +
+          '<button type="button" class="rn-modebtn" data-action="set-rn-daymode" data-day-id="' + esc(plan.day.id) + '" data-daymode="normal" aria-pressed="' + (plan.mode !== 'wet') + '">Normal</button>' +
+          '<button type="button" class="rn-modebtn" data-action="set-rn-daymode" data-day-id="' + esc(plan.day.id) + '" data-daymode="wet" aria-pressed="' + (plan.mode === 'wet') + '">☔ Wet</button>' +
+          '</div>';
+      }
+      var nextDayTag = (plan.nextDay && plan.nextDay.id !== plan.day.id) ? ('Day ' + plan.nextDay.day + ' first up') : '';
+      if (!plan.current && !plan.next) {
+        nextBody = '<p class="rn-empty">All stops done for Day ' + plan.day.day + ' — safe flight home!</p>';
+      } else {
+        nextBody =
+          (plan.current ? rnStopBlock('Now', 'rn-badge-now', plan.current, '') : '') +
+          (plan.next ? rnStopBlock('Up next', 'rn-badge-next', plan.next, nextDayTag) : '');
+      }
+      var dayHref = '#' + plan.day.id + (plan.mode === 'wet' ? '/wet' : '');
+      openCta = '<a class="btn rn-open-day" href="' + dayHref + '">Open Day ' + plan.day.day + ' →</a>';
+    }
+
+    var nextCard = '' +
+      '<div class="rn-card rn-next-card">' +
+      '<div class="rn-card-head">' +
+      '<h3>🗓️ Next itinerary stop</h3>' +
+      modeSwitch +
+      '</div>' +
+      '<div class="rn-next-body">' + nextBody + '</div>' +
+      '<div class="rn-card-foot">' + openCta + '</div>' +
+      '</div>';
+
+    // Card 2: Eat nearby
+    var eatCard = '';
+    var areas = (DATA.must_eat && DATA.must_eat.areas) || [];
+    if (areas.length) {
+      var res = resolveEatArea(plan);
+      var activeArea = res.area || areas[0];
+      var meta = AREA_META[activeArea.slug] || { short: activeArea.area, ko: activeArea.area };
+
+      var options = areas.map(function (a) {
+        var am = AREA_META[a.slug];
+        var label = am ? am.short : a.area;
+        return '<option value="' + esc(a.slug) + '"' + (a.slug === activeArea.slug ? ' selected' : '') + '>' + esc(label) + '</option>';
+      }).join('');
+
+      var gpsLabel = rnState.gpsStatus === 'loading' ? '⏳ Locating…' : '📍 Use my location';
+      var statusCls = rnState.gpsStatus === 'outside' || rnState.gpsStatus === 'denied' || rnState.gpsStatus === 'unavailable' ? ' rn-status-warn' : '';
+
+      var cats = [
+        { id: 'all', label: 'All' },
+        { id: 'main', label: 'Main meal' },
+        { id: 'cafe', label: 'Cafe / dessert' },
+        { id: 'snack', label: 'Street food / snack' }
+      ];
+      var catPills = cats.map(function (c) {
+        return '<button type="button" class="chip rn-cat-pill" data-action="rn-cat" data-cat="' + c.id + '" aria-pressed="' + (rnState.cat === c.id) + '">' + esc(c.label) + '</button>';
+      }).join('');
+
+      var sorted = (activeArea.entries || []).slice().sort(function (x, y) { return x.rank - y.rank; });
+      var filtered = rnState.cat === 'all' ? sorted : sorted.filter(function (e) { return classifyMustEat(e) === rnState.cat; });
+      var picks = filtered.slice(0, 3);
+
+      var picksHtml = picks.length ? picks.map(function (e) {
+        var q = (e.name_ko || e.name_en) + ' ' + meta.ko;
+        var price = rnPickPrice(e);
+        var rating = rnPickRating(e);
+        return '' +
+          '<li class="rn-pick">' +
+          '<span class="rn-pick-rank">' + e.rank + '</span>' +
+          '<div class="rn-pick-main">' +
+          '<div class="rn-pick-names"><b>' + esc(e.name_en) + '</b>' +
+          (e.name_ko ? ' <span class="rn-pick-ko" lang="ko">' + esc(e.name_ko) + '</span>' : '') + '</div>' +
+          '<div class="rn-pick-meta"><span>' + esc(price) + '</span> · <span>' + esc(rating) + '</span></div>' +
+          '</div>' +
+          '<div class="rn-pick-links">' +
+          naverBtn(q, null, 'Naver') +
+          '<a class="navbtn nb-kakao" href="' + esc(kakaoUrl({ name_ko: q })) + '" target="_blank" rel="noopener">Kakao</a>' +
+          '</div>' +
+          '</li>';
+      }).join('') : '<li class="rn-empty">No ' + esc(cats.find(function (c) { return c.id === rnState.cat; }).label) + ' picks in ' + esc(meta.short) + ' — try All.</li>';
+
+      // Convenience store shortcut (Addition B)
+      var convNaver, convKakao, convApp = '';
+      if (rnState.gpsKorea) {
+        var g = rnState.gpsKorea;
+        convNaver = 'https://map.naver.com/p/search/' + encodeURIComponent('편의점') + '?c=15.00,' + g.lng.toFixed(5) + ',' + g.lat.toFixed(5) + ',0,dh';
+        convApp = ' data-app="' + esc('nmap://search?query=' + encodeURIComponent('편의점') + '&lat=' + g.lat + '&lng=' + g.lng + '&appname=' + APP_NAME) + '"';
+        convKakao = kakaoUrl({ name_ko: '편의점 ' + meta.ko });
+      } else {
+        convNaver = naverWebUrl('편의점 ' + meta.ko);
+        convKakao = kakaoUrl({ name_ko: '편의점 ' + meta.ko });
+      }
+
+      eatCard = '' +
+        '<div class="rn-card rn-eat-card">' +
+        '<div class="rn-card-head">' +
+        '<h3>🍜 What to eat nearby</h3>' +
+        '</div>' +
+        '<div class="rn-eat-controls">' +
+        '<button type="button" class="btn rn-gps-btn" data-action="rn-gps"' + (rnState.gpsStatus === 'loading' ? ' disabled' : '') + '>' + gpsLabel + '</button>' +
+        '<div class="rn-select-wrap"><label class="me-sr" for="rn-area-select">Area</label>' +
+        '<select id="rn-area-select" class="rn-select" aria-label="Neighbourhood area">' + options + '</select></div>' +
+        '</div>' +
+        (res.note ? '<p class="rn-gps-status' + statusCls + '">' + esc(res.note) + '</p>' : '') +
+        '<div class="chips rn-cat-pills" role="group" aria-label="Food category">' + catPills + '</div>' +
+        '<ul class="rn-picks">' + picksHtml + '</ul>' +
+        '<div class="rn-conv-row">' +
+        '<span class="rn-conv-label">🏪 Nearest convenience store <small>(CU · GS25 · 7-Eleven)</small></span>' +
+        '<div class="rn-conv-links">' +
+        '<a class="navbtn nb-naver" href="' + esc(convNaver) + '" target="_blank" rel="noopener" data-action="open-naver"' + convApp + '>Naver</a>' +
+        '<a class="navbtn nb-kakao" href="' + esc(convKakao) + '" target="_blank" rel="noopener">Kakao</a>' +
+        '</div>' +
+        '</div>' +
+        '<div class="rn-card-foot">' +
+        '<a class="btn rn-see-all" href="#overview/food" data-action="rn-see-all" data-slug="' + esc(activeArea.slug) + '">See all in ' + esc(meta.short) + ' →</a>' +
+        '</div>' +
+        '</div>';
+    }
+
+    return '' +
+      '<section class="card sec rn-panel" id="right-now" aria-label="Right now">' +
+      '<div class="rn-top">' +
+      '<h2>⏱️ Right now</h2>' +
+      '<span class="rn-clock">' + esc(clockText) + '</span>' +
+      '</div>' +
+      '<div class="rn-grid">' + nextCard + eatCard + '</div>' +
+      '</section>';
+  }
+
+  function refreshRightNow() {
+    var el = document.getElementById('right-now');
+    if (el) el.outerHTML = renderRightNow();
+  }
+
+  function requestRightNowLocation() {
+    if (!navigator.geolocation || !navigator.geolocation.getCurrentPosition) {
+      rnState.gpsStatus = 'unavailable';
+      rnState.gpsNote = 'Location not available on this browser — using itinerary area.';
+      refreshRightNow();
+      return;
+    }
+    rnState.gpsStatus = 'loading';
+    rnState.gpsNote = 'Checking your location…';
+    refreshRightNow();
+    navigator.geolocation.getCurrentPosition(
+      function (pos) {
+        var lat = pos && pos.coords ? pos.coords.latitude : null;
+        var lng = pos && pos.coords ? pos.coords.longitude : null;
+        if (lat == null || lng == null) {
+          rnState.gpsStatus = 'unavailable';
+          rnState.gpsNote = 'Could not read coordinates — using itinerary area.';
+          refreshRightNow();
+          return;
+        }
+        if (!inKorea(lat, lng)) {
+          rnState.gpsStatus = 'outside';
+          rnState.gpsKorea = null;
+          rnState.gpsArea = null;
+          rnState.gpsDistKm = null;
+          rnState.gpsNote = 'You appear to be outside Korea — showing itinerary area instead.';
+          refreshRightNow();
+          return;
+        }
+        var near = nearestAreaByCoords(lat, lng);
+        rnState.gpsStatus = 'ok';
+        rnState.gpsKorea = { lat: lat, lng: lng };
+        rnState.gpsArea = near ? near.area.slug : null;
+        rnState.gpsDistKm = near ? near.distKm : null;
+        rnState.manualArea = null;
+        rnState.gpsNote = '';
+        refreshRightNow();
+      },
+      function (err) {
+        rnState.gpsStatus = (err && err.code === 1) ? 'denied' : 'unavailable';
+        rnState.gpsKorea = null;
+        rnState.gpsNote = (err && err.code === 1)
+          ? 'Location permission denied — using itinerary area.'
+          : 'Location unavailable — using itinerary area.';
+        refreshRightNow();
+      },
+      { enableHighAccuracy: false, timeout: 8000, maximumAge: 300000 }
+    );
+  }
+
   // ---------- overview page ----------
   function renderOverview() {
     var panels = {
@@ -1009,7 +1528,7 @@
         ' aria-labelledby="ov-tab-' + t.id + '"' + (on ? '' : ' hidden') + '>' +
         panels[t.id] + '</div>';
     }).join('');
-    return '<div class="tabs ov-tabs" role="tablist" aria-label="Overview sections">' + tabsHtml + '</div>' + panelsHtml;
+    return renderRightNow() + '<div class="tabs ov-tabs" role="tablist" aria-label="Overview sections">' + tabsHtml + '</div>' + panelsHtml;
   }
 
   // ---------- day view ----------
@@ -1172,7 +1691,7 @@
     var risk = wd.rain_risk || 'low';
     var riskLabel = risk.charAt(0).toUpperCase() + risk.slice(1) + ' rain risk';
     var stopsHtml = (wd.stops && wd.stops.length) ?
-      wd.stops.map(function (s, i) { return renderStop(s, i, i === wd.stops.length - 1, false, day.id + '-wet-' + i); }).join('') :
+      wd.stops.map(function (s, i) { return renderStop(s, i, i === wd.stops.length - 1, false, wetStopVisitId(day, i)); }).join('') :
       emptyState('No wet stops', 'No wet-weather stops for this day.', day.day - 1);
 
     return '' +
@@ -1464,7 +1983,7 @@
     if (dm) {
       var did = 'd' + dm[1];
       if (DATA.days.some(function (d) { return d.id === did; })) {
-        return { tab: did, subtab: state.subtab || 'trip', dayMode: dm[2] || 'normal' };
+        return { tab: did, subtab: state.subtab || 'trip', dayMode: dm[2] || savedDayMode(did), explicitDayMode: !!dm[2] };
       }
     }
     var m = /^overview(?:\/([a-z]+))?$/.exec(hash);
@@ -1534,6 +2053,7 @@
   function setDayMode(mode, focusTab) {
     mode = (mode === 'wet') ? 'wet' : 'normal';
     state.dayMode = mode;
+    if (/^d\d+$/.test(state.tab)) saveDayMode(state.tab, mode);
     var base = '#' + state.tab;
     var targetHash = mode === 'wet' ? base + '/wet' : base;
     if (mode === 'wet' ? location.hash !== targetHash : (location.hash !== base && location.hash !== base + '/normal')) {
@@ -1622,6 +2142,11 @@
   }
 
   document.addEventListener('change', function (e) {
+    if (e.target && e.target.id === 'rn-area-select') {
+      rnState.manualArea = e.target.value || null;
+      refreshRightNow();
+      return;
+    }
     var id = e.target && e.target.getAttribute && e.target.getAttribute('data-pack');
     if (!id) return;
     var ticks = packTicks();
@@ -1647,6 +2172,35 @@
       setSubtab(btn.getAttribute('data-subtab'), false);
     } else if (action === 'set-daymode') {
       setDayMode(btn.getAttribute('data-daymode'), false);
+    } else if (action === 'set-rn-daymode') {
+      var rDayId = btn.getAttribute('data-day-id');
+      var rMode = btn.getAttribute('data-daymode');
+      if (rDayId) {
+        saveDayMode(rDayId, rMode);
+        refreshRightNow();
+      }
+    } else if (action === 'rn-gps') {
+      requestRightNowLocation();
+    } else if (action === 'rn-cat') {
+      rnState.cat = btn.getAttribute('data-cat') || 'all';
+      refreshRightNow();
+    } else if (action === 'rn-see-all') {
+      e.preventDefault();
+      var rSlug = btn.getAttribute('data-slug');
+      if (rSlug) {
+        if (!meOpen) meOpen = {};
+        meOpen[rSlug] = true;
+      }
+      setSubtab('food', false);
+      if (rSlug) {
+        var targetDetails = document.getElementById('me-area-' + rSlug);
+        var targetChip = document.querySelector('.me-chip[data-slug="' + rSlug + '"]');
+        if (targetDetails) {
+          targetDetails.open = true;
+          if (targetChip) targetChip.setAttribute('aria-expanded', 'true');
+          targetDetails.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+        }
+      }
     } else if (action === 'set-cl-filter') {
       state.clFilter = btn.getAttribute('data-cl-filter') || 'all';
       render();
@@ -1893,7 +2447,7 @@
     if (!d.open) Array.prototype.forEach.call(d.querySelectorAll('.me-namewrap.is-open'), function (w) { meSetOpen(w, false); });
   }, true);
 
-  function onRouteChange() {
+  function onRouteChange(ev) {
     if (!DATA) return;
     var next = parseHash();
     if (next.tab === 'overview' && state.tab === 'overview' && document.querySelector('.ov-tabs')) {
@@ -1903,6 +2457,11 @@
       return;
     }
     if (next.tab === state.tab && next.tab !== 'overview' && next.tab !== 'checklist' && document.querySelector('.day-tabs')) {
+      // Browser Back from #dN/wet to #dN returns to the normal history entry.
+      if (ev && ev.type === 'popstate' && !next.explicitDayMode && state.dayMode === 'wet') {
+        next.dayMode = 'normal';
+        saveDayMode(next.tab, 'normal');
+      }
       if (state.dayMode === next.dayMode) return;
       state.dayMode = next.dayMode;
       syncDayModeDom(false);
@@ -1933,6 +2492,7 @@
     })
     .then(function (json) {
       DATA = json;
+      migrateVisitedKeys();
       // During the trip, open straight onto today's plan.
       if (!location.hash) {
         var t = todayDay();

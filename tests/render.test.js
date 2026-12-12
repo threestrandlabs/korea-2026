@@ -531,7 +531,7 @@ async function serve(ctx) {
     const days = document.querySelectorAll('.cl-day').length;
     const wetMarkers = document.querySelectorAll('.cl-kind-wet').length;
     const visitedTiles = document.querySelectorAll('.cl-tile.is-visited').length;
-    return /^2 \/ \d+/.test(overall) && cities === 2 && days === 10 && wetMarkers === 60 && visitedTiles === 2 &&
+    return /^2 \/ \d+/.test(overall) && cities === 2 && days === 10 && wetMarkers === 24 && visitedTiles === 2 &&
       document.querySelector('.cl-tile[data-visit-id="d4-normal-0"]').classList.contains('is-visited') &&
       document.querySelector('.cl-tile[data-visit-id="d4-wet-4"]').classList.contains('is-visited');
   }));
@@ -548,17 +548,40 @@ async function serve(ctx) {
     (await page.locator('.cl-tile').count()) === 2 && (await page.locator('.cl-tile.is-visited').count()) === 2);
   await page.locator('.cl-filter[data-cl-filter="unvisited"]').click();
   check('To revisit filter hides visited tiles',
-    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) > 100);
+    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 93);
   await page.locator('.cl-filter[data-cl-filter="all"]').click();
 
-  // Toggle on Checklist syncs back to Day view.
+  // Toggle on Checklist syncs back to Day view (and Day 4 remembers Wet mode from kr2026-daymode).
   await page.locator('.cl-tile[data-visit-id="d4-normal-0"]').click();
   check('Toggling tile on Checklist updates count to 1', /^1 \/ \d+/.test(await page.locator('.cl-stat-label').textContent()));
   await page.locator('.cl-day[data-day-id="d4"] .cl-day-link').click();
+  await page.waitForSelector('.day-tabs');
+  check('Day 4 remembers Wet mode from kr2026-daymode', (await page.locator('#day-tab-wet').getAttribute('aria-selected')) === 'true');
+  await page.locator('#day-tab-normal').click();
   await page.waitForSelector('.visit-btn[data-visit-id="d4-normal-0"]');
   check('Checklist untoggle reflects in Day 4 view',
     (await page.locator('.visit-btn[data-visit-id="d4-normal-0"]').getAttribute('aria-pressed')) === 'false');
-  await page.evaluate(() => localStorage.removeItem('kr2026-visited'));
+  await page.evaluate(() => { localStorage.removeItem('kr2026-visited'); localStorage.removeItem('kr2026-daymode'); });
+
+  // Checklist dedupe (Day 1 has 5 tiles not 10; shared Day 1 stop stays synced across Normal, Wet, and Checklist).
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#checklist');
+  await page.waitForSelector('.cl-summary');
+  check('Day 1 has 5 deduplicated tiles and 0 Wet badges in #checklist', await page.evaluate(() => {
+    const d1 = document.querySelector('.cl-day[data-day-id="d1"]');
+    return d1.querySelectorAll('.cl-tile').length === 5 && d1.querySelectorAll('.cl-kind-wet').length === 0;
+  }));
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d1');
+  await page.waitForSelector('.visit-btn[data-visit-id="d1-normal-0"]');
+  await page.locator('.visit-btn[data-visit-id="d1-normal-0"]').click();
+  await page.locator('#day-tab-wet').click();
+  await page.waitForSelector('.wetcard');
+  check('Shared Day 1 stop ticked in Normal shows visited in Wet view',
+    (await page.locator('.visit-btn[data-visit-id="d1-normal-0"]').getAttribute('aria-pressed')) === 'true');
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#checklist');
+  await page.waitForSelector('.cl-summary');
+  check('Shared Day 1 stop shows visited in #checklist',
+    await page.locator('.cl-tile[data-visit-id="d1-normal-0"]').evaluate((el) => el.classList.contains('is-visited')));
+  await page.evaluate(() => { localStorage.removeItem('kr2026-visited'); localStorage.removeItem('kr2026-daymode'); });
 
   // Zero horizontal overflow at 390px and 1280px on day normal, day wet, and checklist.
   for (const vw of [390, 1280]) {
@@ -568,6 +591,124 @@ async function serve(ctx) {
       await page.waitForSelector(h === '#checklist' ? '.cl-summary' : '.day-tabs');
       const noOverflow = await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth);
       check('no horizontal overflow at ' + vw + 'px on ' + h, noOverflow);
+    }
+  }
+  await page.setViewportSize({ width: 390, height: 844 });
+
+  // Right now panel: pre-trip, in-trip, Normal/Wet sync, dropdown, See all, food filters, convenience store, geolocation, overflow.
+  await page.evaluate(() => { localStorage.removeItem('kr2026-daymode'); localStorage.removeItem('kr2026-mode'); localStorage.removeItem('kr2026-pal'); });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(ORIGIN + '/?now=2026-12-12T12:00');
+  await page.waitForSelector('#right-now');
+  check('pre-trip panel is above ov-tabs, visible on load without scrolling, and shows Day 1 first stop', await page.evaluate(() => {
+    const rn = document.getElementById('right-now');
+    const ov = document.querySelector('.ov-tabs');
+    const r = rn.getBoundingClientRect();
+    const pos = rn.compareDocumentPosition(ov);
+    return !!(pos & Node.DOCUMENT_POSITION_FOLLOWING) && r.top < innerHeight &&
+      /Starts Sun 13 Dec/.test(rn.textContent) &&
+      /Land at Incheon/.test(rn.textContent) &&
+      rn.querySelector('.rn-open-day').getAttribute('href') === '#d1';
+  }));
+  check('pre-trip no horizontal overflow at 390px', await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+
+  // In-trip ?now=2026-12-14T13:00: shows current/next stop, Normal/Wet switch updates panel & syncs with Day 2.
+  await page.goto(ORIGIN + '/?now=2026-12-14T13:00#overview');
+  await page.waitForSelector('#right-now');
+  check('in-trip 14 Dec 13:00 shows Lunch now and Bellarsi next in Normal mode', await page.evaluate(() => {
+    const rn = document.getElementById('right-now');
+    const txt = rn.querySelector('.rn-next-card').textContent;
+    return /Now/.test(txt) && /Lunch in Seochon/.test(txt) && /Up next/.test(txt) && /Bellarsi/.test(txt) &&
+      rn.querySelector('.rn-open-day').getAttribute('href') === '#d2';
+  }));
+  await page.locator('.rn-modebtn[data-daymode="wet"]').click();
+  check('switching to Wet on panel updates Open Day 2 href to #d2/wet and removes Bellarsi nav', await page.evaluate(() => {
+    const rn = document.getElementById('right-now');
+    return rn.querySelector('.rn-open-day').getAttribute('href') === '#d2/wet' &&
+      rn.querySelectorAll('.rn-next-card .rn-stop-links').length === 0;
+  }));
+  await page.locator('.rn-open-day').click();
+  await page.waitForSelector('.wetcard');
+  check('Day 2 opens in Wet mode matching panel switch', (await page.locator('#day-tab-wet').getAttribute('aria-selected')) === 'true');
+  await page.goto(ORIGIN + '/?now=2026-12-14T17:00#overview');
+  await page.waitForSelector('#right-now');
+  check('in-trip 14 Dec 17:00 in Wet mode shows Kyobo Book Centre now and DDP next', await page.evaluate(() => {
+    const txt = document.querySelector('#right-now .rn-next-card').textContent;
+    return /Kyobo Book Centre/.test(txt) && /Dongdaemun Design Plaza/.test(txt);
+  }));
+  await page.locator('.rn-modebtn[data-daymode="normal"]').click();
+  check('switching back to Normal at 17:00 shows Gwanghwamun Square and Cheonggyecheon', await page.evaluate(() => {
+    const txt = document.querySelector('#right-now .rn-next-card').textContent;
+    return /Gwanghwamun Square/.test(txt) && /Cheonggyecheon/.test(txt) &&
+      document.querySelector('#right-now .rn-open-day').getAttribute('href') === '#d2';
+  }));
+  await page.evaluate(() => localStorage.removeItem('kr2026-daymode'));
+
+  // Area dropdown, food category filter pills, convenience store fallback, and "See all in <Area> ->".
+  await page.goto(ORIGIN + '/?now=2026-12-14T13:00#overview');
+  await page.waitForSelector('#right-now');
+  await page.selectOption('#rn-area-select', 'yeongdo');
+  check('area dropdown switches top 3 picks to Yeongdo', await page.evaluate(() => {
+    const txt = document.querySelector('#right-now .rn-picks').textContent;
+    return /Mongjak/.test(txt) && /Ttosia/.test(txt) && /Keopimimi/.test(txt) &&
+      document.querySelector('#right-now .rn-see-all').textContent.includes('Yeongdo');
+  }));
+  check('convenience store fallback searches area Korean name without GPS', await page.evaluate(() => {
+    const links = [...document.querySelectorAll('#right-now .rn-conv-links a')].map((a) => decodeURIComponent(a.getAttribute('href')));
+    return links.length === 2 && links[0].includes('편의점 영도') && links[1].includes('편의점 영도');
+  }));
+  await page.locator('.rn-cat-pill[data-cat="cafe"]').click();
+  check('Cafe / dessert pill filters Yeongdo picks to cafes/bakeries', await page.evaluate(() => {
+    const picks = [...document.querySelectorAll('#right-now .rn-pick')];
+    return picks.length === 3 && /Keopimimi/.test(picks[0].textContent) && /Mejongdeukon/.test(picks[1].textContent) && /Gureume/.test(picks[2].textContent);
+  }));
+  await page.selectOption('#rn-area-select', 'seochon');
+  check('empty category state shows clean message for Seochon Cafe / dessert', await page.evaluate(() => {
+    const txt = document.querySelector('#right-now .rn-picks').textContent;
+    return /No Cafe \/ dessert picks/.test(txt);
+  }));
+  await page.locator('.rn-cat-pill[data-cat="snack"]').click();
+  check('Street food / snack pill in Seochon shows Tongin Market lunchbox with not verified rating', await page.evaluate(() => {
+    const txt = document.querySelector('#right-now .rn-picks').textContent;
+    return /Tongin Market/.test(txt) && /not verified/.test(txt);
+  }));
+  await page.locator('.rn-cat-pill[data-cat="all"]').click();
+  await page.selectOption('#rn-area-select', 'haeundae');
+  await page.locator('.rn-see-all').click();
+  await page.waitForFunction(() => location.hash === '#overview/food' && document.getElementById('me-area-haeundae').open);
+  check('See all in Haeundae jumps to #overview/food and opens me-area-haeundae', true);
+
+  // Mocked geolocation: inside Korea (Haeundae) vs outside Korea (Singapore).
+  await page.goto(ORIGIN + '/?now=2026-12-14T13:00#overview');
+  await page.waitForSelector('#right-now');
+  await page.evaluate(() => {
+    navigator.geolocation.getCurrentPosition = (ok) => ok({ coords: { latitude: 35.159, longitude: 129.160 } });
+  });
+  await page.locator('[data-action="rn-gps"]').click();
+  check('GPS in Haeundae picks haeundae and centres convenience store search on GPS', await page.evaluate(() => {
+    const sel = document.getElementById('rn-area-select').value;
+    const naverHref = document.querySelector('#right-now .rn-conv-links a.nb-naver').getAttribute('href');
+    return sel === 'haeundae' && /35\.159/.test(naverHref) && /129\.160/.test(naverHref);
+  }));
+  await page.evaluate(() => {
+    navigator.geolocation.getCurrentPosition = (ok) => ok({ coords: { latitude: 1.29, longitude: 103.85 } });
+  });
+  await page.locator('[data-action="rn-gps"]').click();
+  check('GPS in Singapore falls back to itinerary area with outside-Korea message', await page.evaluate(() => {
+    const status = document.querySelector('#right-now .rn-gps-status').textContent;
+    const sel = document.getElementById('rn-area-select').value;
+    return /outside Korea/i.test(status) && sel === 'seochon';
+  }));
+
+  // Zero horizontal overflow at 390px and 1280px for panel states (pre-trip, in-trip, post-trip).
+  for (const vw of [390, 1280]) {
+    await page.setViewportSize({ width: vw, height: 800 });
+    for (const now of ['2026-12-12T12:00', '2026-12-14T13:00', '2026-12-30T10:00']) {
+      await page.goto(ORIGIN + '/?now=' + now + '#overview');
+      await page.waitForSelector('#right-now');
+      const noOverflow = await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth &&
+        [...document.querySelectorAll('#right-now .rn-card, #right-now .rn-cat-pills, #right-now .rn-select')].every((el) => el.getBoundingClientRect().right <= innerWidth + 1));
+      check('Right now no horizontal overflow at ' + vw + 'px (' + now + ')', noOverflow);
     }
   }
   await page.setViewportSize({ width: 390, height: 844 });
@@ -588,7 +729,7 @@ async function serve(ctx) {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
-  check('sw is v12 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v12-2026-12-12'") && !pre.some((f) => f.includes('must-eat')));
+  check('sw is v13 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v13-2026-12-12'") && !pre.some((f) => f.includes('must-eat')));
 
   await browser.close();
   console.log(failures ? failures + ' failed' : 'all passed');
