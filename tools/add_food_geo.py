@@ -498,7 +498,7 @@ def split_restaurant_field(stop):
     for p in parts:
         is_alts = bool(re.match(r'^Alts:\s*', p))
         p = re.sub(r'^Alts:\s*', '', p).strip()
-        subparts = re.split(r'\s+or\s+(?=[A-Z0-9])', p) if is_alts else [p]
+        subparts = re.split(r'(?:\s+or\s+|,\s+)(?=[A-Z0-9])', p) if is_alts else [p]
         for sp in subparts:
             # Handle "A / B" between venues (not "1F/2F" or "Nampo/Yeongdo")
             slash_parts = re.split(r'\s+/\s+', sp)
@@ -569,7 +569,7 @@ def stop_venue_centre(day_id, stop_kind, stop, venue_name, role):
         return 'yeongdo'
     if 'nampo' in vl or 'jagalchi' in vl or 'biff' in vl or '18beon' in vl or 'halmae' in vl or 'honggane' in vl:
         return 'nampo-jagalchi'
-    if 'seochon' in vl or 'tongin' in vl or 'tosokchon' in vl or 'mirak' in vl or 'ongsimi' in vl or 'gimjinmoksam' in vl or 'doryang' in vl or 'kandasoba' in vl or 'leedorim' in vl or 'hyoja' in vl or 'phal' in vl or 'sejong village' in vl or 'convenience store' in vl:
+    if 'seochon' in vl or 'tongin' in vl or 'tosokchon' in vl or 'mirak' in vl or 'ongsimi' in vl or 'gimjinmoksam' in vl or 'doryang' in vl or 'kandasoba' in vl or 'leedorim' in vl or 'hyoja' in vl or 'phal' in vl or 'wonchang' in vl or 'respirer' in vl or 'saucisson' in vl or 'miyu' in vl or 'sejong village' in vl or 'convenience store' in vl:
         return 'seochon'
 
     # Fallbacks by day_id & place

@@ -138,7 +138,12 @@ async function launchBrowser() {
     await page.locator('.tli').nth(0).scrollIntoViewIfNeeded();
     await page.screenshot({ path: SHOTS + '/d2-lunch.png' });
   }
-  check('d2 starts with hanbok', /Hanbok/.test(await page.locator('.tli h4').first().textContent()));
+  const d2Titles = await page.locator('.tli h4').allTextContents();
+  check('d2 starts with Breakfast in Seochon (Wonchang Sikdang) then Hanbok',
+    /Breakfast in Seochon/.test(d2Titles[0]) &&
+    /Wonchang Sikdang/.test(await page.locator('.tli .restaurant').first().textContent()) &&
+    /Hanbok/.test(d2Titles[1]),
+    JSON.stringify(d2Titles.slice(0, 2)));
   check('d2 has the Bellarsi haircut, not first', (await page.locator('.tli h4', { hasText: 'Bellarsi' }).count()) === 1 && !/Bellarsi/.test(await page.locator('.tli h4').first().textContent()));
   check('d2 has no Bukchon', (await page.locator('.tli h4', { hasText: 'Bukchon' }).count()) === 0);
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d3');
@@ -606,7 +611,7 @@ async function launchBrowser() {
     (await page.locator('.cl-tile').count()) === 2 && (await page.locator('.cl-tile.is-visited').count()) === 2);
   await page.locator('.cl-filter[data-cl-filter="unvisited"]').click();
   check('To revisit filter hides visited tiles',
-    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 97);
+    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 98);
   await page.locator('.cl-filter[data-cl-filter="all"]').click();
   check('Checklist contains a MAPLE AGIT tile',
     (await page.locator('.cl-day[data-day-id="d8"] .cl-tile', { hasText: 'MAPLE AGIT' }).count()) === 1);
@@ -838,8 +843,9 @@ async function launchBrowser() {
   // Backup inside <details class="planb backups"> must not be clipped.
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d2');
   await page.waitForSelector('.dayhead');
-  await page.locator('.tli').nth(2).locator('details.backups summary').click();
-  const d2BkBtn = page.locator('.tli').nth(2).locator('.bk .me-name').first();
+  const d2Lunch = page.locator('.tli', { hasText: 'Lunch in Seochon' });
+  await d2Lunch.locator('details.backups summary').click();
+  const d2BkBtn = d2Lunch.locator('.bk .me-name').first();
   const d2BkPopId = await d2BkBtn.getAttribute('aria-controls');
   await d2BkBtn.tap();
   await page.waitForFunction((id) => {
@@ -854,9 +860,9 @@ async function launchBrowser() {
   check('Day backup item opens unclipped popover with loaded img', bkUnclipped);
   await page.keyboard.press('Escape');
   check('Unphotographed meal stop (Paris Baguette on d2) gets no trigger',
-    (await page.locator('.tli').nth(4).locator('.me-name').count()) === 0);
+    (await page.locator('.tli', { hasText: 'Paris Baguette' }).locator('.me-name').count()) === 0);
   check('Non-meal stop (Hanbok on d2) gets no trigger',
-    (await page.locator('.tli').first().locator('h4 .me-name').count()) === 0);
+    (await page.locator('.tli', { hasText: 'Hanbok' }).locator('h4 .me-name').count()) === 0);
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d9');
   await page.waitForSelector('.dayhead');
   check('Generic TBD restaurant line on d9 Yeonnam-dong cafés gets no trigger',
@@ -1115,6 +1121,39 @@ async function launchBrowser() {
     (await d1Btn.getAttribute('aria-expanded')) === 'false' &&
     (await d1Btn.textContent()).trim() === '🗺️ Show map' &&
     (await mp.locator('.leaflet-container').count()) === 0);
+
+  // 8a2) Day 2 first stop (Breakfast in Seochon): Wonchang Sikdang + collapsed map toggle expands cleanly.
+  await mp.goto(ORIGIN + '/?now=2026-12-30T10:00#d2');
+  await mp.waitForSelector('.dayhead');
+  const d2First = mp.locator('.tli').first();
+  const d2BfBtn = d2First.locator('.fmap-toggle');
+  check('d2 first stop is Breakfast in Seochon (Wonchang Sikdang) with collapsed map toggle',
+    /Breakfast in Seochon/.test(await d2First.locator('h4').textContent()) &&
+    /Wonchang Sikdang/.test(await d2First.locator('.restaurant').textContent()) &&
+    (await d2BfBtn.count()) === 1 &&
+    (await d2BfBtn.getAttribute('aria-expanded')) === 'false' &&
+    (await mp.locator('.leaflet-container').count()) === 0);
+  await d2BfBtn.click();
+  await mp.waitForSelector('.tli .leaflet-container');
+  await mp.waitForTimeout(150);
+  const d2BfExpanded = await mp.evaluate(() => {
+    const first = document.querySelector('.tli');
+    const btn = first.querySelector('.fmap-toggle');
+    const ro = first.querySelector('.fmap-readout');
+    const roText = ro ? ro.textContent : '';
+    return {
+      expanded: btn.getAttribute('aria-expanded') === 'true',
+      hasMap: !!first.querySelector('.leaflet-container'),
+      hasWonchang: /Wonchang Sikdang/.test(roText),
+      hasSeochonRef: /Seochon stay area/.test(roText),
+      noStayCoords: !/37\.5758|126\.9735/.test(first.querySelector('.fmap-wrap').innerHTML),
+      noOverflow: document.documentElement.scrollWidth <= document.documentElement.clientWidth
+    };
+  });
+  check('d2 breakfast map expands to show Leaflet map and Seochon readout without errors',
+    d2BfExpanded.expanded && d2BfExpanded.hasMap && d2BfExpanded.hasWonchang &&
+    d2BfExpanded.hasSeochonRef && d2BfExpanded.noStayCoords && d2BfExpanded.noOverflow,
+    JSON.stringify(d2BfExpanded));
 
   // 8b) Day 1 Wet meal stop + Day 4 area-only meal stop + Day 8 Plan B meal stop.
   await mp.goto(ORIGIN + '/?now=2026-12-30T10:00#d1/wet');
