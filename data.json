@@ -917,7 +917,63 @@
               "note": "GS25 / CU / 7-Eleven: cup ramyun, gimbap, triangle kimbap."
             }
           ],
-          "nearby_query": "경복궁역 맛집"
+          "nearby_query": "경복궁역 맛집",
+          "geo": [
+            {
+              "name": "Tosokchon Samgyetang (토속촌삼계탕)",
+              "name_ko": "토속촌삼계탕",
+              "lat": 37.57768,
+              "lng": 126.97153,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "primary"
+            },
+            {
+              "name": "Mirak Chicken Hof (미락치킨호프)",
+              "name_ko": "미락치킨호프",
+              "lat": 37.5785,
+              "lng": 126.9715,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "primary"
+            },
+            {
+              "name": "Kkanbu Chicken Myeongdong",
+              "name_ko": "깐부치킨 명동점",
+              "lat": 37.56158,
+              "lng": 126.98623,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "primary"
+            },
+            {
+              "name": "Seochon Gyedan-jip",
+              "name_ko": "서촌계단집",
+              "lat": 37.57642,
+              "lng": 126.97138,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "backup"
+            },
+            {
+              "name": "Sejong Village Food Street",
+              "name_ko": "세종마을음식문화거리",
+              "lat": 37.5785,
+              "lng": 126.9715,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            },
+            {
+              "name": "Convenience store",
+              "name_ko": "경복궁역 편의점",
+              "lat": 37.5785,
+              "lng": 126.9715,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            }
+          ]
         }
       ],
       "map_pins": [
@@ -1112,7 +1168,63 @@
               "note": "Small restaurants by Gyeongbokgung Stn Exit 2."
             }
           ],
-          "nearby_query": "통인시장 맛집"
+          "nearby_query": "통인시장 맛집",
+          "geo": [
+            {
+              "name": "Ongsimi (옹시미 경복궁점)",
+              "name_ko": "옹시미 경복궁점",
+              "lat": 37.57625,
+              "lng": 126.97047,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "primary"
+            },
+            {
+              "name": "Tongin Market coin lunchbox (통인시장 엽전도시락)",
+              "name_ko": "통인시장 엽전도시락",
+              "lat": 37.58076,
+              "lng": 126.97,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "primary"
+            },
+            {
+              "name": "Tosokchon Samgyetang (if missed Day 1)",
+              "name_ko": "토속촌삼계탕",
+              "lat": 37.57768,
+              "lng": 126.97153,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "primary"
+            },
+            {
+              "name": "Tosokchon Samgyetang",
+              "name_ko": "토속촌삼계탕",
+              "lat": 37.57768,
+              "lng": 126.97153,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "backup"
+            },
+            {
+              "name": "Seochon Gyedan-jip",
+              "name_ko": "서촌계단집",
+              "lat": 37.57642,
+              "lng": 126.97138,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "backup"
+            },
+            {
+              "name": "Sejong Village Food Street",
+              "name_ko": "세종마을음식문화거리",
+              "lat": 37.5785,
+              "lng": 126.9715,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            }
+          ]
         },
         {
           "time": "14:00–16:30",
@@ -1173,7 +1285,36 @@
               "note": "Popular bagel & coffee shop nearby in Gwanghwamun."
             }
           ],
-          "nearby_query": "광화문 카페"
+          "nearby_query": "광화문 카페",
+          "geo": [
+            {
+              "name": "Paris Baguette Gwanghwamun 1945 (파리바게뜨 광화문1945점)",
+              "name_ko": "파리바게뜨 광화문1945점",
+              "lat": 37.57213,
+              "lng": 126.97773,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "primary"
+            },
+            {
+              "name": "Gwanghwamun cafés & bakeries",
+              "name_ko": "광화문 카페 베이커리",
+              "lat": 37.57278,
+              "lng": 126.97686,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            },
+            {
+              "name": "FourB Roasters Gwanghwamun",
+              "name_ko": "포비 광화문",
+              "lat": 37.57278,
+              "lng": 126.97686,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            }
+          ]
         },
         {
           "time": "17:30–18:30",
@@ -1274,7 +1415,54 @@
               "note": "Knife-cut noodles and fresh mandu."
             }
           ],
-          "nearby_query": "광장시장 맛집"
+          "nearby_query": "광장시장 맛집",
+          "geo": [
+            {
+              "name": "Gwangjang Market stalls (bindaetteok, mayak gimbap; friend's picks incl. Buchon Yukhoe)",
+              "name_ko": "광장시장",
+              "lat": 37.57019,
+              "lng": 126.9995,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "primary"
+            },
+            {
+              "name": "Soonhee Bindaetteok",
+              "name_ko": "순희네빈대떡",
+              "lat": 37.57061,
+              "lng": 127.00071,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "backup"
+            },
+            {
+              "name": "Buchon Yukhoe",
+              "name_ko": "부촌육회",
+              "lat": 37.57047,
+              "lng": 126.99911,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "backup"
+            },
+            {
+              "name": "Monyeo Gimbap",
+              "name_ko": "모녀김밥",
+              "lat": 37.57019,
+              "lng": 126.9995,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            },
+            {
+              "name": "Gohyang Kalguksu",
+              "name_ko": "광장시장 고향칼국수",
+              "lat": 37.57019,
+              "lng": 126.9995,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            }
+          ]
         },
         {
           "time": "21:00–22:00",
@@ -1554,7 +1742,36 @@
               "note": "Long-running Seochon bakery. Hours unconfirmed: check Naver."
             }
           ],
-          "nearby_query": "서촌 브런치"
+          "nearby_query": "서촌 브런치",
+          "geo": [
+            {
+              "name": "Tongin Market oil tteokbokki stalls",
+              "name_ko": "통인시장",
+              "lat": 37.58076,
+              "lng": 126.97,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "primary"
+            },
+            {
+              "name": "Leedorim Blot Coffee X Bake",
+              "name_ko": "이도림 블로트커피",
+              "lat": 37.5785,
+              "lng": 126.9715,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            },
+            {
+              "name": "Hyoja Bakery",
+              "name_ko": "효자베이커리",
+              "lat": 37.5785,
+              "lng": 126.9715,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            }
+          ]
         },
         {
           "time": "11:00–13:00",
@@ -1626,7 +1843,63 @@
               "note": "Hanok restaurant; namul bibimbap at lunch."
             }
           ],
-          "nearby_query": "안국역 맛집"
+          "nearby_query": "안국역 맛집",
+          "geo": [
+            {
+              "name": "Insadongmaneulbossam (인사동마늘보쌈)",
+              "name_ko": "인사동마늘보쌈",
+              "lat": 37.57384,
+              "lng": 126.98619,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "primary"
+            },
+            {
+              "name": "Sotnaeeum (솥내음 종로인사동점)",
+              "name_ko": "솥내음 종로인사동점",
+              "lat": 37.57213,
+              "lng": 126.98699,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "primary"
+            },
+            {
+              "name": "Jonggamandu (종가만두)",
+              "name_ko": "종가만두",
+              "lat": 37.5765,
+              "lng": 126.9854,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "primary"
+            },
+            {
+              "name": "Seoncheon",
+              "name_ko": "선천 인사동",
+              "lat": 37.5765,
+              "lng": 126.9854,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            },
+            {
+              "name": "Busan Sikdang",
+              "name_ko": "부산식당 안국",
+              "lat": 37.57383,
+              "lng": 126.98397,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "backup"
+            },
+            {
+              "name": "Insa Dodam",
+              "name_ko": "인사도담",
+              "lat": 37.5765,
+              "lng": 126.9854,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            }
+          ]
         },
         {
           "time": "14:30–16:30",
@@ -1725,7 +1998,63 @@
               "note": "Ginseng chicken soup, last order about 21:00."
             }
           ],
-          "nearby_query": "서촌 맛집"
+          "nearby_query": "서촌 맛집",
+          "geo": [
+            {
+              "name": "Gimjinmoksam (김진목삼)",
+              "name_ko": "김진목삼",
+              "lat": 37.5769,
+              "lng": 126.97195,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "primary"
+            },
+            {
+              "name": "Doryang (도량)",
+              "name_ko": "도량",
+              "lat": 37.5785,
+              "lng": 126.9715,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "primary"
+            },
+            {
+              "name": "Kandasoba (칸다소바 경복궁점)",
+              "name_ko": "칸다소바 경복궁점",
+              "lat": 37.57819,
+              "lng": 126.97124,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "primary"
+            },
+            {
+              "name": "Seochon Gyedan-jip",
+              "name_ko": "서촌계단집",
+              "lat": 37.57642,
+              "lng": 126.97138,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "backup"
+            },
+            {
+              "name": "Sejong Village Food Street",
+              "name_ko": "세종마을음식문화거리",
+              "lat": 37.5785,
+              "lng": 126.9715,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            },
+            {
+              "name": "Tosokchon Samgyetang",
+              "name_ko": "토속촌삼계탕",
+              "lat": 37.57768,
+              "lng": 126.97153,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "backup"
+            }
+          ]
         },
         {
           "time": "20:00–21:30",
@@ -1955,7 +2284,45 @@
               "note": "Seochon bakery. Hours unconfirmed: check Naver."
             }
           ],
-          "nearby_query": "서촌 브런치"
+          "nearby_query": "서촌 브런치",
+          "geo": [
+            {
+              "name": "Tosokchon Samgyetang (near Gyeongbokgung Stn Exit 2)",
+              "name_ko": "토속촌삼계탕",
+              "lat": 37.57768,
+              "lng": 126.97153,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "primary"
+            },
+            {
+              "name": "Leedorim Blot Coffee X Bake",
+              "name_ko": "이도림 블로트커피",
+              "lat": 37.5785,
+              "lng": 126.9715,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            },
+            {
+              "name": "PHAL",
+              "name_ko": "PHAL 서촌",
+              "lat": 37.5785,
+              "lng": 126.9715,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            },
+            {
+              "name": "Hyoja Bakery",
+              "name_ko": "효자베이커리",
+              "lat": 37.5785,
+              "lng": 126.9715,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            }
+          ]
         },
         {
           "time": "11:00–11:30",
@@ -2127,7 +2494,36 @@
               "note": "Closer to home if you are tired."
             }
           ],
-          "nearby_query": "남포동 돼지국밥"
+          "nearby_query": "남포동 돼지국밥",
+          "geo": [
+            {
+              "name": "Pork gukbap near Nampo or Yeongdo (see backups)",
+              "name_ko": "남포역",
+              "lat": 35.083,
+              "lng": 129.06,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "primary"
+            },
+            {
+              "name": "Halmae Gaya Milmyeon",
+              "name_ko": "할매가야밀면",
+              "lat": 35.098,
+              "lng": 129.0285,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            },
+            {
+              "name": "Pork gukbap on Yeongdo",
+              "name_ko": "영도 돼지국밥",
+              "lat": 35.083,
+              "lng": 129.06,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            }
+          ]
         }
       ],
       "map_pins": [
@@ -2365,7 +2761,54 @@
               "note": "Seed-filled sweet pancake stalls: a snack, not a meal."
             }
           ],
-          "nearby_query": "남포동 맛집"
+          "nearby_query": "남포동 맛집",
+          "geo": [
+            {
+              "name": "Geumyeongdwaejigukbap (금영돼지국밥)",
+              "name_ko": "금영돼지국밥",
+              "lat": 35.083,
+              "lng": 129.06,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "primary"
+            },
+            {
+              "name": "Tonseom (톤섬)",
+              "name_ko": "톤섬",
+              "lat": 35.083,
+              "lng": 129.06,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "primary"
+            },
+            {
+              "name": "Oginejip (옥이네집)",
+              "name_ko": "옥이네집",
+              "lat": 35.083,
+              "lng": 129.06,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "primary"
+            },
+            {
+              "name": "Halmae Gaya Milmyeon",
+              "name_ko": "할매가야밀면",
+              "lat": 35.098,
+              "lng": 129.0285,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            },
+            {
+              "name": "BIFF Square ssiat hotteok",
+              "name_ko": "BIFF광장 씨앗호떡",
+              "lat": 35.098,
+              "lng": 129.0285,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            }
+          ]
         },
         {
           "time": "14:00–16:00",
@@ -2491,7 +2934,63 @@
               "note": "Skewers, eomuk, flat dumplings in the evening."
             }
           ],
-          "nearby_query": "남포동 맛집"
+          "nearby_query": "남포동 맛집",
+          "geo": [
+            {
+              "name": "18beonwandangjip (18번완당집)",
+              "name_ko": "18번완당집",
+              "lat": 35.098,
+              "lng": 129.0285,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "primary"
+            },
+            {
+              "name": "Halmaegayamilmyeon (할매가야밀면)",
+              "name_ko": "할매가야밀면",
+              "lat": 35.098,
+              "lng": 129.0285,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "primary"
+            },
+            {
+              "name": "Hongganeyanggopchang (홍가네양곱창)",
+              "name_ko": "홍가네양곱창",
+              "lat": 35.098,
+              "lng": 129.0285,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "primary"
+            },
+            {
+              "name": "Pork gukbap near Nampo",
+              "name_ko": "남포동 돼지국밥",
+              "lat": 35.098,
+              "lng": 129.0285,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            },
+            {
+              "name": "Halmae Gaya Milmyeon",
+              "name_ko": "할매가야밀면",
+              "lat": 35.098,
+              "lng": 129.0285,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            },
+            {
+              "name": "BIFF Square street food",
+              "name_ko": "BIFF광장",
+              "lat": 35.098,
+              "lng": 129.0285,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            }
+          ]
         }
       ],
       "map_pins": [
@@ -2771,7 +3270,63 @@
               "note": "Street food alley: tteokbokki, eomuk, twigim."
             }
           ],
-          "nearby_query": "해운대 맛집"
+          "nearby_query": "해운대 맛집",
+          "geo": [
+            {
+              "name": "Geumsubokguk (금수복국 해운대본점)",
+              "name_ko": "금수복국 해운대본점",
+              "lat": 35.16242,
+              "lng": 129.16448,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "primary"
+            },
+            {
+              "name": "Haemok (해목 해운대점)",
+              "name_ko": "해목 해운대점",
+              "lat": 35.15929,
+              "lng": 129.15861,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "primary"
+            },
+            {
+              "name": "Haeundaeamsogalbijip (해운대암소갈비집)",
+              "name_ko": "해운대암소갈비집",
+              "lat": 35.15929,
+              "lng": 129.15861,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "primary"
+            },
+            {
+              "name": "Haeundae Wonjo Halmae Gukbap",
+              "name_ko": "해운대원조할매국밥",
+              "lat": 35.16296,
+              "lng": 129.15921,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "backup"
+            },
+            {
+              "name": "Geumsu Bokguk",
+              "name_ko": "금수복국 해운대",
+              "lat": 35.16242,
+              "lng": 129.16448,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "backup"
+            },
+            {
+              "name": "Haeundae Market",
+              "name_ko": "해운대시장",
+              "lat": 35.16035,
+              "lng": 129.16203,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "backup"
+            }
+          ]
         },
         {
           "time": "14:30–16:30",
@@ -2853,7 +3408,54 @@
               "note": "Buckwheat noodles & giant dumplings."
             }
           ],
-          "nearby_query": "광안리 맛집"
+          "nearby_query": "광안리 맛집",
+          "geo": [
+            {
+              "name": "Ojingeoranghaemurirang (오징어랑해물이랑)",
+              "name_ko": "오징어랑해물이랑",
+              "lat": 35.15089,
+              "lng": 129.11678,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "primary"
+            },
+            {
+              "name": "Sikbok Dwaejigukbap (식복 돼지국밥)",
+              "name_ko": "식복 돼지국밥",
+              "lat": 35.15089,
+              "lng": 129.11678,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "primary"
+            },
+            {
+              "name": "Geumsinjeonseon Sangyusibi (금신전선 상유십이)",
+              "name_ko": "금신전선 상유십이",
+              "lat": 35.15089,
+              "lng": 129.11678,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "primary"
+            },
+            {
+              "name": "Sikbok Dwaejigukbap",
+              "name_ko": "식복 돼지국밥",
+              "lat": 35.15089,
+              "lng": 129.11678,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            },
+            {
+              "name": "Geumsinjeonseon Sangyusibi",
+              "name_ko": "금신전선 상유십이",
+              "lat": 35.15089,
+              "lng": 129.11678,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            }
+          ]
         },
         {
           "time": "19:30–21:00",
@@ -3299,7 +3901,54 @@
               "note": "Evening stalls along the main street."
             }
           ],
-          "nearby_query": "명동 맛집"
+          "nearby_query": "명동 맛집",
+          "geo": [
+            {
+              "name": "Myeongdong Kyoja main branch (명동교자 본점)",
+              "name_ko": "명동교자 본점",
+              "lat": 37.56256,
+              "lng": 126.9856,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "primary"
+            },
+            {
+              "name": "Sogongbajirakkalguksu (소공바지락칼국수)",
+              "name_ko": "소공바지락칼국수",
+              "lat": 37.5636,
+              "lng": 126.985,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "primary"
+            },
+            {
+              "name": "Yunseul Sutbulgui (윤슬 숯불구이 명동점)",
+              "name_ko": "윤슬 숯불구이 명동점",
+              "lat": 37.5636,
+              "lng": 126.985,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "primary"
+            },
+            {
+              "name": "Myeongdong Kyoja",
+              "name_ko": "명동교자 본점",
+              "lat": 37.56256,
+              "lng": 126.9856,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "backup"
+            },
+            {
+              "name": "Myeongdong street food",
+              "name_ko": "명동 길거리음식",
+              "lat": 37.5636,
+              "lng": 126.985,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            }
+          ]
         }
       ],
       "map_pins": [
@@ -3524,7 +4173,36 @@
               "note": "Eat before leaving the spa."
             }
           ],
-          "nearby_query": "에버랜드 맛집"
+          "nearby_query": "에버랜드 맛집",
+          "geo": [
+            {
+              "name": "Everland",
+              "name_ko": "에버랜드",
+              "lat": 37.29197,
+              "lng": 127.20262,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "primary"
+            },
+            {
+              "name": "Everland restaurants",
+              "name_ko": "에버랜드 식당",
+              "lat": 37.2939,
+              "lng": 127.2025,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            },
+            {
+              "name": "Caribbean Bay food court",
+              "name_ko": "캐리비안베이 푸드코트",
+              "lat": 37.2939,
+              "lng": 127.2025,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            }
+          ]
         },
         {
           "time": "14:30–17:30",
@@ -3602,7 +4280,36 @@
               "note": "Plenty of samgyeopsal places a short walk away."
             }
           ],
-          "nearby_query": "명동 고기집"
+          "nearby_query": "명동 고기집",
+          "geo": [
+            {
+              "name": "Wangbijib Myeongdong (staff grill for you)",
+              "name_ko": "왕비집 명동",
+              "lat": 37.56439,
+              "lng": 126.9847,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "primary"
+            },
+            {
+              "name": "Dookupsam Myeongdong",
+              "name_ko": "두껍삼 명동",
+              "lat": 37.5636,
+              "lng": 126.985,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            },
+            {
+              "name": "Pork belly near Myeongdong",
+              "name_ko": "명동 삼겹살",
+              "lat": 37.5636,
+              "lng": 126.985,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            }
+          ]
         }
       ],
       "map_pins": [
@@ -3761,7 +4468,27 @@
                 "note": "Ramura has a break 14:30–17:30; go early if no booking."
               }
             ],
-            "nearby_query": "성수동 맛집"
+            "nearby_query": "성수동 맛집",
+            "geo": [
+              {
+                "name": "Ramura",
+                "name_ko": "라무라 성수",
+                "lat": 37.53982,
+                "lng": 127.05597,
+                "precision": "exact",
+                "source": "osm-nominatim",
+                "role": "primary"
+              },
+              {
+                "name": "Anything nearby in Seongsu",
+                "name_ko": "성수동 맛집",
+                "lat": 37.54398,
+                "lng": 127.054,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "backup"
+              }
+            ]
           },
           {
             "time": "14:00–15:30",
@@ -4046,7 +4773,36 @@
               "note": "Fried stuffed peppers and spicy rice cakes."
             }
           ],
-          "nearby_query": "망원시장 맛집"
+          "nearby_query": "망원시장 맛집",
+          "geo": [
+            {
+              "name": "Mangwon Market (Basak Macha pork cutlet)",
+              "name_ko": "망원시장",
+              "lat": 37.55533,
+              "lng": 126.90658,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "primary"
+            },
+            {
+              "name": "Mangwon Market kalguksu",
+              "name_ko": "망원시장 칼국수",
+              "lat": 37.55662,
+              "lng": 126.90605,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            },
+            {
+              "name": "Stuffed peppers & tteokbokki",
+              "name_ko": "망원시장 고추튀김",
+              "lat": 37.55662,
+              "lng": 126.90605,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            }
+          ]
         },
         {
           "time": "13:00–14:15",
@@ -4084,7 +4840,36 @@
               "note": "Coffee in a blue building near Mangwon Stn."
             }
           ],
-          "nearby_query": "연남동 카페"
+          "nearby_query": "연남동 카페",
+          "geo": [
+            {
+              "name": "TBD (Yeonnam-dong café)",
+              "name_ko": "연남동 카페",
+              "lat": 37.55749,
+              "lng": 126.92483,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "primary"
+            },
+            {
+              "name": "La Touchante",
+              "name_ko": "La Touchante 망원",
+              "lat": 37.55662,
+              "lng": 126.90605,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            },
+            {
+              "name": "Deep Blue Lake",
+              "name_ko": "딥블루레이크 망원",
+              "lat": 37.55662,
+              "lng": 126.90605,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            }
+          ]
         },
         {
           "time": "14:15–15:15",
@@ -4211,7 +4996,27 @@
               "note": "Same building: one review rates 5F better than 2F. Agree prices first."
             }
           ],
-          "nearby_query": "노량진 맛집"
+          "nearby_query": "노량진 맛집",
+          "geo": [
+            {
+              "name": "Noryangjin Fisheries Wholesale Market: buy on 1F/2F, eat at a 2F restaurant (choose on the day)",
+              "name_ko": "노량진수산시장",
+              "lat": 37.51472,
+              "lng": 126.93774,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "primary"
+            },
+            {
+              "name": "5th-floor restaurants",
+              "name_ko": "노량진수산시장",
+              "lat": 37.51472,
+              "lng": 126.93774,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "backup"
+            }
+          ]
         }
       ],
       "map_pins": [
@@ -4495,7 +5300,54 @@
               "note": "Fast grab-and-go before heading to Seoul Station."
             }
           ],
-          "nearby_query": "명동 맛집"
+          "nearby_query": "명동 맛집",
+          "geo": [
+            {
+              "name": "Sogongbajirakkalguksu (소공바지락칼국수)",
+              "name_ko": "소공바지락칼국수",
+              "lat": 37.5636,
+              "lng": 126.985,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "primary"
+            },
+            {
+              "name": "Myeongdong Kyoja (명동교자 본점)",
+              "name_ko": "명동교자 본점",
+              "lat": 37.56256,
+              "lng": 126.9856,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "primary"
+            },
+            {
+              "name": "Lotte Dept Store B1 food hall",
+              "name_ko": "롯데백화점",
+              "lat": 37.56487,
+              "lng": 126.98173,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "primary"
+            },
+            {
+              "name": "Myeongdong Kyoja",
+              "name_ko": "명동교자 본점",
+              "lat": 37.56256,
+              "lng": 126.9856,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "backup"
+            },
+            {
+              "name": "Lotte Department Store B1 food hall",
+              "name_ko": "롯데백화점 본점 지하1층 푸드코트",
+              "lat": 37.56487,
+              "lng": 126.98173,
+              "precision": "exact",
+              "source": "osm-nominatim",
+              "role": "backup"
+            }
+          ]
         },
         {
           "time": "13:15–14:30",
@@ -6092,6 +6944,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_Barbecue,_Pork.jpg"
+            },
+            "geo": {
+              "lat": 37.5769,
+              "lng": 126.97195,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -6167,6 +7025,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean.noodle-Kalguksu-01.jpg"
+            },
+            "geo": {
+              "lat": 37.57625,
+              "lng": 126.97047,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -6240,6 +7104,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Cheeseburger_with_onions_at_Hatfield_Heath_Festival_2017.jpg"
+            },
+            "geo": {
+              "lat": 37.5785,
+              "lng": 126.9715,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -6315,6 +7185,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_Barbecue,_Beef.jpg"
+            },
+            "geo": {
+              "lat": 37.5785,
+              "lng": 126.9715,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -6391,6 +7267,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_Barbecue,_Pork.jpg"
+            },
+            "geo": {
+              "lat": 37.57819,
+              "lng": 126.97124,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -6457,6 +7339,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korea_Tongin_Market_05_(12920990354).jpg"
+            },
+            "geo": {
+              "lat": 37.58076,
+              "lng": 126.97,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -6532,6 +7420,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Mineo_Sashimi_Mokpo_South_Korea_(1).jpg"
+            },
+            "geo": {
+              "lat": 37.57846,
+              "lng": 126.97114,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -6606,6 +7500,12 @@
               "licence": "CC BY-SA 3.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Eq_it-na_pizza-margherita_sep2005_sml.jpg"
+            },
+            "geo": {
+              "lat": 37.5785,
+              "lng": 126.9715,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -6682,6 +7582,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Malbok_Tosokchon_Samgyetang_03.jpg"
+            },
+            "geo": {
+              "lat": 37.57768,
+              "lng": 126.97153,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -6753,6 +7659,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Jajangmyeon_by_KFoodaddict.jpg"
+            },
+            "geo": {
+              "lat": 37.58013,
+              "lng": 126.96904,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           }
         ]
@@ -6840,6 +7752,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_Barbecue,_Pork.jpg"
+            },
+            "geo": {
+              "lat": 37.57213,
+              "lng": 126.98699,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -6913,6 +7831,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Bibimbap-08.jpg"
+            },
+            "geo": {
+              "lat": 37.5765,
+              "lng": 126.9854,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -6987,6 +7911,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Yukhoe_a0.jpg"
+            },
+            "geo": {
+              "lat": 37.5765,
+              "lng": 126.9854,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -7060,6 +7990,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_Barbecue,_Beef.jpg"
+            },
+            "geo": {
+              "lat": 37.57184,
+              "lng": 126.98644,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -7134,6 +8070,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Bossam-04.jpg"
+            },
+            "geo": {
+              "lat": 37.57384,
+              "lng": 126.98619,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -7208,6 +8150,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Yukhoe_a0.jpg"
+            },
+            "geo": {
+              "lat": 37.5765,
+              "lng": 126.9854,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -7283,6 +8231,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean.noodle-Kalguksu-01.jpg"
+            },
+            "geo": {
+              "lat": 37.5765,
+              "lng": 126.9854,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -7357,6 +8311,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_Barbecue,_Pork.jpg"
+            },
+            "geo": {
+              "lat": 37.5765,
+              "lng": 126.9854,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -7431,6 +8391,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_fried_chicken_240206.jpg"
+            },
+            "geo": {
+              "lat": 37.5765,
+              "lng": 126.9854,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -7505,6 +8471,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Bibimbap-08.jpg"
+            },
+            "geo": {
+              "lat": 37.57255,
+              "lng": 126.98466,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           }
         ]
@@ -7595,6 +8567,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Yukhoe-bibimbap_(32013698315).jpg"
+            },
+            "geo": {
+              "lat": 37.57047,
+              "lng": 126.99911,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -7668,6 +8646,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Yukhoe-bibimbap_(32013698315).jpg"
+            },
+            "geo": {
+              "lat": 37.57038,
+              "lng": 126.99996,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -7741,6 +8725,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Yukhoe-bibimbap_(32013698315).jpg"
+            },
+            "geo": {
+              "lat": 37.57019,
+              "lng": 126.9995,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -7815,6 +8805,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Yukhoe_a0.jpg"
+            },
+            "geo": {
+              "lat": 37.57019,
+              "lng": 126.9995,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -7891,6 +8887,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Yukhoe_a0.jpg"
+            },
+            "geo": {
+              "lat": 37.57019,
+              "lng": 126.9995,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -7965,6 +8967,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Yukhoe-bibimbap_(32013698315).jpg"
+            },
+            "geo": {
+              "lat": 37.57047,
+              "lng": 126.99911,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -8040,6 +9048,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Yukhoe-bibimbap_(32013698315).jpg"
+            },
+            "geo": {
+              "lat": 37.57046,
+              "lng": 126.99988,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -8108,6 +9122,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Mayak-gimbap_(31896881761).jpg"
+            },
+            "geo": {
+              "lat": 37.57019,
+              "lng": 126.9995,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -8189,6 +9209,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korea_GwangjangMarket_Eats_11_Bindaetteok.jpg"
+            },
+            "geo": {
+              "lat": 37.57061,
+              "lng": 127.00071,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -8260,6 +9286,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Yukhoe_a0.jpg"
+            },
+            "geo": {
+              "lat": 37.57019,
+              "lng": 126.9995,
+              "precision": "area",
+              "source": "area-centre"
             }
           }
         ]
@@ -8352,6 +9384,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Dwaeji-galbi-gui.jpg"
+            },
+            "geo": {
+              "lat": 37.56318,
+              "lng": 126.98396,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -8425,6 +9463,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_Barbecue,_Pork.jpg"
+            },
+            "geo": {
+              "lat": 37.5636,
+              "lng": 126.985,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -8498,6 +9542,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Mul-naengmyeon_3.jpg"
+            },
+            "geo": {
+              "lat": 37.5636,
+              "lng": 126.985,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -8572,6 +9622,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Mineo_Sashimi_Mokpo_South_Korea_(1).jpg"
+            },
+            "geo": {
+              "lat": 37.5636,
+              "lng": 126.985,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -8645,6 +9701,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_Barbecue,_Pork.jpg"
+            },
+            "geo": {
+              "lat": 37.56439,
+              "lng": 126.9847,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -8718,6 +9780,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Yukhoe_a0.jpg"
+            },
+            "geo": {
+              "lat": 37.5636,
+              "lng": 126.985,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -8793,6 +9861,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Dwaeji-galbi-gui.jpg"
+            },
+            "geo": {
+              "lat": 37.56439,
+              "lng": 126.9847,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -8866,6 +9940,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Kalguksu_20230430_001.jpg"
+            },
+            "geo": {
+              "lat": 37.56256,
+              "lng": 126.9856,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -8939,6 +10019,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Mayak-gimbap_(31896881761).jpg"
+            },
+            "geo": {
+              "lat": 37.5636,
+              "lng": 126.985,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -9011,6 +10097,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_Barbecue,_Pork.jpg"
+            },
+            "geo": {
+              "lat": 37.5636,
+              "lng": 126.985,
+              "precision": "area",
+              "source": "area-centre"
             }
           }
         ]
@@ -9097,6 +10189,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Bibimbap-08.jpg"
+            },
+            "geo": {
+              "lat": 37.54212,
+              "lng": 127.05571,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -9170,6 +10268,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Yukhoe_a0.jpg"
+            },
+            "geo": {
+              "lat": 37.54398,
+              "lng": 127.054,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -9237,6 +10341,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Gyuu-don_001.jpg"
+            },
+            "geo": {
+              "lat": 37.54398,
+              "lng": 127.054,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -9310,6 +10420,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Pho_Bo_by_Banh_%26_Mee_in_Kirkgate_Market.jpg"
+            },
+            "geo": {
+              "lat": 37.54398,
+              "lng": 127.054,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -9371,6 +10487,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Tonkotsu_ramen_in_Tokyo.jpg"
+            },
+            "geo": {
+              "lat": 37.54695,
+              "lng": 127.04384,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -9432,6 +10554,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Tonkotsu_ramen_in_Tokyo.jpg"
+            },
+            "geo": {
+              "lat": 37.54342,
+              "lng": 127.05363,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -9505,6 +10633,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_Barbecue,_Beef.jpg"
+            },
+            "geo": {
+              "lat": 37.5427,
+              "lng": 127.04521,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -9577,6 +10711,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean.food-Makchang-04.jpg"
+            },
+            "geo": {
+              "lat": 37.54323,
+              "lng": 127.05764,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -9650,6 +10790,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_Barbecue,_Pork.jpg"
+            },
+            "geo": {
+              "lat": 37.54953,
+              "lng": 127.05049,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -9723,6 +10869,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Tori-baitang_ramen.jpg"
+            },
+            "geo": {
+              "lat": 37.53982,
+              "lng": 127.05597,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           }
         ]
@@ -9810,6 +10962,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Yukhoe_a0.jpg"
+            },
+            "geo": {
+              "lat": 37.55662,
+              "lng": 126.90605,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -9878,6 +11036,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Tonkotsu_ramen_in_Tokyo.jpg"
+            },
+            "geo": {
+              "lat": 37.55434,
+              "lng": 126.90695,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -9953,6 +11117,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Udon_by_udono.jpg"
+            },
+            "geo": {
+              "lat": 37.55727,
+              "lng": 126.90234,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -10029,6 +11199,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Kalguksu_and_mandu.jpg"
+            },
+            "geo": {
+              "lat": 37.55662,
+              "lng": 126.90605,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -10103,6 +11279,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Kalguksu_and_mandu.jpg"
+            },
+            "geo": {
+              "lat": 37.55662,
+              "lng": 126.90605,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -10175,6 +11357,12 @@
               "licence": "CC BY 3.0",
               "licence_url": "https://creativecommons.org/licenses/by/3.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_Tonkatsu_Meal.jpg"
+            },
+            "geo": {
+              "lat": 37.55533,
+              "lng": 126.90658,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -10249,6 +11437,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Udon_by_udono.jpg"
+            },
+            "geo": {
+              "lat": 37.55425,
+              "lng": 126.91115,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -10321,6 +11515,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Jajangmyeon_by_KFoodaddict.jpg"
+            },
+            "geo": {
+              "lat": 37.5551,
+              "lng": 126.90523,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -10396,6 +11596,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Udon_by_udono.jpg"
+            },
+            "geo": {
+              "lat": 37.55662,
+              "lng": 126.90605,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -10469,6 +11675,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Tonkotsu_ramen_in_Tokyo.jpg"
+            },
+            "geo": {
+              "lat": 37.55501,
+              "lng": 126.9072,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           }
         ]
@@ -10555,6 +11767,12 @@
               "licence": "CC BY-SA 3.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Jeju-Jari_mulhoe-Sliced_raw_damselfish_with_spicy_sauce-01.jpg"
+            },
+            "geo": {
+              "lat": 37.51472,
+              "lng": 126.93774,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -10628,6 +11846,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Shabu_Shabu_photo_Don_Ramey_Logan.jpg"
+            },
+            "geo": {
+              "lat": 37.51311,
+              "lng": 126.94557,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -10682,6 +11906,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Mineo_Sashimi_Mokpo_South_Korea_(1).jpg"
+            },
+            "geo": {
+              "lat": 37.51472,
+              "lng": 126.93774,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -10735,6 +11965,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Mineo_Sashimi_Mokpo_South_Korea_(1).jpg"
+            },
+            "geo": {
+              "lat": 37.51472,
+              "lng": 126.93774,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -10802,6 +12038,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_Barbecue,_Pork.jpg"
+            },
+            "geo": {
+              "lat": 37.51214,
+              "lng": 126.94505,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -10874,6 +12116,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_Barbecue,_Pork.jpg"
+            },
+            "geo": {
+              "lat": 37.513,
+              "lng": 126.94524,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -10948,6 +12196,12 @@
               "licence": "CC BY-SA 3.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Jeju-Jari_mulhoe-Sliced_raw_damselfish_with_spicy_sauce-01.jpg"
+            },
+            "geo": {
+              "lat": 37.51163,
+              "lng": 126.94492,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -11009,6 +12263,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Haemul-pajeon_making.jpg"
+            },
+            "geo": {
+              "lat": 37.51472,
+              "lng": 126.93774,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -11084,6 +12344,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Mineo_Sashimi_Mokpo_South_Korea_(1).jpg"
+            },
+            "geo": {
+              "lat": 37.51472,
+              "lng": 126.93774,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -11158,6 +12424,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Yukhoe_a0.jpg"
+            },
+            "geo": {
+              "lat": 37.51167,
+              "lng": 126.94516,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           }
         ]
@@ -11246,6 +12518,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Kalguksu_and_mandu.jpg"
+            },
+            "geo": {
+              "lat": 35.1133,
+              "lng": 129.03763,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -11320,6 +12598,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Dwaeji-gukbap_1.jpg"
+            },
+            "geo": {
+              "lat": 35.1151,
+              "lng": 129.0422,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -11393,6 +12677,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean.noodle-Kalguksu-01.jpg"
+            },
+            "geo": {
+              "lat": 35.1151,
+              "lng": 129.0422,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -11468,6 +12758,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Dwaeji-gukbap_1.jpg"
+            },
+            "geo": {
+              "lat": 35.11671,
+              "lng": 129.04144,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -11540,6 +12836,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Bibimbap-08.jpg"
+            },
+            "geo": {
+              "lat": 35.11653,
+              "lng": 129.04155,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -11613,6 +12915,12 @@
               "licence": "CC BY-SA 3.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Eq_it-na_pizza-margherita_sep2005_sml.jpg"
+            },
+            "geo": {
+              "lat": 35.11505,
+              "lng": 129.03913,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -11687,6 +12995,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Saengseon_gui-01.jpg"
+            },
+            "geo": {
+              "lat": 35.1151,
+              "lng": 129.0422,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -11761,6 +13075,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Kalguksu_and_mandu.jpg"
+            },
+            "geo": {
+              "lat": 35.1151,
+              "lng": 129.0422,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -11834,6 +13154,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Mul-naengmyeon_3.jpg"
+            },
+            "geo": {
+              "lat": 35.1151,
+              "lng": 129.0422,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -11910,6 +13236,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Kalguksu_and_mandu.jpg"
+            },
+            "geo": {
+              "lat": 35.1151,
+              "lng": 129.0422,
+              "precision": "area",
+              "source": "area-centre"
             }
           }
         ]
@@ -11998,6 +13330,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean.food-Makchang-04.jpg"
+            },
+            "geo": {
+              "lat": 35.098,
+              "lng": 129.0285,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -12071,6 +13409,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean.noodle-Kalguksu-01.jpg"
+            },
+            "geo": {
+              "lat": 35.098,
+              "lng": 129.0285,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -12145,6 +13489,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_Barbecue,_Beef.jpg"
+            },
+            "geo": {
+              "lat": 35.098,
+              "lng": 129.0285,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -12219,6 +13569,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Mineo_Sashimi_Mokpo_South_Korea_(1).jpg"
+            },
+            "geo": {
+              "lat": 35.098,
+              "lng": 129.0285,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -12292,6 +13648,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean.food-Makchang-04.jpg"
+            },
+            "geo": {
+              "lat": 35.098,
+              "lng": 129.0285,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -12364,6 +13726,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Ssiat_hotteok.jpg"
+            },
+            "geo": {
+              "lat": 35.098,
+              "lng": 129.0285,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -12436,6 +13804,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean.food-Makchang-04.jpg"
+            },
+            "geo": {
+              "lat": 35.098,
+              "lng": 129.0285,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -12509,6 +13883,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:FOOD_Wonton_Soup.jpg"
+            },
+            "geo": {
+              "lat": 35.098,
+              "lng": 129.0285,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -12580,6 +13960,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Busan_Milmyeon_20200522_001.jpg"
+            },
+            "geo": {
+              "lat": 35.098,
+              "lng": 129.0285,
+              "precision": "area",
+              "source": "area-centre"
             }
           }
         ]
@@ -12671,6 +14057,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Mul-naengmyeon_3.jpg"
+            },
+            "geo": {
+              "lat": 35.083,
+              "lng": 129.06,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -12746,6 +14138,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Jajangmyeon_by_KFoodaddict.jpg"
+            },
+            "geo": {
+              "lat": 35.083,
+              "lng": 129.06,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -12820,6 +14218,12 @@
               "licence": "CC BY 4.0",
               "licence_url": "https://creativecommons.org/licenses/by/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Le_Croissant_French_Bakery_-_November_2023_-_Sarah_Stierch_06.jpg"
+            },
+            "geo": {
+              "lat": 35.08889,
+              "lng": 129.03924,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -12893,6 +14297,12 @@
               "licence": "CC BY 4.0",
               "licence_url": "https://creativecommons.org/licenses/by/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Le_Croissant_French_Bakery_-_November_2023_-_Sarah_Stierch_06.jpg"
+            },
+            "geo": {
+              "lat": 35.083,
+              "lng": 129.06,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -12966,6 +14376,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Dwaeji-gukbap_1.jpg"
+            },
+            "geo": {
+              "lat": 35.083,
+              "lng": 129.06,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -13037,6 +14453,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Coppa_Cafe_Latte_art,_Brisbane,_Queensland.jpg"
+            },
+            "geo": {
+              "lat": 35.083,
+              "lng": 129.06,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -13110,6 +14532,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Dwaeji-gukbap_1.jpg"
+            },
+            "geo": {
+              "lat": 35.083,
+              "lng": 129.06,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -13184,6 +14612,12 @@
               "licence": "CC BY 4.0",
               "licence_url": "https://creativecommons.org/licenses/by/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Le_Croissant_French_Bakery_-_November_2023_-_Sarah_Stierch_06.jpg"
+            },
+            "geo": {
+              "lat": 35.083,
+              "lng": 129.06,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -13255,6 +14689,12 @@
               "licence": "CC BY 4.0",
               "licence_url": "https://creativecommons.org/licenses/by/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Le_Croissant_French_Bakery_-_November_2023_-_Sarah_Stierch_06.jpg"
+            },
+            "geo": {
+              "lat": 35.083,
+              "lng": 129.06,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -13330,6 +14770,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_Barbecue,_Beef.jpg"
+            },
+            "geo": {
+              "lat": 35.083,
+              "lng": 129.06,
+              "precision": "area",
+              "source": "area-centre"
             }
           }
         ]
@@ -13416,6 +14862,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Mineo_Sashimi_Mokpo_South_Korea_(1).jpg"
+            },
+            "geo": {
+              "lat": 35.15929,
+              "lng": 129.15861,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -13489,6 +14941,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Bossam-04.jpg"
+            },
+            "geo": {
+              "lat": 35.15929,
+              "lng": 129.15861,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -13562,6 +15020,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Mineo_Sashimi_Mokpo_South_Korea_(1).jpg"
+            },
+            "geo": {
+              "lat": 35.15929,
+              "lng": 129.15861,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -13635,6 +15099,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Busan_Milmyeon_20200522_001.jpg"
+            },
+            "geo": {
+              "lat": 35.15929,
+              "lng": 129.15861,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -13708,6 +15178,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Bibimbap-08.jpg"
+            },
+            "geo": {
+              "lat": 35.15929,
+              "lng": 129.15861,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -13780,6 +15256,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Bokguk_1.jpg"
+            },
+            "geo": {
+              "lat": 35.16242,
+              "lng": 129.16448,
+              "precision": "exact",
+              "source": "osm-nominatim"
             }
           },
           {
@@ -13852,6 +15334,12 @@
               "licence": "CC0",
               "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_Barbecue,_Beef.jpg"
+            },
+            "geo": {
+              "lat": 35.15929,
+              "lng": 129.15861,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -13927,6 +15415,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Kalguksu_and_mandu.jpg"
+            },
+            "geo": {
+              "lat": 35.15929,
+              "lng": 129.15861,
+              "precision": "area",
+              "source": "area-centre"
             }
           }
         ]
@@ -14014,6 +15508,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Bibimbap-08.jpg"
+            },
+            "geo": {
+              "lat": 35.15089,
+              "lng": 129.11678,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -14088,6 +15588,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean.noodle-Kalguksu-01.jpg"
+            },
+            "geo": {
+              "lat": 35.15089,
+              "lng": 129.11678,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -14161,6 +15667,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Mineo_Sashimi_Mokpo_South_Korea_(1).jpg"
+            },
+            "geo": {
+              "lat": 35.15089,
+              "lng": 129.11678,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -14234,6 +15746,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Dwaeji-gukbap_1.jpg"
+            },
+            "geo": {
+              "lat": 35.15089,
+              "lng": 129.11678,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -14286,6 +15804,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Bibimbap-08.jpg"
+            },
+            "geo": {
+              "lat": 35.15089,
+              "lng": 129.11678,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -14359,6 +15883,12 @@
               "licence": "CC BY 2.0",
               "licence_url": "https://creativecommons.org/licenses/by/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Kalguksu_and_mandu.jpg"
+            },
+            "geo": {
+              "lat": 35.15089,
+              "lng": 129.11678,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -14432,6 +15962,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Mineo_Sashimi_Mokpo_South_Korea_(1).jpg"
+            },
+            "geo": {
+              "lat": 35.15089,
+              "lng": 129.11678,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -14506,6 +16042,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Busan_Milmyeon_20200522_001.jpg"
+            },
+            "geo": {
+              "lat": 35.15089,
+              "lng": 129.11678,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -14579,6 +16121,12 @@
               "licence": "CC BY-SA 4.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Mineo_Sashimi_Mokpo_South_Korea_(1).jpg"
+            },
+            "geo": {
+              "lat": 35.15089,
+              "lng": 129.11678,
+              "precision": "area",
+              "source": "area-centre"
             }
           },
           {
@@ -14652,6 +16200,12 @@
               "licence": "CC BY-SA 2.0",
               "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "source_url": "https://commons.wikimedia.org/wiki/File:Yukhoe-bibimbap_(32013698315).jpg"
+            },
+            "geo": {
+              "lat": 35.15089,
+              "lng": 129.11678,
+              "precision": "area",
+              "source": "area-centre"
             }
           }
         ]
@@ -14862,7 +16416,36 @@
             "vs_singapore": "samgyetang is similar to SG herbal chicken soup; fried chicken is cheaper than SG S$30–40",
             "booking_status": "No booking needed",
             "booking_note": "Tosokchon closes 22:00 on Sun (aim to arrive by 20:30–20:45; if delayed past 21:00, move it to Day 2 lunch). Mirak Chicken Hof open until 02:00; Kkanbu Myeongdong until 00:00; BBQ Star until 01:30.",
-            "photos": []
+            "photos": [],
+            "geo": [
+              {
+                "name": "Tosokchon Samgyetang (토속촌삼계탕)",
+                "name_ko": "토속촌삼계탕",
+                "lat": 37.57768,
+                "lng": 126.97153,
+                "precision": "exact",
+                "source": "osm-nominatim",
+                "role": "primary"
+              },
+              {
+                "name": "Mirak Chicken Hof (미락치킨호프)",
+                "name_ko": "미락치킨호프",
+                "lat": 37.5785,
+                "lng": 126.9715,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "primary"
+              },
+              {
+                "name": "Kkanbu Chicken Myeongdong",
+                "name_ko": "깐부치킨 명동점",
+                "lat": 37.56158,
+                "lng": 126.98623,
+                "precision": "exact",
+                "source": "osm-nominatim",
+                "role": "primary"
+              }
+            ]
           }
         ]
       },
@@ -14906,7 +16489,18 @@
             "vs_singapore": "23% pricier than SG bibimbap S$6.90–11.90",
             "booking_status": "No booking needed",
             "booking_note": null,
-            "photos": []
+            "photos": [],
+            "geo": [
+              {
+                "name": "TBD (near the palace)",
+                "name_ko": "",
+                "lat": 37.5785,
+                "lng": 126.9715,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "primary"
+              }
+            ]
           },
           {
             "time": "14:00–16:30",
@@ -14974,7 +16568,18 @@
             "vs_singapore": "56% cheaper than SG gimbap S$4.90–10.50",
             "booking_status": "No booking needed",
             "booking_note": "Bring cash",
-            "photos": []
+            "photos": [],
+            "geo": [
+              {
+                "name": "Gwangjang Market stalls (bindaetteok, mayak gimbap; friend's picks incl. Buchon Yukhoe)",
+                "name_ko": "광장시장",
+                "lat": 37.57019,
+                "lng": 126.9995,
+                "precision": "exact",
+                "source": "osm-nominatim",
+                "role": "primary"
+              }
+            ]
           },
           {
             "time": "21:00–22:00",
@@ -15015,7 +16620,18 @@
             "vs_singapore": null,
             "booking_status": "No booking needed",
             "booking_note": "Price range is an estimate from typical market snacks; not a quoted menu.",
-            "photos": []
+            "photos": [],
+            "geo": [
+              {
+                "name": "Tongin Market stalls",
+                "name_ko": "통인시장",
+                "lat": 37.58076,
+                "lng": 126.97,
+                "precision": "exact",
+                "source": "osm-nominatim",
+                "role": "primary"
+              }
+            ]
           },
           {
             "time": "10:45–13:45",
@@ -15049,7 +16665,18 @@
             "vs_singapore": "Similar to a Singapore mall food court meal (about S$8–14), a bit more filling",
             "booking_status": "No booking needed",
             "booking_note": "Open late; no booking.",
-            "photos": []
+            "photos": [],
+            "geo": [
+              {
+                "name": "I'Park Mall food floors (pick on the day)",
+                "name_ko": "아이파크몰 에어쉽",
+                "lat": 37.52929,
+                "lng": 126.96542,
+                "precision": "exact",
+                "source": "osm-nominatim",
+                "role": "primary"
+              }
+            ]
           },
           {
             "time": "15:00–17:00",
@@ -15100,7 +16727,18 @@
             "vs_singapore": null,
             "booking_status": "TBD",
             "booking_note": "Restaurant not chosen. Cost is a typical estimate, not a quote.",
-            "photos": []
+            "photos": [],
+            "geo": [
+              {
+                "name": "TBD",
+                "name_ko": "",
+                "lat": 37.5785,
+                "lng": 126.9715,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "primary"
+              }
+            ]
           },
           {
             "time": "20:30–21:30",
@@ -15226,7 +16864,18 @@
             "vs_singapore": "A comparable sashimi set in Singapore is about S$35–60 pp",
             "booking_status": "No booking needed",
             "booking_note": "Heavy rain may thin out outdoor stalls; the indoor 2F restaurants stay open.",
-            "photos": []
+            "photos": [],
+            "geo": [
+              {
+                "name": "Jagalchi building 2F sit-down restaurants",
+                "name_ko": "자갈치시장",
+                "lat": 35.09709,
+                "lng": 129.02887,
+                "precision": "exact",
+                "source": "osm-nominatim",
+                "role": "primary"
+              }
+            ]
           }
         ]
       },
@@ -15270,7 +16919,18 @@
             "vs_singapore": null,
             "booking_status": "No booking needed",
             "booking_note": "Estimate.",
-            "photos": []
+            "photos": [],
+            "geo": [
+              {
+                "name": "TBD",
+                "name_ko": "",
+                "lat": 35.083,
+                "lng": 129.06,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "primary"
+              }
+            ]
           },
           {
             "time": "14:00–16:30",
@@ -15318,7 +16978,18 @@
             "vs_singapore": null,
             "booking_status": "No booking needed",
             "booking_note": "Estimate.",
-            "photos": []
+            "photos": [],
+            "geo": [
+              {
+                "name": "TBD Nampo",
+                "name_ko": "",
+                "lat": 35.098,
+                "lng": 129.0285,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "primary"
+              }
+            ]
           }
         ]
       },
@@ -15362,7 +17033,18 @@
             "vs_singapore": "Similar to a Singapore mall lunch (S$12–25)",
             "booking_status": "No booking needed",
             "booking_note": "No booking.",
-            "photos": []
+            "photos": [],
+            "geo": [
+              {
+                "name": "Shinsegae Centum City food floors",
+                "name_ko": "신세계",
+                "lat": 35.16876,
+                "lng": 129.12964,
+                "precision": "exact",
+                "source": "osm-nominatim",
+                "role": "primary"
+              }
+            ]
           },
           {
             "time": "14:00–16:30",
@@ -15410,7 +17092,18 @@
             "vs_singapore": "A Singapore waterfront dinner with a view is about S$25–50",
             "booking_status": "No booking needed",
             "booking_note": "No booking, but window seats fill after dark.",
-            "photos": []
+            "photos": [],
+            "geo": [
+              {
+                "name": "Gwangalli upper-floor café/restaurant",
+                "name_ko": "",
+                "lat": 35.15089,
+                "lng": 129.11678,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "primary"
+              }
+            ]
           },
           {
             "time": "21:15",
@@ -15561,7 +17254,18 @@
             "vs_singapore": null,
             "booking_status": "TBD",
             "booking_note": "Pick a place near Myeongdong / Chungmuro on the day.",
-            "photos": []
+            "photos": [],
+            "geo": [
+              {
+                "name": "TBD (Myeongdong)",
+                "name_ko": "",
+                "lat": 37.5636,
+                "lng": 126.985,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "primary"
+              }
+            ]
           }
         ]
       },
@@ -15602,7 +17306,18 @@
             "vs_singapore": "63% cheaper than Seorae kalguksu in SG S$25.90 before service and GST",
             "booking_status": "Needs booking",
             "booking_note": "Book on CatchTable; branch and hours not confirmed",
-            "photos": []
+            "photos": [],
+            "geo": [
+              {
+                "name": "Ramura",
+                "name_ko": "라무라",
+                "lat": 37.53982,
+                "lng": 127.05597,
+                "precision": "exact",
+                "source": "osm-nominatim",
+                "role": "primary"
+              }
+            ]
           },
           {
             "time": "14:00–16:00",
@@ -15653,7 +17368,18 @@
             "vs_singapore": "Singapore Korean BBQ is about S$25–40 pp",
             "booking_status": "No booking needed",
             "booking_note": "Book ahead on a weekend evening.",
-            "photos": []
+            "photos": [],
+            "geo": [
+              {
+                "name": "Lotte World Mall restaurants",
+                "name_ko": "롯데월드몰",
+                "lat": 37.51285,
+                "lng": 127.1018,
+                "precision": "exact",
+                "source": "osm-nominatim",
+                "role": "primary"
+              }
+            ]
           }
         ]
       },
@@ -15680,7 +17406,18 @@
             "vs_singapore": "40% cheaper than SG tteokbokki S$5.90–6.90",
             "booking_status": "No booking needed",
             "booking_note": null,
-            "photos": []
+            "photos": [],
+            "geo": [
+              {
+                "name": "Mangwon Market (Basak Macha pork cutlet)",
+                "name_ko": "바삭마차",
+                "lat": 37.55533,
+                "lng": 126.90658,
+                "precision": "exact",
+                "source": "osm-nominatim",
+                "role": "primary"
+              }
+            ]
           },
           {
             "time": "13:00–14:15",
@@ -15697,7 +17434,18 @@
             "vs_singapore": "34% cheaper than Starbucks SG latte S$7.60",
             "booking_status": "No booking needed",
             "booking_note": null,
-            "photos": []
+            "photos": [],
+            "geo": [
+              {
+                "name": "TBD (Yeonnam-dong café)",
+                "name_ko": "",
+                "lat": 37.55749,
+                "lng": 126.92483,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "primary"
+              }
+            ]
           },
           {
             "time": "14:15–15:30",
@@ -15745,7 +17493,18 @@
             "vs_singapore": "no data for Singapore",
             "booking_status": "No booking needed",
             "booking_note": "Agree the fish price before paying; check the restaurant's posted table charge before sitting. Market retail open daily (general section 01:30–22:00).",
-            "photos": []
+            "photos": [],
+            "geo": [
+              {
+                "name": "Noryangjin Fisheries Wholesale Market: buy on 1F/2F, eat at a 2F restaurant (choose on the day)",
+                "name_ko": "노량진수산시장",
+                "lat": 37.51472,
+                "lng": 126.93774,
+                "precision": "exact",
+                "source": "osm-nominatim",
+                "role": "primary"
+              }
+            ]
           },
           {
             "time": "20:00–21:30",
@@ -15762,7 +17521,27 @@
             "vs_singapore": "60% cheaper than SG BBQ buffet dinner S$28.90–29.90++",
             "booking_status": "TBD",
             "booking_note": "Last order 21:00. Price shown on page is the BBQ-buffet alternative (friend's guide, unchecked); Wangbijib price not on page. Convenient walk home to Chungmuro.",
-            "photos": []
+            "photos": [],
+            "geo": [
+              {
+                "name": "Wangbijib Myeongdong",
+                "name_ko": "왕비집",
+                "lat": 37.56439,
+                "lng": 126.9847,
+                "precision": "exact",
+                "source": "osm-nominatim",
+                "role": "primary"
+              },
+              {
+                "name": "BBQ buffet near Hongdae",
+                "name_ko": "",
+                "lat": 37.55749,
+                "lng": 126.92483,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "primary"
+              }
+            ]
           }
         ]
       },

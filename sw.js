@@ -3,7 +3,7 @@
  * - data.json: network first (always fresh when online), cached copy when offline.
  * - everything else: cache first, filled on install and on first view.
  */
-var VERSION = 'kr2026-v15-2026-12-12';
+var VERSION = 'kr2026-v16-2026-12-13';
 var PRECACHE = [
   "./",
   "index.html",
@@ -11,6 +11,13 @@ var PRECACHE = [
   "styles.css",
   "data.json",
   "manifest.webmanifest",
+  "vendor/leaflet/leaflet.js",
+  "vendor/leaflet/leaflet.css",
+  "vendor/leaflet/images/layers.png",
+  "vendor/leaflet/images/layers-2x.png",
+  "vendor/leaflet/images/marker-icon.png",
+  "vendor/leaflet/images/marker-icon-2x.png",
+  "vendor/leaflet/images/marker-shadow.png",
   "img/chiikawa.png",
   "img/hachiware.png",
   "img/usagi.png",

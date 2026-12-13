@@ -1,0 +1,3234 @@
+{
+  "토속촌삼계탕|126.91150,37.62850,127.03150,37.52850": [
+    {
+      "place_id": 222735904,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 305674051,
+      "lat": "37.5776803",
+      "lon": "126.9715276",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "토속촌삼계탕",
+      "display_name": "토속촌삼계탕, 자하문로5길, 필운동, 사직동, 종로구, 서울특별시, 03041, 대한민국",
+      "boundingbox": [
+        "37.5776085",
+        "37.5777581",
+        "126.9714818",
+        "126.9716391"
+      ]
+    }
+  ],
+  "미락치킨호프|126.91150,37.62850,127.03150,37.52850": [],
+  "미락 치킨호프|126.91150,37.62850,127.03150,37.52850": [],
+  "Mirak Chicken Hof|126.91150,37.62850,127.03150,37.52850": [],
+  "Mirak Chicken|126.91150,37.62850,127.03150,37.52850": [],
+  "Mirak Chicken Hof Seochon|126.91150,37.62850,127.03150,37.52850": [],
+  "깐부치킨 명동|126.92500,37.61360,127.04500,37.51360": [
+    {
+      "place_id": 223240152,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 12082091918,
+      "lat": "37.5615781",
+      "lon": "126.9862271",
+      "category": "amenity",
+      "type": "fast_food",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "깐부치킨 명동점",
+      "display_name": "깐부치킨 명동점, 22, 명동8가길, 명동2가, 명동, 중구, 서울특별시, 04537, 대한민국",
+      "boundingbox": [
+        "37.5615281",
+        "37.5616281",
+        "126.9861771",
+        "126.9862771"
+      ]
+    },
+    {
+      "place_id": 417603491,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13851761906,
+      "lat": "37.5615781",
+      "lon": "126.9862271",
+      "category": "amenity",
+      "type": "bar",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "깐부치킨 명동점",
+      "display_name": "깐부치킨 명동점, 22, 명동8가길, 명동2가, 명동, 중구, 서울특별시, 64537, 대한민국",
+      "boundingbox": [
+        "37.5615281",
+        "37.5616281",
+        "126.9861771",
+        "126.9862771"
+      ]
+    },
+    {
+      "place_id": 417602478,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13851760893,
+      "lat": "37.5658687",
+      "lon": "126.9899914",
+      "category": "amenity",
+      "type": "bar",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "깐부치킨 을지로3가역점",
+      "display_name": "깐부치킨 을지로3가역점, Jan-50, 수표로, 저동2가, 을지로동, 중구, 서울특별시, 04552, 대한민국",
+      "boundingbox": [
+        "37.5658187",
+        "37.5659187",
+        "126.9899414",
+        "126.9900414"
+      ]
+    }
+  ],
+  "서촌계단집|126.91150,37.62850,127.03150,37.52850": [
+    {
+      "place_id": 222692649,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13711364629,
+      "lat": "37.5764243",
+      "lon": "126.9713818",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "서촌계단집",
+      "display_name": "서촌계단집, 자하문로1길, 필운동, 사직동, 종로구, 서울특별시, 03041, 대한민국",
+      "boundingbox": [
+        "37.5763743",
+        "37.5764743",
+        "126.9713318",
+        "126.9714318"
+      ]
+    }
+  ],
+  "옹시미 경복궁점|126.91150,37.62850,127.03150,37.52850": [
+    {
+      "place_id": 223771307,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13711311024,
+      "lat": "37.5762471",
+      "lon": "126.9704731",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "옹시미 경복궁점",
+      "display_name": "옹시미 경복궁점, 자하문로1길, 내자동, 사직동, 종로구, 서울특별시, 03041, 대한민국",
+      "boundingbox": [
+        "37.5761971",
+        "37.5762971",
+        "126.9704231",
+        "126.9705231"
+      ]
+    }
+  ],
+  "통인시장|126.91150,37.62850,127.03150,37.52850": [
+    {
+      "place_id": 223120323,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 307148952,
+      "lat": "37.5807552",
+      "lon": "126.9699963",
+      "category": "amenity",
+      "type": "marketplace",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "통인시장",
+      "display_name": "통인시장, 18, 자하문로15길, 통인동, 청운효자동, 종로구, 서울특별시, 03036, 대한민국",
+      "boundingbox": [
+        "37.5806847",
+        "37.5808156",
+        "126.9698909",
+        "126.9703084"
+      ]
+    }
+  ],
+  "파리바게뜨 광화문1945점|126.91686,37.62278,127.03686,37.52278": [],
+  "Paris Baguette Gwanghwamun 1945|126.91686,37.62278,127.03686,37.52278": [],
+  "Paris Baguette Gwanghwamun|126.91686,37.62278,127.03686,37.52278": [],
+  "파리바게뜨|126.91686,37.62278,127.03686,37.52278": [
+    {
+      "place_id": 223692214,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 10294539230,
+      "lat": "37.5619316",
+      "lon": "126.9959939",
+      "category": "shop",
+      "type": "bakery",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "shop",
+      "name": "파리바게뜨",
+      "display_name": "파리바게뜨, 세운상가 공중보행데크, 세운상가, 충무로4가, 광희동, 중구, 서울특별시, 04558, 대한민국",
+      "boundingbox": [
+        "37.5618816",
+        "37.5619816",
+        "126.9959439",
+        "126.9960439"
+      ]
+    },
+    {
+      "place_id": 223690581,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13711391172,
+      "lat": "37.5765974",
+      "lon": "126.9722534",
+      "category": "shop",
+      "type": "bakery",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "shop",
+      "name": "파리바게뜨",
+      "display_name": "파리바게뜨, 자하문로1길, 내자동, 사직동, 종로구, 서울특별시, 03044, 대한민국",
+      "boundingbox": [
+        "37.5765474",
+        "37.5766474",
+        "126.9722034",
+        "126.9723034"
+      ]
+    },
+    {
+      "place_id": 223098891,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 11012630338,
+      "lat": "37.5646407",
+      "lon": "127.0064149",
+      "category": "shop",
+      "type": "bakery",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "shop",
+      "name": "파리바게뜨",
+      "display_name": "파리바게뜨, 을지로44길, 광희동, 중구, 서울특별시, 04561, 대한민국",
+      "boundingbox": [
+        "37.5645907",
+        "37.5646907",
+        "127.0063649",
+        "127.0064649"
+      ]
+    },
+    {
+      "place_id": 222712877,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 7558399600,
+      "lat": "37.6130489",
+      "lon": "127.0304399",
+      "category": "shop",
+      "type": "bakery",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "shop",
+      "name": "파리바게뜨",
+      "display_name": "파리바게뜨, 도봉로10길, 송중동, 강북구, 서울특별시, 01219, 대한민국",
+      "boundingbox": [
+        "37.6129989",
+        "37.6130989",
+        "127.0303899",
+        "127.0304899"
+      ]
+    },
+    {
+      "place_id": 223194917,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 5199620621,
+      "lat": "37.5429558",
+      "lon": "126.9525989",
+      "category": "shop",
+      "type": "bakery",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "shop",
+      "name": "파리바게뜨",
+      "display_name": "파리바게뜨, 백범로, 43통, 공덕동, 마포구, 서울특별시, 04193, 대한민국",
+      "boundingbox": [
+        "37.5429058",
+        "37.5430058",
+        "126.9525489",
+        "126.9526489"
+      ]
+    }
+  ],
+  "포비 광화문|126.91686,37.62278,127.03686,37.52278": [],
+  "FourB Roasters Gwanghwamun|126.91686,37.62278,127.03686,37.52278": [],
+  "FourB Roasters|126.91686,37.62278,127.03686,37.52278": [],
+  "광장시장|126.93950,37.62019,127.05950,37.52019": [
+    {
+      "place_id": 221516192,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 607083156,
+      "lat": "37.5701890",
+      "lon": "126.9994995",
+      "category": "amenity",
+      "type": "marketplace",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "광장시장",
+      "display_name": "광장시장, 종로32길, 종로5가, 종로5·6가동, 종로구, 서울특별시, 03195, 대한민국",
+      "boundingbox": [
+        "37.5697811",
+        "37.5706590",
+        "126.9979479",
+        "127.0010651"
+      ]
+    },
+    {
+      "place_id": 222605573,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 357824627,
+      "lat": "37.5694850",
+      "lon": "126.9978557",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "highway",
+      "name": "광장시장",
+      "display_name": "광장시장, 창경궁로, 종로4가, 종로1·2·3·4가동, 종로구, 서울특별시, 03195, 대한민국",
+      "boundingbox": [
+        "37.5694350",
+        "37.5695350",
+        "126.9978057",
+        "126.9979057"
+      ]
+    },
+    {
+      "place_id": 225625898,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 12234274241,
+      "lat": "37.5707536",
+      "lon": "126.9998676",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "highway",
+      "name": "광장시장",
+      "display_name": "광장시장, 종로, 예지동, 종로1·2·3·4가동, 종로구, 서울특별시, 03195, 대한민국",
+      "boundingbox": [
+        "37.5707036",
+        "37.5708036",
+        "126.9998176",
+        "126.9999176"
+      ]
+    },
+    {
+      "place_id": 221527271,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 12192245806,
+      "lat": "37.5702899",
+      "lon": "126.9987434",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "은성회집",
+      "display_name": "은성회집, 88, 창경궁로, 종로4가, 종로1·2·3·4가동, 종로구, 서울특별시, 03195, 대한민국",
+      "boundingbox": [
+        "37.5702399",
+        "37.5703399",
+        "126.9986934",
+        "126.9987934"
+      ]
+    }
+  ],
+  "원조순희네빈대떡|126.93950,37.62019,127.05950,37.52019": [],
+  "원조 순희네 빈대떡|126.93950,37.62019,127.05950,37.52019": [],
+  "순희네빈대떡|126.93950,37.62019,127.05950,37.52019": [
+    {
+      "place_id": 220438473,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 10798558409,
+      "lat": "37.5605768",
+      "lon": "126.9774613",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "순희네빈대떡",
+      "display_name": "순희네빈대떡, 남대문시장길, 남창동, 회현동, 중구, 서울특별시, 04529, 대한민국",
+      "boundingbox": [
+        "37.5605268",
+        "37.5606268",
+        "126.9774113",
+        "126.9775113"
+      ]
+    },
+    {
+      "place_id": 222607495,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4412661502,
+      "lat": "37.5706145",
+      "lon": "127.0007118",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "순희네 빈대떡",
+      "display_name": "순희네 빈대떡, 5, 종로32길, 종로5가, 종로5·6가동, 종로구, 서울특별시, 03195, 대한민국",
+      "boundingbox": [
+        "37.5705645",
+        "37.5706645",
+        "127.0006618",
+        "127.0007618"
+      ]
+    }
+  ],
+  "부촌육회|126.93950,37.62019,127.05950,37.52019": [
+    {
+      "place_id": 223785699,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 12192244282,
+      "lat": "37.5704706",
+      "lon": "126.9991087",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "부촌육회",
+      "display_name": "부촌육회, 192-1, 종로, 종로4가, 종로1·2·3·4가동, 종로구, 서울특별시, 03195, 대한민국",
+      "boundingbox": [
+        "37.5704206",
+        "37.5705206",
+        "126.9990587",
+        "126.9991587"
+      ]
+    },
+    {
+      "place_id": 223666307,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 7510771392,
+      "lat": "37.5704255",
+      "lon": "126.9999576",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "부촌육회",
+      "display_name": "부촌육회, 200-12, 종로, 종로4가, 종로1·2·3·4가동, 종로구, 서울특별시, 03195, 대한민국",
+      "boundingbox": [
+        "37.5703755",
+        "37.5704755",
+        "126.9999076",
+        "127.0000076"
+      ]
+    }
+  ],
+  "모녀김밥|126.93950,37.62019,127.05950,37.52019": [],
+  "모녀 김밥|126.93950,37.62019,127.05950,37.52019": [],
+  "Monyeo Gimbap|126.93950,37.62019,127.05950,37.52019": [],
+  "Monyeo Gimbap Gwangjang|126.93950,37.62019,127.05950,37.52019": [],
+  "광장시장 고향칼국수|126.93950,37.62019,127.05950,37.52019": [],
+  "광장시장 고향 칼국수|126.93950,37.62019,127.05950,37.52019": [],
+  "고향칼국수|126.93950,37.62019,127.05950,37.52019": [
+    {
+      "place_id": 223243719,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 12074613230,
+      "lat": "37.5698180",
+      "lon": "127.0193297",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "고향칼국수",
+      "display_name": "고향칼국수, 33, 마장로9길, 황학동 주방거리, 황학동, 중구, 서울특별시, 04571, 대한민국",
+      "boundingbox": [
+        "37.5697680",
+        "37.5698680",
+        "127.0192797",
+        "127.0193797"
+      ]
+    }
+  ],
+  "이도림 블로트커피|126.91150,37.62850,127.03150,37.52850": [],
+  "Leedorim Blot Coffee X Bake|126.91150,37.62850,127.03150,37.52850": [],
+  "Leedorim Blot|126.91150,37.62850,127.03150,37.52850": [],
+  "Leedorim Blot Coffee X Bake Seochon|126.91150,37.62850,127.03150,37.52850": [],
+  "효자베이커리|126.91150,37.62850,127.03150,37.52850": [],
+  "효자 베이커리|126.91150,37.62850,127.03150,37.52850": [],
+  "Hyoja Bakery|126.91150,37.62850,127.03150,37.52850": [
+    {
+      "place_id": 221516953,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 11774968470,
+      "lat": "37.5789840",
+      "lon": "126.9730376",
+      "category": "shop",
+      "type": "bakery",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "shop",
+      "name": "Viktoria Bakery",
+      "display_name": "Viktoria Bakery, 12-2, 효자로7길, 적선동, 사직동, 종로구, 서울특별시, 03044, 대한민국",
+      "boundingbox": [
+        "37.5789340",
+        "37.5790340",
+        "126.9729876",
+        "126.9730876"
+      ]
+    }
+  ],
+  "Hyoja Bakery Seochon|126.91150,37.62850,127.03150,37.52850": [],
+  "인사동마늘보쌈|126.92540,37.62650,127.04540,37.52650": [],
+  "인사동 마늘 보쌈|126.92540,37.62650,127.04540,37.52650": [],
+  "마늘보쌈|126.92540,37.62650,127.04540,37.52650": [
+    {
+      "place_id": 223291257,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 7217569785,
+      "lat": "37.5738384",
+      "lon": "126.9861895",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "인사동 마늘보쌈",
+      "display_name": "인사동 마늘보쌈, 인사동길, 종로2가, 경운동, 종로1·2·3·4가동, 종로구, 서울특별시, 03148, 대한민국",
+      "boundingbox": [
+        "37.5737884",
+        "37.5738884",
+        "126.9861395",
+        "126.9862395"
+      ]
+    }
+  ],
+  "솥내음 종로인사동점|126.92540,37.62650,127.04540,37.52650": [],
+  "솥내음|126.92540,37.62650,127.04540,37.52650": [
+    {
+      "place_id": 420442079,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13955735692,
+      "lat": "37.5721291",
+      "lon": "126.9869899",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "솥내음",
+      "display_name": "솥내음, 인사동길, 종로2가, 낙원동, 종로1·2·3·4가동, 종로구, 서울특별시, 03163, 대한민국",
+      "boundingbox": [
+        "37.5720791",
+        "37.5721791",
+        "126.9869399",
+        "126.9870399"
+      ]
+    }
+  ],
+  "종가만두|126.92540,37.62650,127.04540,37.52650": [],
+  "종가 만두|126.92540,37.62650,127.04540,37.52650": [],
+  "Jonggamandu|126.92540,37.62650,127.04540,37.52650": [],
+  "Jonggamandu Insadong|126.92540,37.62650,127.04540,37.52650": [],
+  "선천 인사동|126.92540,37.62650,127.04540,37.52650": [],
+  "Seoncheon|126.92540,37.62650,127.04540,37.52650": [],
+  "Seoncheon Insadong|126.92540,37.62650,127.04540,37.52650": [],
+  "부산식당|126.92540,37.62650,127.04540,37.52650": [
+    {
+      "place_id": 223292364,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 12060560724,
+      "lat": "37.5738326",
+      "lon": "126.9839683",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "부산식당",
+      "display_name": "부산식당, 12, 인사동11길, 종로1가, 관훈동, 종로1·2·3·4가동, 종로구, 서울특별시, 03145, 대한민국",
+      "boundingbox": [
+        "37.5737826",
+        "37.5738826",
+        "126.9839183",
+        "126.9840183"
+      ]
+    }
+  ],
+  "인사도담|126.92540,37.62650,127.04540,37.52650": [],
+  "Insa Dodam|126.92540,37.62650,127.04540,37.52650": [],
+  "Insa Dodam Insadong|126.92540,37.62650,127.04540,37.52650": [],
+  "김진목삼|126.91150,37.62850,127.03150,37.52850": [
+    {
+      "place_id": 420450783,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13955983255,
+      "lat": "37.5769014",
+      "lon": "126.9719473",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "김진목삼",
+      "display_name": "김진목삼, 자하문로1가길, 내자동, 사직동, 종로구, 서울특별시, 03044, 대한민국",
+      "boundingbox": [
+        "37.5768514",
+        "37.5769514",
+        "126.9718973",
+        "126.9719973"
+      ]
+    },
+    {
+      "place_id": 420592378,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13960042061,
+      "lat": "37.5771194",
+      "lon": "126.9694784",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "김진목삼",
+      "display_name": "김진목삼, 자하문로1길, 필운동, 사직동, 종로구, 서울특별시, 03041, 대한민국",
+      "boundingbox": [
+        "37.5770694",
+        "37.5771694",
+        "126.9694284",
+        "126.9695284"
+      ]
+    }
+  ],
+  "도량|126.91150,37.62850,127.03150,37.52850": [],
+  "Doryang|126.91150,37.62850,127.03150,37.52850": [],
+  "Doryang Seochon|126.91150,37.62850,127.03150,37.52850": [],
+  "칸다소바 경복궁점|126.91150,37.62850,127.03150,37.52850": [],
+  "칸다소바|126.91150,37.62850,127.03150,37.52850": [
+    {
+      "place_id": 420450761,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13955983233,
+      "lat": "37.5781888",
+      "lon": "126.9712442",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "칸다소바",
+      "display_name": "칸다소바, 자하문로7길, 통인동, 사직동, 종로구, 서울특별시, 03040, 대한민국",
+      "boundingbox": [
+        "37.5781388",
+        "37.5782388",
+        "126.9711942",
+        "126.9712942"
+      ]
+    }
+  ],
+  "팔 서촌|126.91150,37.62850,127.03150,37.52850": [],
+  "PHAL|126.91150,37.62850,127.03150,37.52850": [],
+  "PHAL Seochon|126.91150,37.62850,127.03150,37.52850": [],
+  "할매가야밀면|128.96850,35.14800,129.08850,35.04800": [],
+  "할매가야 밀면|128.96850,35.14800,129.08850,35.04800": [],
+  "Halmae Gaya Milmyeon|128.96850,35.14800,129.08850,35.04800": [],
+  "Halmae Gaya|128.96850,35.14800,129.08850,35.04800": [],
+  "Halmae Gaya Milmyeon Nampo|128.96850,35.14800,129.08850,35.04800": [],
+  "금영돼지국밥|129.00000,35.13300,129.12000,35.03300": [],
+  "금영 돼지국밥|129.00000,35.13300,129.12000,35.03300": [],
+  "Geumyeongdwaejigukbap|129.00000,35.13300,129.12000,35.03300": [],
+  "Geumyeongdwaejigukbap Yeongdo|129.00000,35.13300,129.12000,35.03300": [],
+  "톤섬|129.00000,35.13300,129.12000,35.03300": [],
+  "Tonseom|129.00000,35.13300,129.12000,35.03300": [],
+  "Tonseom Yeongdo|129.00000,35.13300,129.12000,35.03300": [],
+  "옥이네집|129.00000,35.13300,129.12000,35.03300": [],
+  "Oginejip|129.00000,35.13300,129.12000,35.03300": [],
+  "Oginejip Yeongdo|129.00000,35.13300,129.12000,35.03300": [],
+  "18번완당집|128.96850,35.14800,129.08850,35.04800": [],
+  "18번 완당집|128.96850,35.14800,129.08850,35.04800": [],
+  "18beonwandangjip|128.96850,35.14800,129.08850,35.04800": [],
+  "18beonwandangjip Nampo|128.96850,35.14800,129.08850,35.04800": [],
+  "Halmaegayamilmyeon|128.96850,35.14800,129.08850,35.04800": [],
+  "Halmaegayamilmyeon Nampo|128.96850,35.14800,129.08850,35.04800": [],
+  "홍가네양곱창|128.96850,35.14800,129.08850,35.04800": [],
+  "홍가네 양곱창|128.96850,35.14800,129.08850,35.04800": [],
+  "Hongganeyanggopchang|128.96850,35.14800,129.08850,35.04800": [],
+  "Hongganeyanggopchang Nampo|128.96850,35.14800,129.08850,35.04800": [],
+  "금수복국 해운대본점|129.09861,35.20929,129.21861,35.10929": [],
+  "금수복국|129.09861,35.20929,129.21861,35.10929": [
+    {
+      "place_id": 269687633,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 5438483621,
+      "lat": "35.1624191",
+      "lon": "129.1644783",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.220035095745812e-05,
+      "addresstype": "amenity",
+      "name": "금수복국",
+      "display_name": "금수복국, 중동1로43번길, 중동, 중1동, 해운대구, 부산광역시, 48095, 대한민국",
+      "boundingbox": [
+        "35.1623691",
+        "35.1624691",
+        "129.1644283",
+        "129.1645283"
+      ]
+    }
+  ],
+  "해목 해운대점|129.09861,35.20929,129.21861,35.10929": [],
+  "해목|129.09861,35.20929,129.21861,35.10929": [],
+  "Haemok|129.09861,35.20929,129.21861,35.10929": [],
+  "Haemok Haeundae|129.09861,35.20929,129.21861,35.10929": [],
+  "해운대암소갈비집|129.09861,35.20929,129.21861,35.10929": [],
+  "해운대 암소 갈비집|129.09861,35.20929,129.21861,35.10929": [],
+  "암소갈비집|129.09861,35.20929,129.21861,35.10929": [],
+  "Haeundaeamsogalbijip|129.09861,35.20929,129.21861,35.10929": [],
+  "해운대원조할매국밥|129.09861,35.20929,129.21861,35.10929": [
+    {
+      "place_id": 269664610,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6266294485,
+      "lat": "35.1619971",
+      "lon": "129.1633399",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.220035095745812e-05,
+      "addresstype": "amenity",
+      "name": "해운대원조할매국밥",
+      "display_name": "해운대원조할매국밥, 40, 중동1로, 중1동, 해운대구, 부산광역시, 48095, 대한민국",
+      "boundingbox": [
+        "35.1619471",
+        "35.1620471",
+        "129.1632899",
+        "129.1633899"
+      ]
+    },
+    {
+      "place_id": 272441735,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6266290085,
+      "lat": "35.1629589",
+      "lon": "129.1592139",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.220035095745812e-05,
+      "addresstype": "amenity",
+      "name": "해운대원조할매국밥",
+      "display_name": "해운대원조할매국밥, 구남로, 우1동, 해운대구, 부산광역시, 48094, 대한민국",
+      "boundingbox": [
+        "35.1629089",
+        "35.1630089",
+        "129.1591639",
+        "129.1592639"
+      ]
+    }
+  ],
+  "해운대시장|129.09861,35.20929,129.21861,35.10929": [
+    {
+      "place_id": 270685009,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6266314285,
+      "lat": "35.1603535",
+      "lon": "129.1620271",
+      "category": "shop",
+      "type": "supermarket",
+      "place_rank": 30,
+      "importance": 7.220035095745812e-05,
+      "addresstype": "shop",
+      "name": "해운대시장",
+      "display_name": "해운대시장, 구남로41번길, 중1동, 해운대구, 부산광역시, 48095, 대한민국",
+      "boundingbox": [
+        "35.1603035",
+        "35.1604035",
+        "129.1619771",
+        "129.1620771"
+      ]
+    },
+    {
+      "place_id": 270333491,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6780744286,
+      "lat": "35.1615547",
+      "lon": "129.1624282",
+      "category": "amenity",
+      "type": "marketplace",
+      "place_rank": 30,
+      "importance": 7.220035095745812e-05,
+      "addresstype": "amenity",
+      "name": "해운대시장",
+      "display_name": "해운대시장, 구남로41번길, 중1동, 해운대구, 부산광역시, 48095, 대한민국",
+      "boundingbox": [
+        "35.1615047",
+        "35.1616047",
+        "129.1623782",
+        "129.1624782"
+      ]
+    },
+    {
+      "place_id": 271090918,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4984092765,
+      "lat": "35.1623260",
+      "lon": "129.1632084",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 7.220035095745812e-05,
+      "addresstype": "highway",
+      "name": "해운대시장",
+      "display_name": "해운대시장, 중동1로, 중동, 중1동, 해운대구, 부산광역시, 48095, 대한민국",
+      "boundingbox": [
+        "35.1622760",
+        "35.1623760",
+        "129.1631584",
+        "129.1632584"
+      ]
+    }
+  ],
+  "오징어랑해물이랑|129.05678,35.20089,129.17678,35.10089": [],
+  "Ojingeoranghaemurirang|129.05678,35.20089,129.17678,35.10089": [],
+  "Ojingeoranghaemurirang Gwangalli|129.05678,35.20089,129.17678,35.10089": [],
+  "식복 돼지국밥|129.05678,35.20089,129.17678,35.10089": [],
+  "식복 돼지 국밥|129.05678,35.20089,129.17678,35.10089": [],
+  "Sikbok Dwaejigukbap|129.05678,35.20089,129.17678,35.10089": [],
+  "Sikbok Dwaejigukbap Gwangalli|129.05678,35.20089,129.17678,35.10089": [],
+  "금신전선 상유십이|129.05678,35.20089,129.17678,35.10089": [],
+  "Geumsinjeonseon Sangyusibi|129.05678,35.20089,129.17678,35.10089": [],
+  "Geumsinjeonseon Sangyusibi Gwangalli|129.05678,35.20089,129.17678,35.10089": [],
+  "명동교자 본점|126.92500,37.61360,127.04500,37.51360": [],
+  "명동교자|126.92500,37.61360,127.04500,37.51360": [
+    {
+      "place_id": 417860222,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13841744601,
+      "lat": "37.5610535",
+      "lon": "126.9860823",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "명동교자",
+      "display_name": "명동교자, 퇴계로, 충무로1가, 명동, 중구, 서울특별시, 64537, 대한민국",
+      "boundingbox": [
+        "37.5610035",
+        "37.5611035",
+        "126.9860323",
+        "126.9861323"
+      ]
+    },
+    {
+      "place_id": 222690501,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 12074520609,
+      "lat": "37.5304607",
+      "lon": "126.9910410",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "명동교자",
+      "display_name": "명동교자, 136, 녹사평대로, 용산동4가, 이태원1동, 용산구, 서울특별시, 04390, 대한민국",
+      "boundingbox": [
+        "37.5304107",
+        "37.5305107",
+        "126.9909910",
+        "126.9910910"
+      ]
+    },
+    {
+      "place_id": 222740098,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4397381096,
+      "lat": "37.5625608",
+      "lon": "126.9856037",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "명동교자",
+      "display_name": "명동교자, 29, 명동10길, 명동2가, 명동, 중구, 서울특별시, 04537, 대한민국",
+      "boundingbox": [
+        "37.5625108",
+        "37.5626108",
+        "126.9855537",
+        "126.9856537"
+      ]
+    }
+  ],
+  "소공바지락칼국수|126.92500,37.61360,127.04500,37.51360": [],
+  "소공 바지락 칼국수|126.92500,37.61360,127.04500,37.51360": [],
+  "바지락칼국수|126.92500,37.61360,127.04500,37.51360": [],
+  "Sogongbajirakkalguksu|126.92500,37.61360,127.04500,37.51360": [],
+  "Sogongbajirakkalguksu Myeongdong|126.92500,37.61360,127.04500,37.51360": [],
+  "윤슬 숯불구이 명동점|126.92500,37.61360,127.04500,37.51360": [],
+  "윤슬 숯불구이|126.92500,37.61360,127.04500,37.51360": [],
+  "Yunseul Sutbulgui|126.92500,37.61360,127.04500,37.51360": [],
+  "Yunseul Sutbulgui Myeongdong|126.92500,37.61360,127.04500,37.51360": [],
+  "에버랜드|127.14250,37.34390,127.26250,37.24390": [
+    {
+      "place_id": 433763372,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 1583862065,
+      "lat": "37.2919736",
+      "lon": "127.2026173",
+      "category": "tourism",
+      "type": "theme_park",
+      "place_rank": 30,
+      "importance": 0.44297043555740573,
+      "addresstype": "tourism",
+      "name": "에버랜드",
+      "display_name": "에버랜드, 199, 에버랜드로, 처인구, 용인시, 경기도, 17023, 대한민국",
+      "boundingbox": [
+        "37.2875304",
+        "37.2964868",
+        "127.1953781",
+        "127.2117096"
+      ]
+    },
+    {
+      "place_id": 222329835,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13069304590,
+      "lat": "37.2935465",
+      "lon": "127.2070435",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 6.0943770504265163e-05,
+      "addresstype": "highway",
+      "name": "에버랜드(승차홈)",
+      "display_name": "에버랜드(승차홈), 199, 에버랜드로, 처인구, 용인시, 경기도, 17023, 대한민국",
+      "boundingbox": [
+        "37.2934965",
+        "37.2935965",
+        "127.2069935",
+        "127.2070935"
+      ]
+    },
+    {
+      "place_id": 222317211,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13069304591,
+      "lat": "37.2936423",
+      "lon": "127.2077036",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 6.0943770504265163e-05,
+      "addresstype": "highway",
+      "name": "에버랜드(하차홈)",
+      "display_name": "에버랜드(하차홈), 에버랜드로, 처인구, 용인시, 경기도, 17023, 대한민국",
+      "boundingbox": [
+        "37.2935923",
+        "37.2936923",
+        "127.2076536",
+        "127.2077536"
+      ]
+    }
+  ],
+  "왕비집 명동|126.92500,37.61360,127.04500,37.51360": [
+    {
+      "place_id": 232034444,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 358304730,
+      "lat": "37.5615782",
+      "lon": "126.9864532",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "왕비집",
+      "display_name": "왕비집, 명동8가길, 명동2가, 명동, 중구, 서울특별시, 64537, 대한민국",
+      "boundingbox": [
+        "37.5614650",
+        "37.5616914",
+        "126.9864043",
+        "126.9865022"
+      ]
+    },
+    {
+      "place_id": 224902385,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 3612046494,
+      "lat": "37.5643917",
+      "lon": "126.9846978",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "왕비집",
+      "display_name": "왕비집, 명동9길, 명동2가, 명동, 중구, 서울특별시, 04534, 대한민국",
+      "boundingbox": [
+        "37.5643417",
+        "37.5644417",
+        "126.9846478",
+        "126.9847478"
+      ]
+    },
+    {
+      "place_id": 221483808,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 5308442223,
+      "lat": "37.5610892",
+      "lon": "126.9822878",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "왕비집",
+      "display_name": "왕비집, 명동8나길, 충무로1가, 명동, 중구, 서울특별시, 04535, 대한민국",
+      "boundingbox": [
+        "37.5610392",
+        "37.5611392",
+        "126.9822378",
+        "126.9823378"
+      ]
+    },
+    {
+      "place_id": 221634885,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 12069077676,
+      "lat": "37.5676308",
+      "lon": "126.9789750",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "왕비집",
+      "display_name": "왕비집, 무교로, 무교동, 명동, 중구, 서울특별시, 04520, 대한민국",
+      "boundingbox": [
+        "37.5675808",
+        "37.5676808",
+        "126.9789250",
+        "126.9790250"
+      ]
+    },
+    {
+      "place_id": 418378510,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13851761964,
+      "lat": "37.5626124",
+      "lon": "126.9844789",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "한식 왕비집",
+      "display_name": "한식 왕비집, 10, 명동6길, 명동2가, 명동, 중구, 서울특별시, 04536, 대한민국",
+      "boundingbox": [
+        "37.5625624",
+        "37.5626624",
+        "126.9844289",
+        "126.9845289"
+      ]
+    }
+  ],
+  "두껍삼 명동|126.92500,37.61360,127.04500,37.51360": [],
+  "Dookupsam Myeongdong|126.92500,37.61360,127.04500,37.51360": [],
+  "라무라|126.99400,37.59398,127.11400,37.49398": [
+    {
+      "place_id": 222076574,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 11368813281,
+      "lat": "37.5398222",
+      "lon": "127.0559739",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "라무라",
+      "display_name": "라무라, 성수이로12길, 성수동2가, 성수2가1동, 성동구, 서울특별시, 04784, 대한민국",
+      "boundingbox": [
+        "37.5397722",
+        "37.5398722",
+        "127.0559239",
+        "127.0560239"
+      ]
+    }
+  ],
+  "바삭마차|126.84605,37.60662,126.96605,37.50662": [
+    {
+      "place_id": 420116106,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946953306,
+      "lat": "37.5553291",
+      "lon": "126.9065760",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "바삭마차",
+      "display_name": "바삭마차, 64, 월드컵로13길, 23통, 망원1동, 마포구, 서울특별시, 04013, 대한민국",
+      "boundingbox": [
+        "37.5552791",
+        "37.5553791",
+        "126.9065260",
+        "126.9066260"
+      ]
+    }
+  ],
+  "라 투샹트|126.84605,37.60662,126.96605,37.50662": [],
+  "La Touchante|126.84605,37.60662,126.96605,37.50662": [],
+  "La Touchante Mangwon|126.84605,37.60662,126.96605,37.50662": [],
+  "딥블루레이크|126.84605,37.60662,126.96605,37.50662": [],
+  "Deep Blue Lake|126.84605,37.60662,126.96605,37.50662": [],
+  "Deep Blue|126.84605,37.60662,126.96605,37.50662": [],
+  "Deep Blue Lake Mangwon|126.84605,37.60662,126.96605,37.50662": [],
+  "노량진수산시장|126.87774,37.56472,126.99774,37.46472": [
+    {
+      "place_id": 223613145,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 606419988,
+      "lat": "37.5147164",
+      "lon": "126.9377367",
+      "category": "building",
+      "type": "retail",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "building",
+      "name": "노량진수산시장",
+      "display_name": "노량진수산시장, 674, 노들로, 노량진동, 노량진2동, 동작구, 서울특별시, 06900, 대한민국",
+      "boundingbox": [
+        "37.5143117",
+        "37.5151824",
+        "126.9361014",
+        "126.9393720"
+      ]
+    }
+  ],
+  "롯데백화점 본점|126.92500,37.61360,127.04500,37.51360": [
+    {
+      "place_id": 223113587,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 12073118129,
+      "lat": "37.5646774",
+      "lon": "126.9808542",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "멜팅소울",
+      "display_name": "멜팅소울, 81, 남대문로, 명동1가, 명동, 중구, 서울특별시, 04533, 대한민국",
+      "boundingbox": [
+        "37.5646274",
+        "37.5647274",
+        "126.9808042",
+        "126.9809042"
+      ]
+    }
+  ],
+  "롯데백화점|126.92500,37.61360,127.04500,37.51360": [
+    {
+      "place_id": 222667159,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 233592424,
+      "lat": "37.5648738",
+      "lon": "126.9817344",
+      "category": "shop",
+      "type": "department_store",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "shop",
+      "name": "롯데백화점",
+      "display_name": "롯데백화점, 81, 남대문로, 명동1가, 명동, 중구, 서울특별시, 04533, 대한민국",
+      "boundingbox": [
+        "37.5644098",
+        "37.5654473",
+        "126.9812593",
+        "126.9822037"
+      ]
+    },
+    {
+      "place_id": 223009554,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 357828157,
+      "lat": "37.5644428",
+      "lon": "126.9822156",
+      "category": "highway",
+      "type": "bus_stop",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "highway",
+      "name": "롯데백화점",
+      "display_name": "롯데백화점, 남대문로, 명동1가, 명동, 중구, 서울특별시, 04533, 대한민국",
+      "boundingbox": [
+        "37.5643928",
+        "37.5644928",
+        "126.9821656",
+        "126.9822656"
+      ]
+    }
+  ],
+  "아이파크몰|126.90490,37.57940,127.02490,37.47940": [
+    {
+      "place_id": 224450712,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 492727625,
+      "lat": "37.5292503",
+      "lon": "126.9641779",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "shop",
+      "name": "아이파크몰 디지털전문점",
+      "display_name": "아이파크몰 디지털전문점, 55, 한강대로23길, 한강로3가, 한강로동, 용산구, 서울특별시, 04377, 대한민국",
+      "boundingbox": [
+        "37.5287722",
+        "37.5297334",
+        "126.9635723",
+        "126.9647841"
+      ]
+    },
+    {
+      "place_id": 221485537,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 492722395,
+      "lat": "37.5296337",
+      "lon": "126.9658127",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "shop",
+      "name": "아이파크몰 패션파크",
+      "display_name": "아이파크몰 패션파크, 55, 한강대로23길, 한강로3가, 한강로동, 용산구, 서울특별시, 04377, 대한민국",
+      "boundingbox": [
+        "37.5292465",
+        "37.5300495",
+        "126.9653662",
+        "126.9663736"
+      ]
+    },
+    {
+      "place_id": 222094561,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 492727626,
+      "lat": "37.5296570",
+      "lon": "126.9637112",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "shop",
+      "name": "신라면세점 아이파크몰",
+      "display_name": "신라면세점 아이파크몰, 55, 한강대로23길, 한강로3가, 한강로동, 용산구, 서울특별시, 04377, 대한민국",
+      "boundingbox": [
+        "37.5293037",
+        "37.5300031",
+        "126.9632589",
+        "126.9641599"
+      ]
+    },
+    {
+      "place_id": 221474380,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 492723094,
+      "lat": "37.5288695",
+      "lon": "126.9646295",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "shop",
+      "name": "아이파크몰 리빙파크",
+      "display_name": "아이파크몰 리빙파크, 55, 한강대로23길, 한강로3가, 한강로동, 용산구, 서울특별시, 04377, 대한민국",
+      "boundingbox": [
+        "37.5285023",
+        "37.5291969",
+        "126.9641851",
+        "126.9650619"
+      ]
+    },
+    {
+      "place_id": 221471569,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 492705276,
+      "lat": "37.5292894",
+      "lon": "126.9654209",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "shop",
+      "name": "아이파크몰 에어쉽",
+      "display_name": "아이파크몰 에어쉽, 55, 한강대로23길, 한강로3가, 한강로동, 용산구, 서울특별시, 04377, 대한민국",
+      "boundingbox": [
+        "37.5290636",
+        "37.5294769",
+        "126.9651582",
+        "126.9656809"
+      ]
+    }
+  ],
+  "자갈치시장|128.96850,35.14800,129.08850,35.04800": [
+    {
+      "place_id": 270393064,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 502017125,
+      "lat": "35.0957440",
+      "lon": "129.0251226",
+      "category": "landuse",
+      "type": "commercial",
+      "place_rank": 24,
+      "importance": 0.08007220035095747,
+      "addresstype": "commercial",
+      "name": "자갈치시장",
+      "display_name": "자갈치시장, 충무동, 서구, 부산광역시, 대한민국",
+      "boundingbox": [
+        "35.0934293",
+        "35.0981830",
+        "129.0240543",
+        "129.0321098"
+      ]
+    },
+    {
+      "place_id": 270204402,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 382696296,
+      "lat": "35.0966115",
+      "lon": "129.0305184",
+      "category": "building",
+      "type": "commercial",
+      "place_rank": 30,
+      "importance": 7.220035095745812e-05,
+      "addresstype": "building",
+      "name": "자갈치시장",
+      "display_name": "자갈치시장, 자갈치해안로, 남포동4가, 남포동, 중구, 부산광역시, 48982, 대한민국",
+      "boundingbox": [
+        "35.0964001",
+        "35.0968324",
+        "129.0297718",
+        "129.0314349"
+      ]
+    },
+    {
+      "place_id": 270308348,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4860594621,
+      "lat": "35.0967314",
+      "lon": "129.0309932",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.220035095745812e-05,
+      "addresstype": "amenity",
+      "name": "자갈치시장",
+      "display_name": "자갈치시장, 자갈치해안로, 남포동4가, 남포동, 중구, 부산광역시, 48982, 대한민국",
+      "boundingbox": [
+        "35.0966814",
+        "35.0967814",
+        "129.0309432",
+        "129.0310432"
+      ]
+    },
+    {
+      "place_id": 270149088,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4807672423,
+      "lat": "35.0970924",
+      "lon": "129.0288682",
+      "category": "tourism",
+      "type": "attraction",
+      "place_rank": 30,
+      "importance": 7.220035095745812e-05,
+      "addresstype": "tourism",
+      "name": "자갈치시장",
+      "display_name": "자갈치시장, 자갈치로, 자갈치시장, 남포동4가, 남포동, 중구, 부산광역시, 48983, 대한민국",
+      "boundingbox": [
+        "35.0970424",
+        "35.0971424",
+        "129.0288182",
+        "129.0289182"
+      ]
+    }
+  ],
+  "신세계백화점 센텀시티점|129.06950,35.21890,129.18950,35.11890": [],
+  "신세계백화점|129.06950,35.21890,129.18950,35.11890": [],
+  "신세계 백화점 센텀시티점|129.06950,35.21890,129.18950,35.11890": [],
+  "신세계 백화점|129.06950,35.21890,129.18950,35.11890": [],
+  "Shinsegae Centum City|129.06950,35.21890,129.18950,35.11890": [
+    {
+      "place_id": 270696540,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 421026813,
+      "lat": "35.1687608",
+      "lon": "129.1296435",
+      "category": "shop",
+      "type": "department_store",
+      "place_rank": 30,
+      "importance": 7.220035095745812e-05,
+      "addresstype": "shop",
+      "name": "신세계",
+      "display_name": "신세계, 35, 센텀남대로, 우2동, 해운대구, 부산광역시, 48058, 대한민국",
+      "boundingbox": [
+        "35.1679049",
+        "35.1696133",
+        "129.1287208",
+        "129.1310661"
+      ]
+    },
+    {
+      "place_id": 270335400,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 421026814,
+      "lat": "35.1699321",
+      "lon": "129.1283247",
+      "category": "shop",
+      "type": "department_store",
+      "place_rank": 30,
+      "importance": 7.220035095745812e-05,
+      "addresstype": "shop",
+      "name": "신세계",
+      "display_name": "신세계, 15, 센텀4로, 우2동, 해운대구, 부산광역시, 48058, 대한민국",
+      "boundingbox": [
+        "35.1694540",
+        "35.1704061",
+        "129.1275514",
+        "129.1290671"
+      ]
+    }
+  ],
+  "롯데월드몰|127.04200,37.56300,127.16200,37.46300": [
+    {
+      "place_id": 221003898,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 357630219,
+      "lat": "37.5137422",
+      "lon": "127.1042466",
+      "category": "shop",
+      "type": "mall",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "shop",
+      "name": "롯데월드몰",
+      "display_name": "롯데월드몰, 300, 올림픽로, 신천동, 잠실6동, 송파구, 서울특별시, 05551, 대한민국",
+      "boundingbox": [
+        "37.5130551",
+        "37.5144199",
+        "127.1028666",
+        "127.1055475"
+      ]
+    },
+    {
+      "place_id": 220997192,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 357630220,
+      "lat": "37.5128465",
+      "lon": "127.1018008",
+      "category": "shop",
+      "type": "department_store",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "shop",
+      "name": "롯데월드몰",
+      "display_name": "롯데월드몰, 300, 올림픽로, 신천동, 잠실6동, 송파구, 서울특별시, 05551, 대한민국",
+      "boundingbox": [
+        "37.5120710",
+        "37.5135935",
+        "127.1013838",
+        "127.1026498"
+      ]
+    },
+    {
+      "place_id": 225113675,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 610940150,
+      "lat": "37.5130706",
+      "lon": "127.1031810",
+      "category": "landuse",
+      "type": "retail",
+      "place_rank": 24,
+      "importance": 0.0800729800869764,
+      "addresstype": "retail",
+      "name": "롯데월드타워 & 롯데월드몰",
+      "display_name": "롯데월드타워 & 롯데월드몰, 신천동, 잠실6동, 송파구, 서울특별시, 05551, 대한민국",
+      "boundingbox": [
+        "37.5114163",
+        "37.5146619",
+        "127.1007834",
+        "127.1058887"
+      ]
+    }
+  ],
+  "버거드조선|126.91150,37.62850,127.03150,37.52850": [],
+  "Beogeodeujoseon|126.91150,37.62850,127.03150,37.52850": [],
+  "Beogeodeujoseon Seochon|126.91150,37.62850,127.03150,37.52850": [],
+  "통인시장 엽전도시락|126.91150,37.62850,127.03150,37.52850": [],
+  "도시락카페 통|126.91150,37.62850,127.03150,37.52850": [],
+  "Tongin Market coin lunchbox|126.91150,37.62850,127.03150,37.52850": [],
+  "Tongin Market|126.91150,37.62850,127.03150,37.52850": [
+    {
+      "place_id": 223616478,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 307148952,
+      "lat": "37.5807552",
+      "lon": "126.9699963",
+      "category": "amenity",
+      "type": "marketplace",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "통인시장",
+      "display_name": "통인시장, 18, 자하문로15길, 통인동, 청운효자동, 종로구, 서울특별시, 03036, 대한민국",
+      "boundingbox": [
+        "37.5806847",
+        "37.5808156",
+        "126.9698909",
+        "126.9703084"
+      ]
+    }
+  ],
+  "안주마을|126.91150,37.62850,127.03150,37.52850": [
+    {
+      "place_id": 421225511,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13955983222,
+      "lat": "37.5784609",
+      "lon": "126.9711356",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "안주마을",
+      "display_name": "안주마을, 자하문로7길, 통인동, 청운효자동, 종로구, 서울특별시, 03040, 대한민국",
+      "boundingbox": [
+        "37.5784109",
+        "37.5785109",
+        "126.9710856",
+        "126.9711856"
+      ]
+    }
+  ],
+  "고트델리 서촌|126.91150,37.62850,127.03150,37.52850": [],
+  "Goteudelri Seochon|126.91150,37.62850,127.03150,37.52850": [],
+  "영화루|126.91150,37.62850,127.03150,37.52850": [
+    {
+      "place_id": 420450084,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13955965103,
+      "lat": "37.5801271",
+      "lon": "126.9690420",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "영화루",
+      "display_name": "영화루, 자하문로7길, 통인동, 청운효자동, 종로구, 서울특별시, 03040, 대한민국",
+      "boundingbox": [
+        "37.5800771",
+        "37.5801771",
+        "126.9689920",
+        "126.9690920"
+      ]
+    }
+  ],
+  "비움안국|126.92540,37.62650,127.04540,37.52650": [],
+  "Biumanguk|126.92540,37.62650,127.04540,37.52650": [],
+  "Biumanguk Insadong|126.92540,37.62650,127.04540,37.52650": [],
+  "밀포유 인사동점|126.92540,37.62650,127.04540,37.52650": [],
+  "밀포유|126.92540,37.62650,127.04540,37.52650": [
+    {
+      "place_id": 420673067,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946954128,
+      "lat": "37.5554552",
+      "lon": "126.9399511",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "밀포유 신촌점",
+      "display_name": "밀포유 신촌점, 60, 백범로1길, 14통, 대흥동, 마포구, 서울특별시, 03780, 대한민국",
+      "boundingbox": [
+        "37.5554052",
+        "37.5555052",
+        "126.9399011",
+        "126.9400011"
+      ]
+    }
+  ],
+  "쇠고집|126.92540,37.62650,127.04540,37.52650": [
+    {
+      "place_id": 420442485,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13955745363,
+      "lat": "37.5718385",
+      "lon": "126.9864415",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "쇠고집",
+      "display_name": "쇠고집, 5-2, 인사동3길, 종로2가, 인사동, 종로1·2·3·4가동, 종로구, 서울특별시, 03164, 대한민국",
+      "boundingbox": [
+        "37.5717885",
+        "37.5718885",
+        "126.9863915",
+        "126.9864915"
+      ]
+    }
+  ],
+  "고운돈 익선점|126.92540,37.62650,127.04540,37.52650": [],
+  "고운돈|126.92540,37.62650,127.04540,37.52650": [],
+  "Goundon|126.92540,37.62650,127.04540,37.52650": [],
+  "Goundon Insadong|126.92540,37.62650,127.04540,37.52650": [],
+  "수정식당|126.92540,37.62650,127.04540,37.52650": [
+    {
+      "place_id": 223091305,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 12073218145,
+      "lat": "37.5678391",
+      "lon": "126.9652475",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "수정식당",
+      "display_name": "수정식당, 경교장1길, 교남동, 종로구, 서울특별시, 03735, 대한민국",
+      "boundingbox": [
+        "37.5677891",
+        "37.5678891",
+        "126.9651975",
+        "126.9652975"
+      ]
+    },
+    {
+      "place_id": 418533218,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13851758487,
+      "lat": "37.5553224",
+      "lon": "126.9955055",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "수정식당",
+      "display_name": "수정식당, 53, 필동로, 필동3가, 필동, 중구, 서울특별시, 04622, 대한민국",
+      "boundingbox": [
+        "37.5552724",
+        "37.5553724",
+        "126.9954555",
+        "126.9955555"
+      ]
+    }
+  ],
+  "오죽이네|126.92540,37.62650,127.04540,37.52650": [],
+  "Ojugine|126.92540,37.62650,127.04540,37.52650": [],
+  "Ojugine Insadong|126.92540,37.62650,127.04540,37.52650": [],
+  "인사동보리밥 본점|126.92540,37.62650,127.04540,37.52650": [],
+  "인사동보리밥|126.92540,37.62650,127.04540,37.52650": [
+    {
+      "place_id": 420441394,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13955726448,
+      "lat": "37.5725475",
+      "lon": "126.9846606",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "인사동보리밥",
+      "display_name": "인사동보리밥, 인사동7길, 종로2가, 관훈동, 종로1·2·3·4가동, 종로구, 서울특별시, 03149, 대한민국",
+      "boundingbox": [
+        "37.5724975",
+        "37.5725975",
+        "126.9846106",
+        "126.9847106"
+      ]
+    }
+  ],
+  "부촌육회 본점|126.93950,37.62019,127.05950,37.52019": [],
+  "성우육회|126.93950,37.62019,127.05950,37.52019": [
+    {
+      "place_id": 222389598,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 12192248283,
+      "lat": "37.5703835",
+      "lon": "126.9999628",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "성우육회",
+      "display_name": "성우육회, 200-12, 종로, 종로4가, 종로1·2·3·4가동, 종로구, 서울특별시, 03195, 대한민국",
+      "boundingbox": [
+        "37.5703335",
+        "37.5704335",
+        "126.9999128",
+        "127.0000128"
+      ]
+    }
+  ],
+  "미옥육회 광장시장점|126.93950,37.62019,127.05950,37.52019": [],
+  "미옥육회|126.93950,37.62019,127.05950,37.52019": [],
+  "미옥 육회 광장시장점|126.93950,37.62019,127.05950,37.52019": [],
+  "미옥 육회|126.93950,37.62019,127.05950,37.52019": [],
+  "Miogyukhoe|126.93950,37.62019,127.05950,37.52019": [],
+  "Miogyukhoe Gwangjang|126.93950,37.62019,127.05950,37.52019": [],
+  "호선생전|126.93950,37.62019,127.05950,37.52019": [],
+  "Hoseonsaengjeon|126.93950,37.62019,127.05950,37.52019": [],
+  "Hoseonsaengjeon Gwangjang|126.93950,37.62019,127.05950,37.52019": [],
+  "통큰누이네 육회빈대떡|126.93950,37.62019,127.05950,37.52019": [],
+  "통큰누이네 육회 빈대떡|126.93950,37.62019,127.05950,37.52019": [],
+  "Tongkeunnuine Yukhoebindaetteok|126.93950,37.62019,127.05950,37.52019": [],
+  "Tongkeunnuine Yukhoebindaetteok Gwangjang|126.93950,37.62019,127.05950,37.52019": [],
+  "부촌육회 2호점|126.93950,37.62019,127.05950,37.52019": [],
+  "창신육회 본점|126.93950,37.62019,127.05950,37.52019": [],
+  "창신육회|126.93950,37.62019,127.05950,37.52019": [
+    {
+      "place_id": 222791699,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 12192248660,
+      "lat": "37.5704631",
+      "lon": "126.9998848",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "창신육회",
+      "display_name": "창신육회, 200-8, 종로, 종로4가, 종로1·2·3·4가동, 종로구, 서울특별시, 03195, 대한민국",
+      "boundingbox": [
+        "37.5704131",
+        "37.5705131",
+        "126.9998348",
+        "126.9999348"
+      ]
+    }
+  ],
+  "원조누드치즈김밥|126.93950,37.62019,127.05950,37.52019": [],
+  "원조 누드치즈 김밥|126.93950,37.62019,127.05950,37.52019": [],
+  "누드치즈김밥|126.93950,37.62019,127.05950,37.52019": [],
+  "Wonjonudeuchijeugimbap|126.93950,37.62019,127.05950,37.52019": [],
+  "Wonjonudeuchijeugimbap Gwangjang|126.93950,37.62019,127.05950,37.52019": [],
+  "Monyeogimbap|126.93950,37.62019,127.05950,37.52019": [],
+  "Monyeogimbap Gwangjang|126.93950,37.62019,127.05950,37.52019": [],
+  "다올 숯불구이 명동점|126.92500,37.61360,127.04500,37.51360": [],
+  "다올 숯불구이|126.92500,37.61360,127.04500,37.51360": [],
+  "Daol Sutbulgui|126.92500,37.61360,127.04500,37.51360": [],
+  "Daol Sutbulgui Myeongdong|126.92500,37.61360,127.04500,37.51360": [],
+  "서울시청 명동케이갈비 을지로입구역 본점|126.92500,37.61360,127.04500,37.51360": [],
+  "서울시청 명동케이갈비 을지로입구역|126.92500,37.61360,127.04500,37.51360": [],
+  "서울시청 명동케이 갈비 을지로입구역 본점|126.92500,37.61360,127.04500,37.51360": [],
+  "서울시청 명동케이 갈비 을지로입구역|126.92500,37.61360,127.04500,37.51360": [],
+  "명동케이갈비 을지로입구역|126.92500,37.61360,127.04500,37.51360": [],
+  "Seoulsicheong Myeongdongkeigalbi Euljiroipguyeok|126.92500,37.61360,127.04500,37.51360": [],
+  "Seoulsicheong Myeongdongkeigalbi|126.92500,37.61360,127.04500,37.51360": [],
+  "용가회전훠궈 명동점|126.92500,37.61360,127.04500,37.51360": [],
+  "용가회전훠궈|126.92500,37.61360,127.04500,37.51360": [],
+  "용가 회전훠궈 명동점|126.92500,37.61360,127.04500,37.51360": [],
+  "용가 회전훠궈|126.92500,37.61360,127.04500,37.51360": [],
+  "Yonggahoejeonhwogwo|126.92500,37.61360,127.04500,37.51360": [],
+  "Yonggahoejeonhwogwo Myeongdong|126.92500,37.61360,127.04500,37.51360": [],
+  "왕비집 명동2호점|126.92500,37.61360,127.04500,37.51360": [],
+  "왕비집|126.92500,37.61360,127.04500,37.51360": [
+    {
+      "place_id": 223204247,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 358304730,
+      "lat": "37.5615782",
+      "lon": "126.9864532",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "왕비집",
+      "display_name": "왕비집, 명동8가길, 명동2가, 명동, 중구, 서울특별시, 64537, 대한민국",
+      "boundingbox": [
+        "37.5614650",
+        "37.5616914",
+        "126.9864043",
+        "126.9865022"
+      ]
+    },
+    {
+      "place_id": 226060875,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 12070973559,
+      "lat": "37.5689510",
+      "lon": "126.9861179",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "왕비집",
+      "display_name": "왕비집, 삼일대로15길, 종로2가, 관철동, 종로1·2·3·4가동, 종로구, 서울특별시, 03190, 대한민국",
+      "boundingbox": [
+        "37.5689010",
+        "37.5690010",
+        "126.9860679",
+        "126.9861679"
+      ]
+    },
+    {
+      "place_id": 223172064,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 5308442223,
+      "lat": "37.5610892",
+      "lon": "126.9822878",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "왕비집",
+      "display_name": "왕비집, 명동8나길, 충무로1가, 명동, 중구, 서울특별시, 04535, 대한민국",
+      "boundingbox": [
+        "37.5610392",
+        "37.5611392",
+        "126.9822378",
+        "126.9823378"
+      ]
+    },
+    {
+      "place_id": 223092649,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 12069077676,
+      "lat": "37.5676308",
+      "lon": "126.9789750",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "왕비집",
+      "display_name": "왕비집, 무교로, 무교동, 명동, 중구, 서울특별시, 04520, 대한민국",
+      "boundingbox": [
+        "37.5675808",
+        "37.5676808",
+        "126.9789250",
+        "126.9790250"
+      ]
+    },
+    {
+      "place_id": 220499452,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 3612046494,
+      "lat": "37.5643917",
+      "lon": "126.9846978",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "왕비집",
+      "display_name": "왕비집, 명동9길, 명동2가, 명동, 중구, 서울특별시, 04534, 대한민국",
+      "boundingbox": [
+        "37.5643417",
+        "37.5644417",
+        "126.9846478",
+        "126.9847478"
+      ]
+    }
+  ],
+  "벤자민포케엔샐러드|126.92500,37.61360,127.04500,37.51360": [],
+  "벤자민 포케엔샐러드|126.92500,37.61360,127.04500,37.51360": [],
+  "Benjaminpokeensaelreodeu|126.92500,37.61360,127.04500,37.51360": [],
+  "Benjaminpokeensaelreodeu Myeongdong|126.92500,37.61360,127.04500,37.51360": [],
+  "왕비집 명동중앙점|126.92500,37.61360,127.04500,37.51360": [],
+  "다샨 위구르 할랄 레스토랑|126.92500,37.61360,127.04500,37.51360": [],
+  "Dasyan Wigureu Halral Reseutorang|126.92500,37.61360,127.04500,37.51360": [],
+  "Dasyan Wigureu|126.92500,37.61360,127.04500,37.51360": [],
+  "Dasyan Wigureu Halral Reseutorang Myeongdong|126.92500,37.61360,127.04500,37.51360": [],
+  "코코로반 성수본점|126.99400,37.59398,127.11400,37.49398": [
+    {
+      "place_id": 421052999,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946959445,
+      "lat": "37.5421235",
+      "lon": "127.0557052",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "코코로반 성수본점",
+      "display_name": "코코로반 성수본점, 22-5, 성수이로7가길, 성수동2가, 성수2가1동, 성동구, 서울특별시, 04781, 대한민국",
+      "boundingbox": [
+        "37.5420735",
+        "37.5421735",
+        "127.0556552",
+        "127.0557552"
+      ]
+    }
+  ],
+  "코타코 성수점|126.99400,37.59398,127.11400,37.49398": [],
+  "코타코|126.99400,37.59398,127.11400,37.49398": [],
+  "Kotako|126.99400,37.59398,127.11400,37.49398": [],
+  "Kotako Seongsu|126.99400,37.59398,127.11400,37.49398": [],
+  "타이시즌 성수직영점|126.99400,37.59398,127.11400,37.49398": [],
+  "타이시즌|126.99400,37.59398,127.11400,37.49398": [],
+  "Taisijeun|126.99400,37.59398,127.11400,37.49398": [],
+  "Taisijeun Seongsu|126.99400,37.59398,127.11400,37.49398": [],
+  "카오|126.99400,37.59398,127.11400,37.49398": [
+    {
+      "place_id": 223242758,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 5424976729,
+      "lat": "37.5341122",
+      "lon": "126.9958848",
+      "category": "tourism",
+      "type": "guest_house",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "tourism",
+      "name": "드림 고시원",
+      "display_name": "드림 고시원, 우사단로14길, Itaewon Hooker Hill, 한남동, 이태원1동, 용산구, 서울특별시, 04405, 대한민국",
+      "boundingbox": [
+        "37.5340622",
+        "37.5341622",
+        "126.9958348",
+        "126.9959348"
+      ]
+    },
+    {
+      "place_id": 222988146,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 10791379106,
+      "lat": "37.5571407",
+      "lon": "127.0118123",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "금돼지식당",
+      "display_name": "금돼지식당, 149, 다산로, 4통, 다산동, 중구, 서울특별시, 04608, 대한민국",
+      "boundingbox": [
+        "37.5570907",
+        "37.5571907",
+        "127.0117623",
+        "127.0118623"
+      ]
+    },
+    {
+      "place_id": 223090649,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6337164985,
+      "lat": "37.5676019",
+      "lon": "127.0075707",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "팔색삼겹살 동대문점",
+      "display_name": "팔색삼겹살 동대문점, 을지로43길, 동대문패션타운, 을지로6가, 광희동, 중구, 서울특별시, 04564, 대한민국",
+      "boundingbox": [
+        "37.5675519",
+        "37.5676519",
+        "127.0075207",
+        "127.0076207"
+      ]
+    }
+  ],
+  "Kao|126.99400,37.59398,127.11400,37.49398": [
+    {
+      "place_id": 222068945,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6337164985,
+      "lat": "37.5676019",
+      "lon": "127.0075707",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "팔색삼겹살 동대문점",
+      "display_name": "팔색삼겹살 동대문점, 을지로43길, 동대문패션타운, 을지로6가, 광희동, 중구, 서울특별시, 04564, 대한민국",
+      "boundingbox": [
+        "37.5675519",
+        "37.5676519",
+        "127.0075207",
+        "127.0076207"
+      ]
+    },
+    {
+      "place_id": 222578065,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 5424976729,
+      "lat": "37.5341122",
+      "lon": "126.9958848",
+      "category": "tourism",
+      "type": "guest_house",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "tourism",
+      "name": "드림 고시원",
+      "display_name": "드림 고시원, 우사단로14길, Itaewon Hooker Hill, 한남동, 이태원1동, 용산구, 서울특별시, 04405, 대한민국",
+      "boundingbox": [
+        "37.5340622",
+        "37.5341622",
+        "126.9958348",
+        "126.9959348"
+      ]
+    },
+    {
+      "place_id": 222235951,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 10791379106,
+      "lat": "37.5571407",
+      "lon": "127.0118123",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "금돼지식당",
+      "display_name": "금돼지식당, 149, 다산로, 4통, 다산동, 중구, 서울특별시, 04608, 대한민국",
+      "boundingbox": [
+        "37.5570907",
+        "37.5571907",
+        "127.0117623",
+        "127.0118623"
+      ]
+    }
+  ],
+  "Kao Seongsu|126.99400,37.59398,127.11400,37.49398": [],
+  "멘야포모 서울숲점|126.99400,37.59398,127.11400,37.49398": [
+    {
+      "place_id": 420675145,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946959047,
+      "lat": "37.5469545",
+      "lon": "127.0438430",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "멘야포모 서울숲점",
+      "display_name": "멘야포모 서울숲점, 28, 서울숲4길, 성수1가2동, 성동구, 서울특별시, 04768, 대한민국",
+      "boundingbox": [
+        "37.5469045",
+        "37.5470045",
+        "127.0437930",
+        "127.0438930"
+      ]
+    }
+  ],
+  "멘야포모 성수점|126.99400,37.59398,127.11400,37.49398": [
+    {
+      "place_id": 420894242,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946959429,
+      "lat": "37.5434169",
+      "lon": "127.0536293",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "멘야포모 성수점",
+      "display_name": "멘야포모 성수점, 37-17, 연무장길, 성수2가3동, 성동구, 서울특별시, 04782, 대한민국",
+      "boundingbox": [
+        "37.5433669",
+        "37.5434669",
+        "127.0535793",
+        "127.0536793"
+      ]
+    }
+  ],
+  "팜티진쌀국수|126.99400,37.59398,127.11400,37.49398": [
+    {
+      "place_id": 421052840,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946959286,
+      "lat": "37.5426959",
+      "lon": "127.0452053",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "팜티진쌀국수",
+      "display_name": "팜티진쌀국수, 58, 왕십리로, 성수동1가, 성수1가1동, 성동구, 서울특별시, 04778, 대한민국",
+      "boundingbox": [
+        "37.5426459",
+        "37.5427459",
+        "127.0451553",
+        "127.0452553"
+      ]
+    }
+  ],
+  "멘츠루 성수점|126.99400,37.59398,127.11400,37.49398": [],
+  "멘츠루|126.99400,37.59398,127.11400,37.49398": [
+    {
+      "place_id": 419862055,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13903555493,
+      "lat": "37.5474390",
+      "lon": "127.0730980",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "멘츠루",
+      "display_name": "멘츠루, 394, 광나루로, 화양동, 광진구, 서울특별시, 05009, 대한민국",
+      "boundingbox": [
+        "37.5473890",
+        "37.5474890",
+        "127.0730480",
+        "127.0731480"
+      ]
+    },
+    {
+      "place_id": 421041058,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946798209,
+      "lat": "37.5020414",
+      "lon": "127.0268531",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "멘츠루",
+      "display_name": "멘츠루, 13, 강남대로102길, 역삼1동, 강남구, 서울특별시, 06128, 대한민국",
+      "boundingbox": [
+        "37.5019914",
+        "37.5020914",
+        "127.0268031",
+        "127.0269031"
+      ]
+    },
+    {
+      "place_id": 421040381,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946797532,
+      "lat": "37.5202218",
+      "lon": "127.0201815",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "멘츠루",
+      "display_name": "멘츠루, 21, 강남대로162길, 가로수길, 신사동, 강남구, 서울특별시, 06027, 대한민국",
+      "boundingbox": [
+        "37.5201718",
+        "37.5202718",
+        "127.0201315",
+        "127.0202315"
+      ]
+    },
+    {
+      "place_id": 421052655,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946959101,
+      "lat": "37.5432276",
+      "lon": "127.0576415",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "멘츠루",
+      "display_name": "멘츠루, 10, 성수이로20길, 성수2가3동, 성동구, 서울특별시, 04787, 대한민국",
+      "boundingbox": [
+        "37.5431776",
+        "37.5432776",
+        "127.0575915",
+        "127.0576915"
+      ]
+    }
+  ],
+  "안목 수비드목살구이|126.99400,37.59398,127.11400,37.49398": [],
+  "Anmok Subideumoksalgui|126.99400,37.59398,127.11400,37.49398": [],
+  "Anmok Subideumoksalgui Seongsu|126.99400,37.59398,127.11400,37.49398": [],
+  "라무라 성수|126.99400,37.59398,127.11400,37.49398": [
+    {
+      "place_id": 222076574,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 11368813281,
+      "lat": "37.5398222",
+      "lon": "127.0559739",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "라무라",
+      "display_name": "라무라, 성수이로12길, 성수동2가, 성수2가1동, 성동구, 서울특별시, 04784, 대한민국",
+      "boundingbox": [
+        "37.5397722",
+        "37.5398722",
+        "127.0559239",
+        "127.0560239"
+      ]
+    }
+  ],
+  "정각 서울망원본점|126.84605,37.60662,126.96605,37.50662": [],
+  "정각|126.84605,37.60662,126.96605,37.50662": [],
+  "Jeonggak|126.84605,37.60662,126.96605,37.50662": [],
+  "Jeonggak Mangwon|126.84605,37.60662,126.96605,37.50662": [],
+  "희옥|126.84605,37.60662,126.96605,37.50662": [
+    {
+      "place_id": 420116364,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946953564,
+      "lat": "37.5543449",
+      "lon": "126.9069541",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "희옥",
+      "display_name": "희옥, 74, 월드컵로19길, 17통, 망원1동, 마포구, 서울특별시, 04011, 대한민국",
+      "boundingbox": [
+        "37.5542949",
+        "37.5543949",
+        "126.9069041",
+        "126.9070041"
+      ]
+    }
+  ],
+  "키타미 야키소바클럽|126.84605,37.60662,126.96605,37.50662": [],
+  "Kitami Yakisobakeulreop|126.84605,37.60662,126.96605,37.50662": [],
+  "Kitami Yakisobakeulreop Mangwon|126.84605,37.60662,126.96605,37.50662": [],
+  "만두란|126.84605,37.60662,126.96605,37.50662": [],
+  "Manduran|126.84605,37.60662,126.96605,37.50662": [],
+  "Manduran Mangwon|126.84605,37.60662,126.96605,37.50662": [],
+  "진성만두 망원본점|126.84605,37.60662,126.96605,37.50662": [],
+  "진성만두|126.84605,37.60662,126.96605,37.50662": [],
+  "진성 만두 망원본점|126.84605,37.60662,126.96605,37.50662": [],
+  "진성 만두|126.84605,37.60662,126.96605,37.50662": [],
+  "Jinseongmandu|126.84605,37.60662,126.96605,37.50662": [],
+  "Jinseongmandu Mangwon|126.84605,37.60662,126.96605,37.50662": [],
+  "망원동즉석우동 본점|126.84605,37.60662,126.96605,37.50662": [],
+  "망원동즉석우동|126.84605,37.60662,126.96605,37.50662": [
+    {
+      "place_id": 421049775,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946953496,
+      "lat": "37.5542487",
+      "lon": "126.9111483",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "망원동즉석우동",
+      "display_name": "망원동즉석우동, 83, 동교로, 19통, 망원1동, 마포구, 서울특별시, 04022, 대한민국",
+      "boundingbox": [
+        "37.5541987",
+        "37.5542987",
+        "126.9110983",
+        "126.9111983"
+      ]
+    }
+  ],
+  "황금룡|126.84605,37.60662,126.96605,37.50662": [
+    {
+      "place_id": 223151116,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 11162325833,
+      "lat": "37.5550977",
+      "lon": "126.9052263",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "황금룡",
+      "display_name": "황금룡, 포은로, 14통, 망원1동, 마포구, 서울특별시, 04010, 대한민국",
+      "boundingbox": [
+        "37.5550477",
+        "37.5551477",
+        "126.9051763",
+        "126.9052763"
+      ]
+    }
+  ],
+  "헤키|126.84605,37.60662,126.96605,37.50662": [],
+  "Heki|126.84605,37.60662,126.96605,37.50662": [],
+  "Heki Mangwon|126.84605,37.60662,126.96605,37.50662": [],
+  "시카메이|126.84605,37.60662,126.96605,37.50662": [
+    {
+      "place_id": 421050779,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946954500,
+      "lat": "37.5550077",
+      "lon": "126.9071968",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "시카메이",
+      "display_name": "시카메이, 61, 월드컵로21길, 17통, 망원1동, 마포구, 서울특별시, 04011, 대한민국",
+      "boundingbox": [
+        "37.5549577",
+        "37.5550577",
+        "126.9071468",
+        "126.9072468"
+      ]
+    }
+  ],
+  "줄포상회 노량진본점|126.87774,37.56472,126.99774,37.46472": [],
+  "줄포상회|126.87774,37.56472,126.99774,37.46472": [],
+  "줄포 상회 노량진본점|126.87774,37.56472,126.99774,37.46472": [],
+  "줄포 상회|126.87774,37.56472,126.99774,37.46472": [],
+  "Julposanghoe|126.87774,37.56472,126.99774,37.46472": [],
+  "Julposanghoe Noryangjin|126.87774,37.56472,126.99774,37.46472": [],
+  "샤브로21 노량진|126.87774,37.56472,126.99774,37.46472": [],
+  "Syabeuro21 Noryangjin|126.87774,37.56472,126.99774,37.46472": [],
+  "해태기아|126.87774,37.56472,126.99774,37.46472": [],
+  "Haetaegia )|126.87774,37.56472,126.99774,37.46472": [],
+  "Haetaegia ) Noryangjin|126.87774,37.56472,126.99774,37.46472": [],
+  "런던수산|126.87774,37.56472,126.99774,37.46472": [],
+  "런던 수산|126.87774,37.56472,126.99774,37.46472": [],
+  "Reondeonsusan )|126.87774,37.56472,126.99774,37.46472": [],
+  "Reondeonsusan ) Noryangjin|126.87774,37.56472,126.99774,37.46472": [],
+  "록갈비 노량진점|126.87774,37.56472,126.99774,37.46472": [
+    {
+      "place_id": 420889299,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946934604,
+      "lat": "37.5121420",
+      "lon": "126.9450535",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "록갈비 노량진점",
+      "display_name": "록갈비 노량진점, 13, 만양로14가길, 노량진동, 노량진1동, 동작구, 서울특별시, 06913, 대한민국",
+      "boundingbox": [
+        "37.5120920",
+        "37.5121920",
+        "126.9450035",
+        "126.9451035"
+      ]
+    }
+  ],
+  "짠돈 노량진본점|126.87774,37.56472,126.99774,37.46472": [
+    {
+      "place_id": 421047938,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946934502,
+      "lat": "37.5129962",
+      "lon": "126.9452447",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "짠돈 노량진본점",
+      "display_name": "짠돈 노량진본점, 18, 만양로18길, 노량진동, 노량진1동, 동작구, 서울특별시, 06913, 대한민국",
+      "boundingbox": [
+        "37.5129462",
+        "37.5130462",
+        "126.9451947",
+        "126.9452947"
+      ]
+    }
+  ],
+  "오징어야|126.87774,37.56472,126.99774,37.46472": [
+    {
+      "place_id": 420671495,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946935076,
+      "lat": "37.5116329",
+      "lon": "126.9449218",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "오징어야",
+      "display_name": "오징어야, 34, 만양로16길, 노량진동, 노량진1동, 동작구, 서울특별시, 06914, 대한민국",
+      "boundingbox": [
+        "37.5115829",
+        "37.5116829",
+        "126.9448718",
+        "126.9449718"
+      ]
+    },
+    {
+      "place_id": 420671199,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946934780,
+      "lat": "37.5115282",
+      "lon": "126.9449694",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "오징어야",
+      "display_name": "오징어야, 9, 만양로14길, 노량진동, 노량진1동, 동작구, 서울특별시, 06914, 대한민국",
+      "boundingbox": [
+        "37.5114782",
+        "37.5115782",
+        "126.9449194",
+        "126.9450194"
+      ]
+    }
+  ],
+  "노량진할머니왕파전|126.87774,37.56472,126.99774,37.46472": [],
+  "노량진 할머니 왕파전|126.87774,37.56472,126.99774,37.46472": [],
+  "할머니왕파전|126.87774,37.56472,126.99774,37.46472": [],
+  "Noryangjinhalmeoniwangpajeon|126.87774,37.56472,126.99774,37.46472": [],
+  "전라상회|126.87774,37.56472,126.99774,37.46472": [],
+  "전라 상회|126.87774,37.56472,126.99774,37.46472": [],
+  "Jeonrasanghoe )|126.87774,37.56472,126.99774,37.46472": [],
+  "Jeonrasanghoe ) Noryangjin|126.87774,37.56472,126.99774,37.46472": [],
+  "규동집 노량진본점|126.87774,37.56472,126.99774,37.46472": [],
+  "규동집|126.87774,37.56472,126.99774,37.46472": [
+    {
+      "place_id": 420114681,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946934724,
+      "lat": "37.5116703",
+      "lon": "126.9451560",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "규동집",
+      "display_name": "규동집, 1, 만양로14가길, 노량진동, 노량진1동, 동작구, 서울특별시, 06913, 대한민국",
+      "boundingbox": [
+        "37.5116203",
+        "37.5117203",
+        "126.9451060",
+        "126.9452060"
+      ]
+    }
+  ],
+  "장만옥|128.98220,35.16510,129.10220,35.06510": [
+    {
+      "place_id": 271151908,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 12324896504,
+      "lat": "35.1132967",
+      "lon": "129.0376301",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.220035095745812e-05,
+      "addresstype": "amenity",
+      "name": "장만옥",
+      "display_name": "장만옥, 대영로243번길, 초량1동, 동구, 중구, 부산광역시, 48818, 대한민국",
+      "boundingbox": [
+        "35.1132467",
+        "35.1133467",
+        "129.0375801",
+        "129.0376801"
+      ]
+    }
+  ],
+  "왕돼지집|128.98220,35.16510,129.10220,35.06510": [],
+  "Wangdwaejijip|128.98220,35.16510,129.10220,35.06510": [],
+  "Wangdwaejijip Busan|128.98220,35.16510,129.10220,35.06510": [],
+  "주렁박|128.98220,35.16510,129.10220,35.06510": [],
+  "Jureongbak|128.98220,35.16510,129.10220,35.06510": [],
+  "Jureongbak Busan|128.98220,35.16510,129.10220,35.06510": [],
+  "안목 부산역점|128.98220,35.16510,129.10220,35.06510": [],
+  "안목|128.98220,35.16510,129.10220,35.06510": [
+    {
+      "place_id": 427340843,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 14141483762,
+      "lat": "35.1167102",
+      "lon": "129.0414430",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.220035095745812e-05,
+      "addresstype": "amenity",
+      "name": "안목",
+      "display_name": "안목, 중앙대로214번길, 초량동, 초량3동, 동구, 부산광역시, 48733, 대한민국",
+      "boundingbox": [
+        "35.1166602",
+        "35.1167602",
+        "129.0413930",
+        "129.0414930"
+      ]
+    }
+  ],
+  "기요항 부산역점|128.98220,35.16510,129.10220,35.06510": [],
+  "기요항|128.98220,35.16510,129.10220,35.06510": [
+    {
+      "place_id": 427340845,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 14141483771,
+      "lat": "35.1165309",
+      "lon": "129.0415487",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.220035095745812e-05,
+      "addresstype": "amenity",
+      "name": "기요항 기요한",
+      "display_name": "기요항 기요한, 7-7, 중앙대로214번길, 초량동, 초량3동, 동구, 부산광역시, 48733, 대한민국",
+      "boundingbox": [
+        "35.1164809",
+        "35.1165809",
+        "129.0414987",
+        "129.0415987"
+      ]
+    }
+  ],
+  "이재모피자 부산역점|128.98220,35.16510,129.10220,35.06510": [],
+  "이재모피자|128.98220,35.16510,129.10220,35.06510": [
+    {
+      "place_id": 269950349,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 12475190455,
+      "lat": "35.1553277",
+      "lon": "129.0648877",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.220035095745812e-05,
+      "addresstype": "amenity",
+      "name": "이재모피자",
+      "display_name": "이재모피자, 전포대로209번길, 전포동, 전포1동, 부산진구, 부산광역시, 47294, 대한민국",
+      "boundingbox": [
+        "35.1552777",
+        "35.1553777",
+        "129.0648377",
+        "129.0649377"
+      ]
+    },
+    {
+      "place_id": 428143310,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 14188061796,
+      "lat": "35.1150503",
+      "lon": "129.0391293",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.220035095745812e-05,
+      "addresstype": "amenity",
+      "name": "이재모피자",
+      "display_name": "이재모피자, 중앙대로195번길, 초량1동, 동구, 부산광역시, 48818, 대한민국",
+      "boundingbox": [
+        "35.1150003",
+        "35.1151003",
+        "129.0390793",
+        "129.0391793"
+      ]
+    },
+    {
+      "place_id": 269661638,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 12475190456,
+      "lat": "35.1553078",
+      "lon": "129.0639648",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.220035095745812e-05,
+      "addresstype": "amenity",
+      "name": "이재모피자",
+      "display_name": "이재모피자, 21, 전포대로209번길, 전포동, 전포1동, 부산진구, 부산광역시, 47294, 대한민국",
+      "boundingbox": [
+        "35.1552578",
+        "35.1553578",
+        "129.0639148",
+        "129.0640148"
+      ]
+    }
+  ],
+  "덕미생선구이|128.98220,35.16510,129.10220,35.06510": [],
+  "덕미 생선구이|128.98220,35.16510,129.10220,35.06510": [],
+  "Deokmisaengseongui|128.98220,35.16510,129.10220,35.06510": [],
+  "Deokmisaengseongui Busan|128.98220,35.16510,129.10220,35.06510": [],
+  "원조부산밀면|128.98220,35.16510,129.10220,35.06510": [],
+  "원조 부산 밀면|128.98220,35.16510,129.10220,35.06510": [],
+  "부산밀면|128.98220,35.16510,129.10220,35.06510": [],
+  "Wonjobusanmilmyeon|128.98220,35.16510,129.10220,35.06510": [],
+  "황산밀면|128.98220,35.16510,129.10220,35.06510": [],
+  "황산 밀면|128.98220,35.16510,129.10220,35.06510": [],
+  "Hwangsanmilmyeon|128.98220,35.16510,129.10220,35.06510": [],
+  "Hwangsanmilmyeon Busan|128.98220,35.16510,129.10220,35.06510": [],
+  "삼산면옥|128.98220,35.16510,129.10220,35.06510": [],
+  "삼산 면옥|128.98220,35.16510,129.10220,35.06510": [],
+  "Samsanmyeonok|128.98220,35.16510,129.10220,35.06510": [],
+  "Samsanmyeonok Busan|128.98220,35.16510,129.10220,35.06510": [],
+  "1969부원동칼국수 남포본점|128.96850,35.14800,129.08850,35.04800": [],
+  "1969부원동칼국수|128.96850,35.14800,129.08850,35.04800": [],
+  "1969 부원동 칼국수 남포본점|128.96850,35.14800,129.08850,35.04800": [],
+  "1969 부원동 칼국수|128.96850,35.14800,129.08850,35.04800": [],
+  "1969buwondongkalguksu|128.96850,35.14800,129.08850,35.04800": [],
+  "1969buwondongkalguksu Nampo|128.96850,35.14800,129.08850,35.04800": [],
+  "군스빽립 남포본점|128.96850,35.14800,129.08850,35.04800": [],
+  "군스빽립|128.96850,35.14800,129.08850,35.04800": [],
+  "Gunseuppaekrip|128.96850,35.14800,129.08850,35.04800": [],
+  "Gunseuppaekrip Nampo|128.96850,35.14800,129.08850,35.04800": [],
+  "영도다리횟집|128.96850,35.14800,129.08850,35.04800": [],
+  "영도 다리 횟집|128.96850,35.14800,129.08850,35.04800": [],
+  "다리횟집|128.96850,35.14800,129.08850,35.04800": [],
+  "Yeongdo Bridge Raw Fish|128.96850,35.14800,129.08850,35.04800": [],
+  "Yeongdo Bridge|128.96850,35.14800,129.08850,35.04800": [
+    {
+      "place_id": 269905849,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 496277558,
+      "lat": "35.0955739",
+      "lon": "129.0364551",
+      "category": "man_made",
+      "type": "bridge",
+      "place_rank": 30,
+      "importance": 0.3382445921771202,
+      "addresstype": "man_made",
+      "name": "영도대교",
+      "display_name": "영도대교, 봉래나루로, 봉래동1가, 봉래1동, 영도구, 부산광역시, 49037, 대한민국",
+      "boundingbox": [
+        "35.0946775",
+        "35.0964703",
+        "129.0360379",
+        "129.0368722"
+      ]
+    },
+    {
+      "place_id": 269708623,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "way",
+      "osm_id": 117608555,
+      "lat": "35.0955299",
+      "lon": "129.0364699",
+      "category": "bridge",
+      "type": "yes",
+      "place_rank": 30,
+      "importance": 7.220035095745812e-05,
+      "addresstype": "bridge",
+      "name": "영도대교",
+      "display_name": "영도대교, 태종로, 대교동1가, 남항동, 영도구, 부산광역시, 49037, 대한민국",
+      "boundingbox": [
+        "35.0945868",
+        "35.0964697",
+        "129.0361429",
+        "129.0367875"
+      ]
+    }
+  ],
+  "Yeongdo Bridge Raw Fish Nampo|128.96850,35.14800,129.08850,35.04800": [],
+  "대양양곱창|128.96850,35.14800,129.08850,35.04800": [],
+  "대양 양곱창|128.96850,35.14800,129.08850,35.04800": [],
+  "Daeyangyanggopchang|128.96850,35.14800,129.08850,35.04800": [],
+  "Daeyangyanggopchang Nampo|128.96850,35.14800,129.08850,35.04800": [],
+  "승기씨앗호떡|128.96850,35.14800,129.08850,35.04800": [],
+  "승기 씨앗호떡|128.96850,35.14800,129.08850,35.04800": [],
+  "Seunggi Ssiat Hotteok|128.96850,35.14800,129.08850,35.04800": [],
+  "Seunggi Ssiat|128.96850,35.14800,129.08850,35.04800": [],
+  "Seunggi Ssiat Hotteok Nampo|128.96850,35.14800,129.08850,35.04800": [],
+  "백화양곱창|128.96850,35.14800,129.08850,35.04800": [],
+  "백화 양곱창|128.96850,35.14800,129.08850,35.04800": [],
+  "Baekhwayanggopchang|128.96850,35.14800,129.08850,35.04800": [],
+  "Baekhwayanggopchang Nampo|128.96850,35.14800,129.08850,35.04800": [],
+  "몽작|129.00000,35.13300,129.12000,35.03300": [],
+  "Mongjak|129.00000,35.13300,129.12000,35.03300": [],
+  "Mongjak Yeongdo|129.00000,35.13300,129.12000,35.03300": [],
+  "또시아|129.00000,35.13300,129.12000,35.03300": [],
+  "Ttosia|129.00000,35.13300,129.12000,35.03300": [],
+  "Ttosia Yeongdo|129.00000,35.13300,129.12000,35.03300": [],
+  "커피미미|129.00000,35.13300,129.12000,35.03300": [
+    {
+      "place_id": 269936537,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4631268537,
+      "lat": "35.0888881",
+      "lon": "129.0392355",
+      "category": "amenity",
+      "type": "cafe",
+      "place_rank": 30,
+      "importance": 7.220035095745812e-05,
+      "addresstype": "amenity",
+      "name": "커피미미",
+      "display_name": "커피미미, 26-10, 남항로, 남항동, 영선1동, 영도구, 부산광역시, 49055, 대한민국",
+      "boundingbox": [
+        "35.0888381",
+        "35.0889381",
+        "129.0391855",
+        "129.0392855"
+      ]
+    }
+  ],
+  "메종드콘|129.00000,35.13300,129.12000,35.03300": [],
+  "Mejongdeukon|129.00000,35.13300,129.12000,35.03300": [],
+  "Mejongdeukon Yeongdo|129.00000,35.13300,129.12000,35.03300": [],
+  "구름에|129.00000,35.13300,129.12000,35.03300": [],
+  "Gureume|129.00000,35.13300,129.12000,35.03300": [],
+  "Gureume Yeongdo|129.00000,35.13300,129.12000,35.03300": [],
+  "리스보아|129.00000,35.13300,129.12000,35.03300": [],
+  "Riseuboa|129.00000,35.13300,129.12000,35.03300": [],
+  "Riseuboa Yeongdo|129.00000,35.13300,129.12000,35.03300": [],
+  "르봉비|129.00000,35.13300,129.12000,35.03300": [],
+  "Reubongbi|129.00000,35.13300,129.12000,35.03300": [],
+  "Reubongbi Yeongdo|129.00000,35.13300,129.12000,35.03300": [],
+  "해운대 어가횟집|129.09861,35.20929,129.21861,35.10929": [],
+  "해운대 어가 횟집|129.09861,35.20929,129.21861,35.10929": [],
+  "어가횟집|129.09861,35.20929,129.21861,35.10929": [],
+  "Haeundae Eogahoetjip )|129.09861,35.20929,129.21861,35.10929": [],
+  "Haeundae Eogahoetjip|129.09861,35.20929,129.21861,35.10929": [],
+  "해운족발 해운대본점|129.09861,35.20929,129.21861,35.10929": [],
+  "해운족발|129.09861,35.20929,129.21861,35.10929": [],
+  "해운 족발 해운대본점|129.09861,35.20929,129.21861,35.10929": [],
+  "해운 족발|129.09861,35.20929,129.21861,35.10929": [],
+  "Haeunjokbal|129.09861,35.20929,129.21861,35.10929": [],
+  "Haeunjokbal Haeundae|129.09861,35.20929,129.21861,35.10929": [],
+  "해운대 해운회관 횟집|129.09861,35.20929,129.21861,35.10929": [],
+  "해운회관 횟집|129.09861,35.20929,129.21861,35.10929": [],
+  "Haeundae Haeunhoegwan Hoetjip )|129.09861,35.20929,129.21861,35.10929": [],
+  "Haeundae Haeunhoegwan|129.09861,35.20929,129.21861,35.10929": [],
+  "국대밀면|129.09861,35.20929,129.21861,35.10929": [],
+  "국대 밀면|129.09861,35.20929,129.21861,35.10929": [],
+  "Gukdaemilmyeon|129.09861,35.20929,129.21861,35.10929": [],
+  "Gukdaemilmyeon Haeundae|129.09861,35.20929,129.21861,35.10929": [],
+  "고메밀면|129.09861,35.20929,129.21861,35.10929": [],
+  "고메 밀면|129.09861,35.20929,129.21861,35.10929": [],
+  "Gomemilmyeon|129.09861,35.20929,129.21861,35.10929": [],
+  "Gomemilmyeon Haeundae|129.09861,35.20929,129.21861,35.10929": [],
+  "고옥|129.05678,35.20089,129.17678,35.10089": [],
+  "Gook|129.05678,35.20089,129.17678,35.10089": [],
+  "Gook Gwangalli|129.05678,35.20089,129.17678,35.10089": [],
+  "옥이네밀면칼국수|129.05678,35.20089,129.17678,35.10089": [],
+  "옥이네밀면 칼국수|129.05678,35.20089,129.17678,35.10089": [],
+  "Oginemilmyeonkalguksu|129.05678,35.20089,129.17678,35.10089": [],
+  "Oginemilmyeonkalguksu Gwangalli|129.05678,35.20089,129.17678,35.10089": [],
+  "배러니스클럽|129.05678,35.20089,129.17678,35.10089": [],
+  "Baereoniseukeulreop|129.05678,35.20089,129.17678,35.10089": [],
+  "Baereoniseukeulreop Gwangalli|129.05678,35.20089,129.17678,35.10089": [],
+  "광안리피쉬|129.05678,35.20089,129.17678,35.10089": [],
+  "광안리 피쉬|129.05678,35.20089,129.17678,35.10089": [],
+  "피쉬|129.05678,35.20089,129.17678,35.10089": [],
+  "Gwanganripiswi )|129.05678,35.20089,129.17678,35.10089": [],
+  "Gwanganripiswi ) Gwangalli|129.05678,35.20089,129.17678,35.10089": [],
+  "광안리 대교밀면|129.05678,35.20089,129.17678,35.10089": [],
+  "광안리 대교 밀면|129.05678,35.20089,129.17678,35.10089": [],
+  "대교밀면|129.05678,35.20089,129.17678,35.10089": [],
+  "Gwanganri Daegyomilmyeon|129.05678,35.20089,129.17678,35.10089": [],
+  "Gwanganri Daegyomilmyeon Gwangalli|129.05678,35.20089,129.17678,35.10089": [],
+  "민락회센터 경포상회|129.05678,35.20089,129.17678,35.10089": [],
+  "민락회센터 경포 상회|129.05678,35.20089,129.17678,35.10089": [],
+  "경포상회|129.05678,35.20089,129.17678,35.10089": [],
+  "Minrakhoesenteo Gyeongposanghoe )|129.05678,35.20089,129.17678,35.10089": [],
+  "Minrakhoesenteo Gyeongposanghoe|129.05678,35.20089,129.17678,35.10089": [],
+  "Minrakhoesenteo Gyeongposanghoe ) Gwangalli|129.05678,35.20089,129.17678,35.10089": [],
+  "이가국밥 본점|129.05678,35.20089,129.17678,35.10089": [],
+  "이가국밥|129.05678,35.20089,129.17678,35.10089": [],
+  "이가 국밥 본점|129.05678,35.20089,129.17678,35.10089": [],
+  "이가 국밥|129.05678,35.20089,129.17678,35.10089": [],
+  "Igagukbap|129.05678,35.20089,129.17678,35.10089": [],
+  "Igagukbap Gwangalli|129.05678,35.20089,129.17678,35.10089": [],
+  "파리바게뜨 광화문|126.91686,37.62278,127.03686,37.52278": [],
+  "Paris Baguette|126.91686,37.62278,127.03686,37.52278": [
+    {
+      "place_id": 417350837,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13821048401,
+      "lat": "37.5501394",
+      "lon": "126.9772412",
+      "category": "shop",
+      "type": "bakery",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "shop",
+      "name": "Paris Baguette",
+      "display_name": "Paris Baguette, 후암로, 후암동, 용산구, 서울특별시, 04332, 대한민국",
+      "boundingbox": [
+        "37.5500894",
+        "37.5501894",
+        "126.9771912",
+        "126.9772912"
+      ]
+    },
+    {
+      "place_id": 421050832,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13957057715,
+      "lat": "37.5721321",
+      "lon": "126.9777279",
+      "category": "shop",
+      "type": "bakery",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "shop",
+      "name": "파리바게뜨",
+      "display_name": "파리바게뜨, 세종대로, 종로1가, 중학동, 종로1·2·3·4가동, 종로구, 서울특별시, 03141, 대한민국",
+      "boundingbox": [
+        "37.5720821",
+        "37.5721821",
+        "126.9776779",
+        "126.9777779"
+      ]
+    },
+    {
+      "place_id": 421061947,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6065614085,
+      "lat": "37.5722149",
+      "lon": "126.9827181",
+      "category": "shop",
+      "type": "bakery",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "shop",
+      "name": "파리바게뜨",
+      "display_name": "파리바게뜨, 삼봉로, 종로1가, 공평동, 종로1·2·3·4가동, 종로구, 서울특별시, 03158, 대한민국",
+      "boundingbox": [
+        "37.5721649",
+        "37.5722649",
+        "126.9826681",
+        "126.9827681"
+      ]
+    },
+    {
+      "place_id": 222639940,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 6693774685,
+      "lat": "37.5580407",
+      "lon": "126.9294788",
+      "category": "shop",
+      "type": "bakery",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "shop",
+      "name": "파리바게뜨",
+      "display_name": "파리바게뜨, 신촌로, 신촌동, 서대문구, 서울특별시, 03785, 대한민국",
+      "boundingbox": [
+        "37.5579907",
+        "37.5580907",
+        "126.9294288",
+        "126.9295288"
+      ]
+    },
+    {
+      "place_id": 222041679,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 8453844684,
+      "lat": "37.5652488",
+      "lon": "127.0198346",
+      "category": "shop",
+      "type": "bakery",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "shop",
+      "name": "파리바게뜨",
+      "display_name": "파리바게뜨, 다산로44길, 신당5동, 중구, 서울특별시, 04577, 대한민국",
+      "boundingbox": [
+        "37.5651988",
+        "37.5652988",
+        "127.0197846",
+        "127.0198846"
+      ]
+    }
+  ],
+  "포비|126.91686,37.62278,127.03686,37.52278": [
+    {
+      "place_id": 420671892,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946952953,
+      "lat": "37.5663630",
+      "lon": "126.9198269",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "오코노미야키 포비 연남",
+      "display_name": "오코노미야키 포비 연남, 72, 성미산로23길, 연남동, 마포구, 서울특별시, 03979, 대한민국",
+      "boundingbox": [
+        "37.5663130",
+        "37.5664130",
+        "126.9197769",
+        "126.9198769"
+      ]
+    }
+  ],
+  "Gohyang Kalguksu|126.93950,37.62019,127.05950,37.52019": [],
+  "Gohyang Kalguksu Gwangjang|126.93950,37.62019,127.05950,37.52019": [],
+  "이도림|126.91150,37.62850,127.03150,37.52850": [],
+  "선천|126.92540,37.62650,127.04540,37.52650": [],
+  "식복|129.05678,35.20089,129.17678,35.10089": [],
+  "금신전선|129.05678,35.20089,129.17678,35.10089": [],
+  "윤슬|126.92500,37.61360,127.04500,37.51360": [
+    {
+      "place_id": 223508259,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13769225281,
+      "lat": "37.5575072",
+      "lon": "126.9329195",
+      "category": "tourism",
+      "type": "apartment",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "tourism",
+      "name": "윤슬",
+      "display_name": "윤슬, 신촌로11길, 신촌동, 서대문구, 서울특별시, 03786, 대한민국",
+      "boundingbox": [
+        "37.5574572",
+        "37.5575572",
+        "126.9328695",
+        "126.9329695"
+      ]
+    }
+  ],
+  "두껍삼|126.92500,37.61360,127.04500,37.51360": [],
+  "고트델리|126.91150,37.62850,127.03150,37.52850": [],
+  "Milpoyu|126.92540,37.62650,127.04540,37.52650": [
+    {
+      "place_id": 420673067,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946954128,
+      "lat": "37.5554552",
+      "lon": "126.9399511",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "밀포유 신촌점",
+      "display_name": "밀포유 신촌점, 60, 백범로1길, 14통, 대흥동, 마포구, 서울특별시, 03780, 대한민국",
+      "boundingbox": [
+        "37.5554052",
+        "37.5555052",
+        "126.9399011",
+        "126.9400011"
+      ]
+    }
+  ],
+  "Milpoyu Insadong|126.92540,37.62650,127.04540,37.52650": [],
+  "수정 식당|126.92540,37.62650,127.04540,37.52650": [],
+  "Sujeongsikdang|126.92540,37.62650,127.04540,37.52650": [],
+  "Sujeongsikdang Insadong|126.92540,37.62650,127.04540,37.52650": [],
+  "통큰누이네|126.93950,37.62019,127.05950,37.52019": [],
+  "다올|126.92500,37.61360,127.04500,37.51360": [
+    {
+      "place_id": 418161744,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13851761854,
+      "lat": "37.5631782",
+      "lon": "126.9839641",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "다올",
+      "display_name": "다올, 08-10, 명동8길, 명동2가, 명동, 중구, 서울특별시, 04536, 대한민국",
+      "boundingbox": [
+        "37.5631282",
+        "37.5632282",
+        "126.9839141",
+        "126.9840141"
+      ]
+    }
+  ],
+  "다샨|126.92500,37.61360,127.04500,37.51360": [],
+  "안목|126.99400,37.59398,127.11400,37.49398": [
+    {
+      "place_id": 420893915,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946959102,
+      "lat": "37.5495302",
+      "lon": "127.0504935",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "안목",
+      "display_name": "안목, 34, 상원12길, 성수1가2동, 성동구, 서울특별시, 04791, 대한민국",
+      "boundingbox": [
+        "37.5494802",
+        "37.5495802",
+        "127.0504435",
+        "127.0505435"
+      ]
+    }
+  ],
+  "키타미|126.84605,37.60662,126.96605,37.50662": [
+    {
+      "place_id": 421050447,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946954168,
+      "lat": "37.5572721",
+      "lon": "126.9023440",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "키타미",
+      "display_name": "키타미, 99, 월드컵로25길, 2통, 망원2동, 마포구, 서울특별시, 03958, 대한민국",
+      "boundingbox": [
+        "37.5572221",
+        "37.5573221",
+        "126.9022940",
+        "126.9023940"
+      ]
+    }
+  ],
+  "샤브로21|126.87774,37.56472,126.99774,37.46472": [
+    {
+      "place_id": 421050846,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946954567,
+      "lat": "37.5486450",
+      "lon": "126.9209606",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "샤브로21 상수역",
+      "display_name": "샤브로21 상수역, 49, 와우산로15길, 홍대, 서교동, 마포구, 서울특별시, 04049, 대한민국",
+      "boundingbox": [
+        "37.5485950",
+        "37.5486950",
+        "126.9209106",
+        "126.9210106"
+      ]
+    },
+    {
+      "place_id": 421048300,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946934864,
+      "lat": "37.5055717",
+      "lon": "126.9471406",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "샤브로21 상도점",
+      "display_name": "샤브로21 상도점, 10, 만양로, 동작구, 서울특별시, 06919, 대한민국",
+      "boundingbox": [
+        "37.5055217",
+        "37.5056217",
+        "126.9470906",
+        "126.9471906"
+      ]
+    },
+    {
+      "place_id": 420669764,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13930561569,
+      "lat": "37.5268034",
+      "lon": "126.9042617",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "샤브로21 영등포 SHABURO 21",
+      "display_name": "샤브로21 영등포 SHABURO 21, 220, 영신로, 당산동1가, 영등포동, 영등포구, 서울특별시, 07244, 대한민국",
+      "boundingbox": [
+        "37.5267534",
+        "37.5268534",
+        "126.9042117",
+        "126.9043117"
+      ]
+    },
+    {
+      "place_id": 421048081,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946934645,
+      "lat": "37.5131126",
+      "lon": "126.9455694",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "샤브로21 노량진점",
+      "display_name": "샤브로21 노량진점, 21, 만양로18길, 노량진동, 노량진1동, 동작구, 서울특별시, 06913, 대한민국",
+      "boundingbox": [
+        "37.5130626",
+        "37.5131626",
+        "126.9455194",
+        "126.9456194"
+      ]
+    },
+    {
+      "place_id": 421048092,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 13946934656,
+      "lat": "37.4949151",
+      "lon": "126.9561921",
+      "category": "amenity",
+      "type": "restaurant",
+      "place_rank": 30,
+      "importance": 7.29800869763793e-05,
+      "addresstype": "amenity",
+      "name": "샤브로21 숭실대",
+      "display_name": "샤브로21 숭실대, 26, 상도로61길, 상도1동, 동작구, 서울특별시, 07027, 대한민국",
+      "boundingbox": [
+        "37.4948651",
+        "37.4949651",
+        "126.9561421",
+        "126.9562421"
+      ]
+    }
+  ]
+}

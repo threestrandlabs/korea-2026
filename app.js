@@ -877,6 +877,14 @@
       '<div class="me-procon">' + meList('pros', '👍 Pros', e.pros) + meList('cons', '👎 Cons', e.cons) + '</div>' +
       (e.tips ? '<p class="me-tips">' + esc(e.tips) + '</p>' : '') +
       meSources(e.review_sources) +
+      foodMapHtml('me-' + slug + '-' + e.rank, e.geo ? [{
+        name: e.name_en,
+        name_ko: e.name_ko,
+        lat: e.geo.lat,
+        lng: e.geo.lng,
+        precision: e.geo.precision,
+        role: 'primary'
+      }] : [], e.geo ? stayRefForCoords(e.geo.lat, e.geo.lng, slug) : null) +
       '</article>';
   }
 
@@ -1222,7 +1230,7 @@
     return lat >= 33 && lat <= 39 && lng >= 124 && lng <= 132;
   }
 
-  function haversineKm(lat1, lng1, lat2, lng2) {
+    function haversineKm(lat1, lng1, lat2, lng2) {
     var R = 6371;
     var toRad = Math.PI / 180;
     var dLat = (lat2 - lat1) * toRad;
@@ -1231,6 +1239,464 @@
       Math.cos(lat1 * toRad) * Math.cos(lat2 * toRad) *
       Math.sin(dLng / 2) * Math.sin(dLng / 2);
     return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+  }
+
+  // ---------- collapsible lazy food maps (Leaflet + inline-SVG offline fallback) ----------
+  var fmapSpecs = Object.create(null);
+  var fmapActive = Object.create(null);
+  var leafletPromise = null;
+
+  function ensureLeaflet() {
+    if (window.L && typeof window.L.map === 'function') return Promise.resolve(window.L);
+    if (leafletPromise) return leafletPromise;
+    leafletPromise = new Promise(function (resolve) {
+      if (!document.querySelector('link[data-leaflet-css]')) {
+        var link = document.createElement('link');
+        link.rel = 'stylesheet';
+        link.href = 'vendor/leaflet/leaflet.css';
+        link.setAttribute('data-leaflet-css', '1');
+        document.head.appendChild(link);
+      }
+      var s = document.createElement('script');
+      s.src = 'vendor/leaflet/leaflet.js';
+      s.async = true;
+      s.setAttribute('data-leaflet-js', '1');
+      s.onload = function () {
+        resolve(window.L && typeof window.L.map === 'function' ? window.L : null);
+      };
+      s.onerror = function () {
+        leafletPromise = null;
+        resolve(null);
+      };
+      document.head.appendChild(s);
+    });
+    return leafletPromise;
+  }
+
+  function compass8(lat1, lng1, lat2, lng2) {
+    var toRad = Math.PI / 180;
+    var dLng = (lng2 - lng1) * toRad;
+    var y = Math.sin(dLng) * Math.cos(lat2 * toRad);
+    var x = Math.cos(lat1 * toRad) * Math.sin(lat2 * toRad) -
+      Math.sin(lat1 * toRad) * Math.cos(lat2 * toRad) * Math.cos(dLng);
+    var brng = ((Math.atan2(y, x) * 180 / Math.PI) + 360) % 360;
+    return ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'][Math.round(brng / 45) % 8];
+  }
+
+  function stayRefForDay(dayNum) {
+    var meta = dayNum <= 3 ? AREA_META.seochon : (dayNum <= 6 ? AREA_META.yeongdo : AREA_META.myeongdong);
+    var label = dayNum <= 3 ? 'Seochon stay area' : (dayNum <= 6 ? 'Yeongdo stay area' : 'Myeongdong stay area');
+    return { lat: meta.lat, lng: meta.lng, label: label };
+  }
+
+  function stayRefForCoords(lat, lng, slug) {
+    var isBusan = (AREA_META[slug] && AREA_META[slug].lat < 36) || lat < 36;
+    if (isBusan) {
+      return { lat: AREA_META.yeongdo.lat, lng: AREA_META.yeongdo.lng, label: 'Yeongdo stay area' };
+    }
+    var dSeochon = haversineKm(lat, lng, AREA_META.seochon.lat, AREA_META.seochon.lng);
+    var dMyeongdong = haversineKm(lat, lng, AREA_META.myeongdong.lat, AREA_META.myeongdong.lng);
+    return dSeochon <= dMyeongdong
+      ? { lat: AREA_META.seochon.lat, lng: AREA_META.seochon.lng, label: 'Seochon stay area' }
+      : { lat: AREA_META.myeongdong.lat, lng: AREA_META.myeongdong.lng, label: 'Myeongdong stay area' };
+  }
+
+  function eatNearbyRef(slug, lat, lng) {
+    if (rnState.gpsKorea && rnState.gpsKorea.lat != null && rnState.gpsKorea.lng != null) {
+      return { lat: rnState.gpsKorea.lat, lng: rnState.gpsKorea.lng, label: '📍 You are here', isGps: true };
+    }
+    return stayRefForCoords(lat, lng, slug);
+  }
+
+  function selectStopGeoPins(geo) {
+    if (!geo || !geo.length) return [];
+    var kept = geo.filter(function (g) {
+      return g && g.lat != null && g.lng != null && (g.role === 'primary' || g.precision === 'exact');
+    });
+    if (!kept.length) kept = [geo[0]];
+    var hasExact = kept.some(function (g) { return g.precision === 'exact'; });
+    if (!hasExact) {
+      var first = kept.find(function (g) { return g.role === 'primary'; }) || kept[0];
+      return [{ name: first.name, name_ko: first.name_ko, lat: first.lat, lng: first.lng, precision: 'area', role: 'primary' }];
+    }
+    var out = [];
+    var areaBuckets = Object.create(null);
+    kept.forEach(function (g) {
+      if (g.precision === 'exact') {
+        out.push({ name: g.name, name_ko: g.name_ko, lat: g.lat, lng: g.lng, precision: 'exact', role: g.role });
+      } else {
+        var key = g.lat.toFixed(5) + ',' + g.lng.toFixed(5);
+        if (!areaBuckets[key]) {
+          areaBuckets[key] = { name: g.name, name_ko: g.name_ko, lat: g.lat, lng: g.lng, precision: 'area', role: 'primary' };
+          out.push(areaBuckets[key]);
+        } else if (areaBuckets[key].name.indexOf(g.name) < 0) {
+          areaBuckets[key].name += ' / ' + g.name;
+        }
+      }
+    });
+    return out;
+  }
+
+  function primaryTargetPin(pins, ref) {
+    var pool = pins.filter(function (p) { return p.role === 'primary' && p.precision === 'exact'; });
+    if (!pool.length) pool = pins.filter(function (p) { return p.role === 'primary'; });
+    if (!pool.length) pool = pins;
+    var best = pool[0], bestD = Infinity;
+    pool.forEach(function (p) {
+      var d = haversineKm(ref.lat, ref.lng, p.lat, p.lng);
+      if (d < bestD) { bestD = d; best = p; }
+    });
+    return best;
+  }
+
+  function fmapPinLabel(p) {
+    return p.precision === 'area' ? (p.name + ' (area centre)') : p.name;
+  }
+
+  function shortSvgLabel(text, maxLen) {
+    var s = String(text || '').replace(/\s*\([^)]*[가-힣]+[^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+    if (!s) s = String(text || '');
+    if (s.length <= maxLen) return s;
+    return s.slice(0, maxLen - 1) + '…';
+  }
+
+  function fmapDistanceText(pin, ref) {
+    var km = haversineKm(ref.lat, ref.lng, pin.lat, pin.lng);
+    var areaTag = pin.precision === 'area' ? ' (area centre)' : '';
+    if (km < 0.03) {
+      return (ref.isGps ? 'at your location' : 'at the stay-area centre') + areaTag;
+    }
+    var dir = compass8(ref.lat, ref.lng, pin.lat, pin.lng);
+    var dist = km < 0.1 ? '<0.1 km' : (km < 1 ? ('~' + (Math.round(km * 100) * 10) + ' m') : ('~' + km.toFixed(1) + ' km'));
+    return dist + ' ' + dir + ' of ' + ref.label + areaTag;
+  }
+
+  function fmapReadoutHtml(id, pins, ref, activeMode) {
+    var shown = pins.slice(0, 3);
+    var lines = shown.map(function (p) {
+      var prefix = pins.length > 1 ? ('<b>' + esc(p.name) + ':</b> ') : '';
+      return '<div class="fmap-ro-line">' + prefix + esc(fmapDistanceText(p, ref)) + '</div>';
+    }).join('');
+    var more = pins.length > 3 ? ('<div class="fmap-ro-more">+' + (pins.length - 3) + ' more</div>') : '';
+    var nextMode = activeMode === 'svg' ? 'leaflet' : 'svg';
+    var switchLabel = activeMode === 'svg' ? 'Tile map' : 'Simple map';
+    var switchBtn = navigator.onLine
+      ? '<button type="button" class="fmap-mode-btn" data-action="fmap-mode" data-fmap-id="' + esc(id) + '" data-mode="' + nextMode + '">' + switchLabel + '</button>'
+      : '';
+    return '<div class="fmap-readout"><div class="fmap-ro-lines">' + lines + more + '</div>' + switchBtn + '</div>';
+  }
+
+  function foodMapHtml(fmapId, pins, ref) {
+    if (!pins || !pins.length || !ref) return '';
+    fmapSpecs[fmapId] = { pins: pins, ref: ref };
+    return '' +
+      '<div class="fmap-wrap" data-fmap-id="' + esc(fmapId) + '">' +
+      '<button type="button" class="fmap-toggle" data-action="toggle-fmap" data-fmap-id="' + esc(fmapId) + '"' +
+      ' aria-expanded="false" aria-controls="fmap-panel-' + esc(fmapId) + '">' +
+      '<span class="fmap-toggle-pill">🗺️ Show map</span>' +
+      '</button>' +
+      '<div class="fmap-panel" id="fmap-panel-' + esc(fmapId) + '" hidden></div>' +
+      '</div>';
+  }
+
+  function destroyFmap(id) {
+    var entry = fmapActive[id];
+    if (!entry) return;
+    if (entry.timer) clearTimeout(entry.timer);
+    if (entry.map) {
+      try { entry.map.remove(); } catch (e) { /* already removed */ }
+    }
+    delete fmapActive[id];
+  }
+
+  function destroyMapsIn(rootEl) {
+    if (!rootEl) return;
+    Object.keys(fmapActive).forEach(function (id) {
+      var entry = fmapActive[id];
+      if (!entry || !entry.wrap || !entry.wrap.isConnected || rootEl.contains(entry.wrap)) {
+        destroyFmap(id);
+      }
+    });
+  }
+
+  function renderSvgMiniMap(id, panel, spec, wrap) {
+    destroyFmap(id);
+    var pins = spec.pins, ref = spec.ref;
+    var target = primaryTargetPin(pins, ref);
+    var allPts = [ref].concat(pins);
+    var lats = allPts.map(function (p) { return p.lat; });
+    var lngs = allPts.map(function (p) { return p.lng; });
+    var midLat = (Math.min.apply(null, lats) + Math.max.apply(null, lats)) / 2;
+    var midLng = (Math.min.apply(null, lngs) + Math.max.apply(null, lngs)) / 2;
+    var cosLat = Math.cos(midLat * Math.PI / 180);
+
+    function toKm(pt) {
+      return {
+        x: (pt.lng - midLng) * cosLat * 111.32,
+        y: -(pt.lat - midLat) * 110.57
+      };
+    }
+
+    var refK = toKm(ref);
+    var pinKs = pins.map(toKm);
+    var allKs = [refK].concat(pinKs);
+    var xs = allKs.map(function (k) { return k.x; });
+    var ys = allKs.map(function (k) { return k.y; });
+    var minX = Math.min.apply(null, xs), maxX = Math.max.apply(null, xs);
+    var minY = Math.min.apply(null, ys), maxY = Math.max.apply(null, ys);
+    var spanX = Math.max(maxX - minX, 0.35);
+    var spanY = Math.max(maxY - minY, 0.25);
+
+    var W = 340, H = 204, padX = 58, padT = 30, padB = 34;
+    var scale = Math.min((W - padX * 2) / spanX, (H - padT - padB) / spanY);
+    var cx = W / 2, cy = padT + (H - padT - padB) / 2;
+    var boxMidX = (minX + maxX) / 2, boxMidY = (minY + maxY) / 2;
+
+    function proj(k) {
+      return {
+        x: Math.round((cx + (k.x - boxMidX) * scale) * 10) / 10,
+        y: Math.round((cy + (k.y - boxMidY) * scale) * 10) / 10
+      };
+    }
+
+    var refP = proj(refK);
+    var targetP = proj(toKm(target));
+
+    var barM = 500;
+    var choices = [50, 100, 200, 500, 1000, 2000, 5000, 10000];
+    for (var ci = 0; ci < choices.length; ci++) {
+      var px = (choices[ci] / 1000) * scale;
+      if (px >= 34 && px <= 96) { barM = choices[ci]; break; }
+      if (px < 34) barM = choices[ci];
+    }
+    var barPx = Math.max(24, Math.min(110, Math.round((barM / 1000) * scale)));
+    var barLabel = barM >= 1000 ? ((barM / 1000) + ' km') : (barM + ' m');
+
+    function labelAnchor(x) {
+      if (x < 85) return 'start';
+      if (x > W - 85) return 'end';
+      return 'middle';
+    }
+
+    var dashed = (Math.abs(refP.x - targetP.x) > 1 || Math.abs(refP.y - targetP.y) > 1)
+      ? '<line class="fmap-svg-line" x1="' + refP.x + '" y1="' + refP.y + '" x2="' + targetP.x + '" y2="' + targetP.y + '" />'
+      : '';
+
+    var placedLabels = [{ x: refP.x, y: refP.y, w: 22 }].concat(pinKs.map(function (k) {
+      var pt = proj(k);
+      return { x: pt.x, y: pt.y, w: 22 };
+    }));
+    function placeLabelY(x, prefY) {
+      var y = Math.max(16, Math.min(H - 22, prefY));
+      for (var t = 0; t < 6; t++) {
+        var clash = placedLabels.some(function (pl) {
+          return Math.abs(pl.y - y) < 13 && Math.abs(pl.x - x) < (pl.w || 110);
+        });
+        if (!clash) break;
+        y = (y + 14 <= H - 22) ? (y + 14) : Math.max(16, y - 14);
+      }
+      placedLabels.push({ x: x, y: y, w: 110 });
+      return y;
+    }
+
+    var refSamePin = pins.some(function (p, idx) {
+      var pt = proj(pinKs[idx]);
+      return Math.hypot(pt.x - refP.x, pt.y - refP.y) < 12;
+    });
+    var refY = placeLabelY(refP.x, refSamePin ? (refP.y + 19) : (refP.y > H - 44 ? refP.y - 12 : refP.y + 18));
+
+    var pinEls = pins.map(function (p, idx) {
+      var pt = proj(pinKs[idx]);
+      var sameAsRef = Math.hypot(pt.x - refP.x, pt.y - refP.y) < 12;
+      var prefY = sameAsRef ? (pt.y - 15) : (pt.y < 42 ? pt.y + 17 : pt.y - 12);
+      var lbl = shortSvgLabel(p.name, 26) + (p.precision === 'area' ? ' (area centre)' : '');
+      var anchor = labelAnchor(pt.x);
+      var marker;
+      if (p.precision === 'area') {
+        marker = '<circle class="fmap-svg-area" cx="' + pt.x + '" cy="' + pt.y + '" r="9" />' +
+          '<text class="fmap-svg-approx" x="' + pt.x + '" y="' + (pt.y + 4) + '" text-anchor="middle">≈</text>';
+      } else if (p.role === 'backup') {
+        marker = '<circle class="fmap-svg-backup" cx="' + pt.x + '" cy="' + pt.y + '" r="5" />';
+      } else {
+        marker = '<circle class="fmap-svg-primary" cx="' + pt.x + '" cy="' + pt.y + '" r="7" />';
+      }
+      var showText = p.role === 'primary' || pins.length <= 3;
+      var ly = showText ? placeLabelY(pt.x, prefY) : 0;
+      var textEl = showText
+        ? '<text class="fmap-svg-lbl fmap-svg-lbl-food" x="' + pt.x + '" y="' + ly + '" text-anchor="' + anchor + '">' + esc(lbl) + '</text>'
+        : '';
+      return '<g><title>' + esc(fmapPinLabel(p)) + '</title>' + marker + textEl + '</g>';
+    }).join('');
+
+    var svg = '' +
+      '<svg class="fmap-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Relative direction map">' +
+      '<rect class="fmap-svg-bg" x="0" y="0" width="' + W + '" height="' + H + '" rx="10" />' +
+      '<line class="fmap-svg-grid" x1="0" y1="' + (H / 2) + '" x2="' + W + '" y2="' + (H / 2) + '" />' +
+      '<line class="fmap-svg-grid" x1="' + (W / 2) + '" y1="0" x2="' + (W / 2) + '" y2="' + H + '" />' +
+      dashed +
+      '<g class="fmap-svg-compass" transform="translate(' + (W - 22) + ',22)">' +
+      '<circle class="fmap-svg-cring" cx="0" cy="0" r="13" />' +
+      '<path class="fmap-svg-carrow" d="M0,-9 L3.5,2 L0,0 L-3.5,2 Z" />' +
+      '<text class="fmap-svg-ctext" x="0" y="9" text-anchor="middle">N</text>' +
+      '</g>' +
+      '<g class="fmap-svg-scale" transform="translate(12,' + (H - 10) + ')">' +
+      '<path class="fmap-svg-sbar" d="M0,-4 L0,0 L' + barPx + ',0 L' + barPx + ',-4" />' +
+      '<text class="fmap-svg-stext" x="' + (barPx + 6) + '" y="0">' + esc(barLabel) + '</text>' +
+      '</g>' +
+      '<g><title>' + esc(ref.label) + '</title>' +
+      '<circle class="fmap-svg-ref" cx="' + refP.x + '" cy="' + refP.y + '" r="6" />' +
+      '<text class="fmap-svg-lbl fmap-svg-lbl-ref" x="' + refP.x + '" y="' + refY + '" text-anchor="' + labelAnchor(refP.x) + '">' + esc(ref.label) + '</text>' +
+      '</g>' +
+      pinEls +
+      '<text class="fmap-svg-badge" x="' + (W - 10) + '" y="' + (H - 10) + '" text-anchor="end">Offline direction map</text>' +
+      '</svg>';
+
+    panel.innerHTML = '<div class="fmap-box fmap-box-svg">' + svg + '</div>' + fmapReadoutHtml(id, pins, ref, 'svg');
+    fmapActive[id] = { wrap: wrap, mode: 'svg' };
+  }
+
+  function openLeafletMap(id, panel, spec, wrap) {
+    var pins = spec.pins, ref = spec.ref;
+    panel.innerHTML = '<div class="fmap-box fmap-box-loading"><div class="fmap-canvas" id="fmap-canvas-' + esc(id) + '"></div></div>' +
+      fmapReadoutHtml(id, pins, ref, 'leaflet');
+
+    ensureLeaflet().then(function (L) {
+      if (!panel.isConnected || panel.hidden || !L) {
+        if (panel.isConnected && !panel.hidden) renderSvgMiniMap(id, panel, spec, wrap);
+        return;
+      }
+      var canvas = document.getElementById('fmap-canvas-' + id);
+      if (!canvas) return;
+      var box = canvas.parentElement;
+      if (box) box.classList.remove('fmap-box-loading');
+
+      var map = L.map(canvas, {
+        scrollWheelZoom: false,
+        attributionControl: true,
+        zoomControl: true
+      });
+      if (map.attributionControl) map.attributionControl.setPrefix(false);
+
+      var entry = { map: map, timer: null, wrap: wrap, mode: 'leaflet' };
+      fmapActive[id] = entry;
+
+      var tileUrl = state.mode === 'dark'
+        ? 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png'
+        : 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png';
+      var tiles = L.tileLayer(tileUrl, {
+        attribution: '© OpenStreetMap contributors © CARTO',
+        subdomains: 'abcd',
+        maxZoom: 19
+      });
+
+      var loadedTiles = 0, errorTiles = 0;
+      function fallbackSvg() {
+        if (fmapActive[id] !== entry || !panel.isConnected || panel.hidden) return;
+        renderSvgMiniMap(id, panel, spec, wrap);
+      }
+      tiles.on('tileload', function () {
+        loadedTiles++;
+        if (entry.timer) { clearTimeout(entry.timer); entry.timer = null; }
+      });
+      tiles.on('tileerror', function () {
+        errorTiles++;
+        if (loadedTiles === 0 && errorTiles >= 2) fallbackSvg();
+      });
+      entry.timer = setTimeout(function () {
+        if (loadedTiles === 0) fallbackSvg();
+      }, 4000);
+      tiles.addTo(map);
+
+      var target = primaryTargetPin(pins, ref);
+      if (Math.abs(ref.lat - target.lat) > 1e-6 || Math.abs(ref.lng - target.lng) > 1e-6) {
+        L.polyline([[ref.lat, ref.lng], [target.lat, target.lng]], {
+          color: state.mode === 'dark' ? '#FFD65A' : '#5B4636',
+          weight: 2,
+          opacity: 0.85,
+          dashArray: '6 6'
+        }).addTo(map);
+      }
+
+      var refOverlap = pins.some(function (p) { return haversineKm(ref.lat, ref.lng, p.lat, p.lng) < 0.03; });
+      var refIcon = L.divIcon({
+        className: 'fmap-divicon',
+        html: '<span class="fmap-pin fmap-pin-ref" aria-hidden="true">' + (ref.isGps ? '📍' : '🏠') + '</span>',
+        iconSize: [22, 22],
+        iconAnchor: [11, 11]
+      });
+      L.marker([ref.lat, ref.lng], { icon: refIcon, zIndexOffset: 200 })
+        .bindTooltip(esc(ref.label), { permanent: true, direction: refOverlap ? 'bottom' : 'top', offset: [0, refOverlap ? 10 : -10], className: 'fmap-tip fmap-tip-ref' })
+        .bindPopup(esc(ref.label))
+        .addTo(map);
+
+      pins.forEach(function (p) {
+        var lbl = fmapPinLabel(p);
+        var cls = p.precision === 'area' ? 'fmap-pin-area' : (p.role === 'backup' ? 'fmap-pin-backup' : 'fmap-pin-primary');
+        var inner = p.precision === 'area' ? '≈' : '';
+        var sz = p.role === 'backup' && p.precision === 'exact' ? 14 : 20;
+        var icon = L.divIcon({
+          className: 'fmap-divicon',
+          html: '<span class="fmap-pin ' + cls + '" aria-hidden="true">' + inner + '</span>',
+          iconSize: [sz, sz],
+          iconAnchor: [sz / 2, sz / 2]
+        });
+        var marker = L.marker([p.lat, p.lng], {
+          icon: icon,
+          zIndexOffset: p.role === 'primary' ? 300 : 100
+        }).bindPopup('<b>' + esc(lbl) + '</b><br>' + esc(fmapDistanceText(p, ref)));
+        if (p.role === 'primary' || pins.length <= 2) {
+          marker.bindTooltip(esc(lbl), { permanent: true, direction: 'top', offset: [0, -10], className: 'fmap-tip' });
+        }
+        marker.addTo(map);
+      });
+
+      var pts = [[ref.lat, ref.lng]].concat(pins.map(function (p) { return [p.lat, p.lng]; }));
+      var bounds = L.latLngBounds(pts);
+      var span = Math.max(
+        Math.abs(bounds.getNorth() - bounds.getSouth()),
+        Math.abs(bounds.getEast() - bounds.getWest())
+      );
+      if (span < 0.0005) {
+        map.setView([ref.lat, ref.lng], 15);
+      } else {
+        map.fitBounds(bounds, { padding: [36, 36], maxZoom: 16 });
+      }
+      map.invalidateSize();
+      requestAnimationFrame(function () {
+        if (fmapActive[id] === entry) map.invalidateSize();
+      });
+    });
+  }
+
+  function openFmap(id, wrap, forcedMode) {
+    var spec = fmapSpecs[id];
+    var panel = wrap && wrap.querySelector('.fmap-panel');
+    if (!spec || !panel) return;
+    destroyFmap(id);
+    var useSvg = forcedMode === 'svg' || !navigator.onLine;
+    if (useSvg) renderSvgMiniMap(id, panel, spec, wrap);
+    else openLeafletMap(id, panel, spec, wrap);
+  }
+
+  function toggleFmap(btn) {
+    var id = btn.getAttribute('data-fmap-id');
+    var wrap = btn.closest('.fmap-wrap');
+    var panel = wrap && wrap.querySelector('.fmap-panel');
+    if (!id || !wrap || !panel) return;
+    var isOpen = btn.getAttribute('aria-expanded') === 'true';
+    var pill = btn.querySelector('.fmap-toggle-pill');
+    if (isOpen) {
+      destroyFmap(id);
+      panel.hidden = true;
+      panel.innerHTML = '';
+      btn.setAttribute('aria-expanded', 'false');
+      if (pill) pill.textContent = '🗺️ Show map';
+    } else {
+      btn.setAttribute('aria-expanded', 'true');
+      if (pill) pill.textContent = '🗺️ Hide map';
+      panel.hidden = false;
+      openFmap(id, wrap);
+    }
   }
 
   function nearestAreaByCoords(lat, lng) {
@@ -1511,6 +1977,14 @@
         var q = (e.name_ko || e.name_en) + ' ' + meta.ko;
         var price = rnPickPrice(e);
         var rating = rnPickRating(e);
+        var rnMapHtml = e.geo ? foodMapHtml('rn-' + activeArea.slug + '-' + e.rank, [{
+          name: e.name_en,
+          name_ko: e.name_ko,
+          lat: e.geo.lat,
+          lng: e.geo.lng,
+          precision: e.geo.precision,
+          role: 'primary'
+        }], eatNearbyRef(activeArea.slug, e.geo.lat, e.geo.lng)) : '';
         return '' +
           '<li class="rn-pick">' +
           '<span class="rn-pick-rank">' + e.rank + '</span>' +
@@ -1522,6 +1996,7 @@
           naverBtn(q, null, 'Naver') +
           '<a class="navbtn nb-kakao" href="' + esc(kakaoUrl({ name_ko: q })) + '" target="_blank" rel="noopener">Kakao</a>' +
           '</div>' +
+          rnMapHtml +
           '</li>';
       }).join('') : '<li class="rn-empty">No ' + esc(cats.find(function (c) { return c.id === rnState.cat; }).label) + ' picks in ' + esc(meta.short) + ' — try All.</li>';
 
@@ -1575,7 +2050,10 @@
 
   function refreshRightNow() {
     var el = document.getElementById('right-now');
-    if (el) el.outerHTML = renderRightNow();
+    if (el) {
+      destroyMapsIn(el);
+      el.outerHTML = renderRightNow();
+    }
   }
 
   function requestRightNowLocation() {
@@ -1708,6 +2186,10 @@
     var restPhoto = s.restaurant ? foodPhotoFor(s.restaurant, null) : null;
     var restHtml = s.restaurant ?
       ('<span class="restaurant">' + (restPhoto ? '<span aria-hidden="true">🍽️</span>' + mePopoverHtml(prefix + '-rest', s.restaurant, null, restPhoto) : '🍽️ ' + esc(s.restaurant)) + '</span>') : '';
+    var dayMatch = /^d(\d+)-/.exec(prefix);
+    var stopMapHtml = (s.type === 'meal' && s.geo && s.geo.length && dayMatch)
+      ? foodMapHtml('stop-' + prefix, selectStopGeoPins(s.geo), stayRefForDay(+dayMatch[1]))
+      : '';
     return '' +
       '<div class="tli' + (isLast ? ' last' : '') + (s.optional ? ' optional' : '') + (isNext ? ' is-next' : '') + '"' + (isNext ? ' id="next-stop"' : '') + '>' +
       '<div class="ttime">' + esc(s.time || '') + '</div>' +
@@ -1728,6 +2210,7 @@
       (links ? '<span class="bnote">Book: ' + links + '</span>' : '') +
       navRowHtml(s.nav) +
       visitBtnHtml(visitId) +
+      stopMapHtml +
       backupsHtml(s, prefix) +
       renderContingency(s.contingency) +
       '</div>' +
@@ -2123,7 +2606,10 @@
   }
 
   function syncSubtabDom(focusTab) {
-    if (state.subtab !== 'food') meCloseAll();
+    if (state.subtab !== 'food') {
+      meCloseAll();
+      destroyMapsIn(document.getElementById('ov-panel-food'));
+    }
     OVERVIEW_TABS.forEach(function (t) {
       var on = state.subtab === t.id;
       var tab = document.getElementById('ov-tab-' + t.id);
@@ -2171,6 +2657,7 @@
         }
       }
       if (panel) {
+        destroyMapsIn(panel);
         panel.innerHTML = m.html;
         panel.hidden = !m.on;
       }
@@ -2201,6 +2688,7 @@
     lastRenderedTab = state.tab;
 
     var app = document.getElementById('app');
+    destroyMapsIn(app);
     app.className = 'kp p-' + state.pal + ' m-' + state.mode;
     document.body.className = 'p-' + state.pal + ' m-' + state.mode;
 
@@ -2378,6 +2866,12 @@
       e.preventDefault();
       var el = document.getElementById('next-stop');
       if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    } else if (action === 'toggle-fmap') {
+      toggleFmap(btn);
+    } else if (action === 'fmap-mode') {
+      var fmId = btn.getAttribute('data-fmap-id');
+      var fmWrap = fmId && btn.closest('.fmap-wrap');
+      if (fmId && fmWrap) openFmap(fmId, fmWrap, btn.getAttribute('data-mode'));
     } else if (action === 'open-naver') {
       // On phones, try the Naver Map app with transit directions; fall back to the web link.
       var appUrl = btn.getAttribute('data-app');
@@ -2605,7 +3099,10 @@
     var slug = d.getAttribute('data-slug'), chip = document.querySelector('.me-chip[data-slug="' + slug + '"]');
     if (d.open) meOpen[slug] = true; else delete meOpen[slug];
     if (chip) chip.setAttribute('aria-expanded', d.open ? 'true' : 'false');
-    if (!d.open) Array.prototype.forEach.call(d.querySelectorAll('.me-namewrap.is-open'), function (w) { meSetOpen(w, false); });
+    if (!d.open) {
+      Array.prototype.forEach.call(d.querySelectorAll('.me-namewrap.is-open'), function (w) { meSetOpen(w, false); });
+      destroyMapsIn(d);
+    }
   }, true);
 
   function onRouteChange(ev) {

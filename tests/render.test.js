@@ -3,6 +3,42 @@
 const { chromium, devices } = require('playwright');
 const fs = require('fs');
 const path = require('path');
+const zlib = require('zlib');
+
+function make256Png() {
+  function crc32(buf) {
+    let c = 0xffffffff;
+    for (let i = 0; i < buf.length; i++) {
+      c ^= buf[i];
+      for (let k = 0; k < 8; k++) c = (c >>> 1) ^ (c & 1 ? 0xedb88320 : 0);
+    }
+    return (c ^ 0xffffffff) >>> 0;
+  }
+  function chunk(type, data) {
+    const len = Buffer.alloc(4);
+    len.writeUInt32BE(data.length, 0);
+    const body = Buffer.concat([Buffer.from(type), data]);
+    const crc = Buffer.alloc(4);
+    crc.writeUInt32BE(crc32(body), 0);
+    return Buffer.concat([len, body, crc]);
+  }
+  const ihdr = Buffer.alloc(13);
+  ihdr.writeUInt32BE(256, 0);
+  ihdr.writeUInt32BE(256, 4);
+  ihdr[8] = 8; // bit depth
+  ihdr[9] = 2; // RGB
+  const row = Buffer.alloc(1 + 256 * 3, 240);
+  row[0] = 0;
+  const raw = Buffer.concat(Array.from({ length: 256 }, () => row));
+  return Buffer.concat([
+    Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]),
+    chunk('IHDR', ihdr),
+    chunk('IDAT', zlib.deflateSync(raw)),
+    chunk('IEND', Buffer.alloc(0))
+  ]);
+}
+const TILE_PNG = make256Png();
+let tileMode = 'ok';
 
 const ROOT = path.resolve(__dirname, '..');
 const ORIGIN = 'https://trip.test';
@@ -19,6 +55,10 @@ function check(name, ok, extra) {
 async function serve(ctx) {
   await ctx.route('**/*', (route) => {
     const url = new URL(route.request().url());
+    if (/\.basemaps\.cartocdn\.com$/.test(url.hostname)) {
+      if (tileMode === 'abort') return route.abort('failed');
+      return route.fulfill({ status: 200, body: TILE_PNG, contentType: 'image/png' });
+    }
     if (url.origin !== ORIGIN) return route.abort();
     let p = decodeURIComponent(url.pathname);
     if (p.endsWith('/')) p += 'index.html';
@@ -28,8 +68,13 @@ async function serve(ctx) {
   });
 }
 
+async function launchBrowser() {
+  try { return await chromium.launch(); }
+  catch (e) { return await chromium.launch({ channel: 'chrome' }); }
+}
+
 (async () => {
-  const browser = await chromium.launch();
+  const browser = await launchBrowser();
   const ctx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });
   await serve(ctx);
   const page = await ctx.newPage();
@@ -1002,7 +1047,200 @@ async function serve(ctx) {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
-  check('sw is v15 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v15-2026-12-12'") && !pre.some((f) => f.includes('must-eat')));
+  check('sw is v16 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v16-2026-12-13'") && !pre.some((f) => f.includes('must-eat')));
+
+  // 8) Phase 2: Collapsible lazy Leaflet maps + offline SVG fallback across Day timelines, Right-now, and Must-eat.
+  const mapCtx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });
+  await mapCtx.addInitScript(() => {
+    window.__simOnline = true;
+    Object.defineProperty(Navigator.prototype, 'onLine', { get: () => window.__simOnline, configurable: true });
+  });
+  await serve(mapCtx);
+  const mp = await mapCtx.newPage();
+  const mapErrors = [];
+  const mapConsoleErrors = [];
+  const leafletReqs = [];
+  mp.on('pageerror', (e) => mapErrors.push(e.message));
+  mp.on('console', (msg) => { if (msg.type() === 'error') mapConsoleErrors.push(msg.text()); });
+  mp.on('request', (r) => { if (r.url().includes('vendor/leaflet/leaflet.js')) leafletReqs.push(r.url()); });
+
+  // 8a) Day 1 Normal: meal stop toggle exists, starts collapsed, leaflet.js NOT requested yet, tap target >=44px.
+  tileMode = 'ok';
+  await mp.goto(ORIGIN + '/?now=2026-12-30T10:00#d1');
+  await mp.waitForSelector('.dayhead');
+  const d1Btn = mp.locator('.tli .fmap-toggle').first();
+  const d1Box = await d1Btn.boundingBox();
+  check('d1 meal stop has collapsed map toggle (>=44px tap target)',
+    (await mp.locator('.tli .fmap-toggle').count()) === 1 &&
+    (await d1Btn.getAttribute('aria-expanded')) === 'false' &&
+    (await mp.locator('.leaflet-container').count()) === 0 &&
+    leafletReqs.length === 0 &&
+    Boolean(d1Box && d1Box.height >= 44),
+    JSON.stringify(d1Box));
+
+  // Click expands -> loads Leaflet once, renders pins + reference pin + readout + dashed line, fits 390px.
+  await d1Btn.click();
+  await mp.waitForSelector('.leaflet-container');
+  await mp.waitForTimeout(150);
+  const d1Expanded = await mp.evaluate(() => {
+    const btn = document.querySelector('.tli .fmap-toggle');
+    const ro = document.querySelector('.tli .fmap-readout');
+    const roText = ro ? ro.textContent : '';
+    const pins = document.querySelectorAll('.fmap-pin-primary, .fmap-pin-backup, .fmap-pin-area').length;
+    const refs = document.querySelectorAll('.fmap-pin-ref').length;
+    const areaPin = document.querySelector('.fmap-pin-area');
+    const tipTexts = [...document.querySelectorAll('.fmap-tip')].map((t) => t.textContent);
+    return {
+      expanded: btn.getAttribute('aria-expanded') === 'true',
+      label: btn.textContent.trim(),
+      pins,
+      refs,
+      hasApprox: areaPin && areaPin.textContent.trim() === '≈',
+      hasAreaCentreTip: tipTexts.some((t) => t.includes('(area centre)')),
+      skipsAreaBackups: !tipTexts.some((t) => /Convenience store|Sejong Village Food Street/.test(t)),
+      roMatch: /(~|<)\s?[\d.]+ ?(km|m)? .*(N|NE|E|SE|S|SW|W|NW) of Seochon stay area/.test(roText),
+      roText,
+      noOverflow: document.documentElement.scrollWidth <= document.documentElement.clientWidth
+    };
+  });
+  check('d1 expanded food map renders Leaflet, primary/area/backup pins, ref pin & readout',
+    d1Expanded.expanded && d1Expanded.label === '🗺️ Hide map' && d1Expanded.pins >= 3 && d1Expanded.refs === 1 &&
+    d1Expanded.hasApprox && d1Expanded.hasAreaCentreTip && d1Expanded.skipsAreaBackups && d1Expanded.roMatch &&
+    d1Expanded.noOverflow && leafletReqs.length === 1,
+    JSON.stringify(d1Expanded));
+
+  // Click again collapses and destroys Leaflet instance.
+  await d1Btn.click();
+  check('d1 second click collapses and destroys Leaflet map',
+    (await d1Btn.getAttribute('aria-expanded')) === 'false' &&
+    (await d1Btn.textContent()).trim() === '🗺️ Show map' &&
+    (await mp.locator('.leaflet-container').count()) === 0);
+
+  // 8b) Day 1 Wet meal stop + Day 4 area-only meal stop + Day 8 Plan B meal stop.
+  await mp.goto(ORIGIN + '/?now=2026-12-30T10:00#d1/wet');
+  await mp.waitForSelector('.wetcard');
+  check('d1/wet has collapsed food map toggle',
+    (await mp.locator('#day-panel-wet .fmap-toggle').count()) === 1 &&
+    (await mp.locator('#day-panel-wet .fmap-toggle').first().getAttribute('aria-expanded')) === 'false');
+
+  await mp.goto(ORIGIN + '/?now=2026-12-30T10:00#d4');
+  await mp.waitForSelector('.dayhead');
+  const d4DinnerBtn = mp.locator('.tli', { hasText: 'Busan pork gukbap' }).locator('.fmap-toggle');
+  await d4DinnerBtn.click();
+  await mp.waitForSelector('.leaflet-container');
+  const d4AreaOnly = await mp.evaluate(() => {
+    const ro = document.querySelector('.tli .fmap-readout');
+    return {
+      areaPins: document.querySelectorAll('.fmap-pin-area').length,
+      exactPins: document.querySelectorAll('.fmap-pin-primary, .fmap-pin-backup').length,
+      roText: ro ? ro.textContent : ''
+    };
+  });
+  check('d4 area-only stop draws one area-centre marker and stay-area centre readout',
+    d4AreaOnly.areaPins === 1 && d4AreaOnly.exactPins === 0 &&
+    /at the stay-area centre \(area centre\)/.test(d4AreaOnly.roText),
+    JSON.stringify(d4AreaOnly));
+
+  await mp.goto(ORIGIN + '/?now=2026-12-30T10:00#d8');
+  await mp.waitForSelector('.planbtl');
+  const d8PbBtn = mp.locator('.planbtl .fmap-toggle').first();
+  check('d8 Plan B meal stop starts collapsed', (await d8PbBtn.getAttribute('aria-expanded')) === 'false');
+  await d8PbBtn.click();
+  await mp.waitForSelector('.planbtl .leaflet-container');
+  const d8Ro = await mp.locator('.planbtl .fmap-readout').textContent();
+  check('d8 Plan B expanded shows Myeongdong stay area readout',
+    /(~|<)\s?[\d.]+ ?(km|m)? .*(N|NE|E|SE|S|SW|W|NW) of Myeongdong stay area/.test(d8Ro), d8Ro);
+
+  // 8c) Right-now "What to eat nearby": 3 toggles, re-render safety, GPS reference.
+  await mp.goto(ORIGIN + '/?now=2026-12-14T13:00#overview/food');
+  await mp.waitForSelector('#right-now .rn-picks .fmap-toggle');
+  check('Right now What to eat nearby has 3 collapsed toggles',
+    (await mp.locator('#right-now .rn-picks .fmap-toggle').count()) === 3 &&
+    (await mp.locator('#right-now .rn-picks .fmap-toggle[aria-expanded="true"]').count()) === 0);
+  await mp.locator('#right-now .rn-picks .fmap-toggle').first().click();
+  await mp.waitForSelector('#right-now .leaflet-container');
+  // Re-render via category change must safely tear down open map.
+  await mp.locator('#right-now .rn-cat-pill[data-cat="snack"]').click();
+  check('Right now re-render tears down map cleanly',
+    (await mp.locator('#right-now .leaflet-container').count()) === 0 &&
+    (await mp.locator('#right-now .rn-picks .fmap-toggle').count()) >= 1);
+  // Mock GPS -> reference pin becomes "You are here".
+  await mp.evaluate(() => {
+    navigator.geolocation.getCurrentPosition = (ok) => ok({ coords: { latitude: 35.159, longitude: 129.160 } });
+  });
+  await mp.locator('#right-now [data-action="rn-gps"]').click();
+  await mp.locator('#right-now .rn-cat-pill[data-cat="all"]').click();
+  await mp.locator('#right-now .rn-picks .fmap-toggle').first().click();
+  await mp.waitForSelector('#right-now .leaflet-container');
+  const gpsRo = await mp.locator('#right-now .fmap-readout').textContent();
+  check('Right now with GPS shows "You are here" reference', /You are here/.test(gpsRo), gpsRo);
+
+  // 8d) Must-eat by area: all 117 entries have collapsed toggles; Busan entry uses Yeongdo stay area.
+  await mp.evaluate(() => document.querySelectorAll('details.me-area').forEach((d) => { d.open = true; }));
+  const meToggles = await mp.locator('#must-eat .fmap-toggle').count();
+  check('Must-eat by area has toggles on all 117 entries (collapsed)',
+    meToggles === 117 && (await mp.locator('#must-eat .fmap-toggle[aria-expanded="true"]').count()) === 0, meToggles);
+  await mp.locator('#me-area-haeundae .fmap-toggle').first().click();
+  await mp.waitForSelector('#me-area-haeundae .leaflet-container');
+  const haeRo = await mp.locator('#me-area-haeundae .fmap-readout').textContent();
+  check('Must-eat Busan entry uses Yeongdo stay area', /Yeongdo stay area/.test(haeRo), haeRo);
+
+  // 8e) Privacy check: no seochon_stay exact coordinates (37.5758 / 126.9735) or internal_notes anywhere in food map DOM or page text.
+  const privOk = await mp.evaluate(() => {
+    const fmaps = [...document.querySelectorAll('.fmap-wrap')].map((x) => x.innerHTML).join(' ');
+    const txt = document.getElementById('app').textContent;
+    return !/37\.5758|126\.9735/.test(fmaps) && !/internal_notes|seochon_stay/.test(fmaps) && !/internal_notes/.test(txt);
+  });
+  check('privacy: food maps never expose seochon_stay coordinates or internal_notes', privOk);
+
+  // 8f) Dark mode works cleanly across Pastel / Winter / Hanok.
+  for (const pal of ['pastel', 'winter', 'hanok']) {
+    await mp.evaluate((p) => {
+      localStorage.setItem('kr2026-mode', 'dark');
+      localStorage.setItem('kr2026-pal', p);
+    }, pal);
+    await mp.goto(ORIGIN + '/?now=2026-12-30T10:00#d1');
+    await mp.reload();
+    await mp.waitForSelector('.tli .fmap-toggle');
+    await mp.locator('.tli .fmap-toggle').first().click();
+    await mp.waitForSelector('.tli .leaflet-container');
+    const darkOk = await mp.evaluate((p) => document.getElementById('app').classList.contains('p-' + p) &&
+      document.getElementById('app').classList.contains('m-dark') &&
+      document.documentElement.scrollWidth <= document.documentElement.clientWidth &&
+      document.querySelectorAll('.tli .leaflet-container').length === 1, pal);
+    check('food map works in dark mode (' + pal + ')', darkOk);
+  }
+  await mp.evaluate(() => { localStorage.removeItem('kr2026-mode'); localStorage.removeItem('kr2026-pal'); });
+
+  // 8g) Tile abort triggers clean inline-SVG fallback with zero pageerrors.
+  tileMode = 'abort';
+  await mp.reload();
+  await mp.waitForSelector('.tli .fmap-toggle');
+  await mp.locator('.tli .fmap-toggle').first().click();
+  await mp.waitForSelector('.tli .fmap-svg', { timeout: 6000 });
+  const svgFallbackOk = await mp.evaluate(() => {
+    const svg = document.querySelector('.tli .fmap-svg');
+    const ro = document.querySelector('.tli .fmap-readout');
+    return !!svg && !!svg.querySelector('.fmap-svg-ref') && !!svg.querySelector('.fmap-svg-line') &&
+      !!svg.querySelector('.fmap-svg-compass') && !!svg.querySelector('.fmap-svg-scale') &&
+      !!ro && /Seochon stay area/.test(ro.textContent);
+  });
+  check('tile abort switches to inline-SVG fallback cleanly', svgFallbackOk);
+  check('no pageerrors during food map tests', mapErrors.length === 0, mapErrors.join(' | '));
+
+  // Verify zero console errors and pageerrors when offline (SVG mode renders directly without tile requests).
+  const offlineErrBefore = mapConsoleErrors.length;
+  await mapCtx.setOffline(true);
+  await mp.evaluate(() => {
+    window.__simOnline = false;
+    document.querySelector('.tli .fmap-toggle').click();
+    document.querySelector('.tli .fmap-toggle').click();
+  });
+  await mp.waitForSelector('.tli .fmap-svg');
+  check('offline SVG toggle emits zero console errors and pageerrors',
+    mapErrors.length === 0 && mapConsoleErrors.length === offlineErrBefore,
+    mapErrors.join(' | ') + ' console:' + mapConsoleErrors.slice(offlineErrBefore).join(' | '));
+  await mapCtx.close();
 
   await browser.close();
   console.log(failures ? failures + ' failed' : 'all passed');

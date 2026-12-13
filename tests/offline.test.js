@@ -6,8 +6,12 @@ const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..'), ORIGIN = 'https://trip.test';
 const T = { '.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.png':'image/png','.webp':'image/webp','.jpg':'image/jpeg','.webmanifest':'application/manifest+json' };
 let offline = false;
+async function launchBrowser() {
+  try { return await chromium.launch(); }
+  catch (e) { return await chromium.launch({ channel: 'chrome' }); }
+}
 (async () => {
-  const b = await chromium.launch();
+  const b = await launchBrowser();
   const ctx = await b.newContext({ ignoreHTTPSErrors: true });
   await ctx.route('**/*', (route) => {
     const u = new URL(route.request().url());
@@ -23,7 +27,7 @@ let offline = false;
   const ok = await page.evaluate(async () => { const r = await navigator.serviceWorker.ready; return !!r.active; });
   const cacheKeys = await page.evaluate(async () => await caches.keys());
   console.log('sw active', ok, 'caches', cacheKeys);
-  if (!ok || !cacheKeys.includes('kr2026-v15-2026-12-12')) { console.log('FAIL version'); process.exit(1); }
+  if (!ok || !cacheKeys.includes('kr2026-v16-2026-12-13')) { console.log('FAIL version'); process.exit(1); }
   await page.reload(); await page.waitForSelector('.firsttimer', { state: 'attached' });  // now controlled by SW, data cached with timestamp
   console.log('controlled', await page.evaluate(() => !!navigator.serviceWorker.controller));
   // A must-eat photo viewed online (hover) goes through the SW and must still show offline.
@@ -45,6 +49,21 @@ let offline = false;
   const me = await page.waitForFunction(() => { const i = document.querySelector('#must-eat .me-pop img'); return i.complete && i.naturalWidth; }, null, { timeout: 5000 }).then((h) => h.jsonValue(), () => 0);
   console.log('must-eat photo loaded offline:', me);
   if (!me) { console.log('FAIL'); process.exit(1); }
+
+  // Food map offline check: expanding a food map offline renders the inline-SVG fallback with zero pageerrors.
+  const pageErrors = [];
+  page.on('pageerror', (e) => pageErrors.push(e.message));
+  const mapBtn = page.locator('#must-eat .fmap-toggle').first();
+  await mapBtn.click();
+  await page.waitForSelector('#must-eat .fmap-svg');
+  const svgOk = await page.evaluate(() => {
+    const svg = document.querySelector('#must-eat .fmap-svg');
+    const ro = document.querySelector('#must-eat .fmap-readout');
+    return !!svg && !!svg.querySelector('.fmap-svg-ref') && !!ro && /stay area|stay-area centre/.test(ro.textContent);
+  });
+  console.log('food map SVG fallback offline:', svgOk, 'pageErrors:', pageErrors.length);
+  if (!svgOk || pageErrors.length) { console.log('FAIL offline map'); process.exit(1); }
+
   await b.close();
   console.log('offline ok');
 })().catch(e => { console.error('ERR', e.message); process.exit(1); });

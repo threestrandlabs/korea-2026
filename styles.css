@@ -742,3 +742,71 @@ details.notice summary img { width: 36px; height: 36px; }
   .tools { gap: 6px; }
   .tools .btn { min-height: 36px; padding: 0 10px; font-size: 13px; }
 }
+
+/* =====================================================================
+   Collapsible lazy food maps (Leaflet + offline SVG fallback)
+   ===================================================================== */
+.fmap-wrap { display: flex; flex-direction: column; gap: 6px; min-width: 0; max-width: 100%; }
+.rn-pick .fmap-wrap { grid-column: 1 / -1; }
+.fmap-toggle { align-self: flex-start; min-height: 44px; min-width: 44px; padding: 0; margin: -4px 0; border: 0; background: none; display: inline-flex; align-items: center; cursor: pointer; }
+.fmap-toggle-pill { display: inline-flex; align-items: center; gap: 5px; padding: 4px 11px; border: 1.5px solid var(--edge); border-radius: 999px; background: var(--card2); color: var(--ink); font-size: 13px; font-weight: 700; line-height: 1.3; box-shadow: 0 2px 0 var(--shadow); transition: background .15s, border-color .15s; }
+.me-card .fmap-toggle-pill, .rn-pick .fmap-toggle-pill { background: var(--card); }
+.fmap-toggle:hover .fmap-toggle-pill { background: var(--card); }
+.fmap-toggle[aria-expanded="true"] .fmap-toggle-pill { background: var(--accent); color: var(--accent-ink); border-color: var(--line); }
+
+.fmap-panel { display: flex; flex-direction: column; gap: 6px; min-width: 0; max-width: 100%; }
+.fmap-panel[hidden] { display: none; }
+.fmap-box { position: relative; width: 100%; border: 1.5px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--card2); }
+.fmap-canvas { width: 100%; height: 220px; background: var(--card2); }
+
+.fmap-readout { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 10px; padding: 6px 10px; border: 1.5px solid var(--edge); border-radius: 10px; background: var(--card); color: var(--ink); font-size: 12.5px; line-height: 1.4; }
+.tcard .fmap-readout { background: var(--card2); }
+.fmap-ro-lines { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1 1 180px; }
+.fmap-ro-line { overflow-wrap: anywhere; }
+.fmap-ro-more { font-size: 12px; font-weight: 600; color: var(--muted); }
+.fmap-mode-btn { min-height: 30px; padding: 2px 10px; border: 1px solid var(--edge); border-radius: 999px; background: var(--card2); color: var(--ink); font-size: 11.5px; font-weight: 600; white-space: nowrap; }
+.tcard .fmap-mode-btn { background: var(--card); }
+
+.fmap-divicon { background: none; border: 0; }
+.fmap-pin { display: grid; place-items: center; border-radius: 50%; box-sizing: border-box; }
+.fmap-pin-primary { width: 18px; height: 18px; background: #E84A27; border: 2.5px solid #FFFFFF; box-shadow: 0 1px 4px rgba(0, 0, 0, .45); }
+.fmap-pin-backup { width: 12px; height: 12px; background: #F08A65; border: 2px solid #FFFFFF; opacity: .9; box-shadow: 0 1px 3px rgba(0, 0, 0, .35); }
+.fmap-pin-area { width: 20px; height: 20px; border: 2px dashed #E84A27; background: rgba(255, 253, 247, .82); color: #A62B12; font-size: 13px; font-weight: 700; line-height: 1; }
+.m-dark .fmap-pin-area { border-color: #FF9A8B; background: rgba(24, 18, 14, .82); color: #FFD6CC; }
+.fmap-pin-ref { width: 22px; height: 22px; background: #1C4A86; color: #FFFFFF; border: 2px solid #FFFFFF; font-size: 12px; line-height: 1; box-shadow: 0 1px 4px rgba(0, 0, 0, .45); }
+.m-dark .fmap-pin-ref { background: #8EC5FF; color: #0F2036; border-color: #0F2036; }
+
+.fmap-box .leaflet-tooltip.fmap-tip { background: var(--card); color: var(--ink); border: 1.5px solid var(--line); border-radius: 8px; padding: 2px 6px; font-family: var(--font); font-size: 11.5px; font-weight: 700; line-height: 1.25; box-shadow: 0 2px 6px rgba(0, 0, 0, .22); max-width: 180px; white-space: normal; }
+.fmap-box .leaflet-tooltip-top.fmap-tip::before { border-top-color: var(--line); }
+.fmap-box .leaflet-tooltip-bottom.fmap-tip::before { border-bottom-color: var(--line); }
+.fmap-box .leaflet-control-zoom a { background: var(--card); color: var(--ink); border-color: var(--line); }
+.fmap-box .leaflet-control-zoom a:hover { background: var(--card2); }
+.fmap-box .leaflet-control-attribution { background: color-mix(in srgb, var(--card) 86%, transparent); color: var(--muted); font-size: 10px; }
+.fmap-box .leaflet-control-attribution a { color: var(--ink); }
+.fmap-box .leaflet-popup-content-wrapper, .fmap-box .leaflet-popup-tip { background: var(--card); color: var(--ink); border: 1px solid var(--line); }
+
+.fmap-svg { display: block; width: 100%; height: auto; aspect-ratio: 340 / 204; font-family: var(--font); }
+.fmap-svg-bg { fill: var(--card); }
+.fmap-svg-grid { stroke: var(--edge); stroke-width: 1; stroke-dasharray: 2 4; opacity: .55; }
+.fmap-svg-line { stroke: var(--line); stroke-width: 1.8; stroke-dasharray: 5 4; opacity: .85; }
+.fmap-svg-primary { fill: #E84A27; stroke: var(--card); stroke-width: 2; }
+.fmap-svg-backup { fill: #F08A65; stroke: var(--card); stroke-width: 1.5; opacity: .9; }
+.fmap-svg-area { fill: none; stroke: #E84A27; stroke-width: 2; stroke-dasharray: 3 2; }
+.m-dark .fmap-svg-area { stroke: #FF9A8B; }
+.fmap-svg-approx { fill: #A62B12; font-size: 12px; font-weight: 700; }
+.m-dark .fmap-svg-approx { fill: #FFD6CC; }
+.fmap-svg-ref { fill: #1C4A86; stroke: var(--card); stroke-width: 2; }
+.m-dark .fmap-svg-ref { fill: #8EC5FF; }
+.fmap-svg-lbl { font-size: 10.5px; font-weight: 700; fill: var(--ink); paint-order: stroke; stroke: var(--card); stroke-width: 3px; stroke-linejoin: round; }
+.fmap-svg-lbl-ref { fill: #1C4A86; }
+.m-dark .fmap-svg-lbl-ref { fill: #8EC5FF; }
+.fmap-svg-cring { fill: var(--card2); stroke: var(--line); stroke-width: 1.2; }
+.fmap-svg-carrow { fill: #E84A27; }
+.m-dark .fmap-svg-carrow { fill: #FF9A8B; }
+.fmap-svg-ctext { font-size: 8px; font-weight: 700; fill: var(--ink); }
+.fmap-svg-sbar { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+.fmap-svg-stext, .fmap-svg-badge { font-size: 10px; font-weight: 600; fill: var(--muted); }
+
+@media (prefers-reduced-motion: reduce) {
+  .fmap-toggle-pill, .fmap-box .leaflet-fade-anim .leaflet-tile { transition: none; }
+}
