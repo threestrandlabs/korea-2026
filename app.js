@@ -1580,12 +1580,8 @@
       var entry = { map: map, timer: null, wrap: wrap, mode: 'leaflet' };
       fmapActive[id] = entry;
 
-      var tileUrl = state.mode === 'dark'
-        ? 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png'
-        : 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png';
-      var tiles = L.tileLayer(tileUrl, {
-        attribution: '© OpenStreetMap contributors © CARTO',
-        subdomains: 'abcd',
+      var tiles = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors',
         maxZoom: 19
       });
 

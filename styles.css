@@ -784,6 +784,7 @@ details.notice summary img { width: 36px; height: 36px; }
 .fmap-box .leaflet-control-attribution { background: color-mix(in srgb, var(--card) 86%, transparent); color: var(--muted); font-size: 10px; }
 .fmap-box .leaflet-control-attribution a { color: var(--ink); }
 .fmap-box .leaflet-popup-content-wrapper, .fmap-box .leaflet-popup-tip { background: var(--card); color: var(--ink); border: 1px solid var(--line); }
+.m-dark .fmap-box .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.92) contrast(0.9) saturate(0.85); }
 
 .fmap-svg { display: block; width: 100%; height: auto; aspect-ratio: 340 / 204; font-family: var(--font); }
 .fmap-svg-bg { fill: var(--card); }

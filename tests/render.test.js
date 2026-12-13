@@ -55,7 +55,7 @@ function check(name, ok, extra) {
 async function serve(ctx) {
   await ctx.route('**/*', (route) => {
     const url = new URL(route.request().url());
-    if (/\.basemaps\.cartocdn\.com$/.test(url.hostname)) {
+    if (url.hostname === 'tile.openstreetmap.org') {
       if (tileMode === 'abort') return route.abort('failed');
       return route.fulfill({ status: 200, body: TILE_PNG, contentType: 'image/png' });
     }
@@ -1053,7 +1053,7 @@ async function launchBrowser() {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
-  check('sw is v16 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v16-2026-12-13'") && !pre.some((f) => f.includes('must-eat')));
+  check('sw is v17 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v17-2026-12-13'") && !pre.some((f) => f.includes('must-eat')));
 
   // 8) Phase 2: Collapsible lazy Leaflet maps + offline SVG fallback across Day timelines, Right-now, and Must-eat.
   const mapCtx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });
@@ -1066,9 +1066,16 @@ async function launchBrowser() {
   const mapErrors = [];
   const mapConsoleErrors = [];
   const leafletReqs = [];
+  const tileReqs = [];
+  const cartoReqs = [];
   mp.on('pageerror', (e) => mapErrors.push(e.message));
   mp.on('console', (msg) => { if (msg.type() === 'error') mapConsoleErrors.push(msg.text()); });
-  mp.on('request', (r) => { if (r.url().includes('vendor/leaflet/leaflet.js')) leafletReqs.push(r.url()); });
+  mp.on('request', (r) => {
+    const u = r.url();
+    if (u.includes('vendor/leaflet/leaflet.js')) leafletReqs.push(u);
+    if (u.includes('tile.openstreetmap.org')) tileReqs.push(u);
+    if (u.includes('cartocdn.com')) cartoReqs.push(u);
+  });
 
   // 8a) Day 1 Normal: meal stop toggle exists, starts collapsed, leaflet.js NOT requested yet, tap target >=44px.
   tileMode = 'ok';
@@ -1087,6 +1094,7 @@ async function launchBrowser() {
   // Click expands -> loads Leaflet once, renders pins + reference pin + readout + dashed line, fits 390px.
   await d1Btn.click();
   await mp.waitForSelector('.leaflet-container');
+  await mp.waitForSelector('.leaflet-tile-loaded');
   await mp.waitForTimeout(150);
   const d1Expanded = await mp.evaluate(() => {
     const btn = document.querySelector('.tli .fmap-toggle');
@@ -1096,6 +1104,8 @@ async function launchBrowser() {
     const refs = document.querySelectorAll('.fmap-pin-ref').length;
     const areaPin = document.querySelector('.fmap-pin-area');
     const tipTexts = [...document.querySelectorAll('.fmap-tip')].map((t) => t.textContent);
+    const tileImgs = [...document.querySelectorAll('.tli .leaflet-tile')];
+    const tilePaneFilter = getComputedStyle(document.querySelector('.tli .fmap-box .leaflet-tile-pane')).filter;
     return {
       expanded: btn.getAttribute('aria-expanded') === 'true',
       label: btn.textContent.trim(),
@@ -1106,6 +1116,8 @@ async function launchBrowser() {
       skipsAreaBackups: !tipTexts.some((t) => /Convenience store|Sejong Village Food Street/.test(t)),
       roMatch: /(~|<)\s?[\d.]+ ?(km|m)? .*(N|NE|E|SE|S|SW|W|NW) of Seochon stay area/.test(roText),
       roText,
+      osmTiles: tileImgs.length > 0 && tileImgs.every((img) => img.src.startsWith('https://tile.openstreetmap.org/')),
+      lightNoFilter: tilePaneFilter === 'none',
       noOverflow: document.documentElement.scrollWidth <= document.documentElement.clientWidth
     };
   });
@@ -1114,6 +1126,9 @@ async function launchBrowser() {
     d1Expanded.hasApprox && d1Expanded.hasAreaCentreTip && d1Expanded.skipsAreaBackups && d1Expanded.roMatch &&
     d1Expanded.noOverflow && leafletReqs.length === 1,
     JSON.stringify(d1Expanded));
+  check('expanded tile map uses tile.openstreetmap.org and never requests cartocdn.com',
+    d1Expanded.osmTiles && d1Expanded.lightNoFilter && tileReqs.length > 0 && cartoReqs.length === 0,
+    JSON.stringify({ osmTiles: d1Expanded.osmTiles, lightNoFilter: d1Expanded.lightNoFilter, tileReqs: tileReqs.length, cartoReqs: cartoReqs.length }));
 
   // Click again collapses and destroys Leaflet instance.
   await d1Btn.click();
@@ -1243,11 +1258,21 @@ async function launchBrowser() {
     await mp.waitForSelector('.tli .fmap-toggle');
     await mp.locator('.tli .fmap-toggle').first().click();
     await mp.waitForSelector('.tli .leaflet-container');
-    const darkOk = await mp.evaluate((p) => document.getElementById('app').classList.contains('p-' + p) &&
-      document.getElementById('app').classList.contains('m-dark') &&
-      document.documentElement.scrollWidth <= document.documentElement.clientWidth &&
-      document.querySelectorAll('.tli .leaflet-container').length === 1, pal);
-    check('food map works in dark mode (' + pal + ')', darkOk);
+    const darkOk = await mp.evaluate((p) => {
+      const tilePane = document.querySelector('.tli .fmap-box .leaflet-tile-pane');
+      const markerPane = document.querySelector('.tli .fmap-box .leaflet-marker-pane');
+      const pin = document.querySelector('.tli .fmap-pin');
+      const tileFilter = tilePane ? getComputedStyle(tilePane).filter : 'none';
+      const markerFilter = markerPane ? getComputedStyle(markerPane).filter : 'none';
+      const pinFilter = pin ? getComputedStyle(pin).filter : 'none';
+      return document.getElementById('app').classList.contains('p-' + p) &&
+        document.getElementById('app').classList.contains('m-dark') &&
+        document.documentElement.scrollWidth <= document.documentElement.clientWidth &&
+        document.querySelectorAll('.tli .leaflet-container').length === 1 &&
+        tileFilter !== 'none' && /invert/.test(tileFilter) &&
+        markerFilter === 'none' && pinFilter === 'none';
+    }, pal);
+    check('food map works in dark mode with filtered tiles and unfiltered markers (' + pal + ')', darkOk);
   }
   await mp.evaluate(() => { localStorage.removeItem('kr2026-mode'); localStorage.removeItem('kr2026-pal'); });
 
