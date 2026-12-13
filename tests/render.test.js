@@ -189,7 +189,8 @@ async function launchBrowser() {
   check('must-eat is inside the Food & places panel', await page.evaluate(() => document.getElementById('must-eat').closest('#ov-panel-food') !== null));
   check('must-eat has 12 areas and 12 chips', (await page.locator('#must-eat details.me-area').count()) === 12 && (await page.locator('#must-eat nav.me-chips button.me-chip').count()) === 12);
   check('outside the trip only the first area is open', JSON.stringify(await openSlugs()) === JSON.stringify([FIRST]));
-  check('must-eat footer shows the exchange rate', /Prices ₩1,037 = S\$1/.test(await page.locator('#must-eat .me-fx').textContent()));
+  check('must-eat footer shows the exchange rate', /Prices ₩1,015 = S\$1/.test(await page.locator('#must-eat .me-fx').textContent()));
+  check('meta rate is 1015 and footer shows 13 Dec 2026', DATA.meta.exchange_rate.krw_per_sgd === 1015 && /₩1,015 = S\$1 \(13 Dec 2026\)/.test(await page.locator('footer.foot').textContent()));
   const txt = await page.locator('#app').textContent();
   check('no internal notes on the page', !txt.includes('INTERNAL') && !txt.includes('Restaurants only. Do not publish the stays'));
   check('summary shows place count and itinerary days', await page.evaluate(() => { const s = document.querySelector('#must-eat details.me-area summary'); return /10 places/.test(s.textContent) && /Day 1 · Sun 13 Dec/.test(s.textContent); }));
@@ -1053,7 +1054,7 @@ async function launchBrowser() {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
-  check('sw is v17 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v17-2026-12-13'") && !pre.some((f) => f.includes('must-eat')));
+  check('sw is v18 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v18-2026-12-13'") && !pre.some((f) => f.includes('must-eat')));
 
   // 8) Phase 2: Collapsible lazy Leaflet maps + offline SVG fallback across Day timelines, Right-now, and Must-eat.
   const mapCtx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });
