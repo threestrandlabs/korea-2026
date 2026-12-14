@@ -164,6 +164,14 @@ async function launchBrowser() {
   check('d3 has no Taxi heading', (await page.locator('.tli h4', { hasText: 'Taxi' }).count()) === 0);
   check('d3 has a Line 3 heading', (await page.locator('.tli h4', { hasText: 'Line 3' }).count()) >= 1);
   check('no Kakao links anywhere on d3', (await page.locator('a[href*="kakao"], .nb-kakao').count()) === 0);
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d3/wet');
+  await page.waitForSelector('#day-panel-wet .wetcard');
+  const d3WetTxt = await page.locator('#day-panel-wet').textContent();
+  check('d3/wet has no Tongin text in wet panel', !/Tongin/i.test(d3WetTxt));
+  check('d3/wet has One More Bag heading', (await page.locator('#day-panel-wet .tli h4', { hasText: 'One More Bag' }).count()) === 1);
+  check('d3/wet has mall pick one heading', (await page.locator('#day-panel-wet .tli h4', { hasText: 'pick one' }).count()) === 1);
+  check('d3/wet has breakfast options block (5 options)', (await page.locator('#day-panel-wet details.breakfast').count()) === 1 && (await page.locator('#day-panel-wet details.breakfast .bk').count()) === 5);
+  check('d3/wet has no Bugak text in wet panel', !/Bugak/i.test(d3WetTxt));
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d7');
   await page.waitForSelector('.dayhead');
   check('d7 Namsan is optional', (await page.locator('.tli.optional h4', { hasText: 'Namsan' }).count()) === 1);
@@ -610,7 +618,7 @@ async function launchBrowser() {
     const days = document.querySelectorAll('.cl-day').length;
     const wetMarkers = document.querySelectorAll('.cl-kind-wet').length;
     const visitedTiles = document.querySelectorAll('.cl-tile.is-visited').length;
-    return /^2 \/ \d+/.test(overall) && cities === 2 && days === 10 && wetMarkers === 26 && visitedTiles === 2 &&
+    return /^2 \/ \d+/.test(overall) && cities === 2 && days === 10 && wetMarkers === 21 && visitedTiles === 2 &&
       document.querySelector('.cl-tile[data-visit-id="d4-normal-0"]').classList.contains('is-visited') &&
       document.querySelector('.cl-tile[data-visit-id="d4-wet-4"]').classList.contains('is-visited');
   }));
@@ -627,7 +635,7 @@ async function launchBrowser() {
     (await page.locator('.cl-tile').count()) === 2 && (await page.locator('.cl-tile.is-visited').count()) === 2);
   await page.locator('.cl-filter[data-cl-filter="unvisited"]').click();
   check('To revisit filter hides visited tiles',
-    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 107);
+    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 102);
   await page.locator('.cl-filter[data-cl-filter="all"]').click();
   check('Checklist contains a MAPLE AGIT tile',
     (await page.locator('.cl-day[data-day-id="d8"] .cl-tile', { hasText: 'MAPLE AGIT' }).count()) === 1);
@@ -1069,8 +1077,8 @@ async function launchBrowser() {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
-  check('sw is v21, precaches app.js/styles.css, and does not precache must-eat photos',
-    sw.includes("VERSION = 'kr2026-v21-2026-12-15'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
+  check('sw is v22, precaches app.js/styles.css, and does not precache must-eat photos',
+    sw.includes("VERSION = 'kr2026-v22-2026-12-15'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
 
   // 8) Phase 2: Collapsible lazy Leaflet maps + offline SVG fallback across Day timelines, Right-now, and Must-eat.
   const mapCtx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });

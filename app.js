@@ -2374,6 +2374,7 @@
       '</section>' +
       '<section class="card tlcard">' +
       '<h3>Wet-weather timeline</h3>' +
+      breakfastHtml(day) +
       '<div>' + stopsHtml + '</div>' +
       '</section>';
   }
