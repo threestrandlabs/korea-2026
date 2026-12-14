@@ -2198,11 +2198,12 @@
     var stopMapHtml = (s.type === 'meal' && s.geo && s.geo.length && dayMatch)
       ? foodMapHtml('stop-' + prefix, selectStopGeoPins(s.geo), stayRefForDay(+dayMatch[1]))
       : '';
+    var cardId = prefix ? 'stop-' + prefix : '';
     return '' +
       '<div class="tli' + (isLast ? ' last' : '') + (s.optional ? ' optional' : '') + (isNext ? ' is-next' : '') + '"' + (isNext ? ' id="next-stop"' : '') + '>' +
       '<div class="ttime">' + esc(s.time || '') + '</div>' +
       '<div class="rail"><span class="dot ' + info.cls + '"></span><span class="rln"></span></div>' +
-      '<div class="tcard">' +
+      '<div class="tcard"' + (cardId ? ' id="' + esc(cardId) + '"' : '') + '>' +
       (isNext ? '<span class="nextpill"><img src="img/chiikawa.png" alt="">Next up</span>' : '') +
       (s.optional ? '<span class="optpill">⭐ Optional — skip if tired</span>' : '') +
       '<div class="trow"><span class="node sm ' + info.cls + '" aria-hidden="true">' + (s.emoji || '') + '</span><h4>' + placeHtml + '</h4>' + badgeHtml(s.booking_status) + '</div>' +
@@ -2248,10 +2249,53 @@
       '</details>';
   }
 
+  function renderAtAGlance(stops, prefix, nextIdx, nowMinutes) {
+    if (!stops || !stops.length) return '';
+    var entries = [];
+    stops.forEach(function (s, i) {
+      if (s.type === 'transport' && i !== nextIdx) return;
+      entries.push({ s: s, i: i });
+    });
+    if (!entries.length) return '';
+
+    var itemsHtml = entries.map(function (entry) {
+      var s = entry.s, i = entry.i;
+      var targetId = 'stop-' + prefix + '-' + i;
+      var isNow = i === nextIdx;
+      var st = startMinutes(s.time), en = endMinutes(s.time);
+      var nowLabel = (nowMinutes != null && st != null && nowMinutes >= st && (en == null || nowMinutes < en)) ? 'Now' : 'Next';
+      var info = typeInfo(s.type);
+      return '' +
+        '<li class="glance-item' + (isNow ? ' is-now' : '') + (s.optional ? ' optional' : '') + '">' +
+        '<a class="glance-link" href="#' + esc(targetId) + '" data-action="jump-stop" data-target="' + esc(targetId) + '">' +
+        '<span class="glance-time">' + esc(s.time || '') + '</span>' +
+        '<span class="glance-rail" aria-hidden="true"><span class="glance-dot ' + info.cls + '"></span></span>' +
+        '<span class="glance-place">' + esc(s.place || '') + '</span>' +
+        '<span class="glance-end">' +
+        (isNow ? '<span class="glance-now">' + nowLabel + '</span>' : '') +
+        '<span class="glance-arrow" aria-hidden="true">↓</span>' +
+        '</span>' +
+        '</a>' +
+        '</li>';
+    }).join('');
+
+    return '' +
+      '<section class="card sec glance-card" aria-label="At a glance">' +
+      '<div class="glance-head">' +
+      '<h3>At a glance</h3>' +
+      '<span class="glance-hint">' + entries.length + ' ' + (entries.length === 1 ? 'stop' : 'stops') + ' · tap to jump</span>' +
+      '</div>' +
+      '<ol class="glance-list">' + itemsHtml + '</ol>' +
+      '</section>';
+  }
+
   function renderDayNormalBody(day) {
     var today = todayDay();
     var isToday = today && today.id === day.id;
-    var nextIdx = isToday ? nextStopIndex(day.stops, kstParts(nowKST()).minutes) : -1;
+    var nowMins = isToday ? kstParts(nowKST()).minutes : null;
+    var nextIdx = isToday ? nextStopIndex(day.stops, nowMins) : -1;
+
+    var glanceHtml = renderAtAGlance(day.stops, day.id + '-normal', nextIdx, nowMins);
 
     var stopsHtml = day.stops.length ?
       day.stops.map(function (s, i) { return renderStop(s, i, i === day.stops.length - 1, i === nextIdx, day.id + '-normal-' + i); }).join('') :
@@ -2267,6 +2311,7 @@
       '<p class="note">For directions use the 🚇 Go (Naver) button on each stop: Google Maps can\'t route public transport in Korea.</p>' : '';
 
     return '' +
+      glanceHtml +
       (day.planning_summary ? '<section class="card sec"><h3>Planning notes</h3><p>' + esc(day.planning_summary) + '</p></section>' : '') +
       '<section class="card tlcard">' +
       '<h3>Timeline</h3>' +
@@ -2314,7 +2359,10 @@
       wd.stops.map(function (s, i) { return renderStop(s, i, i === wd.stops.length - 1, false, wetStopVisitId(day, i), day.id + '-wet-' + i); }).join('') :
       emptyState('No wet stops', 'No wet-weather stops for this day.', day.day - 1);
 
+    var glanceHtml = (wd.stops && wd.stops.length) ? renderAtAGlance(wd.stops, day.id + '-wet', -1, null) : '';
+
     return '' +
+      glanceHtml +
       '<section class="card sec wetcard">' +
       '<div class="wet-head">' +
       '<h3>☔ Wet-weather plan</h3>' +
@@ -2781,6 +2829,36 @@
     if (c) c.textContent = box.querySelectorAll('input[data-pack]:checked').length + '/' + box.querySelectorAll('input[data-pack]').length + ' ticked · tap to open';
   });
 
+  function stickyBarOffsets() {
+    var top = 0, bottom = 0;
+    var vh = window.innerHeight || document.documentElement.clientHeight || 0;
+    var nodes = document.querySelectorAll('header, nav, .hd, .tabs, #app .wrap > *, body > *');
+    var seen = [];
+    Array.prototype.forEach.call(nodes, function (el) {
+      if (!el || seen.indexOf(el) >= 0) return;
+      seen.push(el);
+      if (el.hidden || el.classList.contains('lightbox') || el.classList.contains('taxicard') || el.classList.contains('me-pop')) return;
+      var cs = getComputedStyle(el);
+      if (cs.display === 'none' || cs.visibility === 'hidden') return;
+      if (cs.position !== 'sticky' && cs.position !== 'fixed') return;
+      var r = el.getBoundingClientRect();
+      if (r.width <= 0 || r.height <= 0 || r.height >= vh * 0.6) return;
+      if (r.top <= 4 && r.bottom > top && r.bottom < vh * 0.5) top = r.bottom;
+      if (r.bottom >= vh - 4 && (vh - r.top) > bottom && r.height < vh * 0.5) bottom = vh - r.top;
+    });
+    return { top: Math.ceil(top), bottom: Math.ceil(bottom) };
+  }
+
+  function scrollToStopCard(targetEl) {
+    if (!targetEl) return;
+    var scrollEl = targetEl.closest ? (targetEl.closest('.tli') || targetEl) : targetEl;
+    var off = stickyBarOffsets();
+    scrollEl.style.scrollMarginTop = Math.max(12, off.top + 12) + 'px';
+    scrollEl.style.scrollMarginBottom = Math.max(12, off.bottom + 12) + 'px';
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    scrollEl.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start', inline: 'nearest' });
+  }
+
   document.addEventListener('click', function (e) {
     var btn = e.target.closest ? e.target.closest('[data-action]') : null;
     if (!btn) return;
@@ -2871,10 +2949,21 @@
       openTaxi(btn.getAttribute('data-ko'), btn.getAttribute('data-en'));
     } else if (action === 'close-taxi') {
       closeTaxi();
+    } else if (action === 'jump-stop') {
+      e.preventDefault();
+      var targetId = btn.getAttribute('data-target');
+      var targetEl = targetId && document.getElementById(targetId);
+      if (!targetEl || targetEl.closest('[hidden]')) {
+        targetEl = document.querySelector('.day-panel:not([hidden]) .tlcard');
+      }
+      if (targetEl) scrollToStopCard(targetEl);
     } else if (action === 'jump-next') {
       e.preventDefault();
       var el = document.getElementById('next-stop');
-      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (el) {
+        var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        el.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
+      }
     } else if (action === 'toggle-fmap') {
       toggleFmap(btn);
     } else if (action === 'fmap-mode') {

@@ -811,3 +811,42 @@ details.notice summary img { width: 36px; height: 36px; }
 @media (prefers-reduced-motion: reduce) {
   .fmap-toggle-pill, .fmap-box .leaflet-fade-anim .leaflet-tile { transition: none; }
 }
+
+/* =====================================================================
+   At-a-glance day timeline
+   ===================================================================== */
+.tcard[id^="stop-"], .tli { scroll-margin-top: 16px; scroll-margin-bottom: 16px; }
+
+.glance-card { padding: var(--s4); gap: var(--s3); }
+.glance-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--s1) var(--s3); }
+.glance-hint { font-size: 13px; font-weight: 600; color: var(--muted); }
+.glance-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.glance-item { min-width: 0; }
+.glance-link { display: grid; grid-template-columns: 84px 12px minmax(0, 1fr) auto; align-items: center; gap: 10px; min-height: 44px; padding: 6px 10px; border: 1.5px solid transparent; border-radius: 14px; color: var(--ink); text-decoration: none; touch-action: manipulation; -webkit-tap-highlight-color: transparent; transition: background .12s, border-color .12s; }
+.glance-link:hover { background: var(--card2); border-color: var(--edge); }
+.glance-link:active { background: var(--card2); }
+.glance-time { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--muted); white-space: nowrap; }
+.glance-rail { position: relative; align-self: stretch; display: flex; align-items: center; justify-content: center; }
+.glance-item:not(:first-child) .glance-rail::before { content: ''; position: absolute; top: -4px; bottom: 50%; left: 50%; width: 0; border-left: 2px dotted var(--path); transform: translateX(-50%); }
+.glance-item:not(:last-child) .glance-rail::after { content: ''; position: absolute; top: 50%; bottom: -4px; left: 50%; width: 0; border-left: 2px dotted var(--path); transform: translateX(-50%); }
+.glance-dot { position: relative; z-index: 1; width: 10px; height: 10px; border-radius: 50%; background: var(--tb); border: 1.5px solid var(--line); flex: none; }
+.glance-place { font-size: 15px; font-weight: 600; line-height: 1.35; min-width: 0; overflow-wrap: anywhere; }
+.glance-end { display: inline-flex; align-items: center; gap: 6px; flex: none; }
+.glance-now { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; white-space: nowrap; }
+.glance-arrow { font-size: 14px; font-weight: 700; color: var(--muted); line-height: 1; }
+
+.glance-item.optional .glance-link { opacity: .82; }
+.glance-item.is-now .glance-link { background: color-mix(in srgb, var(--accent) 26%, var(--card2)); border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 32%, transparent); }
+.glance-item.is-now .glance-time { color: var(--ink); }
+.glance-item.is-now .glance-place { font-weight: 700; }
+.glance-item.is-now .glance-arrow { color: var(--ink); }
+
+@media (max-width: 600px) {
+  .glance-card { padding: 12px 10px; }
+  .glance-link { grid-template-columns: 78px 12px minmax(0, 1fr) auto; gap: 8px; padding: 6px 8px; }
+  .glance-time { font-size: 12.5px; }
+  .glance-place { font-size: 14.5px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .glance-link { transition: none; }
+}

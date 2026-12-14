@@ -1069,7 +1069,8 @@ async function launchBrowser() {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
-  check('sw is v20 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v20-2026-12-15'") && !pre.some((f) => f.includes('must-eat')));
+  check('sw is v21, precaches app.js/styles.css, and does not precache must-eat photos',
+    sw.includes("VERSION = 'kr2026-v21-2026-12-15'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
 
   // 8) Phase 2: Collapsible lazy Leaflet maps + offline SVG fallback across Day timelines, Right-now, and Must-eat.
   const mapCtx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });
@@ -1321,6 +1322,146 @@ async function launchBrowser() {
     mapErrors.length === 0 && mapConsoleErrors.length === offlineErrBefore,
     mapErrors.join(' | ') + ' console:' + mapConsoleErrors.slice(offlineErrBefore).join(' | '));
   await mapCtx.close();
+
+  // 9) v21: At-a-glance day timeline (Days 1-10, now-highlight, mobile tap-to-scroll, wet mode).
+  const tripData = JSON.parse(fs.readFileSync(path.join(ROOT, 'data.json'), 'utf8'));
+  const gCtx = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' });
+  await serve(gCtx);
+  const gp = await gCtx.newPage();
+  const gErrors = [];
+  gp.on('pageerror', (e) => gErrors.push(e.message));
+
+  for (const day of tripData.days) {
+    await gp.goto(ORIGIN + '/?now=2026-12-30T10:00#' + day.id);
+    await gp.waitForSelector('.glance-card');
+    const expectedPlaces = day.stops.filter((s) => s.type !== 'transport').map((s) => s.place);
+    const res = await gp.evaluate(() => {
+      const card = document.querySelector('.glance-card');
+      const tl = document.querySelector('.tlcard');
+      const places = [...document.querySelectorAll('.glance-place')].map((el) => el.textContent.trim());
+      const links = [...document.querySelectorAll('.glance-link')];
+      const minHeight = links.reduce((m, el) => Math.min(m, el.getBoundingClientRect().height), Infinity);
+      const beforeTl = !!(card && tl && (card.compareDocumentPosition(tl) & Node.DOCUMENT_POSITION_FOLLOWING));
+      return {
+        exists: !!card,
+        beforeTl,
+        places,
+        nowCount: document.querySelectorAll('.glance-item.is-now').length,
+        minHeight,
+        noOverflow: document.documentElement.scrollWidth <= document.documentElement.clientWidth
+      };
+    });
+    const samePlaces = res.places.length === expectedPlaces.length && res.places.every((p, idx) => p === expectedPlaces[idx]);
+    check(day.id + ' at-a-glance lists all non-transit stops at top of day view',
+      res.exists && res.beforeTl && samePlaces && res.nowCount === 0 && res.minHeight >= 40 && res.noOverflow,
+      JSON.stringify({ expectedCount: expectedPlaces.length, gotCount: res.places.length, minHeight: res.minHeight, beforeTl: res.beforeTl, noOverflow: res.noOverflow }));
+  }
+
+  // Now-highlight on 15 Dec 16:00 (#d3) matches .tli.is-next, and other days have none.
+  await gp.goto(ORIGIN + '/?now=2026-12-15T16:00#d3');
+  await gp.waitForSelector('.glance-card');
+  const nowInfo = await gp.evaluate(() => {
+    const nowItems = [...document.querySelectorAll('.glance-item.is-now')];
+    const nextStopTitle = document.querySelector('.tli.is-next h4');
+    return {
+      nowCount: nowItems.length,
+      nowPlace: nowItems[0] ? nowItems[0].querySelector('.glance-place').textContent.trim() : '',
+      nowBadge: nowItems[0] && nowItems[0].querySelector('.glance-now') ? nowItems[0].querySelector('.glance-now').textContent.trim() : '',
+      nextStopPlace: nextStopTitle ? nextStopTitle.textContent.trim() : ''
+    };
+  });
+  check('d3 at 16:00 on 15 Dec highlights exactly one at-a-glance entry matching .tli.is-next',
+    nowInfo.nowCount === 1 && nowInfo.nowPlace.length > 0 && nowInfo.nowPlace === nowInfo.nextStopPlace && /^(Now|Next)$/.test(nowInfo.nowBadge),
+    JSON.stringify(nowInfo));
+
+  // Tapping a later entry ("Dinner in Ikseon-dong") scrolls target card into viewport and keeps #d3 route.
+  const dinnerLink = gp.locator('.glance-link', { hasText: 'Dinner in Ikseon-dong' });
+  const targetId = await dinnerLink.getAttribute('data-target');
+  await dinnerLink.click();
+  await gp.waitForFunction((id) => {
+    const el = document.getElementById(id);
+    if (!el) return false;
+    const r = el.getBoundingClientRect();
+    return r.top >= 0 && r.top < window.innerHeight && Math.abs(window.scrollY - (window.__prevY ?? -1)) < 1;
+  }, targetId, { timeout: 5000 }).catch(() => {});
+  // Wait briefly for smooth scroll to settle cleanly, sampling scrollY stability.
+  await gp.evaluate(() => new Promise((resolve) => {
+    let last = window.scrollY, stable = 0;
+    function tick() {
+      if (Math.abs(window.scrollY - last) < 0.5) stable++; else stable = 0;
+      last = window.scrollY;
+      if (stable >= 4) return resolve();
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }));
+  const tapRes = await gp.evaluate((id) => {
+    const el = document.getElementById(id);
+    const r = el ? el.getBoundingClientRect() : null;
+    const stickyBottom = [...document.querySelectorAll('header, nav, .hd, .tabs')].reduce((m, h) => {
+      const cs = getComputedStyle(h);
+      if (cs.position !== 'sticky' && cs.position !== 'fixed') return m;
+      const hr = h.getBoundingClientRect();
+      return hr.top <= 4 ? Math.max(m, hr.bottom) : m;
+    }, 0);
+    return {
+      hash: location.hash,
+      found: !!el,
+      top: r ? r.top : -1,
+      vh: window.innerHeight,
+      stickyBottom
+    };
+  }, targetId);
+  check('tapping Dinner in Ikseon-dong on 390x844 scrolls target card into view and stays on #d3',
+    tapRes.hash === '#d3' && tapRes.found && tapRes.top >= tapRes.stickyBottom && tapRes.top < tapRes.vh,
+    JSON.stringify(tapRes));
+
+  // Verify sticky/fixed header offset calculation when a fixed header exists.
+  await gp.evaluate(() => {
+    window.scrollTo(0, 0);
+    const hd = document.querySelector('.hd');
+    hd.style.position = 'fixed';
+    hd.style.top = '0px';
+    hd.style.left = '0px';
+    hd.style.right = '0px';
+    hd.style.zIndex = '50';
+  });
+  await gp.locator('.glance-link', { hasText: 'Changdeokgung Palace' }).click();
+  await gp.evaluate(() => new Promise((resolve) => {
+    let last = window.scrollY, stable = 0;
+    function tick() {
+      if (Math.abs(window.scrollY - last) < 0.5) stable++; else stable = 0;
+      last = window.scrollY;
+      if (stable >= 4) return resolve();
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }));
+  const stickyRes = await gp.evaluate(() => {
+    const hd = document.querySelector('.hd');
+    const hb = hd.getBoundingClientRect().bottom;
+    const el = document.getElementById('stop-d3-normal-2');
+    const r = el.getBoundingClientRect();
+    return { hb, top: r.top, vh: window.innerHeight, hash: location.hash };
+  });
+  check('sticky header offset keeps tapped stop card below sticky header',
+    stickyRes.hash === '#d3' && stickyRes.hb > 20 && stickyRes.top >= stickyRes.hb && stickyRes.top < stickyRes.vh,
+    JSON.stringify(stickyRes));
+
+  // Non-today day has no now-highlight; wet plan targets visible wet cards.
+  await gp.goto(ORIGIN + '/?now=2026-12-15T16:00#d4');
+  await gp.waitForSelector('.glance-card');
+  check('non-today day (#d4 on 15 Dec) has no at-a-glance highlight',
+    (await gp.locator('.glance-item.is-now').count()) === 0);
+
+  await gp.goto(ORIGIN + '/?now=2026-12-15T16:00#d3/wet');
+  await gp.waitForSelector('#day-panel-wet .glance-card');
+  const wetTargetId = await gp.locator('#day-panel-wet .glance-link').last().getAttribute('data-target');
+  check('wet weather mode targets visible wet stop cards',
+    /^stop-d3-wet-\d+$/.test(wetTargetId || '') && (await gp.locator('#' + wetTargetId).isVisible()),
+    wetTargetId);
+  check('no pageerrors during at-a-glance timeline tests', gErrors.length === 0, gErrors.join(' | '));
+  await gCtx.close();
 
   await browser.close();
   console.log(failures ? failures + ' failed' : 'all passed');
