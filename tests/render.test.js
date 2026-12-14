@@ -730,7 +730,7 @@ async function launchBrowser() {
   }));
   check('convenience store fallback searches area Korean name without GPS', await page.evaluate(() => {
     const links = [...document.querySelectorAll('#right-now .rn-conv-links a')].map((a) => decodeURIComponent(a.getAttribute('href')));
-    return links.length === 2 && links[0].includes('편의점 영도') && links[1].includes('편의점 영도');
+    return links.length === 1 && links[0].startsWith('https://map.naver.com/') && links[0].includes('편의점 영도');
   }));
   await page.locator('.rn-cat-pill[data-cat="cafe"]').click();
   check('Cafe / dessert pill filters Yeongdo picks to cafes/bakeries', await page.evaluate(() => {
