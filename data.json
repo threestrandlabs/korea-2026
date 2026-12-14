@@ -108,7 +108,8 @@
               "Day 1",
               "Day 10"
             ],
-            "on_map": "region"
+            "on_map": "region",
+            "naver_url": "https://map.naver.com/p/entry/place/1559888035"
           },
           {
             "no": 2,
@@ -123,7 +124,8 @@
               "Day 7",
               "Day 10"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/20536587"
           },
           {
             "no": 3,
@@ -138,7 +140,8 @@
               "Day 3",
               "Day 4"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/13479431"
           },
           {
             "no": 4,
@@ -153,7 +156,8 @@
               "Day 9",
               "Day 10"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/21406445"
           },
           {
             "no": 5,
@@ -167,7 +171,8 @@
               "Day 2",
               "Day 3"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/13304131"
           },
           {
             "no": 6,
@@ -179,7 +184,8 @@
             "days": [
               "Day 2"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/11571707"
           },
           {
             "no": 7,
@@ -191,7 +197,8 @@
             "days": [
               "Day 3"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/12261493"
           },
           {
             "no": 8,
@@ -203,7 +210,8 @@
             "days": [
               "Day 3"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/13034552"
           },
           {
             "no": 9,
@@ -215,7 +223,8 @@
             "days": [
               "Day 3"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/11859069"
           },
           {
             "no": 10,
@@ -227,7 +236,8 @@
             "days": [
               "Day 3"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/search/%EC%9D%B5%EC%84%A0%EB%8F%99%20%EC%84%9C%EC%9A%B8"
           },
           {
             "no": 11,
@@ -239,7 +249,8 @@
             "days": [
               "Day 2"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/13349962"
           },
           {
             "no": 12,
@@ -251,7 +262,8 @@
             "days": [
               "Day 2"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/13543936"
           },
           {
             "no": 13,
@@ -263,7 +275,8 @@
             "days": [
               "Day 2"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/21075936"
           },
           {
             "no": 14,
@@ -275,7 +288,8 @@
             "days": [
               "Day 8"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/13479412"
           },
           {
             "no": 15,
@@ -287,7 +301,8 @@
             "days": [
               "Day 8"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/11636039"
           },
           {
             "no": 16,
@@ -299,7 +314,8 @@
             "days": [
               "Day 8"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/21714783"
           },
           {
             "no": 17,
@@ -311,7 +327,8 @@
             "days": [
               "Day 9"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/13305251"
           },
           {
             "no": 18,
@@ -323,7 +340,8 @@
             "days": [
               "Day 9"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/13466099"
           },
           {
             "no": 19,
@@ -335,7 +353,8 @@
             "days": [
               "Day 9"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/1386302181"
           },
           {
             "no": 20,
@@ -345,7 +364,8 @@
             "lat": 37.52567,
             "lng": 126.93606,
             "days": [],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/13416869"
           },
           {
             "no": 21,
@@ -357,7 +377,8 @@
             "days": [
               "Day 9"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/13400819"
           },
           {
             "no": 22,
@@ -369,7 +390,8 @@
             "days": [
               "Day 2"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/13299765"
           },
           {
             "no": 23,
@@ -381,7 +403,8 @@
             "days": [
               "Day 3"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/11879080"
           },
           {
             "no": 24,
@@ -393,7 +416,8 @@
             "days": [
               "Day 8"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/11662870"
           },
           {
             "no": 25,
@@ -405,7 +429,8 @@
             "days": [
               "Day 7"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/35756931"
           },
           {
             "no": 26,
@@ -418,7 +443,8 @@
               "Day 8",
               "Day 9"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/303218356"
           },
           {
             "no": 27,
@@ -430,7 +456,8 @@
             "days": [
               "Day 9"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/1791636481"
           }
         ]
       },
@@ -447,7 +474,8 @@
               "Day 4",
               "Day 7"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/13479631"
           },
           {
             "no": 2,
@@ -462,7 +490,8 @@
               "Day 6",
               "Day 7"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/search/%EC%98%81%EB%8F%84%20%EC%B2%AD%ED%95%99%EB%8F%99"
           },
           {
             "no": 3,
@@ -474,7 +503,8 @@
             "days": [
               "Day 4"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/37418047"
           },
           {
             "no": 4,
@@ -486,7 +516,8 @@
             "days": [
               "Day 5"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/12079965"
           },
           {
             "no": 5,
@@ -498,7 +529,8 @@
             "days": [
               "Day 5"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/13479785"
           },
           {
             "no": 6,
@@ -511,7 +543,8 @@
               "Day 4",
               "Day 5"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/11535750"
           },
           {
             "no": 7,
@@ -523,7 +556,8 @@
             "days": [
               "Day 5"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/11672349"
           },
           {
             "no": 8,
@@ -535,7 +569,8 @@
             "days": [
               "Day 5"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/13491723"
           },
           {
             "no": 9,
@@ -547,7 +582,8 @@
             "days": [
               "Day 5"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/21884707"
           },
           {
             "no": 10,
@@ -559,7 +595,8 @@
             "days": [
               "Day 6"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/11491806"
           },
           {
             "no": 11,
@@ -571,7 +608,8 @@
             "days": [
               "Day 6"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/11737443"
           },
           {
             "no": 12,
@@ -583,7 +621,8 @@
             "days": [
               "Day 6"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/4500301046"
           },
           {
             "no": 13,
@@ -593,7 +632,8 @@
             "lat": 35.1689,
             "lng": 129.1295,
             "days": [],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/search/%EC%8B%A0%EC%84%B8%EA%B3%84%20%EC%84%BC%ED%85%80%EC%8B%9C%ED%8B%B0%20%EC%8A%A4%ED%8C%8C%EB%9E%9C%EB%93%9C%20%EB%B6%80%EC%82%B0"
           },
           {
             "no": 14,
@@ -605,7 +645,8 @@
             "days": [
               "Day 5"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/20058995"
           },
           {
             "no": 15,
@@ -618,7 +659,8 @@
               "Day 5",
               "Day 6"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/36247128"
           },
           {
             "no": 16,
@@ -630,7 +672,8 @@
             "days": [
               "Day 6"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/search/%EA%B4%91%EC%95%88%EB%A6%AC%C2%B7%EA%B4%91%EC%95%88%EB%8C%80%EA%B5%90%20%EC%95%BC%EA%B2%BD"
           },
           {
             "no": 17,
@@ -642,7 +685,8 @@
             "days": [
               "Day 6"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/35058096"
           },
           {
             "no": 18,
@@ -654,7 +698,8 @@
             "days": [
               "Day 6"
             ],
-            "on_map": "city"
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/1752195027"
           }
         ]
       }
@@ -793,7 +838,8 @@
             "name": "Incheon Airport T2",
             "name_ko": "인천국제공항 제2여객터미널",
             "lat": 37.46804,
-            "lng": 126.43486
+            "lng": 126.43486,
+            "naver_url": "https://map.naver.com/p/entry/place/1559888035"
           }
         },
         {
@@ -820,7 +866,8 @@
             "name": "Seoul Station",
             "name_ko": "서울역",
             "lat": 37.55285,
-            "lng": 126.97257
+            "lng": 126.97257,
+            "naver_url": "https://map.naver.com/p/entry/place/20536587"
           }
         },
         {
@@ -847,7 +894,8 @@
             "name": "Seochon (Ogin-dong), near Gyeongbokgung Station",
             "name_ko": "경복궁역",
             "lat": 37.5758,
-            "lng": 126.9735
+            "lng": 126.9735,
+            "naver_url": "https://map.naver.com/p/entry/place/13479431"
           }
         },
         {
@@ -871,7 +919,8 @@
             "name": "Seochon (Ogin-dong), near Gyeongbokgung Station",
             "name_ko": "경복궁역",
             "lat": 37.5758,
-            "lng": 126.9735
+            "lng": 126.9735,
+            "naver_url": "https://map.naver.com/p/entry/place/13479431"
           }
         },
         {
@@ -898,23 +947,27 @@
             "name": "Gyeongbokgung Station",
             "name_ko": "경복궁역",
             "lat": 37.5759,
-            "lng": 126.9735
+            "lng": 126.9735,
+            "naver_url": "https://map.naver.com/p/entry/place/13479431"
           },
           "backups": [
             {
               "name": "Seochon Gyedan-jip",
               "query": "서촌계단집",
-              "note": "Seafood and drinks, open late (about 16:00–04:00 per Time Out)."
+              "note": "Seafood and drinks, open late (about 16:00–04:00 per Time Out).",
+              "naver_url": "https://map.naver.com/p/entry/place/31694842"
             },
             {
               "name": "Sejong Village Food Street",
               "query": "세종마을음식문화거리",
-              "note": "Alley of small restaurants by Gyeongbokgung Stn Exit 2; hours vary by shop."
+              "note": "Alley of small restaurants by Gyeongbokgung Stn Exit 2; hours vary by shop.",
+              "naver_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%EB%A7%88%EC%9D%84%EC%9D%8C%EC%8B%9D%EB%AC%B8%ED%99%94%EA%B1%B0%EB%A6%AC%20%EC%84%9C%EC%9A%B8"
             },
             {
               "name": "Convenience store",
               "query": "경복궁역 편의점",
-              "note": "GS25 / CU / 7-Eleven: cup ramyun, gimbap, triangle kimbap."
+              "note": "GS25 / CU / 7-Eleven: cup ramyun, gimbap, triangle kimbap.",
+              "naver_url": "https://map.naver.com/p/search/%EA%B2%BD%EB%B3%B5%EA%B6%81%EC%97%AD%20%ED%8E%B8%EC%9D%98%EC%A0%90%20%EC%84%9C%EC%9A%B8"
             }
           ],
           "nearby_query": "경복궁역 맛집",
@@ -983,7 +1036,8 @@
           "name": "Incheon Airport T2",
           "name_ko": "인천국제공항 제2여객터미널",
           "lat": 37.46804,
-          "lng": 126.43486
+          "lng": 126.43486,
+          "naver_url": "https://map.naver.com/p/entry/place/1559888035"
         },
         {
           "order": 2,
@@ -991,7 +1045,8 @@
           "name": "Seoul Station",
           "name_ko": "서울역",
           "lat": 37.55285,
-          "lng": 126.97257
+          "lng": 126.97257,
+          "naver_url": "https://map.naver.com/p/entry/place/20536587"
         },
         {
           "order": 3,
@@ -999,7 +1054,8 @@
           "name": "Seochon (Ogin-dong), near Gyeongbokgung Station",
           "name_ko": "서촌 (옥인동), 경복궁역 인근",
           "lat": 37.5758,
-          "lng": 126.9735
+          "lng": 126.9735,
+          "naver_url": "https://map.naver.com/p/entry/place/13479431"
         },
         {
           "order": 4,
@@ -1007,7 +1063,8 @@
           "name": "Tongin Traditional Market",
           "name_ko": "통인시장",
           "lat": 37.58076,
-          "lng": 126.97
+          "lng": 126.97,
+          "naver_url": "https://map.naver.com/p/entry/place/13304131"
         }
       ],
       "directions": [
@@ -1091,28 +1148,33 @@
             "name": "Wonchang Sikdang",
             "name_ko": "원창식당",
             "lat": 37.57667,
-            "lng": 126.96897
+            "lng": 126.96897,
+            "naver_url": "https://map.naver.com/p/entry/place/17900317"
           },
           "backups": [
             {
               "name": "Respirer Bakery Cafe Seochon",
               "query": "레스피레베이커리카페 서촌",
-              "note": "Opens 08:30 Mon (brunch plates from 09:00); French-butter salt bread (₩3,000) or omelette sandwich + americano set (₩10,000)."
+              "note": "Opens 08:30 Mon (brunch plates from 09:00); French-butter salt bread (₩3,000) or omelette sandwich + americano set (₩10,000).",
+              "naver_url": "https://map.naver.com/p/entry/place/1727492792"
             },
             {
               "name": "LEEDORIM Coffee & Bakery",
               "query": "이도림블로트커피X베이크",
-              "note": "Opens 08:00 daily; specialty coffee and pastries."
+              "note": "Opens 08:00 daily; specialty coffee and pastries.",
+              "naver_url": "https://map.naver.com/p/entry/place/1335290092"
             },
             {
               "name": "Maison De Saucisson",
               "query": "메종드소시송",
-              "note": "Opens 08:00 daily; sausage/olive stick pastry and croissants (₩5,000–6,500)."
+              "note": "Opens 08:00 daily; sausage/olive stick pastry and croissants (₩5,000–6,500).",
+              "naver_url": "https://map.naver.com/p/entry/place/2041731291"
             },
             {
               "name": "Miyu Gyeongbokgung",
               "query": "미유 경복궁점",
-              "note": "Opens 06:00 daily; quick cheap kimbap (from ₩2,500)."
+              "note": "Opens 06:00 daily; quick cheap kimbap (from ₩2,500).",
+              "naver_url": "https://map.naver.com/p/search/%EB%AF%B8%EC%9C%A0%20%EA%B2%BD%EB%B3%B5%EA%B6%81%EC%A0%90%20%EC%84%9C%EC%9A%B8"
             }
           ],
           "nearby_query": "서촌 브런치",
@@ -1224,7 +1286,8 @@
             "name": "Gyeongbokgung Station",
             "name_ko": "경복궁역",
             "lat": 37.5759,
-            "lng": 126.9735
+            "lng": 126.9735,
+            "naver_url": "https://map.naver.com/p/entry/place/13479431"
           }
         },
         {
@@ -1254,7 +1317,8 @@
             "name": "Gyeongbokgung Palace",
             "name_ko": "경복궁",
             "lat": 37.5786,
-            "lng": 126.977
+            "lng": 126.977,
+            "naver_url": "https://map.naver.com/p/entry/place/11571707"
           }
         },
         {
@@ -1284,17 +1348,20 @@
             {
               "name": "Tosokchon Samgyetang",
               "query": "토속촌삼계탕",
-              "note": "Ginseng chicken soup. Queues at lunch; 10:00–22:00."
+              "note": "Ginseng chicken soup. Queues at lunch; 10:00–22:00.",
+              "naver_url": "https://map.naver.com/p/entry/place/35597924"
             },
             {
               "name": "Seochon Gyedan-jip",
               "query": "서촌계단집",
-              "note": "Seafood and drinks, open late."
+              "note": "Seafood and drinks, open late.",
+              "naver_url": "https://map.naver.com/p/entry/place/31694842"
             },
             {
               "name": "Sejong Village Food Street",
               "query": "세종마을음식문화거리",
-              "note": "Small restaurants by Gyeongbokgung Stn Exit 2."
+              "note": "Small restaurants by Gyeongbokgung Stn Exit 2.",
+              "naver_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%EB%A7%88%EC%9D%84%EC%9D%8C%EC%8B%9D%EB%AC%B8%ED%99%94%EA%B1%B0%EB%A6%AC%20%EC%84%9C%EC%9A%B8"
             }
           ],
           "nearby_query": "통인시장 맛집",
@@ -1377,7 +1444,8 @@
           ],
           "nav": {
             "name": "Bellarsi The Blue, 2F, 19-1 Jahamun-ro",
-            "name_ko": "서울 종로구 자하문로 19-1"
+            "name_ko": "서울 종로구 자하문로 19-1",
+            "naver_url": "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%9E%90%ED%95%98%EB%AC%B8%EB%A1%9C%2019-1"
           }
         },
         {
@@ -1400,18 +1468,21 @@
             "name": "Paris Baguette Gwanghwamun 1945",
             "name_ko": "파리바게뜨 광화문1945점",
             "lat": 37.57278,
-            "lng": 126.97686
+            "lng": 126.97686,
+            "naver_url": "https://map.naver.com/p/entry/place/2050243379"
           },
           "backups": [
             {
               "name": "Gwanghwamun cafés & bakeries",
               "query": "광화문 카페 베이커리",
-              "note": "If the 1945 flagship is full, cafés and bakeries line Sejong-daero nearby."
+              "note": "If the 1945 flagship is full, cafés and bakeries line Sejong-daero nearby.",
+              "naver_url": "https://map.naver.com/p/search/%EA%B4%91%ED%99%94%EB%AC%B8%20%EC%B9%B4%ED%8E%98%20%EB%B2%A0%EC%9D%B4%EC%BB%A4%EB%A6%AC"
             },
             {
               "name": "FourB Roasters Gwanghwamun",
               "query": "포비 광화문",
-              "note": "Popular bagel & coffee shop nearby in Gwanghwamun."
+              "note": "Popular bagel & coffee shop nearby in Gwanghwamun.",
+              "naver_url": "https://map.naver.com/p/entry/place/37197875"
             }
           ],
           "nearby_query": "광화문 카페",
@@ -1466,7 +1537,8 @@
             "name": "Gwanghwamun Square",
             "name_ko": "광화문광장",
             "lat": 37.57278,
-            "lng": 126.97686
+            "lng": 126.97686,
+            "naver_url": "https://map.naver.com/p/entry/place/13349962"
           }
         },
         {
@@ -1490,7 +1562,8 @@
             "name": "Cheonggye Plaza (lanterns)",
             "name_ko": "청계광장",
             "lat": 37.56921,
-            "lng": 126.97798
+            "lng": 126.97798,
+            "naver_url": "https://map.naver.com/p/entry/place/13543936"
           }
         },
         {
@@ -1520,28 +1593,33 @@
             "name": "Gwangjang Market",
             "name_ko": "광장시장",
             "lat": 37.57019,
-            "lng": 126.9995
+            "lng": 126.9995,
+            "naver_url": "https://map.naver.com/p/entry/place/21075936"
           },
           "backups": [
             {
               "name": "Soonhee Bindaetteok",
               "query": "순희네빈대떡",
-              "note": "The famous mung bean pancake stall."
+              "note": "The famous mung bean pancake stall.",
+              "naver_url": "https://map.naver.com/p/entry/place/1036329699"
             },
             {
               "name": "Buchon Yukhoe",
               "query": "부촌육회",
-              "note": "Beef tartare, Michelin Bib Gourmand. Expect a queue."
+              "note": "Beef tartare, Michelin Bib Gourmand. Expect a queue.",
+              "naver_url": "https://map.naver.com/p/entry/place/36428555"
             },
             {
               "name": "Monyeo Gimbap",
               "query": "모녀김밥",
-              "note": "The original mayak gimbap, about ₩3,000–4,000 a tray."
+              "note": "The original mayak gimbap, about ₩3,000–4,000 a tray.",
+              "naver_url": "https://map.naver.com/p/entry/place/1051582891"
             },
             {
               "name": "Gohyang Kalguksu",
               "query": "광장시장 고향칼국수",
-              "note": "Knife-cut noodles and fresh mandu."
+              "note": "Knife-cut noodles and fresh mandu.",
+              "naver_url": "https://map.naver.com/p/entry/place/1271927601"
             }
           ],
           "nearby_query": "광장시장 맛집",
@@ -1615,7 +1693,8 @@
             "name": "Naksan Park (city wall)",
             "name_ko": "낙산공원",
             "lat": 37.58055,
-            "lng": 127.00745
+            "lng": 127.00745,
+            "naver_url": "https://map.naver.com/p/entry/place/13299765"
           }
         }
       ],
@@ -1626,7 +1705,8 @@
           "name": "Seochon (Ogin-dong), near Gyeongbokgung Station",
           "name_ko": "서촌 (옥인동), 경복궁역 인근",
           "lat": 37.5758,
-          "lng": 126.9735
+          "lng": 126.9735,
+          "naver_url": "https://map.naver.com/p/entry/place/13479431"
         },
         {
           "order": 2,
@@ -1634,7 +1714,8 @@
           "name": "Gyeongbokgung Palace",
           "name_ko": "경복궁",
           "lat": 37.5786,
-          "lng": 126.977
+          "lng": 126.977,
+          "naver_url": "https://map.naver.com/p/entry/place/11571707"
         },
         {
           "order": 3,
@@ -1642,7 +1723,8 @@
           "name": "Tongin Traditional Market",
           "name_ko": "통인시장",
           "lat": 37.58076,
-          "lng": 126.97
+          "lng": 126.97,
+          "naver_url": "https://map.naver.com/p/entry/place/13304131"
         },
         {
           "order": 4,
@@ -1650,7 +1732,8 @@
           "name": "Gwanghwamun Square",
           "name_ko": "광화문광장",
           "lat": 37.57278,
-          "lng": 126.97686
+          "lng": 126.97686,
+          "naver_url": "https://map.naver.com/p/entry/place/13349962"
         },
         {
           "order": 5,
@@ -1658,7 +1741,8 @@
           "name": "Cheonggye Plaza (lanterns)",
           "name_ko": "청계광장",
           "lat": 37.56921,
-          "lng": 126.97798
+          "lng": 126.97798,
+          "naver_url": "https://map.naver.com/p/entry/place/13543936"
         },
         {
           "order": 6,
@@ -1666,7 +1750,8 @@
           "name": "Gwangjang Market",
           "name_ko": "광장시장",
           "lat": 37.57019,
-          "lng": 126.9995
+          "lng": 126.9995,
+          "naver_url": "https://map.naver.com/p/entry/place/21075936"
         },
         {
           "order": 7,
@@ -1674,7 +1759,8 @@
           "name": "Naksan Park (city wall)",
           "name_ko": "낙산공원",
           "lat": 37.58055,
-          "lng": 127.00745
+          "lng": 127.00745,
+          "naver_url": "https://map.naver.com/p/entry/place/13299765"
         }
       ],
       "directions": [
@@ -1857,18 +1943,21 @@
             "name": "Tongin Traditional Market",
             "name_ko": "통인시장",
             "lat": 37.58076,
-            "lng": 126.97
+            "lng": 126.97,
+            "naver_url": "https://map.naver.com/p/entry/place/13304131"
           },
           "backups": [
             {
               "name": "Leedorim Blot Coffee X Bake",
               "query": "이도림 블로트커피",
-              "note": "Bakery café, opens 08:00 (Catchtable listing)."
+              "note": "Bakery café, opens 08:00 (Catchtable listing).",
+              "naver_url": "https://map.naver.com/p/entry/place/1335290092"
             },
             {
               "name": "Hyoja Bakery",
               "query": "효자베이커리",
-              "note": "Long-running Seochon bakery. Hours unconfirmed: check Naver."
+              "note": "Long-running Seochon bakery. Hours unconfirmed: check Naver.",
+              "naver_url": "https://map.naver.com/p/entry/place/17898357"
             }
           ],
           "nearby_query": "서촌 브런치",
@@ -1926,7 +2015,8 @@
             "name": "Changdeokgung Palace",
             "name_ko": "창덕궁",
             "lat": 37.58239,
-            "lng": 126.9917
+            "lng": 126.9917,
+            "naver_url": "https://map.naver.com/p/entry/place/12261493"
           }
         },
         {
@@ -1953,23 +2043,27 @@
             "name": "Anguk Station",
             "name_ko": "안국역",
             "lat": 37.5765,
-            "lng": 126.9854
+            "lng": 126.9854,
+            "naver_url": "https://map.naver.com/p/entry/place/13479432"
           },
           "backups": [
             {
               "name": "Seoncheon",
               "query": "선천 인사동",
-              "note": "Traditional Korean lunch set, 11:00–15:00 (older guide)."
+              "note": "Traditional Korean lunch set, 11:00–15:00 (older guide).",
+              "naver_url": "https://map.naver.com/p/search/%EC%84%A0%EC%B2%9C%20%EC%9D%B8%EC%82%AC%EB%8F%99"
             },
             {
               "name": "Busan Sikdang",
               "query": "부산식당 안국",
-              "note": "Simple Korean set meals near Anguk Exit 6."
+              "note": "Simple Korean set meals near Anguk Exit 6.",
+              "naver_url": "https://map.naver.com/p/entry/place/11727543"
             },
             {
               "name": "Insa Dodam",
               "query": "인사도담",
-              "note": "Hanok restaurant; namul bibimbap at lunch."
+              "note": "Hanok restaurant; namul bibimbap at lunch.",
+              "naver_url": "https://map.naver.com/p/entry/place/1012350598"
             }
           ],
           "nearby_query": "안국역 맛집",
@@ -2054,7 +2148,8 @@
             "name": "Bukchon Hanok Village",
             "name_ko": "북촌한옥마을",
             "lat": 37.58239,
-            "lng": 126.98586
+            "lng": 126.98586,
+            "naver_url": "https://map.naver.com/p/entry/place/13034552"
           }
         },
         {
@@ -2081,7 +2176,8 @@
             "name": "Insadong (Ssamzigil)",
             "name_ko": "인사동 쌈지길",
             "lat": 37.57426,
-            "lng": 126.98482
+            "lng": 126.98482,
+            "naver_url": "https://map.naver.com/p/entry/place/11859069"
           }
         },
         {
@@ -2108,23 +2204,27 @@
             "name": "Gyeongbokgung Station",
             "name_ko": "경복궁역",
             "lat": 37.5759,
-            "lng": 126.9735
+            "lng": 126.9735,
+            "naver_url": "https://map.naver.com/p/entry/place/13479431"
           },
           "backups": [
             {
               "name": "Seochon Gyedan-jip",
               "query": "서촌계단집",
-              "note": "Seafood and drinks, open late."
+              "note": "Seafood and drinks, open late.",
+              "naver_url": "https://map.naver.com/p/entry/place/31694842"
             },
             {
               "name": "Sejong Village Food Street",
               "query": "세종마을음식문화거리",
-              "note": "Small restaurants by Gyeongbokgung Stn Exit 2."
+              "note": "Small restaurants by Gyeongbokgung Stn Exit 2.",
+              "naver_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%EB%A7%88%EC%9D%84%EC%9D%8C%EC%8B%9D%EB%AC%B8%ED%99%94%EA%B1%B0%EB%A6%AC%20%EC%84%9C%EC%9A%B8"
             },
             {
               "name": "Tosokchon Samgyetang",
               "query": "토속촌삼계탕",
-              "note": "Ginseng chicken soup, last order about 21:00."
+              "note": "Ginseng chicken soup, last order about 21:00.",
+              "naver_url": "https://map.naver.com/p/entry/place/35597924"
             }
           ],
           "nearby_query": "서촌 맛집",
@@ -2207,7 +2307,8 @@
             "name": "Bugak Skyway Pavilion",
             "name_ko": "북악팔각정",
             "lat": 37.6014,
-            "lng": 126.974
+            "lng": 126.974,
+            "naver_url": "https://map.naver.com/p/entry/place/11879080"
           }
         }
       ],
@@ -2218,7 +2319,8 @@
           "name": "Seochon (Ogin-dong), near Gyeongbokgung Station",
           "name_ko": "서촌 (옥인동), 경복궁역 인근",
           "lat": 37.5758,
-          "lng": 126.9735
+          "lng": 126.9735,
+          "naver_url": "https://map.naver.com/p/entry/place/13479431"
         },
         {
           "order": 2,
@@ -2226,7 +2328,8 @@
           "name": "Tongin Traditional Market",
           "name_ko": "통인시장",
           "lat": 37.58076,
-          "lng": 126.97
+          "lng": 126.97,
+          "naver_url": "https://map.naver.com/p/entry/place/13304131"
         },
         {
           "order": 3,
@@ -2234,7 +2337,8 @@
           "name": "Changdeokgung Palace",
           "name_ko": "창덕궁",
           "lat": 37.58239,
-          "lng": 126.9917
+          "lng": 126.9917,
+          "naver_url": "https://map.naver.com/p/entry/place/12261493"
         },
         {
           "order": 4,
@@ -2242,7 +2346,8 @@
           "name": "Bukchon Hanok Village",
           "name_ko": "북촌한옥마을",
           "lat": 37.58239,
-          "lng": 126.98586
+          "lng": 126.98586,
+          "naver_url": "https://map.naver.com/p/entry/place/13034552"
         },
         {
           "order": 5,
@@ -2250,7 +2355,8 @@
           "name": "Insadong (Ssamzigil)",
           "name_ko": "인사동 쌈지길",
           "lat": 37.57426,
-          "lng": 126.98482
+          "lng": 126.98482,
+          "naver_url": "https://map.naver.com/p/entry/place/11859069"
         },
         {
           "order": 6,
@@ -2258,7 +2364,8 @@
           "name": "Ikseon-dong",
           "name_ko": "익선동",
           "lat": 37.57436,
-          "lng": 126.98978
+          "lng": 126.98978,
+          "naver_url": "https://map.naver.com/p/search/%EC%9D%B5%EC%84%A0%EB%8F%99%20%EC%84%9C%EC%9A%B8"
         },
         {
           "order": 7,
@@ -2266,7 +2373,8 @@
           "name": "Bugak Skyway Pavilion",
           "name_ko": "북악팔각정",
           "lat": 37.6014,
-          "lng": 126.974
+          "lng": 126.974,
+          "naver_url": "https://map.naver.com/p/entry/place/11879080"
         }
       ],
       "directions": [
@@ -2353,7 +2461,88 @@
         "Primary tonight: Bugak Skyway Pavilion (free lookout; taxi required).",
         "If too cold or tired: skip and keep an early night before the KTX.",
         "Banpo rainbow fountain is off in winter — skip."
-      ]
+      ],
+      "breakfast": {
+        "area": "Seochon",
+        "intro": "Tue 15 Dec: you leave for Changdeokgung at about 10:30. All five are open on Tuesday (As Like is closed Mon/Tue, so it is not listed).",
+        "spots": [
+          {
+            "id": "boan",
+            "name": "Cafe Boan",
+            "name_ko": "카페보안",
+            "hours": "08:00–19:00 daily; breakfast served 08:00–10:30",
+            "where": "By the Gyeongbokgung wall, Seochon, in an old inn with a bookshop upstairs",
+            "description": "Most Seoul-feeling of the lot. Order the Light Breakfast (₩10,000) or the Morning Care Breakfast (₩14,000) before 10:30.",
+            "cost_text": "Light Breakfast ₩10,000 (S$9.85) · Morning Care Breakfast ₩14,000 (S$13.79)",
+            "cost_krw": {
+              "min": 10000,
+              "max": 14000
+            },
+            "vs_singapore": "about a Tiong Bahru café breakfast set (SG ~S$16–22)",
+            "naver_url": "https://map.naver.com/p/entry/place/1713906977"
+          },
+          {
+            "id": "respirer",
+            "name": "Respirer Bakery Cafe Seochon",
+            "name_ko": "레스피레베이커리카페 서촌",
+            "hours": "Mon–Thu 08:30–18:00; Fri 09:00; Sat–Sun 09:00–19:00",
+            "where": "About 13 min on foot from Gyeongbokgung Stn Exit 3; sit upstairs for the sunny window seats",
+            "description": "Best value. Weekday happy-hour set (08:30–12:30): omelette jambon salt-bread sandwich + coffee for ₩10,000.",
+            "cost_text": "Weekday sandwich + coffee set ₩10,000 (S$9.85)",
+            "cost_krw": {
+              "min": 10000,
+              "max": 10000
+            },
+            "vs_singapore": "about half a Singapore café breakfast set (SG ~S$16–22)",
+            "naver_url": "https://map.naver.com/p/entry/place/1727492792"
+          },
+          {
+            "id": "leedorim",
+            "name": "Leedorim Blot Coffee X Bake",
+            "name_ko": "이도림 블로트커피 X 베이크 서촌 본점",
+            "hours": "08:00–20:00 on weekdays (some listings say closed weekends; fine on Tue/Wed)",
+            "where": "5 min from Gyeongbokgung Stn Exit 2; 3 floors plus a rooftop view of Inwangsan",
+            "description": "Roomiest of the five. Fig jambon open sandwich (₩15,900), plus bakery items ₩3,900–13,800.",
+            "cost_text": "Fig jambon open sandwich ₩15,900 (S$15.67) · coffee from ₩5,500 (S$5.42)",
+            "cost_krw": {
+              "min": 15900,
+              "max": 21400
+            },
+            "vs_singapore": "about the same as a Tiong Bahru café brunch (SG ~S$16–22)",
+            "naver_url": "https://map.naver.com/p/entry/place/1335290092"
+          },
+          {
+            "id": "maison",
+            "name": "Maison de Saucisson",
+            "name_ko": "메종드소시송",
+            "hours": "08:00–19:00; closed Fridays",
+            "where": "French bakery on Jahamun-ro; small, so go early for a seat",
+            "description": "French butter and Korean wheat. Get the jambon-basil ciabatta sandwich (₩15,000) or a jambon beurre (₩10,000) and a croissant.",
+            "cost_text": "Jambon beurre ₩10,000 (S$9.85) · ciabatta jambon-basil ₩15,000 (S$14.78)",
+            "cost_krw": {
+              "min": 10000,
+              "max": 15000
+            },
+            "vs_singapore": "jambon beurre is cheaper than a Singapore bakery-café sandwich (SG ~S$10–14, rough estimate)",
+            "naver_url": "https://map.naver.com/p/entry/place/2041731291"
+          },
+          {
+            "id": "wonchang",
+            "name": "Wonchang Sikdang",
+            "name_ko": "원창식당",
+            "hours": "07:00–21:00 daily (from earlier site research)",
+            "where": "3–6 min walk from Gyeongbokgung Stn Exit 1",
+            "description": "The Korean option: a hot bowl of chicken soup with rice (인생닭곰탕, dakgomtang) with generous banchan.",
+            "cost_text": "Dakgomtang ₩12,000 (S$11.82)",
+            "cost_krw": {
+              "min": 12000,
+              "max": 12000
+            },
+            "vs_singapore": "Korean soup-and-rice in Singapore is about S$14–18 (site estimate)",
+            "naver_url": "https://map.naver.com/p/entry/place/17900317"
+          }
+        ]
+      }
     },
     {
       "day": 4,
@@ -2394,23 +2583,27 @@
           ],
           "nav": {
             "name": "Tosokchon Samgyetang",
-            "name_ko": "토속촌삼계탕"
+            "name_ko": "토속촌삼계탕",
+            "naver_url": "https://map.naver.com/p/entry/place/35597924"
           },
           "backups": [
             {
               "name": "Leedorim Blot Coffee X Bake",
               "query": "이도림 블로트커피",
-              "note": "Bakery café, opens 08:00."
+              "note": "Bakery café, opens 08:00.",
+              "naver_url": "https://map.naver.com/p/entry/place/1335290092"
             },
             {
               "name": "PHAL",
               "query": "PHAL 서촌",
-              "note": "Brunch 10:00–14:00, ~7 min from Gyeongbokgung Stn Exit 2."
+              "note": "Brunch 10:00–14:00, ~7 min from Gyeongbokgung Stn Exit 2.",
+              "naver_url": "https://map.naver.com/p/entry/place/1524521706"
             },
             {
               "name": "Hyoja Bakery",
               "query": "효자베이커리",
-              "note": "Seochon bakery. Hours unconfirmed: check Naver."
+              "note": "Seochon bakery. Hours unconfirmed: check Naver.",
+              "naver_url": "https://map.naver.com/p/entry/place/17898357"
             }
           ],
           "nearby_query": "서촌 브런치",
@@ -2474,7 +2667,8 @@
             "name": "Seochon (Ogin-dong), near Gyeongbokgung Station",
             "name_ko": "경복궁역",
             "lat": 37.5758,
-            "lng": 126.9735
+            "lng": 126.9735,
+            "naver_url": "https://map.naver.com/p/entry/place/13479431"
           }
         },
         {
@@ -2501,7 +2695,8 @@
             "name": "Seoul Station",
             "name_ko": "서울역",
             "lat": 37.55285,
-            "lng": 126.97257
+            "lng": 126.97257,
+            "naver_url": "https://map.naver.com/p/entry/place/20536587"
           }
         },
         {
@@ -2528,7 +2723,8 @@
             "name": "Busan Station",
             "name_ko": "부산역",
             "lat": 35.1151,
-            "lng": 129.0422
+            "lng": 129.0422,
+            "naver_url": "https://map.naver.com/p/entry/place/13479631"
           }
         },
         {
@@ -2558,7 +2754,8 @@
             "name": "Cheonghak-dong, Yeongdo",
             "name_ko": "영도 청학동",
             "lat": 35.0938,
-            "lng": 129.0625
+            "lng": 129.0625,
+            "naver_url": "https://map.naver.com/p/search/%EC%98%81%EB%8F%84%20%EC%B2%AD%ED%95%99%EB%8F%99"
           }
         },
         {
@@ -2582,7 +2779,8 @@
             "name": "Huinnyeoul Culture Village",
             "name_ko": "흰여울문화마을",
             "lat": 35.07776,
-            "lng": 129.04526
+            "lng": 129.04526,
+            "naver_url": "https://map.naver.com/p/entry/place/37418047"
           }
         },
         {
@@ -2609,18 +2807,21 @@
             "name": "Nampo Station",
             "name_ko": "남포역",
             "lat": 35.09777,
-            "lng": 129.03453
+            "lng": 129.03453,
+            "naver_url": "https://map.naver.com/p/entry/place/13479785"
           },
           "backups": [
             {
               "name": "Halmae Gaya Milmyeon",
               "query": "할매가야밀면",
-              "note": "Busan cold wheat noodles, Nampo; about 10:30–21:30."
+              "note": "Busan cold wheat noodles, Nampo; about 10:30–21:30.",
+              "naver_url": "https://map.naver.com/p/entry/place/11842781"
             },
             {
               "name": "Pork gukbap on Yeongdo",
               "query": "영도 돼지국밥",
-              "note": "Closer to home if you are tired."
+              "note": "Closer to home if you are tired.",
+              "naver_url": "https://map.naver.com/p/search/%EC%98%81%EB%8F%84%20%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5"
             }
           ],
           "nearby_query": "남포동 돼지국밥",
@@ -2662,7 +2863,8 @@
           "name": "Seochon (Ogin-dong), near Gyeongbokgung Station",
           "name_ko": "서촌 (옥인동), 경복궁역 인근",
           "lat": 37.5758,
-          "lng": 126.9735
+          "lng": 126.9735,
+          "naver_url": "https://map.naver.com/p/entry/place/13479431"
         },
         {
           "order": 2,
@@ -2670,7 +2872,8 @@
           "name": "Seoul Station",
           "name_ko": "서울역",
           "lat": 37.55285,
-          "lng": 126.97257
+          "lng": 126.97257,
+          "naver_url": "https://map.naver.com/p/entry/place/20536587"
         },
         {
           "order": 3,
@@ -2678,7 +2881,8 @@
           "name": "Busan Station",
           "name_ko": "부산역",
           "lat": 35.1151,
-          "lng": 129.0422
+          "lng": 129.0422,
+          "naver_url": "https://map.naver.com/p/entry/place/13479631"
         },
         {
           "order": 4,
@@ -2686,7 +2890,8 @@
           "name": "Cheonghak-dong, Yeongdo",
           "name_ko": "영도 청학동",
           "lat": 35.0938,
-          "lng": 129.0625
+          "lng": 129.0625,
+          "naver_url": "https://map.naver.com/p/search/%EC%98%81%EB%8F%84%20%EC%B2%AD%ED%95%99%EB%8F%99"
         },
         {
           "order": 5,
@@ -2694,7 +2899,8 @@
           "name": "Huinnyeoul Culture Village",
           "name_ko": "흰여울문화마을",
           "lat": 35.07776,
-          "lng": 129.04526
+          "lng": 129.04526,
+          "naver_url": "https://map.naver.com/p/entry/place/37418047"
         },
         {
           "order": 6,
@@ -2702,7 +2908,8 @@
           "name": "Jagalchi Market",
           "name_ko": "자갈치시장",
           "lat": 35.09574,
-          "lng": 129.02512
+          "lng": 129.02512,
+          "naver_url": "https://map.naver.com/p/entry/place/11535750"
         }
       ],
       "directions": [
@@ -2815,7 +3022,88 @@
       "night_view_alternatives": [
         "Primary tonight: Huinnyeoul Culture Village at twilight (harbour lights from Yeongdo).",
         "Optional after: Nampo across the bridge for dinner, then taxi home."
-      ]
+      ],
+      "breakfast": {
+        "area": "Seochon",
+        "intro": "Wed 16 Dec: an easy morning before the KTX at 13:18 (Tosokchon opens 10:00 if you prefer that). Check-out is by 11:30.",
+        "spots": [
+          {
+            "id": "boan",
+            "name": "Cafe Boan",
+            "name_ko": "카페보안",
+            "hours": "08:00–19:00 daily; breakfast served 08:00–10:30",
+            "where": "By the Gyeongbokgung wall, Seochon, in an old inn with a bookshop upstairs",
+            "description": "Most Seoul-feeling of the lot. Order the Light Breakfast (₩10,000) or the Morning Care Breakfast (₩14,000) before 10:30.",
+            "cost_text": "Light Breakfast ₩10,000 (S$9.85) · Morning Care Breakfast ₩14,000 (S$13.79)",
+            "cost_krw": {
+              "min": 10000,
+              "max": 14000
+            },
+            "vs_singapore": "about a Tiong Bahru café breakfast set (SG ~S$16–22)",
+            "naver_url": "https://map.naver.com/p/entry/place/1713906977"
+          },
+          {
+            "id": "respirer",
+            "name": "Respirer Bakery Cafe Seochon",
+            "name_ko": "레스피레베이커리카페 서촌",
+            "hours": "Mon–Thu 08:30–18:00; Fri 09:00; Sat–Sun 09:00–19:00",
+            "where": "About 13 min on foot from Gyeongbokgung Stn Exit 3; sit upstairs for the sunny window seats",
+            "description": "Best value. Weekday happy-hour set (08:30–12:30): omelette jambon salt-bread sandwich + coffee for ₩10,000.",
+            "cost_text": "Weekday sandwich + coffee set ₩10,000 (S$9.85)",
+            "cost_krw": {
+              "min": 10000,
+              "max": 10000
+            },
+            "vs_singapore": "about half a Singapore café breakfast set (SG ~S$16–22)",
+            "naver_url": "https://map.naver.com/p/entry/place/1727492792"
+          },
+          {
+            "id": "leedorim",
+            "name": "Leedorim Blot Coffee X Bake",
+            "name_ko": "이도림 블로트커피 X 베이크 서촌 본점",
+            "hours": "08:00–20:00 on weekdays (some listings say closed weekends; fine on Tue/Wed)",
+            "where": "5 min from Gyeongbokgung Stn Exit 2; 3 floors plus a rooftop view of Inwangsan",
+            "description": "Roomiest of the five. Fig jambon open sandwich (₩15,900), plus bakery items ₩3,900–13,800.",
+            "cost_text": "Fig jambon open sandwich ₩15,900 (S$15.67) · coffee from ₩5,500 (S$5.42)",
+            "cost_krw": {
+              "min": 15900,
+              "max": 21400
+            },
+            "vs_singapore": "about the same as a Tiong Bahru café brunch (SG ~S$16–22)",
+            "naver_url": "https://map.naver.com/p/entry/place/1335290092"
+          },
+          {
+            "id": "maison",
+            "name": "Maison de Saucisson",
+            "name_ko": "메종드소시송",
+            "hours": "08:00–19:00; closed Fridays",
+            "where": "French bakery on Jahamun-ro; small, so go early for a seat",
+            "description": "French butter and Korean wheat. Get the jambon-basil ciabatta sandwich (₩15,000) or a jambon beurre (₩10,000) and a croissant.",
+            "cost_text": "Jambon beurre ₩10,000 (S$9.85) · ciabatta jambon-basil ₩15,000 (S$14.78)",
+            "cost_krw": {
+              "min": 10000,
+              "max": 15000
+            },
+            "vs_singapore": "jambon beurre is cheaper than a Singapore bakery-café sandwich (SG ~S$10–14, rough estimate)",
+            "naver_url": "https://map.naver.com/p/entry/place/2041731291"
+          },
+          {
+            "id": "wonchang",
+            "name": "Wonchang Sikdang",
+            "name_ko": "원창식당",
+            "hours": "07:00–21:00 daily (from earlier site research)",
+            "where": "3–6 min walk from Gyeongbokgung Stn Exit 1",
+            "description": "The Korean option: a hot bowl of chicken soup with rice (인생닭곰탕, dakgomtang) with generous banchan.",
+            "cost_text": "Dakgomtang ₩12,000 (S$11.82)",
+            "cost_krw": {
+              "min": 12000,
+              "max": 12000
+            },
+            "vs_singapore": "Korean soup-and-rice in Singapore is about S$14–18 (site estimate)",
+            "naver_url": "https://map.naver.com/p/entry/place/17900317"
+          }
+        ]
+      }
     },
     {
       "day": 5,
@@ -2855,7 +3143,8 @@
             "name": "Taejongdae",
             "name_ko": "태종대",
             "lat": 35.05851,
-            "lng": 129.08769
+            "lng": 129.08769,
+            "naver_url": "https://map.naver.com/p/entry/place/12079965"
           }
         },
         {
@@ -2882,12 +3171,14 @@
             {
               "name": "Halmae Gaya Milmyeon",
               "query": "할매가야밀면",
-              "note": "Busan cold wheat noodles, ~5 min from Nampo Stn."
+              "note": "Busan cold wheat noodles, ~5 min from Nampo Stn.",
+              "naver_url": "https://map.naver.com/p/entry/place/11842781"
             },
             {
               "name": "BIFF Square ssiat hotteok",
               "query": "BIFF광장 씨앗호떡",
-              "note": "Seed-filled sweet pancake stalls: a snack, not a meal."
+              "note": "Seed-filled sweet pancake stalls: a snack, not a meal.",
+              "naver_url": "https://map.naver.com/p/entry/place/11672349"
             }
           ],
           "nearby_query": "남포동 맛집",
@@ -2960,7 +3251,8 @@
             "name": "Gamcheon Culture Village",
             "name_ko": "감천문화마을",
             "lat": 35.09634,
-            "lng": 129.00879
+            "lng": 129.00879,
+            "naver_url": "https://map.naver.com/p/entry/place/21884707"
           }
         },
         {
@@ -2990,7 +3282,8 @@
             "name": "BIFF Square",
             "name_ko": "BIFF광장",
             "lat": 35.0989,
-            "lng": 129.0279
+            "lng": 129.0279,
+            "naver_url": "https://map.naver.com/p/entry/place/11672349"
           }
         },
         {
@@ -3017,7 +3310,8 @@
             "name": "Busan Tower (Yongdusan Park)",
             "name_ko": "부산타워",
             "lat": 35.101,
-            "lng": 129.0324
+            "lng": 129.0324,
+            "naver_url": "https://map.naver.com/p/entry/place/20058995"
           }
         },
         {
@@ -3044,23 +3338,27 @@
             "name": "Nampo Station",
             "name_ko": "남포역",
             "lat": 35.09777,
-            "lng": 129.03453
+            "lng": 129.03453,
+            "naver_url": "https://map.naver.com/p/entry/place/13479785"
           },
           "backups": [
             {
               "name": "Pork gukbap near Nampo",
               "query": "남포동 돼지국밥",
-              "note": "If you liked last night's, or try another shop."
+              "note": "If you liked last night's, or try another shop.",
+              "naver_url": "https://map.naver.com/p/search/%EB%82%A8%ED%8F%AC%EB%8F%99%20%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5"
             },
             {
               "name": "Halmae Gaya Milmyeon",
               "query": "할매가야밀면",
-              "note": "Open to about 21:30."
+              "note": "Open to about 21:30.",
+              "naver_url": "https://map.naver.com/p/entry/place/11842781"
             },
             {
               "name": "BIFF Square street food",
               "query": "BIFF광장",
-              "note": "Skewers, eomuk, flat dumplings in the evening."
+              "note": "Skewers, eomuk, flat dumplings in the evening.",
+              "naver_url": "https://map.naver.com/p/entry/place/11672349"
             }
           ],
           "nearby_query": "남포동 맛집",
@@ -3129,7 +3427,8 @@
           "name": "Cheonghak-dong, Yeongdo",
           "name_ko": "영도 청학동",
           "lat": 35.0938,
-          "lng": 129.0625
+          "lng": 129.0625,
+          "naver_url": "https://map.naver.com/p/search/%EC%98%81%EB%8F%84%20%EC%B2%AD%ED%95%99%EB%8F%99"
         },
         {
           "order": 2,
@@ -3137,7 +3436,8 @@
           "name": "Taejongdae",
           "name_ko": "태종대",
           "lat": 35.05851,
-          "lng": 129.08769
+          "lng": 129.08769,
+          "naver_url": "https://map.naver.com/p/entry/place/12079965"
         },
         {
           "order": 3,
@@ -3145,7 +3445,8 @@
           "name": "Gamcheon Culture Village",
           "name_ko": "감천문화마을",
           "lat": 35.09634,
-          "lng": 129.00879
+          "lng": 129.00879,
+          "naver_url": "https://map.naver.com/p/entry/place/21884707"
         },
         {
           "order": 4,
@@ -3153,7 +3454,8 @@
           "name": "Nampo Station",
           "name_ko": "남포역",
           "lat": 35.09777,
-          "lng": 129.03453
+          "lng": 129.03453,
+          "naver_url": "https://map.naver.com/p/entry/place/13479785"
         },
         {
           "order": 5,
@@ -3161,7 +3463,8 @@
           "name": "BIFF Square",
           "name_ko": "BIFF광장",
           "lat": 35.0989,
-          "lng": 129.0279
+          "lng": 129.0279,
+          "naver_url": "https://map.naver.com/p/entry/place/11672349"
         },
         {
           "order": 6,
@@ -3169,7 +3472,8 @@
           "name": "Gukje Market",
           "name_ko": "국제시장",
           "lat": 35.10116,
-          "lng": 129.02819
+          "lng": 129.02819,
+          "naver_url": "https://map.naver.com/p/entry/place/13491723"
         },
         {
           "order": 7,
@@ -3177,7 +3481,8 @@
           "name": "Jagalchi Market",
           "name_ko": "자갈치시장",
           "lat": 35.09574,
-          "lng": 129.02512
+          "lng": 129.02512,
+          "naver_url": "https://map.naver.com/p/entry/place/11535750"
         },
         {
           "order": 8,
@@ -3185,7 +3490,8 @@
           "name": "Busan Tower (Yongdusan Park)",
           "name_ko": "부산타워",
           "lat": 35.101,
-          "lng": 129.0324
+          "lng": 129.0324,
+          "naver_url": "https://map.naver.com/p/entry/place/20058995"
         }
       ],
       "directions": [
@@ -3288,7 +3594,88 @@
         "Primary: Busan Tower (Yongdusan Park) — adult ₩12,000; 10:00–22:00, last entry 21:30.",
         "Alternative: Hwangnyeongsan night view by Kakao T (best city-wide panorama; taxi required).",
         "Also nearby: free park plaza views without buying the tower ticket."
-      ]
+      ],
+      "breakfast": {
+        "area": "Yeongdo",
+        "intro": "Thu 17 Dec: Taejongdae is at 10:00, so eat around 8:00–9:00. The three gukbap and haejang-guk places are open before 8:00, Watda opens 08:30 and Kkosyone opens 09:00.",
+        "spots": [
+          {
+            "id": "deogine",
+            "name": "Deogine Pork Gukbap",
+            "name_ko": "덕이네 돼지국밥",
+            "hours": "06:00–20:00 daily",
+            "where": "Dongsam-dong, Yeongdo, on Taejong-ro (the road toward Taejongdae)",
+            "description": "Busan breakfast the local way: pork gukbap. Pork, sundae (blood sausage) or offal gukbap, all ₩10,000.",
+            "cost_text": "Dwaeji-gukbap ₩10,000 (S$9.85)",
+            "cost_krw": {
+              "min": 10000,
+              "max": 10000
+            },
+            "vs_singapore": "Korean soup-and-rice in Singapore is about S$14–18 (site estimate), so roughly 30% cheaper",
+            "naver_url": "https://map.naver.com/p/entry/place/11893663"
+          },
+          {
+            "id": "baeksechon",
+            "name": "Baeksechon Sundae Pork Gukbap",
+            "name_ko": "백세촌 순대돼지국밥",
+            "hours": "Tue–Sat open 24 hours (Mon 08:30–24:00, Sun until 20:30)",
+            "where": "Haeyang-ro 65beon-gil, Yeongdo (Cheonghak-dong area)",
+            "description": "24-hour pork gukbap with the rice served separately (따로국밥) so it stays hot. Easy early or late.",
+            "cost_text": "Ttaro pork gukbap ₩10,000 (S$9.85) · mixed gukbap ₩11,000 (S$10.84)",
+            "cost_krw": {
+              "min": 10000,
+              "max": 11000
+            },
+            "vs_singapore": "Korean soup-and-rice in Singapore is about S$14–18 (site estimate)",
+            "naver_url": "https://map.naver.com/p/entry/place/1554210159"
+          },
+          {
+            "id": "ppyeodagwi",
+            "name": "Yeongdo Ppyeodagwi (bone hangover soup)",
+            "name_ko": "영도뼈다귀",
+            "hours": "Open 24 hours, every day",
+            "where": "Near Yeongdo Bridge (Daegyo-dong), a short taxi from Cheonghak-dong",
+            "description": "Real haejang-guk: pork-bone soup with sides that include a grilled fish and a fried egg.",
+            "cost_text": "Ppyeodagwi haejang-guk ₩8,000 (S$7.88) · kongnamul haejang-guk ₩6,000 (S$5.91)",
+            "cost_krw": {
+              "min": 6000,
+              "max": 8000
+            },
+            "vs_singapore": "a Singapore bak kut teh set is about S$8–14 (rough estimate)",
+            "naver_url": "https://map.naver.com/p/entry/place/1687580485"
+          },
+          {
+            "id": "kkosyone",
+            "name": "Kkosyone",
+            "name_ko": "꼬쇼네",
+            "hours": "09:00–18:00; closed Tuesdays (open Thu, Fri, Sat)",
+            "where": "2F, Cheonghak-nam-ro, Yeongdo; window seats look at the Busan Harbour Bridge",
+            "description": "Danish-style brunch café. Bread plate ₩13,000, egg-in-hell ₩18,000, jambon beurre sandwich ₩12,000.",
+            "cost_text": "Bread plate ₩13,000 (S$12.81) · egg in hell ₩18,000 (S$17.73)",
+            "cost_krw": {
+              "min": 12000,
+              "max": 18000
+            },
+            "vs_singapore": "about a Tiong Bahru café brunch (SG ~S$16–22)",
+            "naver_url": "https://map.naver.com/p/entry/place/1156723114"
+          },
+          {
+            "id": "watda",
+            "name": "Watda Sikdang (beef suji hotpot)",
+            "name_ko": "왔다식당",
+            "hours": "Mon–Sat 08:30–14:30 (last order 14:00); closed Sundays",
+            "where": "Yeongdo (Cheonghak-dong area), a local favourite for a morning meal",
+            "description": "Hearty breakfast: clear or doenjang beef-tendon hotpot (스지 전골), ₩15,000 per person, ordered for 2 or more.",
+            "cost_text": "Suji jeongol ₩15,000 (S$14.78) per person",
+            "cost_krw": {
+              "min": 15000,
+              "max": 15000
+            },
+            "vs_singapore": "a Korean hotpot set in Singapore is about S$18–28 (rough estimate)",
+            "naver_url": "https://map.naver.com/p/entry/place/16385644"
+          }
+        ]
+      }
     },
     {
       "day": 6,
@@ -3328,7 +3715,8 @@
             "name": "Haedong Yonggungsa",
             "name_ko": "해동용궁사",
             "lat": 35.18843,
-            "lng": 129.22298
+            "lng": 129.22298,
+            "naver_url": "https://map.naver.com/p/entry/place/11737443"
           }
         },
         {
@@ -3353,7 +3741,8 @@
           ],
           "nav": {
             "name": "Blueline Park Songjeong Station",
-            "name_ko": "블루라인파크 송정정거장"
+            "name_ko": "블루라인파크 송정정거장",
+            "naver_url": "https://map.naver.com/p/entry/place/1439405831"
           }
         },
         {
@@ -3380,23 +3769,27 @@
             "name": "Haeundae Beach",
             "name_ko": "해운대해수욕장",
             "lat": 35.15929,
-            "lng": 129.15861
+            "lng": 129.15861,
+            "naver_url": "https://map.naver.com/p/entry/place/11491806"
           },
           "backups": [
             {
               "name": "Haeundae Wonjo Halmae Gukbap",
               "query": "해운대원조할매국밥",
-              "note": "Beef-and-rice soup classic, 07:30–20:30."
+              "note": "Beef-and-rice soup classic, 07:30–20:30.",
+              "naver_url": "https://map.naver.com/p/entry/place/1519815076"
             },
             {
               "name": "Geumsu Bokguk",
               "query": "금수복국 해운대",
-              "note": "Pufferfish (bok) soup, a Busan favourite."
+              "note": "Pufferfish (bok) soup, a Busan favourite.",
+              "naver_url": "https://map.naver.com/p/entry/place/11672174"
             },
             {
               "name": "Haeundae Market",
               "query": "해운대시장",
-              "note": "Street food alley: tteokbokki, eomuk, twigim."
+              "note": "Street food alley: tteokbokki, eomuk, twigim.",
+              "naver_url": "https://map.naver.com/p/entry/place/13346955"
             }
           ],
           "nearby_query": "해운대 맛집",
@@ -3478,7 +3871,8 @@
             "name": "Haeundae Beach",
             "name_ko": "해운대해수욕장",
             "lat": 35.15929,
-            "lng": 129.15861
+            "lng": 129.15861,
+            "naver_url": "https://map.naver.com/p/entry/place/11491806"
           }
         },
         {
@@ -3505,7 +3899,8 @@
             "name": "Spa Land, Shinsegae Centum City",
             "name_ko": "신세계 센텀시티 스파랜드",
             "lat": 35.1689,
-            "lng": 129.1295
+            "lng": 129.1295,
+            "naver_url": "https://map.naver.com/p/search/%EC%8B%A0%EC%84%B8%EA%B3%84%20%EC%84%BC%ED%85%80%EC%8B%9C%ED%8B%B0%20%EC%8A%A4%ED%8C%8C%EB%9E%9C%EB%93%9C%20%EB%B6%80%EC%82%B0"
           }
         },
         {
@@ -3523,18 +3918,21 @@
             "name": "Ojingeoranghaemurirang (Gwangalli)",
             "name_ko": "오징어랑해물이랑",
             "lat": 35.15089,
-            "lng": 129.11678
+            "lng": 129.11678,
+            "naver_url": "https://map.naver.com/p/entry/place/19555466"
           },
           "backups": [
             {
               "name": "Sikbok Dwaejigukbap",
               "query": "식복 돼지국밥",
-              "note": "Quick hot pork soup near Gwangalli."
+              "note": "Quick hot pork soup near Gwangalli.",
+              "naver_url": "https://map.naver.com/p/entry/place/2072117750"
             },
             {
               "name": "Geumsinjeonseon Sangyusibi",
               "query": "금신전선 상유십이",
-              "note": "Buckwheat noodles & giant dumplings."
+              "note": "Buckwheat noodles & giant dumplings.",
+              "naver_url": "https://map.naver.com/p/entry/place/37568869"
             }
           ],
           "nearby_query": "광안리 맛집",
@@ -3608,7 +4006,8 @@
             "name": "Gwangalli Beach",
             "name_ko": "광안리해수욕장",
             "lat": 35.15089,
-            "lng": 129.11678
+            "lng": 129.11678,
+            "naver_url": "https://map.naver.com/p/entry/place/11491655"
           }
         },
         {
@@ -3631,7 +4030,8 @@
             "name": "Cheonghak-dong, Yeongdo",
             "name_ko": "영도 청학동",
             "lat": 35.0938,
-            "lng": 129.0625
+            "lng": 129.0625,
+            "naver_url": "https://map.naver.com/p/search/%EC%98%81%EB%8F%84%20%EC%B2%AD%ED%95%99%EB%8F%99"
           }
         }
       ],
@@ -3642,7 +4042,8 @@
           "name": "Cheonghak-dong, Yeongdo",
           "name_ko": "영도 청학동",
           "lat": 35.0938,
-          "lng": 129.0625
+          "lng": 129.0625,
+          "naver_url": "https://map.naver.com/p/search/%EC%98%81%EB%8F%84%20%EC%B2%AD%ED%95%99%EB%8F%99"
         },
         {
           "order": 2,
@@ -3650,7 +4051,8 @@
           "name": "Haedong Yonggungsa",
           "name_ko": "해동용궁사",
           "lat": 35.18843,
-          "lng": 129.22298
+          "lng": 129.22298,
+          "naver_url": "https://map.naver.com/p/entry/place/11737443"
         },
         {
           "order": 3,
@@ -3658,7 +4060,8 @@
           "name": "Cheongsapo (Beach Train stop)",
           "name_ko": "청사포정거장",
           "lat": 35.16124,
-          "lng": 129.19138
+          "lng": 129.19138,
+          "naver_url": "https://map.naver.com/p/entry/place/4500301046"
         },
         {
           "order": 4,
@@ -3666,7 +4069,8 @@
           "name": "Haeundae Beach",
           "name_ko": "해운대해수욕장",
           "lat": 35.15929,
-          "lng": 129.15861
+          "lng": 129.15861,
+          "naver_url": "https://map.naver.com/p/entry/place/11491806"
         },
         {
           "order": 5,
@@ -3674,7 +4078,8 @@
           "name": "Spa Land, Shinsegae Centum City",
           "name_ko": "신세계 센텀시티 스파랜드",
           "lat": 35.1689,
-          "lng": 129.1295
+          "lng": 129.1295,
+          "naver_url": "https://map.naver.com/p/search/%EC%8B%A0%EC%84%B8%EA%B3%84%20%EC%84%BC%ED%85%80%EC%8B%9C%ED%8B%B0%20%EC%8A%A4%ED%8C%8C%EB%9E%9C%EB%93%9C%20%EB%B6%80%EC%82%B0"
         },
         {
           "order": 6,
@@ -3682,7 +4087,8 @@
           "name": "Gwangalli Beach",
           "name_ko": "광안리해수욕장",
           "lat": 35.15089,
-          "lng": 129.11678
+          "lng": 129.11678,
+          "naver_url": "https://map.naver.com/p/entry/place/11491655"
         }
       ],
       "directions": [
@@ -3792,7 +4198,58 @@
         "Alternative: The Bay 101 at Marine City (cafés / marina lights; short taxi from Haeundae/Centum).",
         "Alternative: Songdo Cloud Trail / Skywalk (west Busan; better if you skip the east-coast evening and head back via Songdo).",
         "Alternative: Hwangnyeongsan night view by taxi (city-wide panorama; can swap with Day 5)."
-      ]
+      ],
+      "breakfast": {
+        "area": "Yeongdo",
+        "intro": "Fri 18 Dec: Haedong Yonggungsa at 10:00 is across the city (about 1 hour), so eat early, around 7:30–8:30. Kkosyone and Watda open too late for this day, so they are left out.",
+        "spots": [
+          {
+            "id": "deogine",
+            "name": "Deogine Pork Gukbap",
+            "name_ko": "덕이네 돼지국밥",
+            "hours": "06:00–20:00 daily",
+            "where": "Dongsam-dong, Yeongdo, on Taejong-ro (the road toward Taejongdae)",
+            "description": "Busan breakfast the local way: pork gukbap. Pork, sundae (blood sausage) or offal gukbap, all ₩10,000.",
+            "cost_text": "Dwaeji-gukbap ₩10,000 (S$9.85)",
+            "cost_krw": {
+              "min": 10000,
+              "max": 10000
+            },
+            "vs_singapore": "Korean soup-and-rice in Singapore is about S$14–18 (site estimate), so roughly 30% cheaper",
+            "naver_url": "https://map.naver.com/p/entry/place/11893663"
+          },
+          {
+            "id": "baeksechon",
+            "name": "Baeksechon Sundae Pork Gukbap",
+            "name_ko": "백세촌 순대돼지국밥",
+            "hours": "Tue–Sat open 24 hours (Mon 08:30–24:00, Sun until 20:30)",
+            "where": "Haeyang-ro 65beon-gil, Yeongdo (Cheonghak-dong area)",
+            "description": "24-hour pork gukbap with the rice served separately (따로국밥) so it stays hot. Easy early or late.",
+            "cost_text": "Ttaro pork gukbap ₩10,000 (S$9.85) · mixed gukbap ₩11,000 (S$10.84)",
+            "cost_krw": {
+              "min": 10000,
+              "max": 11000
+            },
+            "vs_singapore": "Korean soup-and-rice in Singapore is about S$14–18 (site estimate)",
+            "naver_url": "https://map.naver.com/p/entry/place/1554210159"
+          },
+          {
+            "id": "ppyeodagwi",
+            "name": "Yeongdo Ppyeodagwi (bone hangover soup)",
+            "name_ko": "영도뼈다귀",
+            "hours": "Open 24 hours, every day",
+            "where": "Near Yeongdo Bridge (Daegyo-dong), a short taxi from Cheonghak-dong",
+            "description": "Real haejang-guk: pork-bone soup with sides that include a grilled fish and a fried egg.",
+            "cost_text": "Ppyeodagwi haejang-guk ₩8,000 (S$7.88) · kongnamul haejang-guk ₩6,000 (S$5.91)",
+            "cost_krw": {
+              "min": 6000,
+              "max": 8000
+            },
+            "vs_singapore": "a Singapore bak kut teh set is about S$8–14 (rough estimate)",
+            "naver_url": "https://map.naver.com/p/entry/place/1687580485"
+          }
+        ]
+      }
     },
     {
       "day": 7,
@@ -3832,7 +4289,8 @@
             "name": "Cheonghak-dong, Yeongdo",
             "name_ko": "영도 청학동",
             "lat": 35.0938,
-            "lng": 129.0625
+            "lng": 129.0625,
+            "naver_url": "https://map.naver.com/p/search/%EC%98%81%EB%8F%84%20%EC%B2%AD%ED%95%99%EB%8F%99"
           }
         },
         {
@@ -3859,7 +4317,8 @@
             "name": "Busan Station",
             "name_ko": "부산역",
             "lat": 35.1151,
-            "lng": 129.0422
+            "lng": 129.0422,
+            "naver_url": "https://map.naver.com/p/entry/place/13479631"
           }
         },
         {
@@ -3886,7 +4345,8 @@
             "name": "Seoul Station",
             "name_ko": "서울역",
             "lat": 37.55285,
-            "lng": 126.97257
+            "lng": 126.97257,
+            "naver_url": "https://map.naver.com/p/entry/place/20536587"
           }
         },
         {
@@ -3913,7 +4373,8 @@
             "name": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
             "name_ko": "충무로역 7번출구",
             "lat": 37.56123,
-            "lng": 126.99454
+            "lng": 126.99454,
+            "naver_url": "https://map.naver.com/p/entry/place/21406445"
           }
         },
         {
@@ -3937,7 +4398,8 @@
             "name": "LOTTE Department Store Main (Myeongdong)",
             "name_ko": "롯데백화점 본점",
             "lat": 37.5647,
-            "lng": 126.981
+            "lng": 126.981,
+            "naver_url": "https://map.naver.com/p/entry/place/12124838"
           }
         },
         {
@@ -3961,7 +4423,8 @@
             "name": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
             "name_ko": "충무로역 7번출구",
             "lat": 37.56123,
-            "lng": 126.99454
+            "lng": 126.99454,
+            "naver_url": "https://map.naver.com/p/entry/place/21406445"
           }
         },
         {
@@ -3988,7 +4451,8 @@
             "name": "Namsan Seoul Tower",
             "name_ko": "남산서울타워",
             "lat": 37.55117,
-            "lng": 126.98823
+            "lng": 126.98823,
+            "naver_url": "https://map.naver.com/p/entry/place/11662870"
           },
           "optional": true
         },
@@ -4016,18 +4480,21 @@
             "name": "Myeongdong",
             "name_ko": "명동",
             "lat": 37.5636,
-            "lng": 126.985
+            "lng": 126.985,
+            "naver_url": "https://map.naver.com/p/entry/place/1277234505"
           },
           "backups": [
             {
               "name": "Myeongdong Kyoja",
               "query": "명동교자 본점",
-              "note": "Kalguksu and dumplings, Bib Gourmand. Queues move fast."
+              "note": "Kalguksu and dumplings, Bib Gourmand. Queues move fast.",
+              "naver_url": "https://map.naver.com/p/entry/place/11592650"
             },
             {
               "name": "Myeongdong street food",
               "query": "명동 길거리음식",
-              "note": "Evening stalls along the main street."
+              "note": "Evening stalls along the main street.",
+              "naver_url": "https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%20%EA%B8%B8%EA%B1%B0%EB%A6%AC%EC%9D%8C%EC%8B%9D"
             }
           ],
           "nearby_query": "명동 맛집",
@@ -4087,7 +4554,8 @@
           "name": "Cheonghak-dong, Yeongdo",
           "name_ko": "영도 청학동",
           "lat": 35.0938,
-          "lng": 129.0625
+          "lng": 129.0625,
+          "naver_url": "https://map.naver.com/p/search/%EC%98%81%EB%8F%84%20%EC%B2%AD%ED%95%99%EB%8F%99"
         },
         {
           "order": 2,
@@ -4095,7 +4563,8 @@
           "name": "Busan Station",
           "name_ko": "부산역",
           "lat": 35.1151,
-          "lng": 129.0422
+          "lng": 129.0422,
+          "naver_url": "https://map.naver.com/p/entry/place/13479631"
         },
         {
           "order": 3,
@@ -4103,7 +4572,8 @@
           "name": "Seoul Station",
           "name_ko": "서울역",
           "lat": 37.55285,
-          "lng": 126.97257
+          "lng": 126.97257,
+          "naver_url": "https://map.naver.com/p/entry/place/20536587"
         },
         {
           "order": 4,
@@ -4111,7 +4581,8 @@
           "name": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
           "name_ko": "명동·충무로 (충무로역 7번 출구)",
           "lat": 37.56123,
-          "lng": 126.99454
+          "lng": 126.99454,
+          "naver_url": "https://map.naver.com/p/entry/place/21406445"
         },
         {
           "order": 5,
@@ -4119,7 +4590,8 @@
           "name": "Namsan Seoul Tower",
           "name_ko": "남산서울타워",
           "lat": 37.55117,
-          "lng": 126.98823
+          "lng": 126.98823,
+          "naver_url": "https://map.naver.com/p/entry/place/11662870"
         }
       ],
       "directions": [
@@ -4210,7 +4682,88 @@
         "Nearby: Myeongdong streets or Namsangol Hanok Village, a short walk from Chungmuro.",
         "Alternatives later this leg: Namsan Tower (Day 8 — now very close), Seoul Sky, Naksan.",
         "Banpo Bridge rainbow fountain is off in winter — skip."
-      ]
+      ],
+      "breakfast": {
+        "area": "Yeongdo / Busan Station",
+        "intro": "Sat 19 Dec: check-out is 10:00 and the KTX leaves Busan Station at 11:30. Eat in Yeongdo around 8:30–9:30, or at the station after you arrive about 10:45.",
+        "spots": [
+          {
+            "id": "kkosyone",
+            "name": "Kkosyone",
+            "name_ko": "꼬쇼네",
+            "hours": "09:00–18:00; closed Tuesdays (open Thu, Fri, Sat)",
+            "where": "2F, Cheonghak-nam-ro, Yeongdo; window seats look at the Busan Harbour Bridge",
+            "description": "Danish-style brunch café. Bread plate ₩13,000, egg-in-hell ₩18,000, jambon beurre sandwich ₩12,000.",
+            "cost_text": "Bread plate ₩13,000 (S$12.81) · egg in hell ₩18,000 (S$17.73)",
+            "cost_krw": {
+              "min": 12000,
+              "max": 18000
+            },
+            "vs_singapore": "about a Tiong Bahru café brunch (SG ~S$16–22)",
+            "naver_url": "https://map.naver.com/p/entry/place/1156723114"
+          },
+          {
+            "id": "baeksechon",
+            "name": "Baeksechon Sundae Pork Gukbap",
+            "name_ko": "백세촌 순대돼지국밥",
+            "hours": "Tue–Sat open 24 hours (Mon 08:30–24:00, Sun until 20:30)",
+            "where": "Haeyang-ro 65beon-gil, Yeongdo (Cheonghak-dong area)",
+            "description": "24-hour pork gukbap with the rice served separately (따로국밥) so it stays hot. Easy early or late.",
+            "cost_text": "Ttaro pork gukbap ₩10,000 (S$9.85) · mixed gukbap ₩11,000 (S$10.84)",
+            "cost_krw": {
+              "min": 10000,
+              "max": 11000
+            },
+            "vs_singapore": "Korean soup-and-rice in Singapore is about S$14–18 (site estimate)",
+            "naver_url": "https://map.naver.com/p/entry/place/1554210159"
+          },
+          {
+            "id": "watda",
+            "name": "Watda Sikdang (beef suji hotpot)",
+            "name_ko": "왔다식당",
+            "hours": "Mon–Sat 08:30–14:30 (last order 14:00); closed Sundays",
+            "where": "Yeongdo (Cheonghak-dong area), a local favourite for a morning meal",
+            "description": "Hearty breakfast: clear or doenjang beef-tendon hotpot (스지 전골), ₩15,000 per person, ordered for 2 or more.",
+            "cost_text": "Suji jeongol ₩15,000 (S$14.78) per person",
+            "cost_krw": {
+              "min": 15000,
+              "max": 15000
+            },
+            "vs_singapore": "a Korean hotpot set in Singapore is about S$18–28 (rough estimate)",
+            "naver_url": "https://map.naver.com/p/entry/place/16385644"
+          },
+          {
+            "id": "daegeon",
+            "name": "Daegeon Myeongga Pork Gukbap",
+            "name_ko": "대건명가 돼지국밥",
+            "hours": "07:00–22:00 daily",
+            "where": "About 5 min on foot from Busan Station, Jungang-daero",
+            "description": "Quickest proper Busan breakfast before the KTX: pork gukbap ₩10,500.",
+            "cost_text": "Dwaeji-gukbap ₩10,500 (S$10.34)",
+            "cost_krw": {
+              "min": 10500,
+              "max": 10500
+            },
+            "vs_singapore": "Korean soup-and-rice in Singapore is about S$14–18 (site estimate)",
+            "naver_url": "https://map.naver.com/p/entry/place/1562771887"
+          },
+          {
+            "id": "artcent",
+            "name": "Artcent Busan Station",
+            "name_ko": "아트센트 부산역점",
+            "hours": "08:00–21:00 daily",
+            "where": "Ground floor of Busan Station, near Exit 1 and the waiting hall",
+            "description": "Sit-down brunch café inside the station: brûlée toast ₩11,200, brunch toast ₩13,600, jambon beurre ₩11,800.",
+            "cost_text": "Brunch toast ₩13,600 (S$13.40) · jambon beurre ₩11,800 (S$11.63)",
+            "cost_krw": {
+              "min": 8900,
+              "max": 13600
+            },
+            "vs_singapore": "a bit under a Singapore café brunch (SG ~S$16–22)",
+            "naver_url": "https://map.naver.com/p/entry/place/2047708026"
+          }
+        ]
+      }
     },
     {
       "day": 8,
@@ -4248,7 +4801,8 @@
           ],
           "nav": {
             "name": "Myeongdong Stn Exit 1",
-            "name_ko": "명동역 1번출구"
+            "name_ko": "명동역 1번출구",
+            "naver_url": "https://map.naver.com/p/entry/place/13490479"
           }
         },
         {
@@ -4266,7 +4820,8 @@
           "photos": [],
           "nav": {
             "name": "Caribbean Bay",
-            "name_ko": "캐리비안베이"
+            "name_ko": "캐리비안베이",
+            "naver_url": "https://map.naver.com/p/entry/place/12113040"
           }
         },
         {
@@ -4288,18 +4843,21 @@
           ],
           "nav": {
             "name": "Everland",
-            "name_ko": "에버랜드"
+            "name_ko": "에버랜드",
+            "naver_url": "https://map.naver.com/p/entry/place/11574457"
           },
           "backups": [
             {
               "name": "Everland restaurants",
               "query": "에버랜드 식당",
-              "note": "Food courts and snack stands throughout the park."
+              "note": "Food courts and snack stands throughout the park.",
+              "naver_url": "https://map.naver.com/p/search/%EC%97%90%EB%B2%84%EB%9E%9C%EB%93%9C%20%EC%8B%9D%EB%8B%B9%20%EC%84%9C%EC%9A%B8"
             },
             {
               "name": "Caribbean Bay food court",
               "query": "캐리비안베이 푸드코트",
-              "note": "Eat before leaving the spa."
+              "note": "Eat before leaving the spa.",
+              "naver_url": "https://map.naver.com/p/search/%EC%BA%90%EB%A6%AC%EB%B9%84%EC%95%88%EB%B2%A0%EC%9D%B4%20%ED%91%B8%EB%93%9C%EC%BD%94%ED%8A%B8%20%EC%84%9C%EC%9A%B8"
             }
           ],
           "nearby_query": "에버랜드 맛집",
@@ -4352,7 +4910,8 @@
           ],
           "nav": {
             "name": "Everland",
-            "name_ko": "에버랜드"
+            "name_ko": "에버랜드",
+            "naver_url": "https://map.naver.com/p/entry/place/11574457"
           }
         },
         {
@@ -4370,7 +4929,8 @@
           "photos": [],
           "nav": {
             "name": "Myeongdong Stn",
-            "name_ko": "명동역"
+            "name_ko": "명동역",
+            "naver_url": "https://map.naver.com/p/entry/place/13490479"
           }
         },
         {
@@ -4395,18 +4955,21 @@
           ],
           "nav": {
             "name": "Wangbijib Myeongdong",
-            "name_ko": "왕비집 명동"
+            "name_ko": "왕비집 명동",
+            "naver_url": "https://map.naver.com/p/entry/place/19866576"
           },
           "backups": [
             {
               "name": "Dookupsam Myeongdong",
               "query": "두껍삼 명동",
-              "note": "Thick pork belly, staff grill; about 11:30–22:40."
+              "note": "Thick pork belly, staff grill; about 11:30–22:40.",
+              "naver_url": "https://map.naver.com/p/entry/place/1235482141"
             },
             {
               "name": "Pork belly near Myeongdong",
               "query": "명동 삼겹살",
-              "note": "Plenty of samgyeopsal places a short walk away."
+              "note": "Plenty of samgyeopsal places a short walk away.",
+              "naver_url": "https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%20%EC%82%BC%EA%B2%B9%EC%82%B4"
             }
           ],
           "nearby_query": "명동 고기집",
@@ -4448,7 +5011,8 @@
           "name": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
           "name_ko": "명동·충무로 (충무로역 7번 출구)",
           "lat": 37.56123,
-          "lng": 126.99454
+          "lng": 126.99454,
+          "naver_url": "https://map.naver.com/p/entry/place/21406445"
         },
         {
           "order": 2,
@@ -4456,7 +5020,8 @@
           "name": "Everland / Caribbean Bay",
           "name_ko": "에버랜드",
           "lat": 37.2939,
-          "lng": 127.2025
+          "lng": 127.2025,
+          "naver_url": "https://map.naver.com/p/entry/place/11574457"
         }
       ],
       "directions": [
@@ -4842,7 +5407,73 @@
         "Alternative: Lotte World Tower Seoul Sky — adult ₩33,000; Sun–Thu 10:30–22:00, Fri–Sat 10:30–23:00; last admission 1h before close (official Seoul Sky site).",
         "Alternative: Naksan Park city-wall walk (free, 24h) if you want outdoors without tickets.",
         "Banpo Bridge rainbow fountain is off in winter — skip."
-      ]
+      ],
+      "breakfast": {
+        "area": "Myeongdong / Chungmuro",
+        "intro": "Sun 20 Dec: the Everland shuttle leaves Myeongdong Stn Exit 1 at 9:00, so be done by about 8:40. Hadongkwan is closed on Sundays.",
+        "spots": [
+          {
+            "id": "hijuk",
+            "name": "Hijuk Hijuk",
+            "name_ko": "희죽희죽 명동점",
+            "hours": "Opens 07:00 daily (closes about 21:00–22:00)",
+            "where": "4F, Myeongdong 8ga-gil 52, a few minutes from Myeongdong Stn",
+            "description": "Fresh abalone porridge (전복죽) and soy-marinated crab; gentle on the stomach early in the morning.",
+            "cost_text": "Abalone porridge ₩18,000 (S$17.73)",
+            "cost_krw": {
+              "min": 18000,
+              "max": 18000
+            },
+            "vs_singapore": "abalone porridge in Singapore is roughly S$12–20 (rough estimate, not looked up)",
+            "naver_url": "https://map.naver.com/p/entry/place/19754007"
+          },
+          {
+            "id": "sounds",
+            "name": "Sounds of Apple",
+            "name_ko": "사운즈오브애플 명동",
+            "hours": "07:30–16:00 daily",
+            "where": "Myeongdong",
+            "description": "Apple-themed brunch café: brie and apple open toast ₩12,000, avocado benedict toast ₩14,000, americano ₩3,800.",
+            "cost_text": "Open toast ₩12,000 (S$11.82) · avocado benedict toast ₩14,000 (S$13.79)",
+            "cost_krw": {
+              "min": 12000,
+              "max": 14000
+            },
+            "vs_singapore": "about a Singapore café brunch toast (SG ~S$16–22, so slightly cheaper)",
+            "naver_url": "https://map.naver.com/p/entry/place/1916933731"
+          },
+          {
+            "id": "bugeo",
+            "name": "Mugyodong Bugeo Gukjip",
+            "name_ko": "무교동북어국집",
+            "hours": "Weekdays 07:00–20:00; Sat–Sun 07:00–15:00 (last order 14:30)",
+            "where": "Euljiro 1-gil, about 8–10 min on foot from Myeongdong Stn",
+            "description": "The one-dish haejang-guk place: dried-pollack soup (북어국), with free refills of rice and broth.",
+            "cost_text": "Bugeo-guk ₩11,000 (S$10.84)",
+            "cost_krw": {
+              "min": 11000,
+              "max": 11000
+            },
+            "vs_singapore": "Korean soup-and-rice in Singapore is about S$14–18 (site estimate)",
+            "naver_url": "https://map.naver.com/p/entry/place/11619941"
+          },
+          {
+            "id": "lucky",
+            "name": "Lucky Seoul",
+            "name_ko": "럭키서울 충무로",
+            "hours": "08:00–15:00 daily; brunch menu 08:00–13:00 (last order 12:00)",
+            "where": "Changgyeonggung-ro 1-gil 14, Chungmuro",
+            "description": "Swedish-leaning brunch: Traveler's Meal, Big Morning or Lucky Benedict at ₩17,000, hummus platter ₩16,000.",
+            "cost_text": "Brunch plates ₩17,000 (S$16.75) · yoghurt bowl ₩13,000 (S$12.81)",
+            "cost_krw": {
+              "min": 13000,
+              "max": 17000
+            },
+            "vs_singapore": "about a Singapore café brunch (SG ~S$16–22)",
+            "naver_url": "https://map.naver.com/p/entry/place/1010571488"
+          }
+        ]
+      }
     },
     {
       "day": 9,
@@ -4888,18 +5519,21 @@
             "name": "Mangwon Market",
             "name_ko": "망원시장",
             "lat": 37.55662,
-            "lng": 126.90605
+            "lng": 126.90605,
+            "naver_url": "https://map.naver.com/p/entry/place/13305251"
           },
           "backups": [
             {
               "name": "Mangwon Market kalguksu",
               "query": "망원시장 칼국수",
-              "note": "Cheap knife-cut noodles inside the market."
+              "note": "Cheap knife-cut noodles inside the market.",
+              "naver_url": "https://map.naver.com/p/search/%EB%A7%9D%EC%9B%90%EC%8B%9C%EC%9E%A5%20%EC%B9%BC%EA%B5%AD%EC%88%98"
             },
             {
               "name": "Stuffed peppers & tteokbokki",
               "query": "망원시장 고추튀김",
-              "note": "Fried stuffed peppers and spicy rice cakes."
+              "note": "Fried stuffed peppers and spicy rice cakes.",
+              "naver_url": "https://map.naver.com/p/search/%EB%A7%9D%EC%9B%90%EC%8B%9C%EC%9E%A5%20%EA%B3%A0%EC%B6%94%ED%8A%80%EA%B9%80"
             }
           ],
           "nearby_query": "망원시장 맛집",
@@ -4955,18 +5589,21 @@
           ],
           "nav": {
             "name": "Yeonnam-dong cafés",
-            "name_ko": "연남동 카페"
+            "name_ko": "연남동 카페",
+            "naver_url": "https://map.naver.com/p/search/%EC%97%B0%EB%82%A8%EB%8F%99%20%EC%B9%B4%ED%8E%98%20%EC%84%9C%EC%9A%B8"
           },
           "backups": [
             {
               "name": "La Touchante",
               "query": "La Touchante 망원",
-              "note": "Cake café by Mangwon Market west gate 2."
+              "note": "Cake café by Mangwon Market west gate 2.",
+              "naver_url": "https://map.naver.com/p/search/La%20Touchante%20%EB%A7%9D%EC%9B%90"
             },
             {
               "name": "Deep Blue Lake",
               "query": "딥블루레이크 망원",
-              "note": "Coffee in a blue building near Mangwon Stn."
+              "note": "Coffee in a blue building near Mangwon Stn.",
+              "naver_url": "https://map.naver.com/p/search/%EB%94%A5%EB%B8%94%EB%A3%A8%EB%A0%88%EC%9D%B4%ED%81%AC%20%EB%A7%9D%EC%9B%90"
             }
           ],
           "nearby_query": "연남동 카페",
@@ -5021,7 +5658,8 @@
             "name": "Hongdae (Hongik Univ. Stn)",
             "name_ko": "홍대입구역",
             "lat": 37.55749,
-            "lng": 126.92483
+            "lng": 126.92483,
+            "naver_url": "https://map.naver.com/p/entry/place/13466099"
           }
         },
         {
@@ -5045,7 +5683,8 @@
             "name": "The Hyundai Seoul",
             "name_ko": "더현대 서울",
             "lat": 37.5259,
-            "lng": 126.9284
+            "lng": 126.9284,
+            "naver_url": "https://map.naver.com/p/entry/place/1386302181"
           }
         },
         {
@@ -5069,7 +5708,8 @@
             "name": "Yeouido Hangang Park",
             "name_ko": "여의도한강공원",
             "lat": 37.52567,
-            "lng": 126.93606
+            "lng": 126.93606,
+            "naver_url": "https://map.naver.com/p/entry/place/13416869"
           }
         },
         {
@@ -5089,7 +5729,8 @@
             "name": "I'Park Mall Yongsan (Chiikawa Shop)",
             "name_ko": "아이파크몰 용산점",
             "lat": 37.5294,
-            "lng": 126.9649
+            "lng": 126.9649,
+            "naver_url": "https://map.naver.com/p/entry/place/1791636481"
           }
         },
         {
@@ -5116,13 +5757,15 @@
             "name": "Noryangjin Fisheries Wholesale Market",
             "name_ko": "노량진수산시장",
             "lat": 37.51472,
-            "lng": 126.93774
+            "lng": 126.93774,
+            "naver_url": "https://map.naver.com/p/entry/place/13400819"
           },
           "backups": [
             {
               "name": "5th-floor restaurants",
               "query": "노량진수산시장",
-              "note": "Same building: one review rates 5F better than 2F. Agree prices first."
+              "note": "Same building: one review rates 5F better than 2F. Agree prices first.",
+              "naver_url": "https://map.naver.com/p/entry/place/13400819"
             }
           ],
           "nearby_query": "노량진 맛집",
@@ -5155,7 +5798,8 @@
           "name": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
           "name_ko": "명동·충무로 (충무로역 7번 출구)",
           "lat": 37.56123,
-          "lng": 126.99454
+          "lng": 126.99454,
+          "naver_url": "https://map.naver.com/p/entry/place/21406445"
         },
         {
           "order": 2,
@@ -5163,7 +5807,8 @@
           "name": "Mangwon Market",
           "name_ko": "망원시장",
           "lat": 37.55662,
-          "lng": 126.90605
+          "lng": 126.90605,
+          "naver_url": "https://map.naver.com/p/entry/place/13305251"
         },
         {
           "order": 3,
@@ -5171,7 +5816,8 @@
           "name": "Hongdae (Hongik Univ. Stn)",
           "name_ko": "홍대입구역",
           "lat": 37.55749,
-          "lng": 126.92483
+          "lng": 126.92483,
+          "naver_url": "https://map.naver.com/p/entry/place/13466099"
         },
         {
           "order": 4,
@@ -5179,7 +5825,8 @@
           "name": "The Hyundai Seoul",
           "name_ko": "더현대 서울",
           "lat": 37.5259,
-          "lng": 126.9284
+          "lng": 126.9284,
+          "naver_url": "https://map.naver.com/p/entry/place/1386302181"
         },
         {
           "order": 5,
@@ -5187,7 +5834,8 @@
           "name": "Yeouido Hangang Park",
           "name_ko": "여의도한강공원",
           "lat": 37.52567,
-          "lng": 126.93606
+          "lng": 126.93606,
+          "naver_url": "https://map.naver.com/p/entry/place/13416869"
         },
         {
           "order": 6,
@@ -5195,7 +5843,8 @@
           "name": "Chiikawa Shop, Yongsan I'Park Mall",
           "name_ko": "아이파크몰 용산점",
           "lat": 37.5294,
-          "lng": 126.9649
+          "lng": 126.9649,
+          "naver_url": "https://map.naver.com/p/entry/place/1791636481"
         },
         {
           "order": 7,
@@ -5203,7 +5852,8 @@
           "name": "Noryangjin Fisheries Wholesale Market",
           "name_ko": "노량진수산시장",
           "lat": 37.51472,
-          "lng": 126.93774
+          "lng": 126.93774,
+          "naver_url": "https://map.naver.com/p/entry/place/13400819"
         }
       ],
       "directions": [
@@ -5329,7 +5979,89 @@
         "Alternative: Seoul Sky observatory (adult ₩33,000; Sun–Thu to 22:00 — Monday is a weekday close).",
         "Alternative: Seoullo 7017 or Naksan for a free, shorter option.",
         "Banpo Bridge rainbow fountain is off in winter — skip."
-      ]
+      ],
+      "breakfast": {
+        "area": "Myeongdong / Chungmuro",
+        "intro": "Mon 21 Dec: a relaxed morning, because Mangwon lunch is at 11:30. Go to Hadongkwan before about 9:30, as it sells out.",
+        "spots": [
+          {
+            "id": "hadong",
+            "name": "Hadongkwan",
+            "name_ko": "하동관 명동본점",
+            "hours": "Mon–Sat 07:00–16:00; closed Sundays; closes early when the day's soup sells out",
+            "where": "Myeongdong 9-gil 12, about 5 min from Myeongdong Stn Exit 6",
+            "description": "Michelin-listed gomtang (beef soup, since 1939) with rice. Get there by about 9:00 to avoid the queue and the sell-out.",
+            "cost_text": "Plain gomtang ₩19,000 (S$18.72) · 25-gong ₩25,000 (S$24.63)",
+            "cost_krw": {
+              "min": 19000,
+              "max": 25000
+            },
+            "vs_singapore": "Korean beef soup-and-rice in Singapore is about S$14–18 (site estimate), so a bit pricier here",
+            "caution": "Closed Sundays, so it is not on the Day 8 list.",
+            "naver_url": "https://map.naver.com/p/entry/place/11679353"
+          },
+          {
+            "id": "flat",
+            "name": "Flat Slipper (main store)",
+            "name_ko": "플랫슬리퍼 충무로 본점",
+            "hours": "Weekdays about 08:00; Sat 09:00–19:00, Sun 09:00–18:00",
+            "where": "Chungmuro 2-gil 7, about 150 m from Chungmuro Stn Exit 7 (the nearest of the lot)",
+            "description": "Chungmuro old-quarter bakery café: ciabatta and focaccia sandwiches made to order, from ₩4,800 to ₩10,800.",
+            "cost_text": "Sandwiches ₩4,800 (S$4.73)–₩10,800 (S$10.64)",
+            "cost_krw": {
+              "min": 4800,
+              "max": 10800
+            },
+            "vs_singapore": "a café sandwich in Singapore is about S$8–14 (rough estimate)",
+            "naver_url": "https://map.naver.com/p/entry/place/1226395177"
+          },
+          {
+            "id": "lucky",
+            "name": "Lucky Seoul",
+            "name_ko": "럭키서울 충무로",
+            "hours": "08:00–15:00 daily; brunch menu 08:00–13:00 (last order 12:00)",
+            "where": "Changgyeonggung-ro 1-gil 14, Chungmuro",
+            "description": "Swedish-leaning brunch: Traveler's Meal, Big Morning or Lucky Benedict at ₩17,000, hummus platter ₩16,000.",
+            "cost_text": "Brunch plates ₩17,000 (S$16.75) · yoghurt bowl ₩13,000 (S$12.81)",
+            "cost_krw": {
+              "min": 13000,
+              "max": 17000
+            },
+            "vs_singapore": "about a Singapore café brunch (SG ~S$16–22)",
+            "naver_url": "https://map.naver.com/p/entry/place/1010571488"
+          },
+          {
+            "id": "sounds",
+            "name": "Sounds of Apple",
+            "name_ko": "사운즈오브애플 명동",
+            "hours": "07:30–16:00 daily",
+            "where": "Myeongdong",
+            "description": "Apple-themed brunch café: brie and apple open toast ₩12,000, avocado benedict toast ₩14,000, americano ₩3,800.",
+            "cost_text": "Open toast ₩12,000 (S$11.82) · avocado benedict toast ₩14,000 (S$13.79)",
+            "cost_krw": {
+              "min": 12000,
+              "max": 14000
+            },
+            "vs_singapore": "about a Singapore café brunch toast (SG ~S$16–22, so slightly cheaper)",
+            "naver_url": "https://map.naver.com/p/entry/place/1916933731"
+          },
+          {
+            "id": "hijuk",
+            "name": "Hijuk Hijuk",
+            "name_ko": "희죽희죽 명동점",
+            "hours": "Opens 07:00 daily (closes about 21:00–22:00)",
+            "where": "4F, Myeongdong 8ga-gil 52, a few minutes from Myeongdong Stn",
+            "description": "Fresh abalone porridge (전복죽) and soy-marinated crab; gentle on the stomach early in the morning.",
+            "cost_text": "Abalone porridge ₩18,000 (S$17.73)",
+            "cost_krw": {
+              "min": 18000,
+              "max": 18000
+            },
+            "vs_singapore": "abalone porridge in Singapore is roughly S$12–20 (rough estimate, not looked up)",
+            "naver_url": "https://map.naver.com/p/entry/place/19754007"
+          }
+        ]
+      }
     },
     {
       "day": 10,
@@ -5369,7 +6101,8 @@
             "name": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
             "name_ko": "충무로역 7번출구",
             "lat": 37.56123,
-            "lng": 126.99454
+            "lng": 126.99454,
+            "naver_url": "https://map.naver.com/p/entry/place/21406445"
           }
         },
         {
@@ -5393,7 +6126,8 @@
             "name": "Myeongdong",
             "name_ko": "명동",
             "lat": 37.5636,
-            "lng": 126.985
+            "lng": 126.985,
+            "naver_url": "https://map.naver.com/p/entry/place/1277234505"
           }
         },
         {
@@ -5415,18 +6149,21 @@
             "name": "Sogongbajirakkalguksu (Myeongdong)",
             "name_ko": "소공바지락칼국수",
             "lat": 37.5636,
-            "lng": 126.985
+            "lng": 126.985,
+            "naver_url": "https://map.naver.com/p/entry/place/1230013754"
           },
           "backups": [
             {
               "name": "Myeongdong Kyoja",
               "query": "명동교자 본점",
-              "note": "Kalguksu & dumplings (if you skipped it on Day 7)."
+              "note": "Kalguksu & dumplings (if you skipped it on Day 7).",
+              "naver_url": "https://map.naver.com/p/entry/place/11592650"
             },
             {
               "name": "Lotte Department Store B1 food hall",
               "query": "롯데백화점 본점 지하1층 푸드코트",
-              "note": "Fast grab-and-go before heading to Seoul Station."
+              "note": "Fast grab-and-go before heading to Seoul Station.",
+              "naver_url": "https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90%20%EB%B3%B8%EC%A0%90%20%EC%A7%80%ED%95%981%EC%B8%B5%20%ED%91%B8%EB%93%9C%EC%BD%94%ED%8A%B8%20%EC%84%9C%EC%9A%B8"
             }
           ],
           "nearby_query": "명동 맛집",
@@ -5502,7 +6239,8 @@
             "name": "Incheon Airport T2",
             "name_ko": "인천국제공항 제2여객터미널",
             "lat": 37.46804,
-            "lng": 126.43486
+            "lng": 126.43486,
+            "naver_url": "https://map.naver.com/p/entry/place/1559888035"
           }
         },
         {
@@ -5522,7 +6260,8 @@
             "name": "Incheon Airport T2",
             "name_ko": "인천국제공항 제2여객터미널",
             "lat": 37.46804,
-            "lng": 126.43486
+            "lng": 126.43486,
+            "naver_url": "https://map.naver.com/p/entry/place/1559888035"
           }
         },
         {
@@ -5547,7 +6286,8 @@
           "name": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
           "name_ko": "명동·충무로 (충무로역 7번 출구)",
           "lat": 37.56123,
-          "lng": 126.99454
+          "lng": 126.99454,
+          "naver_url": "https://map.naver.com/p/entry/place/21406445"
         },
         {
           "order": 2,
@@ -5555,7 +6295,8 @@
           "name": "Seoul Station",
           "name_ko": "서울역",
           "lat": 37.55285,
-          "lng": 126.97257
+          "lng": 126.97257,
+          "naver_url": "https://map.naver.com/p/entry/place/20536587"
         },
         {
           "order": 3,
@@ -5563,7 +6304,8 @@
           "name": "Incheon Airport T2",
           "name_ko": "인천국제공항 제2여객터미널",
           "lat": 37.46804,
-          "lng": 126.43486
+          "lng": 126.43486,
+          "naver_url": "https://map.naver.com/p/entry/place/1559888035"
         }
       ],
       "directions": [
@@ -5629,7 +6371,89 @@
           "kakao_url": null,
           "naver_url": null
         }
-      ]
+      ],
+      "breakfast": {
+        "area": "Myeongdong / Chungmuro",
+        "intro": "Tue 22 Dec: check-out is 11:00 and the flight is at 18:35, so there is no rush. Hadongkwan is open on Tuesdays.",
+        "spots": [
+          {
+            "id": "hadong",
+            "name": "Hadongkwan",
+            "name_ko": "하동관 명동본점",
+            "hours": "Mon–Sat 07:00–16:00; closed Sundays; closes early when the day's soup sells out",
+            "where": "Myeongdong 9-gil 12, about 5 min from Myeongdong Stn Exit 6",
+            "description": "Michelin-listed gomtang (beef soup, since 1939) with rice. Get there by about 9:00 to avoid the queue and the sell-out.",
+            "cost_text": "Plain gomtang ₩19,000 (S$18.72) · 25-gong ₩25,000 (S$24.63)",
+            "cost_krw": {
+              "min": 19000,
+              "max": 25000
+            },
+            "vs_singapore": "Korean beef soup-and-rice in Singapore is about S$14–18 (site estimate), so a bit pricier here",
+            "caution": "Closed Sundays, so it is not on the Day 8 list.",
+            "naver_url": "https://map.naver.com/p/entry/place/11679353"
+          },
+          {
+            "id": "bugeo",
+            "name": "Mugyodong Bugeo Gukjip",
+            "name_ko": "무교동북어국집",
+            "hours": "Weekdays 07:00–20:00; Sat–Sun 07:00–15:00 (last order 14:30)",
+            "where": "Euljiro 1-gil, about 8–10 min on foot from Myeongdong Stn",
+            "description": "The one-dish haejang-guk place: dried-pollack soup (북어국), with free refills of rice and broth.",
+            "cost_text": "Bugeo-guk ₩11,000 (S$10.84)",
+            "cost_krw": {
+              "min": 11000,
+              "max": 11000
+            },
+            "vs_singapore": "Korean soup-and-rice in Singapore is about S$14–18 (site estimate)",
+            "naver_url": "https://map.naver.com/p/entry/place/11619941"
+          },
+          {
+            "id": "flat",
+            "name": "Flat Slipper (main store)",
+            "name_ko": "플랫슬리퍼 충무로 본점",
+            "hours": "Weekdays about 08:00; Sat 09:00–19:00, Sun 09:00–18:00",
+            "where": "Chungmuro 2-gil 7, about 150 m from Chungmuro Stn Exit 7 (the nearest of the lot)",
+            "description": "Chungmuro old-quarter bakery café: ciabatta and focaccia sandwiches made to order, from ₩4,800 to ₩10,800.",
+            "cost_text": "Sandwiches ₩4,800 (S$4.73)–₩10,800 (S$10.64)",
+            "cost_krw": {
+              "min": 4800,
+              "max": 10800
+            },
+            "vs_singapore": "a café sandwich in Singapore is about S$8–14 (rough estimate)",
+            "naver_url": "https://map.naver.com/p/entry/place/1226395177"
+          },
+          {
+            "id": "hijuk",
+            "name": "Hijuk Hijuk",
+            "name_ko": "희죽희죽 명동점",
+            "hours": "Opens 07:00 daily (closes about 21:00–22:00)",
+            "where": "4F, Myeongdong 8ga-gil 52, a few minutes from Myeongdong Stn",
+            "description": "Fresh abalone porridge (전복죽) and soy-marinated crab; gentle on the stomach early in the morning.",
+            "cost_text": "Abalone porridge ₩18,000 (S$17.73)",
+            "cost_krw": {
+              "min": 18000,
+              "max": 18000
+            },
+            "vs_singapore": "abalone porridge in Singapore is roughly S$12–20 (rough estimate, not looked up)",
+            "naver_url": "https://map.naver.com/p/entry/place/19754007"
+          },
+          {
+            "id": "sounds",
+            "name": "Sounds of Apple",
+            "name_ko": "사운즈오브애플 명동",
+            "hours": "07:30–16:00 daily",
+            "where": "Myeongdong",
+            "description": "Apple-themed brunch café: brie and apple open toast ₩12,000, avocado benedict toast ₩14,000, americano ₩3,800.",
+            "cost_text": "Open toast ₩12,000 (S$11.82) · avocado benedict toast ₩14,000 (S$13.79)",
+            "cost_krw": {
+              "min": 12000,
+              "max": 14000
+            },
+            "vs_singapore": "about a Singapore café brunch toast (SG ~S$16–22, so slightly cheaper)",
+            "naver_url": "https://map.naver.com/p/entry/place/1916933731"
+          }
+        ]
+      }
     }
   ],
   "phrases": [
@@ -7038,7 +7862,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.5,
                 "review_count": 243,
-                "url": "https://place.map.kakao.com/184807309",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/서촌-맛집)."
               },
               {
@@ -7079,7 +7903,8 @@
               "lng": 126.97195,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/38291003"
           },
           {
             "rank": 2,
@@ -7119,7 +7944,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.3,
                 "review_count": 65,
-                "url": "https://place.map.kakao.com/322366281",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/서촌-맛집)."
               },
               {
@@ -7160,7 +7985,8 @@
               "lng": 126.97047,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1219831743"
           },
           {
             "rank": 3,
@@ -7200,7 +8026,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.2,
                 "review_count": 185,
-                "url": "https://place.map.kakao.com/2101093478",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/서촌-맛집)."
               },
               {
@@ -7239,7 +8065,8 @@
               "lng": 126.9715,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1000498595"
           },
           {
             "rank": 4,
@@ -7279,7 +8106,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.2,
                 "review_count": 201,
-                "url": "https://place.map.kakao.com/811744471",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/서촌-맛집)."
               },
               {
@@ -7320,7 +8147,8 @@
               "lng": 126.9715,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1817207066"
           },
           {
             "rank": 5,
@@ -7360,7 +8188,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.0,
                 "review_count": 507,
-                "url": "https://place.map.kakao.com/92217418",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/서촌-맛집)."
               },
               {
@@ -7402,7 +8230,8 @@
               "lng": 126.97124,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1920065620"
           },
           {
             "rank": 6,
@@ -7474,7 +8303,8 @@
               "lng": 126.97,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/21575788"
           },
           {
             "rank": 7,
@@ -7514,7 +8344,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.0,
                 "review_count": 85,
-                "url": "https://place.map.kakao.com/16983115",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/서촌-맛집); the count is reviews analysed, the total isn't shown."
               },
               {
@@ -7555,7 +8385,8 @@
               "lng": 126.97114,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/20597120"
           },
           {
             "rank": 8,
@@ -7595,7 +8426,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 3.8,
                 "review_count": 86,
-                "url": "https://place.map.kakao.com/64206770",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/서촌-맛집); the count is reviews analysed, the total isn't shown."
               },
               {
@@ -7635,7 +8466,8 @@
               "lng": 126.9715,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1769598419"
           },
           {
             "rank": 9,
@@ -7675,7 +8507,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 3.6,
                 "review_count": 711,
-                "url": "https://place.map.kakao.com/26545925",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/서촌-맛집)."
               },
               {
@@ -7717,7 +8549,8 @@
               "lng": 126.97153,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/35597924"
           },
           {
             "rank": 10,
@@ -7794,7 +8627,8 @@
               "lng": 126.96904,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/17898852"
           }
         ]
       },
@@ -7847,7 +8681,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.9,
                 "review_count": 3234,
-                "url": "https://place.map.kakao.com/1297903680",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/인사동-맛집)."
               },
               {
@@ -7887,7 +8721,8 @@
               "lng": 126.98699,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1915561327"
           },
           {
             "rank": 2,
@@ -7927,7 +8762,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.5,
                 "review_count": 132,
-                "url": "https://place.map.kakao.com/1697703245",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/북촌-맛집)."
               },
               {
@@ -7966,7 +8801,8 @@
               "lng": 126.9854,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/2031639370"
           },
           {
             "rank": 3,
@@ -8006,7 +8842,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.6,
                 "review_count": 85,
-                "url": "https://place.map.kakao.com/79043415",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/인사동-맛집)."
               },
               {
@@ -8046,7 +8882,8 @@
               "lng": 126.9854,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1143679306"
           },
           {
             "rank": 4,
@@ -8086,7 +8923,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.5,
                 "review_count": 67,
-                "url": "https://place.map.kakao.com/26991781",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/인사동-맛집)."
               },
               {
@@ -8125,7 +8962,8 @@
               "lng": 126.98644,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/849152244"
           },
           {
             "rank": 5,
@@ -8165,7 +9003,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.6,
                 "review_count": 167,
-                "url": "https://place.map.kakao.com/890992896",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/인사동-맛집)."
               },
               {
@@ -8205,7 +9043,8 @@
               "lng": 126.98619,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/37942234"
           },
           {
             "rank": 6,
@@ -8245,7 +9084,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.6,
                 "review_count": 337,
-                "url": "https://place.map.kakao.com/815913780",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/익선동-맛집)."
               },
               {
@@ -8285,7 +9124,8 @@
               "lng": 126.9854,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1630345460"
           },
           {
             "rank": 7,
@@ -8325,7 +9165,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.2,
                 "review_count": 148,
-                "url": "https://place.map.kakao.com/1580329739",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/종로3가-맛집)."
               },
               {
@@ -8366,7 +9206,8 @@
               "lng": 126.9854,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1336373058"
           },
           {
             "rank": 8,
@@ -8406,7 +9247,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.3,
                 "review_count": 124,
-                "url": "https://place.map.kakao.com/2109438998",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/종로3가-맛집)."
               },
               {
@@ -8446,7 +9287,8 @@
               "lng": 126.9854,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/20883284"
           },
           {
             "rank": 9,
@@ -8486,7 +9328,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.2,
                 "review_count": 416,
-                "url": "https://place.map.kakao.com/16734831",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/익선동-맛집)."
               },
               {
@@ -8526,7 +9368,8 @@
               "lng": 126.9854,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/19418573"
           },
           {
             "rank": 10,
@@ -8566,7 +9409,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.8,
                 "review_count": 21,
-                "url": "https://place.map.kakao.com/97573834",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/인사동-맛집)."
               },
               {
@@ -8606,7 +9449,8 @@
               "lng": 126.98466,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/2021060794"
           }
         ]
       },
@@ -8659,7 +9503,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.1,
                 "review_count": 542,
-                "url": "https://place.map.kakao.com/21852953",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/광장시장-육회비빔밥)."
               },
               {
@@ -8702,7 +9546,8 @@
               "lng": 126.99911,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/36428555"
           },
           {
             "rank": 2,
@@ -8742,7 +9587,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.6,
                 "review_count": 42,
-                "url": "https://place.map.kakao.com/1853461317",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/광장시장-육회비빔밥)."
               },
               {
@@ -8781,7 +9626,8 @@
               "lng": 126.99996,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1187628950"
           },
           {
             "rank": 3,
@@ -8821,7 +9667,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.8,
                 "review_count": 25,
-                "url": "https://place.map.kakao.com/1145971637",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/광장시장-육회비빔밥)."
               },
               {
@@ -8860,7 +9706,8 @@
               "lng": 126.9995,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1336648178"
           },
           {
             "rank": 4,
@@ -8900,7 +9747,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.4,
                 "review_count": 54,
-                "url": "https://place.map.kakao.com/298517970",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/광장시장-맛집)."
               },
               {
@@ -8940,7 +9787,8 @@
               "lng": 126.9995,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1244702491"
           },
           {
             "rank": 5,
@@ -8980,7 +9828,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.3,
                 "review_count": 225,
-                "url": "https://place.map.kakao.com/614661957",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/광장시장-맛집)."
               },
               {
@@ -9022,7 +9870,8 @@
               "lng": 126.9995,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1056671478"
           },
           {
             "rank": 6,
@@ -9062,7 +9911,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.0,
                 "review_count": 81,
-                "url": "https://place.map.kakao.com/254948886",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/광장시장-육회비빔밥); the count is reviews analysed, the total isn't shown."
               },
               {
@@ -9102,7 +9951,8 @@
               "lng": 126.99911,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/search/%EB%B6%80%EC%B4%8C%EC%9C%A1%ED%9A%8C%202%ED%98%B8%EC%A0%90%20%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5"
           },
           {
             "rank": 7,
@@ -9142,7 +9992,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 3.4,
                 "review_count": 173,
-                "url": "https://place.map.kakao.com/8572477",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/광장시장-육회비빔밥)."
               },
               {
@@ -9183,7 +10033,8 @@
               "lng": 126.99988,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/19878437"
           },
           {
             "rank": 8,
@@ -9217,7 +10068,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 3.8,
                 "review_count": 86,
-                "url": "https://place.map.kakao.com/27581940",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/광장시장-맛집); the count is reviews analysed, the total isn't shown."
               },
               {
@@ -9257,7 +10108,8 @@
               "lng": 126.9995,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/37936207"
           },
           {
             "rank": 9,
@@ -9303,7 +10155,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 3.0,
                 "review_count": 362,
-                "url": "https://place.map.kakao.com/18755777",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/광장시장-맛집)."
               },
               {
@@ -9344,7 +10196,8 @@
               "lng": 127.00071,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/11619260"
           },
           {
             "rank": 10,
@@ -9421,7 +10274,8 @@
               "lng": 126.9995,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1051582891"
           }
         ]
       },
@@ -9480,7 +10334,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.9,
                 "review_count": 826,
-                "url": "https://place.map.kakao.com/254918904",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/명동-삼겹살)."
               },
               {
@@ -9519,7 +10373,8 @@
               "lng": 126.98396,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1220312094"
           },
           {
             "rank": 2,
@@ -9559,7 +10414,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.9,
                 "review_count": 170,
-                "url": "https://place.map.kakao.com/1377366922",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/명동-삼겹살)."
               },
               {
@@ -9598,7 +10453,8 @@
               "lng": 126.985,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/2007838063"
           },
           {
             "rank": 3,
@@ -9638,7 +10494,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 5.0,
                 "review_count": 31,
-                "url": "https://place.map.kakao.com/1564477958",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/명동-만두)."
               },
               {
@@ -9677,7 +10533,8 @@
               "lng": 126.985,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/2052834883"
           },
           {
             "rank": 4,
@@ -9717,7 +10574,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.9,
                 "review_count": 53,
-                "url": "https://place.map.kakao.com/551910508",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/명동-맛집)."
               },
               {
@@ -9757,7 +10614,8 @@
               "lng": 126.985,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1818576119"
           },
           {
             "rank": 5,
@@ -9797,7 +10655,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.8,
                 "review_count": 235,
-                "url": "https://place.map.kakao.com/11610281",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/명동-맛집)."
               },
               {
@@ -9836,7 +10694,8 @@
               "lng": 126.9847,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/19866576"
           },
           {
             "rank": 6,
@@ -9876,7 +10735,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.8,
                 "review_count": 56,
-                "url": "https://place.map.kakao.com/711503345",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/명동-맛집)."
               },
               {
@@ -9915,7 +10774,8 @@
               "lng": 126.985,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1622520911"
           },
           {
             "rank": 7,
@@ -9955,7 +10815,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.6,
                 "review_count": 92,
-                "url": "https://place.map.kakao.com/17531780",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/명동-삼겹살)."
               },
               {
@@ -9996,7 +10856,8 @@
               "lng": 126.9847,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/21419115"
           },
           {
             "rank": 8,
@@ -10075,7 +10936,8 @@
               "lng": 126.9856,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/11592650"
           },
           {
             "rank": 9,
@@ -10115,7 +10977,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.4,
                 "review_count": 29,
-                "url": "https://place.map.kakao.com/1697089554",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/명동-칼국수)."
               },
               {
@@ -10154,7 +11016,8 @@
               "lng": 126.985,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1230013754"
           },
           {
             "rank": 10,
@@ -10194,7 +11057,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.4,
                 "review_count": 30,
-                "url": "https://place.map.kakao.com/1145481305",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/명동-만두)."
               },
               {
@@ -10232,7 +11095,8 @@
               "lng": 126.985,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/search/%EB%8B%A4%EC%83%A8%20%EC%9C%84%EA%B5%AC%EB%A5%B4%20%ED%95%A0%EB%9E%84%20%EB%A0%88%EC%8A%A4%ED%86%A0%EB%9E%91%20%EB%AA%85%EB%8F%99"
           }
         ]
       },
@@ -10285,7 +11149,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 5.0,
                 "review_count": 342,
-                "url": "https://place.map.kakao.com/1527467135",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/성수-맛집)."
               },
               {
@@ -10324,7 +11188,8 @@
               "lng": 127.05571,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/2044913797"
           },
           {
             "rank": 2,
@@ -10364,7 +11229,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.8,
                 "review_count": 86,
-                "url": "https://place.map.kakao.com/1406601046",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/성수-맛집)."
               },
               {
@@ -10403,7 +11268,8 @@
               "lng": 127.054,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/2086497125"
           },
           {
             "rank": 3,
@@ -10437,7 +11303,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.8,
                 "review_count": 68,
-                "url": "https://place.map.kakao.com/1396611880",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/성수-맛집)."
               },
               {
@@ -10476,7 +11342,8 @@
               "lng": 127.054,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1153321158"
           },
           {
             "rank": 4,
@@ -10516,7 +11383,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.9,
                 "review_count": 55,
-                "url": "https://place.map.kakao.com/1179533535",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/성수-맛집)."
               },
               {
@@ -10555,7 +11422,8 @@
               "lng": 127.054,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/2074156877"
           },
           {
             "rank": 5,
@@ -10583,7 +11451,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.6,
                 "review_count": 105,
-                "url": "https://place.map.kakao.com/111033977",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/성수-라멘)."
               },
               {
@@ -10622,7 +11490,8 @@
               "lng": 127.04384,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/2066487603"
           },
           {
             "rank": 6,
@@ -10650,7 +11519,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.5,
                 "review_count": 89,
-                "url": "https://place.map.kakao.com/832451496",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/성수-라멘)."
               },
               {
@@ -10689,7 +11558,8 @@
               "lng": 127.05363,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/2076343382"
           },
           {
             "rank": 7,
@@ -10729,7 +11599,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.3,
                 "review_count": 123,
-                "url": "https://place.map.kakao.com/1000863075",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/서울숲-맛집)."
               },
               {
@@ -10768,7 +11638,8 @@
               "lng": 127.04521,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/37191425"
           },
           {
             "rank": 8,
@@ -10808,7 +11679,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 3.8,
                 "review_count": 86,
-                "url": "https://place.map.kakao.com/666342751",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/성수-라멘); the count is reviews analysed, the total isn't shown."
               },
               {
@@ -10846,7 +11717,8 @@
               "lng": 127.05764,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1415434463"
           },
           {
             "rank": 9,
@@ -10886,7 +11758,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.9,
                 "review_count": 59,
-                "url": "https://place.map.kakao.com/1378426814",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/성수-맛집)."
               },
               {
@@ -10925,7 +11797,8 @@
               "lng": 127.05049,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1626309603"
           },
           {
             "rank": 10,
@@ -10965,7 +11838,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 3.8,
                 "review_count": 82,
-                "url": "https://place.map.kakao.com/910789052",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/성수-라멘); the count is reviews analysed, the total isn't shown."
               },
               {
@@ -11004,7 +11877,8 @@
               "lng": 127.05597,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1989241430"
           }
         ]
       },
@@ -11057,7 +11931,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.5,
                 "review_count": 122,
-                "url": "https://place.map.kakao.com/889810020",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/망원-맛집)."
               },
               {
@@ -11097,7 +11971,8 @@
               "lng": 126.90605,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1214772199"
           },
           {
             "rank": 2,
@@ -11131,7 +12006,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.6,
                 "review_count": 168,
-                "url": "https://place.map.kakao.com/291532086",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/망원-라멘)."
               },
               {
@@ -11171,7 +12046,8 @@
               "lng": 126.90695,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1016051087"
           },
           {
             "rank": 3,
@@ -11211,7 +12087,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.6,
                 "review_count": 145,
-                "url": "https://place.map.kakao.com/1226001619",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/망원-맛집)."
               },
               {
@@ -11252,7 +12128,8 @@
               "lng": 126.90234,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/search/%ED%82%A4%ED%83%80%EB%AF%B8%20%EC%95%BC%ED%82%A4%EC%86%8C%EB%B0%94%ED%81%B4%EB%9F%BD%20%EB%A7%9D%EC%9B%90%EB%8F%99"
           },
           {
             "rank": 4,
@@ -11292,7 +12169,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.4,
                 "review_count": 297,
-                "url": "https://place.map.kakao.com/275103351",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/망원-맛집)."
               },
               {
@@ -11334,7 +12211,8 @@
               "lng": 126.90605,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1440248977"
           },
           {
             "rank": 5,
@@ -11374,7 +12252,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.3,
                 "review_count": 80,
-                "url": "https://place.map.kakao.com/547879736",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/망원-맛집); the count is reviews analysed, the total isn't shown."
               },
               {
@@ -11414,7 +12292,8 @@
               "lng": 126.90605,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1247263657"
           },
           {
             "rank": 6,
@@ -11492,7 +12371,8 @@
               "lng": 126.90658,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1177971007"
           },
           {
             "rank": 7,
@@ -11532,7 +12412,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.0,
                 "review_count": 81,
-                "url": "https://place.map.kakao.com/15526158",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/망원-맛집); the count is reviews analysed, the total isn't shown."
               },
               {
@@ -11572,7 +12452,8 @@
               "lng": 126.91115,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/31583220"
           },
           {
             "rank": 8,
@@ -11612,7 +12493,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.3,
                 "review_count": 80,
-                "url": "https://place.map.kakao.com/17938931",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/망원-맛집); the count is reviews analysed, the total isn't shown."
               },
               {
@@ -11650,7 +12531,8 @@
               "lng": 126.90523,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/30836615"
           },
           {
             "rank": 9,
@@ -11690,7 +12572,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.5,
                 "review_count": 877,
-                "url": "https://place.map.kakao.com/1226420399",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/망원-맛집)."
               },
               {
@@ -11731,7 +12613,8 @@
               "lng": 126.90605,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1532303105"
           },
           {
             "rank": 10,
@@ -11771,7 +12654,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.6,
                 "review_count": 47,
-                "url": "https://place.map.kakao.com/1674640973",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/망원-라멘)."
               },
               {
@@ -11810,7 +12693,8 @@
               "lng": 126.9072,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1340899330"
           }
         ]
       },
@@ -11863,7 +12747,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 5.0,
                 "review_count": 68,
-                "url": "https://place.map.kakao.com/27437883",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/노량진-맛집)."
               },
               {
@@ -11902,7 +12786,8 @@
               "lng": 126.93774,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/34883118"
           },
           {
             "rank": 2,
@@ -11942,7 +12827,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.8,
                 "review_count": 387,
-                "url": "https://place.map.kakao.com/52853731",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/노량진-맛집)."
               },
               {
@@ -11981,7 +12866,8 @@
               "lng": 126.94557,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1192685856"
           },
           {
             "rank": 3,
@@ -12002,7 +12888,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.5,
                 "review_count": 25,
-                "url": "https://place.map.kakao.com/1460228693",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/노량진-횟집)."
               },
               {
@@ -12041,7 +12927,8 @@
               "lng": 126.93774,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1265900768"
           },
           {
             "rank": 4,
@@ -12062,7 +12949,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.7,
                 "review_count": 23,
-                "url": "https://place.map.kakao.com/27422482",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/노량진-횟집)."
               },
               {
@@ -12100,7 +12987,8 @@
               "lng": 126.93774,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1470000470"
           },
           {
             "rank": 5,
@@ -12134,7 +13022,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.9,
                 "review_count": 43,
-                "url": "https://place.map.kakao.com/57156893",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/노량진-맛집)."
               },
               {
@@ -12173,7 +13061,8 @@
               "lng": 126.94505,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1155695254"
           },
           {
             "rank": 6,
@@ -12213,7 +13102,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.8,
                 "review_count": 25,
-                "url": "https://place.map.kakao.com/137146106",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/노량진-맛집); the count is reviews analysed, the total isn't shown."
               },
               {
@@ -12251,7 +13140,8 @@
               "lng": 126.94524,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1739471650"
           },
           {
             "rank": 7,
@@ -12291,7 +13181,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.1,
                 "review_count": 85,
-                "url": "https://place.map.kakao.com/16090261",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/노량진-횟집); the count is reviews analysed, the total isn't shown."
               },
               {
@@ -12331,7 +13221,8 @@
               "lng": 126.94492,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/18750387"
           },
           {
             "rank": 8,
@@ -12359,7 +13250,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.7,
                 "review_count": 110,
-                "url": "https://place.map.kakao.com/8205505",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/노량진-맛집)."
               },
               {
@@ -12398,7 +13289,8 @@
               "lng": 126.93774,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/13120218"
           },
           {
             "rank": 9,
@@ -12438,7 +13330,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.2,
                 "review_count": 84,
-                "url": "https://place.map.kakao.com/17434293",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/노량진-횟집)."
               },
               {
@@ -12479,7 +13371,8 @@
               "lng": 126.93774,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/21290261"
           },
           {
             "rank": 10,
@@ -12519,7 +13412,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.6,
                 "review_count": 63,
-                "url": "https://place.map.kakao.com/951106460",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/노량진-맛집); the count is reviews analysed, the total isn't shown."
               },
               {
@@ -12559,7 +13452,8 @@
               "lng": 126.94516,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1723239037"
           }
         ]
       },
@@ -12614,7 +13508,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.8,
                 "review_count": 287,
-                "url": "https://place.map.kakao.com/1421297097",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/부산역-맛집)."
               },
               {
@@ -12653,7 +13547,8 @@
               "lng": 129.03763,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1237858993"
           },
           {
             "rank": 2,
@@ -12693,7 +13588,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.7,
                 "review_count": 85,
-                "url": "https://place.map.kakao.com/16347314",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/부산역-국밥)."
               },
               {
@@ -12733,7 +13628,8 @@
               "lng": 129.0422,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/16894106"
           },
           {
             "rank": 3,
@@ -12773,7 +13669,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.2,
                 "review_count": 108,
-                "url": "https://place.map.kakao.com/15376972",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/부산역-국밥)."
               },
               {
@@ -12812,7 +13708,8 @@
               "lng": 129.0422,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/2073486845"
           },
           {
             "rank": 4,
@@ -12852,7 +13749,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.4,
                 "review_count": 111,
-                "url": "https://place.map.kakao.com/1562657803",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/부산역-국밥)."
               },
               {
@@ -12893,7 +13790,8 @@
               "lng": 129.04144,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/2085439422"
           },
           {
             "rank": 5,
@@ -12933,7 +13831,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.6,
                 "review_count": 37,
-                "url": "https://place.map.kakao.com/83284735",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/부산역-맛집)."
               },
               {
@@ -12971,7 +13869,8 @@
               "lng": 129.04155,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1914493461"
           },
           {
             "rank": 6,
@@ -13011,7 +13910,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.1,
                 "review_count": 91,
-                "url": "https://place.map.kakao.com/663545767",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/부산역-맛집); the count is reviews analysed, the total isn't shown."
               },
               {
@@ -13050,7 +13949,8 @@
               "lng": 129.03913,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1103167364"
           },
           {
             "rank": 7,
@@ -13090,7 +13990,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.5,
                 "review_count": 42,
-                "url": "https://place.map.kakao.com/14638683",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/부산역-맛집)."
               },
               {
@@ -13130,7 +14030,8 @@
               "lng": 129.0422,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/32839594"
           },
           {
             "rank": 8,
@@ -13170,7 +14071,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.2,
                 "review_count": 409,
-                "url": "https://place.map.kakao.com/1044347839",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/부산역-밀면)."
               },
               {
@@ -13210,7 +14111,8 @@
               "lng": 129.0422,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1571478135"
           },
           {
             "rank": 9,
@@ -13250,7 +14152,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.2,
                 "review_count": 75,
-                "url": "https://place.map.kakao.com/10957798",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/부산역-밀면)."
               },
               {
@@ -13289,7 +14191,8 @@
               "lng": 129.0422,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/37769300"
           },
           {
             "rank": 10,
@@ -13329,7 +14232,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.4,
                 "review_count": 132,
-                "url": "https://place.map.kakao.com/16581578",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/부산역-밀면)."
               },
               {
@@ -13371,7 +14274,8 @@
               "lng": 129.0422,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/32124956"
           }
         ]
       },
@@ -13426,7 +14330,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.7,
                 "review_count": 104,
-                "url": "https://place.map.kakao.com/14635584",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/남포동-맛집)."
               },
               {
@@ -13465,7 +14369,8 @@
               "lng": 129.0285,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/20570058"
           },
           {
             "rank": 2,
@@ -13544,7 +14449,8 @@
               "lng": 129.0285,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1135887700"
           },
           {
             "rank": 3,
@@ -13584,7 +14490,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.4,
                 "review_count": 52,
-                "url": "https://place.map.kakao.com/1905426791",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/남포동-맛집)."
               },
               {
@@ -13624,7 +14530,8 @@
               "lng": 129.0285,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/832363546"
           },
           {
             "rank": 4,
@@ -13704,7 +14611,8 @@
               "lng": 129.0285,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1902289726"
           },
           {
             "rank": 5,
@@ -13744,7 +14652,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.3,
                 "review_count": 35,
-                "url": "https://place.map.kakao.com/16217163",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/남포동-맛집)."
               },
               {
@@ -13783,7 +14691,8 @@
               "lng": 129.0285,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/13572740"
           },
           {
             "rank": 6,
@@ -13861,7 +14770,8 @@
               "lng": 129.0285,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/37168640"
           },
           {
             "rank": 7,
@@ -13939,7 +14849,8 @@
               "lng": 129.0285,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/11861258"
           },
           {
             "rank": 8,
@@ -13979,7 +14890,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 3.5,
                 "review_count": 162,
-                "url": "https://place.map.kakao.com/7931954",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/남포동-맛집)."
               },
               {
@@ -14018,7 +14929,8 @@
               "lng": 129.0285,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/11576166"
           },
           {
             "rank": 9,
@@ -14095,7 +15007,8 @@
               "lng": 129.0285,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/11842781"
           }
         ]
       },
@@ -14153,7 +15066,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.7,
                 "review_count": 41,
-                "url": "https://place.map.kakao.com/144353981",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/영도-맛집)."
               },
               {
@@ -14192,7 +15105,8 @@
               "lng": 129.06,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1417083046"
           },
           {
             "rank": 2,
@@ -14232,7 +15146,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.6,
                 "review_count": 194,
-                "url": "https://place.map.kakao.com/147026116",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/영도-맛집)."
               },
               {
@@ -14273,7 +15187,8 @@
               "lng": 129.06,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1229640570"
           },
           {
             "rank": 3,
@@ -14313,7 +15228,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.6,
                 "review_count": 64,
-                "url": "https://place.map.kakao.com/15957176",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/영도-카페)."
               },
               {
@@ -14353,7 +15268,8 @@
               "lng": 129.03924,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1357659867"
           },
           {
             "rank": 4,
@@ -14393,7 +15309,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.8,
                 "review_count": 28,
-                "url": "https://place.map.kakao.com/1207025560",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/영도-카페)."
               },
               {
@@ -14432,7 +15348,8 @@
               "lng": 129.06,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1401932856"
           },
           {
             "rank": 5,
@@ -14472,7 +15389,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.5,
                 "review_count": 98,
-                "url": "https://place.map.kakao.com/16720598",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/영도-국밥)."
               },
               {
@@ -14511,7 +15428,8 @@
               "lng": 129.06,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/search/%EA%B8%88%EC%98%81%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5%20%EC%98%81%EB%8F%84"
           },
           {
             "rank": 6,
@@ -14551,7 +15469,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.6,
                 "review_count": 33,
-                "url": "https://place.map.kakao.com/1350687981",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/영도-카페); the count is reviews analysed, the total isn't shown."
               },
               {
@@ -14588,7 +15506,8 @@
               "lng": 129.06,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1949768380"
           },
           {
             "rank": 7,
@@ -14628,7 +15547,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.6,
                 "review_count": 43,
-                "url": "https://place.map.kakao.com/1407732163",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/영도-국밥)."
               },
               {
@@ -14667,7 +15586,8 @@
               "lng": 129.06,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1028669900"
           },
           {
             "rank": 8,
@@ -14707,7 +15627,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.7,
                 "review_count": 42,
-                "url": "https://place.map.kakao.com/2113299379",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/영도-카페)."
               },
               {
@@ -14747,7 +15667,8 @@
               "lng": 129.06,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1164769528"
           },
           {
             "rank": 9,
@@ -14787,7 +15708,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.6,
                 "review_count": 34,
-                "url": "https://place.map.kakao.com/591646503",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/영도-카페); the count is reviews analysed, the total isn't shown."
               },
               {
@@ -14824,7 +15745,8 @@
               "lng": 129.06,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1901954564"
           },
           {
             "rank": 10,
@@ -14864,7 +15786,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.4,
                 "review_count": 114,
-                "url": "https://place.map.kakao.com/1430040607",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/영도-맛집)."
               },
               {
@@ -14905,7 +15827,8 @@
               "lng": 129.06,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/36728099"
           }
         ]
       },
@@ -14958,7 +15881,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.8,
                 "review_count": 253,
-                "url": "https://place.map.kakao.com/631780603",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/해운대-횟집)."
               },
               {
@@ -14997,7 +15920,8 @@
               "lng": 129.15861,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1513455978"
           },
           {
             "rank": 2,
@@ -15037,7 +15961,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.9,
                 "review_count": 42,
-                "url": "https://place.map.kakao.com/738448187",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/해운대-맛집)."
               },
               {
@@ -15076,7 +16000,8 @@
               "lng": 129.15861,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/2029687040"
           },
           {
             "rank": 3,
@@ -15116,7 +16041,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.6,
                 "review_count": 94,
-                "url": "https://place.map.kakao.com/1462070886",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/해운대-횟집)."
               },
               {
@@ -15155,7 +16080,8 @@
               "lng": 129.15861,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1647346020"
           },
           {
             "rank": 4,
@@ -15195,7 +16121,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.6,
                 "review_count": 89,
-                "url": "https://place.map.kakao.com/1752899803",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/해운대-밀면)."
               },
               {
@@ -15234,7 +16160,8 @@
               "lng": 129.15861,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1266588019"
           },
           {
             "rank": 5,
@@ -15313,7 +16240,8 @@
               "lng": 129.15861,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/193024519"
           },
           {
             "rank": 6,
@@ -15391,7 +16319,8 @@
               "lng": 129.16448,
               "precision": "exact",
               "source": "osm-nominatim"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/11672174"
           },
           {
             "rank": 7,
@@ -15469,7 +16398,8 @@
               "lng": 129.15861,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/11672261"
           },
           {
             "rank": 8,
@@ -15509,7 +16439,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 3.8,
                 "review_count": 109,
-                "url": "https://place.map.kakao.com/960421156",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/해운대-밀면)."
               },
               {
@@ -15550,7 +16480,8 @@
               "lng": 129.15861,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1905904383"
           }
         ]
       },
@@ -15603,7 +16534,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.7,
                 "review_count": 1018,
-                "url": "https://place.map.kakao.com/15206679",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/광안리-맛집)."
               },
               {
@@ -15643,7 +16574,8 @@
               "lng": 129.11678,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/20782303"
           },
           {
             "rank": 2,
@@ -15683,7 +16615,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.5,
                 "review_count": 274,
-                "url": "https://place.map.kakao.com/26826100",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/광안리-밀면)."
               },
               {
@@ -15723,7 +16655,8 @@
               "lng": 129.11678,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1962794998"
           },
           {
             "rank": 3,
@@ -15763,7 +16696,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.8,
                 "review_count": 44,
-                "url": "https://place.map.kakao.com/12825208",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/광안리-횟집)."
               },
               {
@@ -15802,7 +16735,8 @@
               "lng": 129.11678,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/19555466"
           },
           {
             "rank": 4,
@@ -15842,7 +16776,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.8,
                 "review_count": 47,
-                "url": "https://place.map.kakao.com/1329793049",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/광안리-국밥)."
               },
               {
@@ -15881,7 +16815,8 @@
               "lng": 129.11678,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/2072117750"
           },
           {
             "rank": 5,
@@ -15902,7 +16837,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.9,
                 "review_count": 32,
-                "url": "https://place.map.kakao.com/278085593",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/광안리-맛집)."
               },
               {
@@ -15939,7 +16874,8 @@
               "lng": 129.11678,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/search/%EB%B0%B0%EB%9F%AC%EB%8B%88%EC%8A%A4%ED%81%B4%EB%9F%BD%20%EA%B4%91%EC%95%88%EB%A6%AC"
           },
           {
             "rank": 6,
@@ -15979,7 +16915,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.8,
                 "review_count": 77,
-                "url": "https://place.map.kakao.com/1905565479",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/광안리-밀면)."
               },
               {
@@ -16018,7 +16954,8 @@
               "lng": 129.11678,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/37568869"
           },
           {
             "rank": 7,
@@ -16058,7 +16995,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.8,
                 "review_count": 39,
-                "url": "https://place.map.kakao.com/1993150668",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/광안리-횟집)."
               },
               {
@@ -16097,7 +17034,8 @@
               "lng": 129.11678,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1814471671"
           },
           {
             "rank": 8,
@@ -16137,7 +17075,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.3,
                 "review_count": 100,
-                "url": "https://place.map.kakao.com/469048359",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/광안리-밀면)."
               },
               {
@@ -16177,7 +17115,8 @@
               "lng": 129.11678,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/37015002"
           },
           {
             "rank": 9,
@@ -16217,7 +17156,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.7,
                 "review_count": 148,
-                "url": "https://place.map.kakao.com/10165719",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/광안리-횟집)."
               },
               {
@@ -16256,7 +17195,8 @@
               "lng": 129.11678,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/entry/place/1468523531"
           },
           {
             "rank": 10,
@@ -16296,7 +17236,7 @@
                 "app": "Kakao Map (카카오맵)",
                 "score": 4.8,
                 "review_count": 21,
-                "url": "https://place.map.kakao.com/1308541898",
+                "url": null,
                 "note": "Kakao figures as reported by 가자고서치 (https://www.gajagoapp.kr/광안리-국밥)."
               },
               {
@@ -16335,7 +17275,8 @@
               "lng": 129.11678,
               "precision": "area",
               "source": "area-centre"
-            }
+            },
+            "naver_url": "https://map.naver.com/p/search/%EC%9D%B4%EA%B0%80%EA%B5%AD%EB%B0%A5%20%EB%B3%B8%EC%A0%90%20%EA%B4%91%EC%95%88%EB%A6%AC"
           }
         ]
       }

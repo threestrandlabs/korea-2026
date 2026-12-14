@@ -119,8 +119,17 @@ async function launchBrowser() {
   check('d4 shows booked KTX 13:18', (await page.locator('.ttime', { hasText: '13:18–15:59' }).count()) === 1);
   check('d4 has Naver buttons on stops', (await page.locator('.navrow-stop .nb-naver').count()) >= 6);
   check('d4 breakfast has 3 backups', (await page.locator('.tli').first().locator('.bk:not(.bk-more)').count()) === 3);
-  const kakao = await page.locator('.nb-kakao').nth(5).getAttribute('href');
-  check('kakao link has coords', /map\.kakao\.com\/link\/to\/.+,35\.\d+,129\.\d+$/.test(kakao), kakao);
+  check('no Kakao links anywhere on d4', (await page.locator('a[href*="kakao"], .nb-kakao').count()) === 0);
+  const naverHrefs = await page.locator('.navrow-stop .nb-naver').evaluateAll((els) => els.map((a) => a.getAttribute('href')));
+  check('d4 Naver stop links use place IDs where known', naverHrefs.filter((h) => /^https:\/\/map\.naver\.com\/p\/entry\/place\/\d+$/.test(h)).length >= 5, naverHrefs.join(' '));
+
+  // Breakfast options block (Day 3 = Tue 15 Dec): 5 spots, Naver place-ID links only.
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d3');
+  await page.waitForSelector('.dayhead');
+  check('d3 has 5 breakfast options', (await page.locator('details.breakfast .bk').count()) === 5);
+  check('d3 breakfast links are Naver place IDs', (await page.locator('details.breakfast .nb-naver[href^="https://map.naver.com/p/entry/place/"]').count()) === 5);
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d4');
+  await page.waitForSelector('.dayhead');
 
   // Taxi card.
   await page.locator('.nb-taxi').nth(5).click();
@@ -1054,7 +1063,7 @@ async function launchBrowser() {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
-  check('sw is v18 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v18-2026-12-13'") && !pre.some((f) => f.includes('must-eat')));
+  check('sw is v19 and does not precache must-eat photos', sw.includes("VERSION = 'kr2026-v19-2026-12-14'") && !pre.some((f) => f.includes('must-eat')));
 
   // 8) Phase 2: Collapsible lazy Leaflet maps + offline SVG fallback across Day timelines, Right-now, and Must-eat.
   const mapCtx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });

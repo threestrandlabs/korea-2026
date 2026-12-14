@@ -167,11 +167,8 @@
       '</figure>';
   }
 
-  function pinKakaoUrl(p) {
-    return 'https://map.kakao.com/link/map/' + encodeURIComponent(p.name_ko || p.name) + ',' + p.lat + ',' + p.lng;
-  }
   function pinNaverUrl(p) {
-    return 'https://map.naver.com/p/search/' + encodeURIComponent(p.name_ko || p.name);
+    return p.naver_url || ('https://map.naver.com/p/search/' + encodeURIComponent(p.name_ko || p.name));
   }
 
   // ---------- navigation (Naver first: it does public transport in Korea) ----------
@@ -184,15 +181,11 @@
     return 'nmap://route/public?dlat=' + nav.lat + '&dlng=' + nav.lng +
       '&dname=' + encodeURIComponent(nav.name_ko) + '&appname=' + APP_NAME;
   }
-  function kakaoUrl(nav) {
-    if (nav.lat == null) return 'https://map.kakao.com/link/search/' + encodeURIComponent(nav.name_ko);
-    var label = String(nav.name_ko).replace(/,/g, ' ');
-    return 'https://map.kakao.com/link/to/' + encodeURIComponent(label) + ',' + nav.lat + ',' + nav.lng;
-  }
-
-  function naverBtn(q, nav, label) {
+  // Place-ID links (https://map.naver.com/p/entry/place/<id>) open the exact place; a text search is only the fallback.
+  function naverBtn(q, nav, label, placeUrl) {
     var app = (nav && nav.lat != null) ? ' data-app="' + esc(naverAppRouteUrl(nav)) + '"' : '';
-    return '<a class="navbtn nb-naver" href="' + esc(naverWebUrl(q)) + '" target="_blank" rel="noopener" data-action="open-naver"' + app + '>' +
+    var href = placeUrl || (nav && nav.naver_url) || naverWebUrl(q);
+    return '<a class="navbtn nb-naver" href="' + esc(href) + '" target="_blank" rel="noopener" data-action="open-naver"' + app + '>' +
       esc(label || '🚇 Naver') + '</a>';
   }
 
@@ -201,9 +194,35 @@
     return '' +
       '<div class="navrow-stop">' +
       naverBtn(nav.name_ko, nav, '🚇 Go (Naver)') +
-      '<a class="navbtn nb-kakao" href="' + esc(kakaoUrl(nav)) + '" target="_blank" rel="noopener">Kakao</a>' +
       '<button type="button" class="navbtn nb-taxi" data-action="open-taxi" data-ko="' + esc(nav.name_ko) + '" data-en="' + esc(nav.name) + '">🚕 Taxi card</button>' +
       '</div>';
+  }
+
+  // Sit-down breakfast options for a day (day.breakfast = { area, intro, spots: [...] }). Naver links open the exact place.
+  function breakfastHtml(day) {
+    var b = day && day.breakfast;
+    if (!b || !b.spots || !b.spots.length) return '';
+    var items = b.spots.map(function (x) {
+      var koHtml = x.name_ko ? ' <span class="pinko">' + esc(x.name_ko) + '</span>' : '';
+      var cost = x.cost_text ? '<span class="bk-note bk-cost">' + esc(x.cost_text) + '</span>' : '';
+      var vs = x.vs_singapore ? '<span class="bk-note bk-vs">vs Singapore: ' + esc(x.vs_singapore) + '</span>' : '';
+      return '' +
+        '<li class="bk">' +
+        '<span class="bk-txt"><b>' + esc(x.name) + '</b>' + koHtml +
+        '<span class="bk-note">🕗 ' + esc(x.hours || '') + (x.where ? ' · ' + esc(x.where) : '') + '</span>' +
+        '<span class="bk-note">' + esc(x.description || '') + '</span>' +
+        cost + vs +
+        (x.caution ? '<span class="bk-note bk-caution">⚠️ ' + esc(x.caution) + '</span>' : '') +
+        '</span>' +
+        naverBtn(x.name_ko || x.name, null, '🚇 Naver', x.naver_url) +
+        '</li>';
+    }).join('');
+    return '' +
+      '<details class="planb backups breakfast" open>' +
+      '<summary>🥐 Breakfast options' + (b.area ? ' · ' + esc(b.area) : '') + ' (' + b.spots.length + ')</summary>' +
+      (b.intro ? '<p class="note">' + esc(b.intro) + '</p>' : '') +
+      '<ul class="bklist">' + items + '</ul>' +
+      '</details>';
   }
 
   var FOOD_PIN_KEYS = { tongin: 1, gwangjang: 1, mangwon: 1, noryangjin: 1, jagalchi: 1, biff: 1, gukje: 1 };
@@ -217,7 +236,7 @@
       return '' +
         '<li class="bk">' +
         '<span class="bk-txt">' + nameHtml + '<span class="bk-note">' + esc(x.note || '') + '</span></span>' +
-        naverBtn(x.query, null, '🚇 Naver') +
+        naverBtn(x.query, null, '🚇 Naver', x.naver_url) +
         '</li>';
     }).join('');
     var nearby = s.nearby_query ?
@@ -282,7 +301,6 @@
         '<span class="pinnames">' + namesHtml + '</span>' +
         '<span class="pindays">' + dayChips + onMap + '</span>' +
         '<span class="pinlinks">' +
-        '<a class="pinlink" href="' + esc(pinKakaoUrl(p)) + '" target="_blank" rel="noopener">Kakao</a>' +
         '<a class="pinlink" href="' + esc(pinNaverUrl(p)) + '" target="_blank" rel="noopener">Naver</a>' +
         '<a class="pinlink" href="https://www.google.com/maps/search/?api=1&query=' + p.lat + ',' + p.lng + '" target="_blank" rel="noopener">Google</a>' +
         '</span>' +
@@ -1851,7 +1869,6 @@
     if (!stop || !stop.nav || !stop.nav.name_ko) return '';
     return '<div class="rn-stop-links">' +
       naverBtn(stop.nav.name_ko, stop.nav, 'Naver') +
-      '<a class="navbtn nb-kakao" href="' + esc(kakaoUrl(stop.nav)) + '" target="_blank" rel="noopener">Kakao</a>' +
       '</div>';
   }
 
@@ -1989,23 +2006,20 @@
           '<div class="rn-pick-meta"><span>' + esc(price) + '</span> · <span>' + esc(rating) + '</span></div>' +
           '</div>' +
           '<div class="rn-pick-links">' +
-          naverBtn(q, null, 'Naver') +
-          '<a class="navbtn nb-kakao" href="' + esc(kakaoUrl({ name_ko: q })) + '" target="_blank" rel="noopener">Kakao</a>' +
+          naverBtn(q, null, 'Naver', e.naver_url) +
           '</div>' +
           rnMapHtml +
           '</li>';
       }).join('') : '<li class="rn-empty">No ' + esc(cats.find(function (c) { return c.id === rnState.cat; }).label) + ' picks in ' + esc(meta.short) + ' — try All.</li>';
 
       // Convenience store shortcut (Addition B)
-      var convNaver, convKakao, convApp = '';
+      var convNaver, convApp = '';
       if (rnState.gpsKorea) {
         var g = rnState.gpsKorea;
         convNaver = 'https://map.naver.com/p/search/' + encodeURIComponent('편의점') + '?c=15.00,' + g.lng.toFixed(5) + ',' + g.lat.toFixed(5) + ',0,dh';
         convApp = ' data-app="' + esc('nmap://search?query=' + encodeURIComponent('편의점') + '&lat=' + g.lat + '&lng=' + g.lng + '&appname=' + APP_NAME) + '"';
-        convKakao = kakaoUrl({ name_ko: '편의점 ' + meta.ko });
       } else {
         convNaver = naverWebUrl('편의점 ' + meta.ko);
-        convKakao = kakaoUrl({ name_ko: '편의점 ' + meta.ko });
       }
 
       eatCard = '' +
@@ -2025,7 +2039,6 @@
         '<span class="rn-conv-label">🏪 Nearest convenience store <small>(CU · GS25 · 7-Eleven)</small></span>' +
         '<div class="rn-conv-links">' +
         '<a class="navbtn nb-naver" href="' + esc(convNaver) + '" target="_blank" rel="noopener" data-action="open-naver"' + convApp + '>Naver</a>' +
-        '<a class="navbtn nb-kakao" href="' + esc(convKakao) + '" target="_blank" rel="noopener">Kakao</a>' +
         '</div>' +
         '</div>' +
         '<div class="rn-card-foot">' +
@@ -2131,7 +2144,6 @@
   function renderDirection(dir) {
     var steps = (dir.steps || []).map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('');
     var links = '';
-    if (dir.kakao_url) links += '<a class="btn" href="' + esc(dir.kakao_url) + '" target="_blank" rel="noopener">🗺️ KakaoMap</a>';
     if (dir.naver_url) links += '<a class="btn" href="' + esc(dir.naver_url) + '" target="_blank" rel="noopener">🗺️ Naver Map</a>';
     return '' +
       '<div class="tcard">' +
@@ -2258,6 +2270,7 @@
       (day.planning_summary ? '<section class="card sec"><h3>Planning notes</h3><p>' + esc(day.planning_summary) + '</p></section>' : '') +
       '<section class="card tlcard">' +
       '<h3>Timeline</h3>' +
+      breakfastHtml(day) +
       '<div>' + stopsHtml + '</div>' +
       renderNightViewAlternatives(day.night_view_alternatives) +
       '</section>' +
