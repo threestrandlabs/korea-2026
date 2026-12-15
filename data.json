@@ -17851,7 +17851,7 @@
         "id": "d3",
         "date": "2026-12-15",
         "rain_risk": "low",
-        "summary": "Dry-ish (Seoul 16%, 3–7°C). Wet version: same route as the main plan, all by subway — Seochon breakfast cafés, a shorter Changdeokgung (or indoor Insadong/Ssamziegil if pouring), Insadong crafts, One More Bag, lunch in Seochon, the indoor mall either/or (Dongdaemun or Yongsan), a quick covered look at DDP (Option A), dinner in Ikseon-dong, then a short stroll or café.",
+        "summary": "Seoul, Tue 15 Dec: 12% rain, 3.4–6.9°C (Open-Meteo forecast, checked 15 Dec 2026). Wet version: same route as the main plan, all by subway — Seochon breakfast cafés, a shorter Changdeokgung (or indoor Insadong/Ssamziegil if pouring), Insadong crafts, One More Bag, lunch in Seochon, the indoor mall either/or (Dongdaemun or Yongsan), a quick covered look at DDP (Option A), dinner in Ikseon-dong, then a short stroll or café.",
         "note": "Tuesday: Gyeongbokgung is closed. Breakfast at the Seochon cafés in the Breakfast options list (all indoor). Bring an umbrella. Bukchon skipped.",
         "stops": [
           {
@@ -18241,7 +18241,7 @@
             ]
           },
           {
-            "time": "18:25–18:40",
+            "time": "18:25–18:50",
             "emoji": "✨",
             "place": "DDP night lights — quick look from under cover (Option A only)",
             "type": "activity",

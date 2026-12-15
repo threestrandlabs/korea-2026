@@ -172,6 +172,11 @@ async function launchBrowser() {
   check('d3/wet has mall pick one heading', (await page.locator('#day-panel-wet .tli h4', { hasText: 'pick one' }).count()) === 1);
   check('d3/wet has breakfast options block (5 options)', (await page.locator('#day-panel-wet details.breakfast').count()) === 1 && (await page.locator('#day-panel-wet details.breakfast .bk').count()) === 5);
   check('d3/wet has no Bugak text in wet panel', !/Bugak/i.test(d3WetTxt));
+  check('d3/wet DDP stop time is 18:25–18:50',
+    (await page.locator('#day-panel-wet .tli', { hasText: 'DDP night lights' }).locator('.ttime').textContent()) === '18:25–18:50');
+  const d3WetSummary = await page.locator('#day-panel-wet .wetcard > p').textContent();
+  check('d3/wet summary mentions Open-Meteo and not Dry-ish',
+    d3WetSummary.includes('Open-Meteo') && !d3WetSummary.includes('Dry-ish'), d3WetSummary);
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d7');
   await page.waitForSelector('.dayhead');
   check('d7 Namsan is optional', (await page.locator('.tli.optional h4', { hasText: 'Namsan' }).count()) === 1);
@@ -1077,8 +1082,8 @@ async function launchBrowser() {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
-  check('sw is v22, precaches app.js/styles.css, and does not precache must-eat photos',
-    sw.includes("VERSION = 'kr2026-v22-2026-12-15'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
+  check('sw is v23, precaches app.js/styles.css, and does not precache must-eat photos',
+    sw.includes("VERSION = 'kr2026-v23-2026-12-15'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
 
   // 8) Phase 2: Collapsible lazy Leaflet maps + offline SVG fallback across Day timelines, Right-now, and Must-eat.
   const mapCtx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });
