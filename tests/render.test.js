@@ -204,6 +204,65 @@ async function launchBrowser() {
   check('d9 has no Wangbijib stop', (await page.locator('.tli h4', { hasText: 'Wangbijib' }).count()) === 0);
   check('d9 has the Chiikawa Shop, no Clinic', (await page.locator('.tli h4', { hasText: 'Chiikawa Shop' }).count()) === 1 && (await page.locator('.tli h4', { hasText: 'Clinic' }).count()) === 0);
 
+  // v24: Busan (d4, d5) & Day 7 (d7) food updates — dry + wet + naver links + no kakao.
+  for (const modePath of ['#d4', '#d4/wet']) {
+    await page.goto(ORIGIN + '/?now=2026-12-30T10:00' + modePath);
+    await page.waitForSelector('.dayhead');
+    const d4Txt = await page.locator('#app').textContent();
+    const d4Grazie = page.locator('.tli', { hasText: 'Grazie' });
+    check(modePath + ' dinner shows Grazie and Red Lighthouse alt, no gukbap dinner',
+      (await d4Grazie.count()) === 1 &&
+      /Red Lighthouse/.test(await d4Grazie.textContent()) &&
+      !/gukbap dinner/i.test(d4Txt) &&
+      (await page.locator('a[href="https://map.naver.com/p/entry/place/1029372849"]').count()) >= 1 &&
+      (await page.locator('a[href="https://map.naver.com/p/entry/place/1388135664"]').count()) >= 1 &&
+      (await page.locator('a[href*="kakao"], .nb-kakao').count()) === 0);
+  }
+  for (const modePath of ['#d5', '#d5/wet']) {
+    await page.goto(ORIGIN + '/?now=2026-12-30T10:00' + modePath);
+    await page.waitForSelector('.dayhead');
+    const d5Lunch = page.locator('.tli', { hasText: 'Mokjangwon' });
+    const d5Jagalchi = page.locator('.tli', { hasText: 'Jagalchi Market' });
+    const d5Dinner = page.locator('.tli', { hasText: 'Halmae Gaya Milmyeon' });
+    const d5Txt = await page.locator('#app').textContent();
+    check(modePath + ' lunch shows Mokjangwon + Bul Jjamppong',
+      (await d5Lunch.count()) === 1 &&
+      /Dongsam-dong Bul Jjamppong/.test(await d5Lunch.textContent()) &&
+      (await page.locator('a[href="https://map.naver.com/p/entry/place/37468157"]').count()) >= 1 &&
+      (await page.locator('a[href="https://map.naver.com/p/entry/place/32015597"]').count()) >= 1);
+    check(modePath + ' has Jagalchi stop with Yeongdodari Hoe',
+      (await d5Jagalchi.count()) === 1 &&
+      /Yeongdodari Hoe/.test(await d5Jagalchi.textContent()) &&
+      (await page.locator('a[href="https://map.naver.com/p/entry/place/11535750"]').count()) >= 1 &&
+      (await page.locator('a[href="https://map.naver.com/p/entry/place/1902289726"]').count()) >= 1);
+    check(modePath + ' dinner main is Halmae Gaya Milmyeon, no Kkosyone, no Kakao',
+      (await d5Dinner.count()) === 1 &&
+      (await page.locator('a[href="https://map.naver.com/p/entry/place/11842781"]').count()) >= 1 &&
+      !/kkosyone/i.test(d5Txt) &&
+      (await page.locator('a[href*="kakao"], .nb-kakao').count()) === 0);
+  }
+  for (const modePath of ['#d7', '#d7/wet']) {
+    await page.goto(ORIGIN + '/?now=2026-12-30T10:00' + modePath);
+    await page.waitForSelector('.dayhead');
+    const d7Txt = await page.locator('#app').textContent();
+    const d7Coch = page.locator('.tli', { hasText: 'Cochonnet' });
+    check(modePath + ' has Cochonnet with ₩18,000–25,000, Naver link, no Kkosyone, no Kakao',
+      (await d7Coch.count()) === 1 &&
+      /₩18,000–25,000/.test(await d7Coch.textContent()) &&
+      (await page.locator('a[href="https://map.naver.com/p/entry/place/1156723114"]').count()) >= 1 &&
+      !/kkosyone/i.test(d7Txt) &&
+      (await page.locator('a[href*="kakao"], .nb-kakao').count()) === 0);
+  }
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#overview/food');
+  await page.waitForSelector('#ov-panel-food');
+  const foodNaverIds = ['1029372849', '1388135664', '37468157', '32015597', '11535750', '1902289726', '11842781', '1156723114'];
+  const allPlacesHasNew = await page.evaluate((ids) => {
+    return ids.every((id) => !!document.querySelector('a[href="https://map.naver.com/p/entry/place/' + id + '"]')) &&
+      !/kkosyone/i.test(document.getElementById('app').textContent) &&
+      document.querySelectorAll('a[href*="kakao"], .nb-kakao').length === 0;
+  }, foodNaverIds);
+  check('overview All places has all v24 Busan/Yeongdo Naver links, no Kkosyone, no Kakao', allPlacesHasNew);
+
   // Must-eat by area: structure, default-open group, chips, lazy photos, popovers (touch + desktop).
   const DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'data.json'), 'utf8'));
   const ME = DATA.must_eat, FIRST = ME.areas[0].slug;
@@ -623,7 +682,7 @@ async function launchBrowser() {
     const days = document.querySelectorAll('.cl-day').length;
     const wetMarkers = document.querySelectorAll('.cl-kind-wet').length;
     const visitedTiles = document.querySelectorAll('.cl-tile.is-visited').length;
-    return /^2 \/ \d+/.test(overall) && cities === 2 && days === 10 && wetMarkers === 21 && visitedTiles === 2 &&
+    return /^2 \/ \d+/.test(overall) && cities === 2 && days === 10 && wetMarkers === 20 && visitedTiles === 2 &&
       document.querySelector('.cl-tile[data-visit-id="d4-normal-0"]').classList.contains('is-visited') &&
       document.querySelector('.cl-tile[data-visit-id="d4-wet-4"]').classList.contains('is-visited');
   }));
@@ -640,7 +699,7 @@ async function launchBrowser() {
     (await page.locator('.cl-tile').count()) === 2 && (await page.locator('.cl-tile.is-visited').count()) === 2);
   await page.locator('.cl-filter[data-cl-filter="unvisited"]').click();
   check('To revisit filter hides visited tiles',
-    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 102);
+    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 103);
   await page.locator('.cl-filter[data-cl-filter="all"]').click();
   check('Checklist contains a MAPLE AGIT tile',
     (await page.locator('.cl-day[data-day-id="d8"] .cl-tile', { hasText: 'MAPLE AGIT' }).count()) === 1);
@@ -901,7 +960,7 @@ async function launchBrowser() {
   const restCases = [
     ['d1', 'Ginseng chicken soup', 'seochon-9-tosokchonsamgyetang.jpg'],
     ['d2', 'Lunch in Seochon', 'seochon-2-ongsimi-gyeongbokgungjeom.jpg'],
-    ['d5', 'Dinner near Nampo', 'nampo-jagalchi-8-18beonwandangjip.jpg'],
+    ['d5', 'Dinner near Nampo', 'nampo-jagalchi-9-halmaegayamilmyeon.jpg'],
     ['d6', 'Lunch near Haeundae', 'haeundae-6-geumsubokguk-haeundaebonjeom.jpg'],
     ['d6', 'Dinner in Gwangalli', 'gwangalli-3-ojingeoranghaemurirang.jpg'],
     ['d7', 'Dinner in Myeongdong', 'myeongdong-8-myeongdonggyoja-bonjeom.jpg'],
@@ -943,7 +1002,7 @@ async function launchBrowser() {
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#overview/food');
   await page.waitForSelector('.pinlist');
   const pinCount = await page.locator('.pinlist .me-name').count();
-  check('All places wires food pins and skips non-food pins', pinCount === 7, pinCount);
+  check('All places wires food pins and skips non-food pins', pinCount === 9, pinCount);
   const pinBtn = page.locator('.pinlist .me-name').first();
   const pinPopId = await pinBtn.getAttribute('aria-controls');
   await pinBtn.tap();
@@ -1082,8 +1141,8 @@ async function launchBrowser() {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
-  check('sw is v23, precaches app.js/styles.css, and does not precache must-eat photos',
-    sw.includes("VERSION = 'kr2026-v23-2026-12-15'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
+  check('sw is v24, precaches app.js/styles.css, and does not precache must-eat photos',
+    sw.includes("VERSION = 'kr2026-v24-2026-12-15'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
 
   // 8) Phase 2: Collapsible lazy Leaflet maps + offline SVG fallback across Day timelines, Right-now, and Must-eat.
   const mapCtx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });
@@ -1207,12 +1266,12 @@ async function launchBrowser() {
     (await mp.locator('#day-panel-wet .fmap-toggle').count()) === 1 &&
     (await mp.locator('#day-panel-wet .fmap-toggle').first().getAttribute('aria-expanded')) === 'false');
 
-  await mp.goto(ORIGIN + '/?now=2026-12-30T10:00#d4');
+  await mp.goto(ORIGIN + '/?now=2026-12-30T10:00#d3');
   await mp.waitForSelector('.dayhead');
-  const d4DinnerBtn = mp.locator('.tli', { hasText: 'Busan pork gukbap' }).locator('.fmap-toggle');
-  await d4DinnerBtn.click();
+  const d3AreaBtn = mp.locator('.tli', { hasText: 'Breakfast in Seochon' }).locator('.fmap-toggle');
+  await d3AreaBtn.click();
   await mp.waitForSelector('.leaflet-container');
-  const d4AreaOnly = await mp.evaluate(() => {
+  const d3AreaOnly = await mp.evaluate(() => {
     const ro = document.querySelector('.tli .fmap-readout');
     return {
       areaPins: document.querySelectorAll('.fmap-pin-area').length,
@@ -1220,10 +1279,38 @@ async function launchBrowser() {
       roText: ro ? ro.textContent : ''
     };
   });
-  check('d4 area-only stop draws one area-centre marker and stay-area centre readout',
-    d4AreaOnly.areaPins === 1 && d4AreaOnly.exactPins === 0 &&
-    /at the stay-area centre \(area centre\)/.test(d4AreaOnly.roText),
-    JSON.stringify(d4AreaOnly));
+  check('d3 area-only stop draws one area-centre marker and stay-area centre readout',
+    d3AreaOnly.areaPins === 1 && d3AreaOnly.exactPins === 0 &&
+    /at the stay-area centre \(area centre\)/.test(d3AreaOnly.roText),
+    JSON.stringify(d3AreaOnly));
+
+  await mp.goto(ORIGIN + '/?now=2026-12-30T10:00#d4');
+  await mp.waitForSelector('.dayhead');
+  const d4DinnerBtn = mp.locator('.tli', { hasText: 'Grazie' }).locator('.fmap-toggle');
+  await d4DinnerBtn.click();
+  await mp.waitForSelector('.leaflet-container');
+  const d4GrazieMap = await mp.evaluate(() => {
+    const ro = document.querySelector('.tli .fmap-readout');
+    return {
+      primaryPins: document.querySelectorAll('.fmap-pin-primary').length,
+      backupPins: document.querySelectorAll('.fmap-pin-backup').length,
+      roText: ro ? ro.textContent : ''
+    };
+  });
+  check('d4 Grazie dinner map shows exact primary and backup pins with Yeongdo readout',
+    d4GrazieMap.primaryPins === 1 && d4GrazieMap.backupPins === 1 &&
+    /Yeongdo stay area/.test(d4GrazieMap.roText),
+    JSON.stringify(d4GrazieMap));
+
+  for (const modePath of ['#d7', '#d7/wet']) {
+    await mp.goto(ORIGIN + '/?now=2026-12-30T10:00' + modePath);
+    await mp.waitForSelector('.dayhead');
+    await mp.locator('.tli', { hasText: 'Cochonnet' }).locator('.fmap-toggle').click();
+    await mp.waitForSelector('.leaflet-container');
+    const cochRo = await mp.locator('.tli', { hasText: 'Cochonnet' }).locator('.fmap-readout').textContent();
+    check(modePath + ' Cochonnet mini-map uses Yeongdo stay area, not Myeongdong',
+      /Yeongdo stay area/.test(cochRo) && !/Myeongdong/.test(cochRo), cochRo);
+  }
 
   await mp.goto(ORIGIN + '/?now=2026-12-30T10:00#d8');
   await mp.waitForSelector('.planbtl');

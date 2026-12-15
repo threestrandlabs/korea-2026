@@ -2195,8 +2195,10 @@
     var restHtml = s.restaurant ?
       ('<span class="restaurant">' + (restPhoto ? '<span aria-hidden="true">🍽️</span>' + mePopoverHtml(prefix + '-rest', s.restaurant, null, restPhoto) : '🍽️ ' + esc(s.restaurant)) + '</span>') : '';
     var dayMatch = /^d(\d+)-/.exec(prefix);
-    var stopMapHtml = (s.type === 'meal' && s.geo && s.geo.length && dayMatch)
-      ? foodMapHtml('stop-' + prefix, selectStopGeoPins(s.geo), stayRefForDay(+dayMatch[1]))
+    var stopPins = (s.type === 'meal' && s.geo && s.geo.length && dayMatch) ? selectStopGeoPins(s.geo) : [];
+    var busanPin = stopPins.find(function (p) { return p.lat < 36; });
+    var stopMapHtml = stopPins.length
+      ? foodMapHtml('stop-' + prefix, stopPins, busanPin ? stayRefForCoords(busanPin.lat, busanPin.lng) : stayRefForDay(+dayMatch[1]))
       : '';
     var cardId = prefix ? 'stop-' + prefix : '';
     return '' +

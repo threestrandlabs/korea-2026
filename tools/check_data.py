@@ -44,7 +44,8 @@ def haversine_km(lat1, lng1, lat2, lng2):
 
 
 def city_refs_for(day_id, stop):
-    if day_id in ('d5', 'd6') or (day_id == 'd4' and 'tosokchon' not in (stop.get('place') or '').lower()):
+    pl = (stop.get('place') or '').lower()
+    if day_id in ('d5', 'd6') or (day_id == 'd4' and 'tosokchon' not in pl) or (day_id == 'd7' and 'cochonnet' in pl):
         slugs = BUSAN_SLUGS
     else:
         slugs = SEOUL_SLUGS
@@ -71,7 +72,7 @@ def check_meal_geo(where, s, day_id):
             continue
         if g.get('precision') not in ('exact', 'area'):
             err(gw + ': invalid precision %r' % (g.get('precision'),))
-        if g.get('source') not in ('osm-nominatim', 'osm-overpass', 'area-centre'):
+        if g.get('source') not in ('osm-nominatim', 'osm-overpass', 'area-centre', 'naver-place'):
             err(gw + ': invalid source %r' % (g.get('source'),))
         if g.get('role') not in ('primary', 'backup'):
             err(gw + ': invalid role %r' % (g.get('role'),))
@@ -223,7 +224,7 @@ else:
                         err('%s: exact geo (%.5f, %.5f) is %.2f km from %s (> 6 km)' % (where, lat, lng, dist, a['slug']))
                 if g.get('precision') not in ('exact', 'area'):
                     err(where + ': geo invalid precision %r' % (g.get('precision'),))
-                if g.get('source') not in ('osm-nominatim', 'osm-overpass', 'area-centre'):
+                if g.get('source') not in ('osm-nominatim', 'osm-overpass', 'area-centre', 'naver-place'):
                     err(where + ': geo invalid source %r' % (g.get('source'),))
     if total != 117:
         err('must_eat: %d entries, expected 117' % total)

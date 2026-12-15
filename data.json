@@ -537,10 +537,9 @@
             "key": "jagalchi",
             "name": "Jagalchi Market",
             "name_ko": "자갈치시장",
-            "lat": 35.09574,
-            "lng": 129.02512,
+            "lat": 35.0967247,
+            "lng": 129.0311102,
             "days": [
-              "Day 4",
               "Day 5"
             ],
             "on_map": "city",
@@ -700,6 +699,97 @@
             ],
             "on_map": "city",
             "naver_url": "https://map.naver.com/p/entry/place/1752195027"
+          },
+          {
+            "key": "grazie",
+            "name": "Grazie",
+            "name_ko": "그라치에",
+            "lat": 35.0890418,
+            "lng": 129.0615848,
+            "days": [
+              "Day 4"
+            ],
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/1029372849",
+            "no": 19
+          },
+          {
+            "key": "red_lighthouse",
+            "name": "Red Lighthouse",
+            "name_ko": "빨간등대 영도본점",
+            "lat": 35.0849532,
+            "lng": 129.0357317,
+            "days": [
+              "Day 4"
+            ],
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/1388135664",
+            "no": 20
+          },
+          {
+            "key": "mokjangwon",
+            "name": "Mokjangwon",
+            "name_ko": "목장원",
+            "lat": 35.0716472,
+            "lng": 129.0573867,
+            "days": [
+              "Day 5"
+            ],
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/37468157",
+            "no": 21
+          },
+          {
+            "key": "bul_jjamppong",
+            "name": "Dongsam-dong Bul Jjamppong",
+            "name_ko": "동삼동불짬뽕",
+            "lat": 35.0778406,
+            "lng": 129.0680506,
+            "days": [
+              "Day 5"
+            ],
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/32015597",
+            "no": 22
+          },
+          {
+            "key": "yeongdodari_hoe",
+            "name": "Yeongdodari Hoe",
+            "name_ko": "영도다리횟집",
+            "lat": 35.0972445,
+            "lng": 129.0330592,
+            "days": [
+              "Day 5"
+            ],
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/1902289726",
+            "no": 23
+          },
+          {
+            "key": "halmae_gaya_milmyeon",
+            "name": "Halmae Gaya Milmyeon",
+            "name_ko": "할매가야밀면",
+            "lat": 35.0989556,
+            "lng": 129.0312399,
+            "days": [
+              "Day 5"
+            ],
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/11842781",
+            "no": 24
+          },
+          {
+            "key": "cochonnet",
+            "name": "Cochonnet",
+            "name_ko": "꼬쇼네",
+            "lat": 35.0902854,
+            "lng": 129.0578986,
+            "days": [
+              "Day 7"
+            ],
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/entry/place/1156723114",
+            "no": 25
           }
         ]
       }
@@ -2735,7 +2825,7 @@
       "walking": "About 3–5 km walking (estimate)",
       "rides": "1 KTX + taxi or bus to Yeongdo + local taxis",
       "note": "Travel day. Rail-bike / Everland day-trips from the old plan move to an optional last-leg Plan B (see Day 8).",
-      "planning_summary": "Late breakfast near the hanok (10:00) → pack, check out 11:30 → taxi to Seoul Station → booked KTX 13:18 → Busan 15:59 → Kakao T (or bus 88/101) to Yeongdo Cheonghak-dong (self check-in) → Huinnyeoul at twilight → pork gukbap dinner.",
+      "planning_summary": "Late breakfast near the hanok (10:00) → pack, check out 11:30 → taxi to Seoul Station → booked KTX 13:18 → Busan 15:59 → Kakao T (or bus 88/101) to Yeongdo Cheonghak-dong (self check-in) → Huinnyeoul at twilight → Grazie gnocchi dinner on Yeongdo.",
       "hero_photo": {
         "key": "jagalchi"
       },
@@ -2964,75 +3054,56 @@
         },
         {
           "time": "18:30–20:00",
-          "emoji": "🍲",
-          "place": "Busan pork gukbap dinner",
+          "emoji": "🍝",
+          "place": "Dinner: Grazie (그라치에)",
           "type": "meal",
-          "description": "Busan's signature dwaeji gukbap (pork and rice soup): warm, cheap and easy after a travel day. Eat near Nampo, or on Yeongdo if you are tired.",
-          "restaurant": "Pork gukbap near Nampo or Yeongdo (see backups)",
-          "cost_text": "Gukbap about ₩9,000–12,000 (S$8.87–11.82) pp estimate",
+          "restaurant": "Grazie (그라치에) · Alt: Red Lighthouse (빨간등대 영도본점)",
+          "cost_text": "About ₩20,000–30,000 (S$19.70–29.56) each with a drink · Alt sashimi course ₩50,000–55,000 (S$49.26–54.19) each",
           "cost_krw": {
-            "min": 9000,
-            "max": 12000
+            "min": 20000,
+            "max": 30000
           },
-          "vs_singapore": null,
+          "vs_singapore": "same or a bit cheaper than a mid-range Italian in Singapore (about S$22–30)",
           "booking_status": "No booking needed",
-          "booking_note": "No booking. Many gukbap places are open late.",
-          "photos": [
-            {
-              "key": "gukbap_b"
-            }
-          ],
+          "booking_note": "Grazie: open 11:30–21:30, break 15:00–17:00, last order 20:30. Alt Red Lighthouse: sashimi course min 2 people, dinner last order 19:40 (go by ~18:30), booking recommended.",
+          "photos": [],
           "nav": {
-            "name": "Nampo Station",
-            "name_ko": "남포역",
-            "lat": 35.09777,
-            "lng": 129.03453,
-            "naver_url": "https://map.naver.com/p/entry/place/13479785"
+            "name": "Grazie",
+            "name_ko": "그라치에",
+            "lat": 35.0890418,
+            "lng": 129.0615848,
+            "naver_url": "https://map.naver.com/p/entry/place/1029372849"
           },
           "backups": [
             {
-              "name": "Halmae Gaya Milmyeon",
-              "query": "할매가야밀면",
-              "note": "Busan cold wheat noodles, Nampo; about 10:30–21:30.",
-              "naver_url": "https://map.naver.com/p/entry/place/11842781"
-            },
-            {
-              "name": "Pork gukbap on Yeongdo",
-              "query": "영도 돼지국밥",
-              "note": "Closer to home if you are tired.",
-              "naver_url": "https://map.naver.com/p/search/%EC%98%81%EB%8F%84%20%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5"
+              "name": "Red Lighthouse (빨간등대 영도본점)",
+              "query": "빨간등대 영도본점",
+              "note": "Sashimi course ₩50,000–55,000 (S$49.26–54.19) each, min 2 people. Dinner last order 19:40, so go by ~18:30; booking recommended. vs Singapore: about the same as a mid-range sashimi set (about S$50–80).",
+              "naver_url": "https://map.naver.com/p/entry/place/1388135664"
             }
           ],
-          "nearby_query": "남포동 돼지국밥",
+          "nearby_query": "영도 청학동 맛집",
           "geo": [
             {
-              "name": "Pork gukbap near Nampo or Yeongdo (see backups)",
-              "name_ko": "남포역",
-              "lat": 35.083,
-              "lng": 129.06,
-              "precision": "area",
-              "source": "area-centre",
+              "name": "Grazie (그라치에)",
+              "name_ko": "그라치에",
+              "lat": 35.0890418,
+              "lng": 129.0615848,
+              "precision": "exact",
+              "source": "naver-place",
               "role": "primary"
             },
             {
-              "name": "Halmae Gaya Milmyeon",
-              "name_ko": "할매가야밀면",
-              "lat": 35.098,
-              "lng": 129.0285,
-              "precision": "area",
-              "source": "area-centre",
-              "role": "backup"
-            },
-            {
-              "name": "Pork gukbap on Yeongdo",
-              "name_ko": "영도 돼지국밥",
-              "lat": 35.083,
-              "lng": 129.06,
-              "precision": "area",
-              "source": "area-centre",
+              "name": "Red Lighthouse (빨간등대 영도본점)",
+              "name_ko": "빨간등대 영도본점",
+              "lat": 35.0849532,
+              "lng": 129.0357317,
+              "precision": "exact",
+              "source": "naver-place",
               "role": "backup"
             }
-          ]
+          ],
+          "description": "Small Italian place in Cheonghak-dong, known for gnocchi, near your Yeongdo stay and Huinnyeoul. Open 11:30–21:30 (break 15:00–17:00, last order 20:30). Alt: Red Lighthouse (빨간등대 영도본점) for a sashimi course (₩50,000–55,000 each, min 2 people; dinner last order 19:40, so go by about 18:30; booking recommended)."
         }
       ],
       "map_pins": [
@@ -3083,12 +3154,21 @@
         },
         {
           "order": 6,
-          "key": "jagalchi",
-          "name": "Jagalchi Market",
-          "name_ko": "자갈치시장",
-          "lat": 35.09574,
-          "lng": 129.02512,
-          "naver_url": "https://map.naver.com/p/entry/place/11535750"
+          "key": "grazie",
+          "name": "Grazie",
+          "name_ko": "그라치에",
+          "lat": 35.0890418,
+          "lng": 129.0615848,
+          "naver_url": "https://map.naver.com/p/entry/place/1029372849"
+        },
+        {
+          "order": 7,
+          "key": "red_lighthouse",
+          "name": "Red Lighthouse",
+          "name_ko": "빨간등대 영도본점",
+          "lat": 35.0849532,
+          "lng": 129.0357317,
+          "naver_url": "https://map.naver.com/p/entry/place/1388135664"
         }
       ],
       "directions": [
@@ -3176,19 +3256,18 @@
           "label": "E",
           "from": "Huinnyeoul / Yeongdo",
           "from_ko": "흰여울·영도",
-          "to": "Nampo (gukbap dinner, optional)",
-          "to_ko": "자갈치·남포",
+          "to": "Grazie (Cheonghak-dong, Yeongdo) or Red Lighthouse",
+          "to_ko": "그라치에·청학동",
           "modes": [
-            "Taxi",
-            "or bus across Yeongdo Bridge"
+            "Taxi"
           ],
           "steps": [
-            "Taxi across Yeongdo Bridge to Jagalchi/Nampo.",
-            "Return by taxi to Yeongdo (no subway on the island)."
+            "Short Kakao T ride on Yeongdo to Grazie in Cheonghak-dong (near the stay and Huinnyeoul), or to Red Lighthouse on Yeongdo.",
+            "Return by taxi to your stay (no subway on the island)."
           ],
-          "time": "15–25 min",
-          "fare": "Taxi estimate ₩8,000–14,000 each way",
-          "check": "Taxi estimate.",
+          "time": null,
+          "fare": null,
+          "check": null,
           "kakao_url": null,
           "naver_url": null
         }
@@ -3200,7 +3279,7 @@
       },
       "night_view_alternatives": [
         "Primary tonight: Huinnyeoul Culture Village at twilight (harbour lights from Yeongdo).",
-        "Optional after: Nampo across the bridge for dinner, then taxi home."
+        "Dinner after: Grazie in Cheonghak-dong, Yeongdo (near the stay and Huinnyeoul), or Red Lighthouse on Yeongdo."
       ],
       "breakfast": {
         "area": "Seochon",
@@ -3296,7 +3375,7 @@
       "walking": "About 6–7 km walking (estimate)",
       "rides": "Several Kakao T taxis (+ optional Line 1 / village bus for Gamcheon)",
       "note": "Base: Yeongdo (Cheonghak-dong). No subway on the island — Kakao T / bus to Nampo (Line 1). Night view: Busan Tower; Hwangnyeongsan as the big-panorama alternative.",
-      "planning_summary": "Taejongdae cliffs from Yeongdo → lunch → Gamcheon Culture Village → Nampo / BIFF / Gukje → Busan Tower at Yongdusan for night port views → dinner near Nampo → taxi home to Yeongdo. Alt night view: Hwangnyeongsan lookout by Kakao T.",
+      "planning_summary": "Taejongdae cliffs from Yeongdo → Mokjangwon lunch (or Dongsam-dong Bul Jjamppong) → Gamcheon Culture Village → Nampo / BIFF / Gukje → Jagalchi Market walk → Busan Tower at Yongdusan for night port views → Halmae Gaya Milmyeon dinner near Nampo → taxi home to Yeongdo. Alt night view: Hwangnyeongsan lookout by Kakao T.",
       "hero_photo": {
         "key": "gamcheon"
       },
@@ -3328,86 +3407,56 @@
         },
         {
           "time": "12:30",
-          "emoji": "🍲",
-          "place": "Lunch on Yeongdo or Nampo",
+          "emoji": "🥩",
+          "place": "Lunch on Yeongdo: Mokjangwon (목장원)",
           "type": "meal",
-          "description": "Classic Busan pork-bone soup with rice (돼지국밥) on Yeongdo—warming, cheap, and ideal on a rainy Thursday. Alts: Tonseom for crispy tenderloin tonkatsu or Oginejip for boiled pork rice sets (수육백반).",
-          "restaurant": "Geumyeongdwaejigukbap (금영돼지국밥) · Alts: Tonseom (톤섬) or Oginejip (옥이네집)",
-          "cost_text": "₩9,000/bowl (S$8.87) · Alt Tonseom ₩16,000 (S$15.76)",
+          "restaurant": "Mokjangwon (목장원) · Alt: Dongsam-dong Bul Jjamppong (동삼동불짬뽕)",
+          "cost_text": "Weekday lunch soup ₩18,000 (S$17.73) · galbi ₩35,000–38,000 (S$34.48–37.44) · Alt jjamppong ₩8,000 (S$7.88)",
           "cost_krw": {
-            "min": 12000,
-            "max": 25000
+            "min": 18000,
+            "max": 38000
           },
-          "vs_singapore": "bak kut teh in Singapore is S$8–12; Korean soup-and-rice is S$15–20",
+          "vs_singapore": "same or a bit cheaper than mid-range Korean BBQ in Singapore (about S$40–60)",
           "booking_status": "No booking needed",
-          "booking_note": "Estimate.",
-          "photos": [
-            {
-              "key": "milmyeon_b"
-            }
-          ],
+          "booking_note": "Mokjangwon: open daily 11:30–21:30. Alt Dongsam-dong Bul Jjamppong: open 10:30–20:00, closed Tuesdays (Thu 17 Dec is open).",
+          "photos": [],
+          "nav": {
+            "name": "Mokjangwon",
+            "name_ko": "목장원",
+            "lat": 35.0716472,
+            "lng": 129.0573867,
+            "naver_url": "https://map.naver.com/p/entry/place/37468157"
+          },
           "backups": [
             {
-              "name": "Halmae Gaya Milmyeon",
-              "query": "할매가야밀면",
-              "note": "Busan cold wheat noodles, ~5 min from Nampo Stn.",
-              "naver_url": "https://map.naver.com/p/entry/place/11842781"
-            },
-            {
-              "name": "BIFF Square ssiat hotteok",
-              "query": "BIFF광장 씨앗호떡",
-              "note": "Seed-filled sweet pancake stalls: a snack, not a meal.",
-              "naver_url": "https://map.naver.com/p/entry/place/11672349"
+              "name": "Dongsam-dong Bul Jjamppong (동삼동불짬뽕)",
+              "query": "동삼동불짬뽕",
+              "note": "Cheaper alternative on Yeongdo. Open 10:30–20:00, closed Tuesdays (Thu open). Jjamppong ₩8,000 (S$7.88), tangsuyuk M ₩22,000 (S$21.67). vs Singapore: cheaper than laksa or prawn noodles (about S$8–12).",
+              "naver_url": "https://map.naver.com/p/entry/place/32015597"
             }
           ],
-          "nearby_query": "남포동 맛집",
+          "nearby_query": "영도 태종대 맛집",
           "geo": [
             {
-              "name": "Geumyeongdwaejigukbap (금영돼지국밥)",
-              "name_ko": "금영돼지국밥",
-              "lat": 35.083,
-              "lng": 129.06,
-              "precision": "area",
-              "source": "area-centre",
+              "name": "Mokjangwon (목장원)",
+              "name_ko": "목장원",
+              "lat": 35.0716472,
+              "lng": 129.0573867,
+              "precision": "exact",
+              "source": "naver-place",
               "role": "primary"
             },
             {
-              "name": "Tonseom (톤섬)",
-              "name_ko": "톤섬",
-              "lat": 35.083,
-              "lng": 129.06,
-              "precision": "area",
-              "source": "area-centre",
-              "role": "primary"
-            },
-            {
-              "name": "Oginejip (옥이네집)",
-              "name_ko": "옥이네집",
-              "lat": 35.083,
-              "lng": 129.06,
-              "precision": "area",
-              "source": "area-centre",
-              "role": "primary"
-            },
-            {
-              "name": "Halmae Gaya Milmyeon",
-              "name_ko": "할매가야밀면",
-              "lat": 35.098,
-              "lng": 129.0285,
-              "precision": "area",
-              "source": "area-centre",
-              "role": "backup"
-            },
-            {
-              "name": "BIFF Square ssiat hotteok",
-              "name_ko": "BIFF광장 씨앗호떡",
-              "lat": 35.098,
-              "lng": 129.0285,
-              "precision": "area",
-              "source": "area-centre",
+              "name": "Dongsam-dong Bul Jjamppong (동삼동불짬뽕)",
+              "name_ko": "동삼동불짬뽕",
+              "lat": 35.0778406,
+              "lng": 129.0680506,
+              "precision": "exact",
+              "source": "naver-place",
               "role": "backup"
             }
-          ]
+          ],
+          "description": "Lunch on Yeongdo after Taejongdae. Open daily 11:30–21:30. Weekday lunch soup ₩18,000, galbi ₩35,000–38,000. Cheaper alternative: Dongsam-dong Bul Jjamppong (동삼동불짬뽕) on Yeongdo (open 10:30–20:00, closed Tuesdays; jjamppong ₩8,000, tangsuyuk M ₩22,000)."
         },
         {
           "time": "14:00–16:00",
@@ -3435,7 +3484,7 @@
           }
         },
         {
-          "time": "16:30–18:00",
+          "time": "16:30–17:15",
           "emoji": "🛍️",
           "place": "Nampo · BIFF Square · Gukje Market",
           "type": "activity",
@@ -3464,6 +3513,40 @@
             "lng": 129.0279,
             "naver_url": "https://map.naver.com/p/entry/place/11672349"
           }
+        },
+        {
+          "time": "17:15–18:00",
+          "emoji": "🐟",
+          "place": "Jagalchi Market (자갈치시장) market walk",
+          "type": "activity",
+          "description": "Market walk along Jagalchi Market right next to Nampo before heading up to Busan Tower. Optional sashimi there: Yeongdodari Hoe (영도다리횟집), ₩35,000 (S$34.48) per person (hours 11:30–22:00, weekday break 14:00–15:30; closed Mondays, so Thu 17 Dec is open).",
+          "restaurant": null,
+          "cost_text": "Free to walk; optional sashimi at Yeongdodari Hoe ₩35,000 (S$34.48) pp",
+          "cost_krw": null,
+          "vs_singapore": null,
+          "booking_status": "No booking needed",
+          "booking_note": "Yeongdodari Hoe: hours 11:30–22:00 (weekday break 14:00–15:30), closed Mondays.",
+          "photos": [
+            {
+              "key": "jagalchi"
+            }
+          ],
+          "nav": {
+            "name": "Jagalchi Market",
+            "name_ko": "자갈치시장",
+            "lat": 35.0967247,
+            "lng": 129.0311102,
+            "naver_url": "https://map.naver.com/p/entry/place/11535750"
+          },
+          "backups_label": "Optional sashimi",
+          "backups": [
+            {
+              "name": "Yeongdodari Hoe (영도다리횟집)",
+              "query": "영도다리횟집",
+              "note": "Optional sashimi near Jagalchi: ₩35,000 (S$34.48) per person. Hours 11:30–22:00 (weekday break 14:00–15:30), closed Mondays (Thu open).",
+              "naver_url": "https://map.naver.com/p/entry/place/1902289726"
+            }
+          ]
         },
         {
           "time": "18:00–19:15",
@@ -3496,42 +3579,42 @@
         {
           "time": "19:30",
           "emoji": "🍜",
-          "place": "Dinner near Nampo, taxi home to Yeongdo",
+          "place": "Dinner near Nampo: Halmae Gaya Milmyeon (할매가야밀면)",
           "type": "meal",
-          "description": "Busan institution famous for paper-thin wonton soup (완당) and warm sides—light and comforting after Nampo street snacks. Alts: Halmaegayamilmyeon for Busan's signature milmyeon noodles, or Hongganeyanggopchang for grilled gopchang.",
-          "restaurant": "18beonwandangjip (18번완당집) · Alts: Halmaegayamilmyeon (할매가야밀면) or Hongganeyanggopchang (홍가네양곱창)",
-          "cost_text": "₩10,000–12,000/bowl (S$9.85–S$11.82) · Alt milmyeon ₩8,000 (S$7.88)",
+          "restaurant": "Halmae Gaya Milmyeon (할매가야밀면) · Alts: 18beonwandangjip (18번완당집) or Hongganeyanggopchang (홍가네양곱창)",
+          "cost_text": "Milmyeon ₩8,000 (S$7.88) · Alt 18beonwandangjip ₩10,000–12,000/bowl (S$9.85–S$11.82)",
           "cost_krw": {
-            "min": 15000,
-            "max": 35000
+            "min": 8000,
+            "max": 12000
           },
           "vs_singapore": "Korean noodle/soup dishes in Singapore are about S$14–18",
           "booking_status": "No booking needed",
-          "booking_note": "Estimate.",
-          "photos": [
-            {
-              "key": "jagalchi"
-            }
-          ],
+          "booking_note": "Halmae Gaya Milmyeon: open from 10:30 (about 10:30–21:30). Alt 18beonwandangjip: daily 10:30–20:00. Alt Hongganeyanggopchang: Mon–Thu 12:00–24:00.",
           "nav": {
-            "name": "Nampo Station",
-            "name_ko": "남포역",
-            "lat": 35.09777,
-            "lng": 129.03453,
-            "naver_url": "https://map.naver.com/p/entry/place/13479785"
+            "name": "Halmae Gaya Milmyeon",
+            "name_ko": "할매가야밀면",
+            "lat": 35.0989556,
+            "lng": 129.0312399,
+            "naver_url": "https://map.naver.com/p/entry/place/11842781"
           },
           "backups": [
             {
-              "name": "Pork gukbap near Nampo",
-              "query": "남포동 돼지국밥",
-              "note": "If you liked last night's, or try another shop.",
-              "naver_url": "https://map.naver.com/p/search/%EB%82%A8%ED%8F%AC%EB%8F%99%20%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5"
+              "name": "18beonwandangjip (18번완당집)",
+              "query": "18번완당집",
+              "note": "Busan institution for paper-thin wonton soup (완당) and warm sides, ₩10,000–12,000/bowl (S$9.85–S$11.82). Hours daily 10:30–20:00.",
+              "naver_url": "https://map.naver.com/p/entry/place/11576166"
             },
             {
-              "name": "Halmae Gaya Milmyeon",
-              "query": "할매가야밀면",
-              "note": "Open to about 21:30.",
-              "naver_url": "https://map.naver.com/p/entry/place/11842781"
+              "name": "Hongganeyanggopchang (홍가네양곱창)",
+              "query": "홍가네양곱창",
+              "note": "Grilled gopchang / tripe in Nampo. Hours Mon–Thu 12:00–24:00.",
+              "naver_url": "https://map.naver.com/p/entry/place/20570058"
+            },
+            {
+              "name": "Pork gukbap near Nampo",
+              "query": "남포동 돼지국밥",
+              "note": "Warm pork and rice soup nearby.",
+              "naver_url": "https://map.naver.com/p/search/%EB%82%A8%ED%8F%AC%EB%8F%99%20%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5"
             },
             {
               "name": "BIFF Square street food",
@@ -3543,22 +3626,22 @@
           "nearby_query": "남포동 맛집",
           "geo": [
             {
+              "name": "Halmae Gaya Milmyeon (할매가야밀면)",
+              "name_ko": "할매가야밀면",
+              "lat": 35.0989556,
+              "lng": 129.0312399,
+              "precision": "exact",
+              "source": "naver-place",
+              "role": "primary"
+            },
+            {
               "name": "18beonwandangjip (18번완당집)",
               "name_ko": "18번완당집",
               "lat": 35.098,
               "lng": 129.0285,
               "precision": "area",
               "source": "area-centre",
-              "role": "primary"
-            },
-            {
-              "name": "Halmaegayamilmyeon (할매가야밀면)",
-              "name_ko": "할매가야밀면",
-              "lat": 35.098,
-              "lng": 129.0285,
-              "precision": "area",
-              "source": "area-centre",
-              "role": "primary"
+              "role": "backup"
             },
             {
               "name": "Hongganeyanggopchang (홍가네양곱창)",
@@ -3567,20 +3650,11 @@
               "lng": 129.0285,
               "precision": "area",
               "source": "area-centre",
-              "role": "primary"
+              "role": "backup"
             },
             {
               "name": "Pork gukbap near Nampo",
               "name_ko": "남포동 돼지국밥",
-              "lat": 35.098,
-              "lng": 129.0285,
-              "precision": "area",
-              "source": "area-centre",
-              "role": "backup"
-            },
-            {
-              "name": "Halmae Gaya Milmyeon",
-              "name_ko": "할매가야밀면",
               "lat": 35.098,
               "lng": 129.0285,
               "precision": "area",
@@ -3596,7 +3670,13 @@
               "source": "area-centre",
               "role": "backup"
             }
-          ]
+          ],
+          "photos": [
+            {
+              "key": "milmyeon_b"
+            }
+          ],
+          "description": "Milmyeon is Busan's chilled noodle soup, ₩8,000 (S$7.88); open from 10:30 (about 10:30–21:30). Alts: 18beonwandangjip (18번완당집) for paper-thin wonton soup (완당) or Hongganeyanggopchang (홍가네양곱창) for grilled gopchang. Then Kakao T back across Yeongdo Bridge to Cheonghak-dong."
         }
       ],
       "map_pins": [
@@ -3620,6 +3700,24 @@
         },
         {
           "order": 3,
+          "key": "mokjangwon",
+          "name": "Mokjangwon",
+          "name_ko": "목장원",
+          "lat": 35.0716472,
+          "lng": 129.0573867,
+          "naver_url": "https://map.naver.com/p/entry/place/37468157"
+        },
+        {
+          "order": 4,
+          "key": "bul_jjamppong",
+          "name": "Dongsam-dong Bul Jjamppong",
+          "name_ko": "동삼동불짬뽕",
+          "lat": 35.0778406,
+          "lng": 129.0680506,
+          "naver_url": "https://map.naver.com/p/entry/place/32015597"
+        },
+        {
+          "order": 5,
           "key": "gamcheon",
           "name": "Gamcheon Culture Village",
           "name_ko": "감천문화마을",
@@ -3628,7 +3726,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/21884707"
         },
         {
-          "order": 4,
+          "order": 6,
           "key": "nampo",
           "name": "Nampo Station",
           "name_ko": "남포역",
@@ -3637,7 +3735,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/13479785"
         },
         {
-          "order": 5,
+          "order": 7,
           "key": "biff",
           "name": "BIFF Square",
           "name_ko": "BIFF광장",
@@ -3646,7 +3744,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/11672349"
         },
         {
-          "order": 6,
+          "order": 8,
           "key": "gukje",
           "name": "Gukje Market",
           "name_ko": "국제시장",
@@ -3655,22 +3753,40 @@
           "naver_url": "https://map.naver.com/p/entry/place/13491723"
         },
         {
-          "order": 7,
+          "order": 9,
           "key": "jagalchi",
           "name": "Jagalchi Market",
           "name_ko": "자갈치시장",
-          "lat": 35.09574,
-          "lng": 129.02512,
+          "lat": 35.0967247,
+          "lng": 129.0311102,
           "naver_url": "https://map.naver.com/p/entry/place/11535750"
         },
         {
-          "order": 8,
+          "order": 10,
+          "key": "yeongdodari_hoe",
+          "name": "Yeongdodari Hoe",
+          "name_ko": "영도다리횟집",
+          "lat": 35.0972445,
+          "lng": 129.0330592,
+          "naver_url": "https://map.naver.com/p/entry/place/1902289726"
+        },
+        {
+          "order": 11,
           "key": "busantower",
           "name": "Busan Tower (Yongdusan Park)",
           "name_ko": "부산타워",
           "lat": 35.101,
           "lng": 129.0324,
           "naver_url": "https://map.naver.com/p/entry/place/20058995"
+        },
+        {
+          "order": 12,
+          "key": "halmae_gaya_milmyeon",
+          "name": "Halmae Gaya Milmyeon",
+          "name_ko": "할매가야밀면",
+          "lat": 35.0989556,
+          "lng": 129.0312399,
+          "naver_url": "https://map.naver.com/p/entry/place/11842781"
         }
       ],
       "directions": [
@@ -3776,7 +3892,7 @@
       ],
       "breakfast": {
         "area": "Yeongdo",
-        "intro": "Thu 17 Dec: Taejongdae is at 10:00, so eat around 8:00–9:00. The three gukbap and haejang-guk places are open before 8:00, Watda opens 08:30 and Kkosyone opens 09:00.",
+        "intro": "Thu 17 Dec: Taejongdae is at 10:00, so eat around 8:00–9:00. The three gukbap and haejang-guk places are open before 8:00, Watda opens 08:30 and Cochonnet (꼬쇼네) opens 09:00.",
         "spots": [
           {
             "id": "deogine",
@@ -3824,18 +3940,18 @@
             "naver_url": "https://map.naver.com/p/entry/place/1687580485"
           },
           {
-            "id": "kkosyone",
-            "name": "Kkosyone",
+            "id": "cochonnet",
+            "name": "Cochonnet (꼬쇼네)",
             "name_ko": "꼬쇼네",
-            "hours": "09:00–18:00; closed Tuesdays (open Thu, Fri, Sat)",
+            "hours": "Opens 09:00; closed Tuesdays (Thu 17 Dec is open)",
             "where": "2F, Cheonghak-nam-ro, Yeongdo; window seats look at the Busan Harbour Bridge",
             "description": "Danish-style brunch café. Bread plate ₩13,000, egg-in-hell ₩18,000, jambon beurre sandwich ₩12,000.",
-            "cost_text": "Bread plate ₩13,000 (S$12.81) · egg in hell ₩18,000 (S$17.73)",
+            "cost_text": "Brunch about ₩18,000–25,000 (S$17.73–24.63) pp",
             "cost_krw": {
-              "min": 12000,
-              "max": 18000
+              "min": 18000,
+              "max": 25000
             },
-            "vs_singapore": "about a Tiong Bahru café brunch (SG ~S$16–22)",
+            "vs_singapore": "about the same as a Tiong Bahru café brunch (SG ~S$16–22)",
             "naver_url": "https://map.naver.com/p/entry/place/1156723114"
           },
           {
@@ -4380,7 +4496,7 @@
       ],
       "breakfast": {
         "area": "Yeongdo",
-        "intro": "Fri 18 Dec: Haedong Yonggungsa at 10:00 is across the city (about 1 hour), so eat early, around 7:30–8:30. Kkosyone and Watda open too late for this day, so they are left out.",
+        "intro": "Fri 18 Dec: Haedong Yonggungsa at 10:00 is across the city (about 1 hour), so eat early, around 7:30–8:30. Cochonnet (꼬쇼네) and Watda open too late for this day, so they are left out.",
         "spots": [
           {
             "id": "deogine",
@@ -4442,11 +4558,109 @@
       "walking": "About 3–4 km walking (estimate)",
       "rides": "1 taxi or bus + 1 KTX + Line 4 (or taxi)",
       "note": "Transit day Busan → Seoul. Check-in at the Myeongdong / Chungmuro Airbnb is 16:00 — leave bags at Seoul Station or Myeongdong, then a light afternoon nearby (LOTTE Myeongdong KE perk, optional Namsan Tower). Night view: Namsan Tower (short Line 4 hop) or Myeongdong / Namsangol lights. Banpo fountain off in winter.",
-      "planning_summary": "Checkout Yeongdo by 11:00 → taxi (or bus 88/101) to Busan Station → midday KTX (~2.5 h, ₩54,400 pp) → Seoul Station, leave bags → Line 4 to Chungmuro (3 stops) or taxi → LOTTE Myeongdong KE perk (1F Tax Refund Lounge) while waiting for 16:00 check-in → optional Namsan Tower at dusk → dinner in Myeongdong.",
+      "planning_summary": "Breakfast at Cochonnet (09:00) → Checkout Yeongdo by 11:00 → taxi (or bus 88/101) to Busan Station → midday KTX (~2.5 h, ₩54,400 pp) → Seoul Station, leave bags → Line 4 to Chungmuro (3 stops) or taxi → LOTTE Myeongdong KE perk (1F Tax Refund Lounge) while waiting for 16:00 check-in → optional Namsan Tower at dusk → dinner in Myeongdong.",
       "hero_photo": {
         "key": "ktx"
       },
       "stops": [
+        {
+          "time": "09:00–09:45",
+          "emoji": "🥐",
+          "place": "Breakfast: Cochonnet",
+          "type": "meal",
+          "description": "Top pick before the 10:00 checkout and 11:30 KTX. Opens 09:00, closed Tuesdays (Sat 19 Dec is open).",
+          "restaurant": "Cochonnet (꼬쇼네)",
+          "cost_text": "Brunch about ₩18,000–25,000 (S$17.73–24.63) pp",
+          "cost_krw": {
+            "min": 18000,
+            "max": 25000
+          },
+          "vs_singapore": "about the same as a Tiong Bahru café brunch (SG ~S$16–22)",
+          "booking_status": "No booking needed",
+          "booking_note": "Opens 09:00; closed Tuesdays (Sat 19 Dec is open).",
+          "photos": [],
+          "nav": {
+            "name": "Cochonnet (꼬쇼네)",
+            "name_ko": "꼬쇼네",
+            "lat": 35.0902854,
+            "lng": 129.0578986,
+            "naver_url": "https://map.naver.com/p/entry/place/1156723114"
+          },
+          "backups": [
+            {
+              "name": "Baeksechon Sundae Pork Gukbap",
+              "query": "백세촌 순대돼지국밥",
+              "note": "Tue–Sat open 24 hours; Cheonghak-dong area, ttaro pork gukbap ₩10,000 (S$9.85).",
+              "naver_url": "https://map.naver.com/p/entry/place/1554210159"
+            },
+            {
+              "name": "Watda Sikdang (beef suji hotpot)",
+              "query": "왔다식당",
+              "note": "Mon–Sat 08:30–14:30; suji jeongol ₩15,000 (S$14.78) pp (2+ portions).",
+              "naver_url": "https://map.naver.com/p/entry/place/16385644"
+            },
+            {
+              "name": "Daegeon Myeongga Pork Gukbap",
+              "query": "대건명가 돼지국밥",
+              "note": "07:00–22:00 daily; ~5 min walk from Busan Station, dwaeji-gukbap ₩10,500 (S$10.34).",
+              "naver_url": "https://map.naver.com/p/entry/place/1562771887"
+            },
+            {
+              "name": "Artcent Busan Station",
+              "query": "아트센트 부산역점",
+              "note": "08:00–21:00 daily; ground floor of Busan Station, brunch toast ₩13,600 (S$13.40).",
+              "naver_url": "https://map.naver.com/p/entry/place/2047708026"
+            }
+          ],
+          "nearby_query": "영도 청학동 브런치",
+          "geo": [
+            {
+              "name": "Cochonnet (꼬쇼네)",
+              "name_ko": "꼬쇼네",
+              "lat": 35.0902854,
+              "lng": 129.0578986,
+              "precision": "exact",
+              "source": "naver-place",
+              "role": "primary"
+            },
+            {
+              "name": "Baeksechon Sundae Pork Gukbap",
+              "name_ko": "백세촌 순대돼지국밥",
+              "lat": 35.083,
+              "lng": 129.06,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            },
+            {
+              "name": "Watda Sikdang (beef suji hotpot)",
+              "name_ko": "왔다식당",
+              "lat": 35.083,
+              "lng": 129.06,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            },
+            {
+              "name": "Daegeon Myeongga Pork Gukbap",
+              "name_ko": "대건명가 돼지국밥",
+              "lat": 35.1151,
+              "lng": 129.0422,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            },
+            {
+              "name": "Artcent Busan Station",
+              "name_ko": "아트센트 부산역점",
+              "lat": 35.1151,
+              "lng": 129.0422,
+              "precision": "area",
+              "source": "area-centre",
+              "role": "backup"
+            }
+          ]
+        },
         {
           "time": "10:00",
           "emoji": "🧳",
@@ -4729,6 +4943,15 @@
       "map_pins": [
         {
           "order": 1,
+          "key": "cochonnet",
+          "name": "Cochonnet",
+          "name_ko": "꼬쇼네",
+          "lat": 35.0902854,
+          "lng": 129.0578986,
+          "naver_url": "https://map.naver.com/p/entry/place/1156723114"
+        },
+        {
+          "order": 2,
           "key": "yeongdo_stay",
           "name": "Cheonghak-dong, Yeongdo",
           "name_ko": "영도 청학동",
@@ -4737,7 +4960,7 @@
           "naver_url": "https://map.naver.com/p/search/%EC%98%81%EB%8F%84%20%EC%B2%AD%ED%95%99%EB%8F%99"
         },
         {
-          "order": 2,
+          "order": 3,
           "key": "busanstn",
           "name": "Busan Station",
           "name_ko": "부산역",
@@ -4746,7 +4969,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/13479631"
         },
         {
-          "order": 3,
+          "order": 4,
           "key": "seoulstn",
           "name": "Seoul Station",
           "name_ko": "서울역",
@@ -4755,7 +4978,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/20536587"
         },
         {
-          "order": 4,
+          "order": 5,
           "key": "seoul_lastleg",
           "name": "Myeongdong / Chungmuro (3 min from Chungmuro Stn Exit 7)",
           "name_ko": "명동·충무로 (충무로역 7번 출구)",
@@ -4764,7 +4987,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/21406445"
         },
         {
-          "order": 5,
+          "order": 6,
           "key": "namsan",
           "name": "Namsan Seoul Tower",
           "name_ko": "남산서울타워",
@@ -4864,21 +5087,21 @@
       ],
       "breakfast": {
         "area": "Yeongdo / Busan Station",
-        "intro": "Sat 19 Dec: check-out is 10:00 and the KTX leaves Busan Station at 11:30. Eat in Yeongdo around 8:30–9:30, or at the station after you arrive about 10:45.",
+        "intro": "Sat 19 Dec: check-out is 10:00 and the KTX leaves Busan Station at 11:30. Cochonnet (꼬쇼네) is the pick at about 9:00 (opens 09:00, closed Tuesdays — Sat 19 Dec is open), or eat at Busan Station after you arrive about 10:45.",
         "spots": [
           {
-            "id": "kkosyone",
-            "name": "Kkosyone",
+            "id": "cochonnet",
+            "name": "Cochonnet (꼬쇼네)",
             "name_ko": "꼬쇼네",
-            "hours": "09:00–18:00; closed Tuesdays (open Thu, Fri, Sat)",
+            "hours": "Opens 09:00; closed Tuesdays (Sat 19 Dec is open)",
             "where": "2F, Cheonghak-nam-ro, Yeongdo; window seats look at the Busan Harbour Bridge",
-            "description": "Danish-style brunch café. Bread plate ₩13,000, egg-in-hell ₩18,000, jambon beurre sandwich ₩12,000.",
-            "cost_text": "Bread plate ₩13,000 (S$12.81) · egg in hell ₩18,000 (S$17.73)",
+            "description": "Top pick. Danish-style brunch café in Yeongdo.",
+            "cost_text": "Brunch about ₩18,000–25,000 (S$17.73–24.63) pp",
             "cost_krw": {
-              "min": 12000,
-              "max": 18000
+              "min": 18000,
+              "max": 25000
             },
-            "vs_singapore": "about a Tiong Bahru café brunch (SG ~S$16–22)",
+            "vs_singapore": "about the same as a Tiong Bahru café brunch (SG ~S$16–22)",
             "naver_url": "https://map.naver.com/p/entry/place/1156723114"
           },
           {
@@ -14462,12 +14685,10 @@
         "slug": "nampo-jagalchi",
         "area": "Nampo · Jagalchi · BIFF Square · Gukje Market",
         "days": [
-          4,
           5
         ],
         "itinerary_days": [
-          "Day 4 · Wed 16 Dec · Jagalchi dinner (18:30)",
-          "Day 5 · Thu 17 Dec · lunch, Nampo snacks (16:30) and dinner (19:30)"
+          "Day 5 · Thu 17 Dec · Jagalchi walk (17:15) and dinner (19:30)"
         ],
         "note": "Only 9 places passed the quality and distance checks.",
         "entries": [
@@ -18514,31 +18735,56 @@
           },
           {
             "time": "18:30–20:00",
-            "emoji": "🐟",
-            "place": "Dinner at Jagalchi Market building (2nd-floor indoor sit-down restaurants)",
+            "emoji": "🍝",
+            "place": "Dinner: Grazie (그라치에)",
             "type": "meal",
-            "description": "Choose a roofed 2nd-floor raw-fish or grilled-fish restaurant inside the Jagalchi building instead of outdoor stalls. If the market is too far in the rain, taxi to a Nampo / Yeongdo restaurant.",
-            "restaurant": "Jagalchi building 2F sit-down restaurants",
-            "cost_text": "Raw fish meal ₩30,000 (S$29.56)–₩50,000 (S$49.26) per person",
+            "restaurant": "Grazie (그라치에) · Alt: Red Lighthouse (빨간등대 영도본점)",
+            "cost_text": "About ₩20,000–30,000 (S$19.70–29.56) each with a drink · Alt sashimi course ₩50,000–55,000 (S$49.26–54.19) each",
             "cost_krw": {
-              "min": 30000,
-              "max": 50000
+              "min": 20000,
+              "max": 30000
             },
-            "vs_singapore": "A comparable sashimi set in Singapore is about S$35–60 pp",
+            "vs_singapore": "same or a bit cheaper than a mid-range Italian in Singapore (about S$22–30)",
             "booking_status": "No booking needed",
-            "booking_note": "Heavy rain may thin out outdoor stalls; the indoor 2F restaurants stay open.",
+            "booking_note": "Grazie: open 11:30–21:30, break 15:00–17:00, last order 20:30. Alt Red Lighthouse: sashimi course min 2 people, dinner last order 19:40 (go by ~18:30), booking recommended.",
             "photos": [],
+            "nav": {
+              "name": "Grazie",
+              "name_ko": "그라치에",
+              "lat": 35.0890418,
+              "lng": 129.0615848,
+              "naver_url": "https://map.naver.com/p/entry/place/1029372849"
+            },
+            "backups": [
+              {
+                "name": "Red Lighthouse (빨간등대 영도본점)",
+                "query": "빨간등대 영도본점",
+                "note": "Sashimi course ₩50,000–55,000 (S$49.26–54.19) each, min 2 people. Dinner last order 19:40, so go by ~18:30; booking recommended. vs Singapore: about the same as a mid-range sashimi set (about S$50–80).",
+                "naver_url": "https://map.naver.com/p/entry/place/1388135664"
+              }
+            ],
+            "nearby_query": "영도 청학동 맛집",
             "geo": [
               {
-                "name": "Jagalchi building 2F sit-down restaurants",
-                "name_ko": "자갈치시장",
-                "lat": 35.09709,
-                "lng": 129.02887,
+                "name": "Grazie (그라치에)",
+                "name_ko": "그라치에",
+                "lat": 35.0890418,
+                "lng": 129.0615848,
                 "precision": "exact",
-                "source": "osm-nominatim",
+                "source": "naver-place",
                 "role": "primary"
+              },
+              {
+                "name": "Red Lighthouse (빨간등대 영도본점)",
+                "name_ko": "빨간등대 영도본점",
+                "lat": 35.0849532,
+                "lng": 129.0357317,
+                "precision": "exact",
+                "source": "naver-place",
+                "role": "backup"
               }
-            ]
+            ],
+            "description": "Indoor Italian dinner at Grazie in Cheonghak-dong, near your Yeongdo stay and Arte Museum, known for gnocchi. Open 11:30–21:30 (break 15:00–17:00, last order 20:30). Alt: Red Lighthouse (빨간등대 영도본점) for an indoor sashimi course (₩50,000–55,000 each, min 2 people; dinner last order 19:40, so go by about 18:30; booking recommended)."
           }
         ]
       },
@@ -18569,31 +18815,56 @@
           },
           {
             "time": "12:30",
-            "emoji": "🍲",
-            "place": "Lunch on Yeongdo or Nampo",
+            "emoji": "🥩",
+            "place": "Lunch on Yeongdo: Mokjangwon (목장원)",
             "type": "meal",
-            "description": "Seafood or a simple Korean lunch. If heading toward Gamcheon next, eat near Nampo after crossing the bridge. Indoor café or restaurant on Yeongdo or Nampo.",
-            "restaurant": "TBD",
-            "cost_text": "About ₩12,000–25,000 (S$11.82–S$24.63) pp estimate",
+            "restaurant": "Mokjangwon (목장원) · Alt: Dongsam-dong Bul Jjamppong (동삼동불짬뽕)",
+            "cost_text": "Weekday lunch soup ₩18,000 (S$17.73) · galbi ₩35,000–38,000 (S$34.48–37.44) · Alt jjamppong ₩8,000 (S$7.88)",
             "cost_krw": {
-              "min": 12000,
-              "max": 25000
+              "min": 18000,
+              "max": 38000
             },
-            "vs_singapore": null,
+            "vs_singapore": "same or a bit cheaper than mid-range Korean BBQ in Singapore (about S$40–60)",
             "booking_status": "No booking needed",
-            "booking_note": "Estimate.",
+            "booking_note": "Mokjangwon: open daily 11:30–21:30. Alt Dongsam-dong Bul Jjamppong: open 10:30–20:00, closed Tuesdays (Thu 17 Dec is open).",
             "photos": [],
+            "nav": {
+              "name": "Mokjangwon",
+              "name_ko": "목장원",
+              "lat": 35.0716472,
+              "lng": 129.0573867,
+              "naver_url": "https://map.naver.com/p/entry/place/37468157"
+            },
+            "backups": [
+              {
+                "name": "Dongsam-dong Bul Jjamppong (동삼동불짬뽕)",
+                "query": "동삼동불짬뽕",
+                "note": "Cheaper alternative on Yeongdo. Open 10:30–20:00, closed Tuesdays (Thu open). Jjamppong ₩8,000 (S$7.88), tangsuyuk M ₩22,000 (S$21.67). vs Singapore: cheaper than laksa or prawn noodles (about S$8–12).",
+                "naver_url": "https://map.naver.com/p/entry/place/32015597"
+              }
+            ],
+            "nearby_query": "영도 태종대 맛집",
             "geo": [
               {
-                "name": "TBD",
-                "name_ko": "",
-                "lat": 35.083,
-                "lng": 129.06,
-                "precision": "area",
-                "source": "area-centre",
+                "name": "Mokjangwon (목장원)",
+                "name_ko": "목장원",
+                "lat": 35.0716472,
+                "lng": 129.0573867,
+                "precision": "exact",
+                "source": "naver-place",
                 "role": "primary"
+              },
+              {
+                "name": "Dongsam-dong Bul Jjamppong (동삼동불짬뽕)",
+                "name_ko": "동삼동불짬뽕",
+                "lat": 35.0778406,
+                "lng": 129.0680506,
+                "precision": "exact",
+                "source": "naver-place",
+                "role": "backup"
               }
-            ]
+            ],
+            "description": "Indoor lunch on Yeongdo after the National Maritime Museum. Open daily 11:30–21:30. Weekday lunch soup ₩18,000, galbi ₩35,000–38,000. Cheaper alternative: Dongsam-dong Bul Jjamppong (동삼동불짬뽕) on Yeongdo (open 10:30–20:00, closed Tuesdays; jjamppong ₩8,000, tangsuyuk M ₩22,000)."
           },
           {
             "time": "14:00–16:30",
@@ -18610,7 +18881,7 @@
             "photos": []
           },
           {
-            "time": "16:30–18:30",
+            "time": "16:30–17:30",
             "emoji": "🛍️",
             "place": "Nampo · BIFF Square · Gukje Market (covered lanes)",
             "type": "activity",
@@ -18627,32 +18898,132 @@
             "photos": []
           },
           {
-            "time": "19:30",
-            "emoji": "🍜",
-            "place": "Dinner near Nampo, taxi home to Yeongdo",
-            "type": "meal",
-            "description": "Dinner around Nampo/Jagalchi after Busan Tower, then Kakao T back across Yeongdo Bridge to Cheonghak-dong. Alternative night view instead of (or after) the tower: Hwangnyeongsan by taxi for the best city-wide lights (~30–40 min from Nampo; estimate ₩15,000–25,000). Taxi to a restaurant under cover; skip Busan Tower (open-air, windy, foggy in rain).",
-            "restaurant": "TBD Nampo",
-            "cost_text": "Meal estimate ₩15,000–35,000 (S$14.78–S$34.48) pp",
-            "cost_krw": {
-              "min": 15000,
-              "max": 35000
-            },
+            "time": "17:30–18:30",
+            "emoji": "🐟",
+            "place": "Jagalchi Market (자갈치시장) market walk",
+            "type": "activity",
+            "description": "Walk along Jagalchi Market next to Nampo — bring an umbrella for open/waterfront sections. Optional sashimi there: Yeongdodari Hoe (영도다리횟집), ₩35,000 (S$34.48) per person (hours 11:30–22:00, weekday break 14:00–15:30; closed Mondays, so Thu 17 Dec is open).",
+            "restaurant": null,
+            "cost_text": "Free to walk; optional sashimi at Yeongdodari Hoe ₩35,000 (S$34.48) pp",
+            "cost_krw": null,
             "vs_singapore": null,
             "booking_status": "No booking needed",
-            "booking_note": "Estimate.",
+            "booking_note": "Bring an umbrella. Yeongdodari Hoe: hours 11:30–22:00 (weekday break 14:00–15:30), closed Mondays.",
             "photos": [],
+            "nav": {
+              "name": "Jagalchi Market",
+              "name_ko": "자갈치시장",
+              "lat": 35.0967247,
+              "lng": 129.0311102,
+              "naver_url": "https://map.naver.com/p/entry/place/11535750"
+            },
+            "backups_label": "Optional sashimi",
+            "backups": [
+              {
+                "name": "Yeongdodari Hoe (영도다리횟집)",
+                "query": "영도다리횟집",
+                "note": "Optional sashimi near Jagalchi: ₩35,000 (S$34.48) per person. Hours 11:30–22:00 (weekday break 14:00–15:30), closed Mondays (Thu open).",
+                "naver_url": "https://map.naver.com/p/entry/place/1902289726"
+              }
+            ]
+          },
+          {
+            "time": "19:30",
+            "emoji": "🍜",
+            "place": "Dinner near Nampo: Halmae Gaya Milmyeon (할매가야밀면)",
+            "type": "meal",
+            "restaurant": "Halmae Gaya Milmyeon (할매가야밀면) · Alts: 18beonwandangjip (18번완당집) or Hongganeyanggopchang (홍가네양곱창)",
+            "cost_text": "Milmyeon ₩8,000 (S$7.88) · Alt 18beonwandangjip ₩10,000–12,000/bowl (S$9.85–S$11.82)",
+            "cost_krw": {
+              "min": 8000,
+              "max": 12000
+            },
+            "vs_singapore": "Korean noodle/soup dishes in Singapore are about S$14–18",
+            "booking_status": "No booking needed",
+            "booking_note": "Halmae Gaya Milmyeon: open from 10:30 (about 10:30–21:30). Alt 18beonwandangjip: daily 10:30–20:00. Alt Hongganeyanggopchang: Mon–Thu 12:00–24:00.",
+            "nav": {
+              "name": "Halmae Gaya Milmyeon",
+              "name_ko": "할매가야밀면",
+              "lat": 35.0989556,
+              "lng": 129.0312399,
+              "naver_url": "https://map.naver.com/p/entry/place/11842781"
+            },
+            "backups": [
+              {
+                "name": "18beonwandangjip (18번완당집)",
+                "query": "18번완당집",
+                "note": "Busan institution for paper-thin wonton soup (완당) and warm sides, ₩10,000–12,000/bowl (S$9.85–S$11.82). Hours daily 10:30–20:00.",
+                "naver_url": "https://map.naver.com/p/entry/place/11576166"
+              },
+              {
+                "name": "Hongganeyanggopchang (홍가네양곱창)",
+                "query": "홍가네양곱창",
+                "note": "Grilled gopchang / tripe in Nampo. Hours Mon–Thu 12:00–24:00.",
+                "naver_url": "https://map.naver.com/p/entry/place/20570058"
+              },
+              {
+                "name": "Pork gukbap near Nampo",
+                "query": "남포동 돼지국밥",
+                "note": "Warm pork and rice soup nearby.",
+                "naver_url": "https://map.naver.com/p/search/%EB%82%A8%ED%8F%AC%EB%8F%99%20%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5"
+              },
+              {
+                "name": "BIFF Square street food",
+                "query": "BIFF광장",
+                "note": "Skewers, eomuk, flat dumplings in the evening.",
+                "naver_url": "https://map.naver.com/p/entry/place/11672349"
+              }
+            ],
+            "nearby_query": "남포동 맛집",
             "geo": [
               {
-                "name": "TBD Nampo",
-                "name_ko": "",
+                "name": "Halmae Gaya Milmyeon (할매가야밀면)",
+                "name_ko": "할매가야밀면",
+                "lat": 35.0989556,
+                "lng": 129.0312399,
+                "precision": "exact",
+                "source": "naver-place",
+                "role": "primary"
+              },
+              {
+                "name": "18beonwandangjip (18번완당집)",
+                "name_ko": "18번완당집",
                 "lat": 35.098,
                 "lng": 129.0285,
                 "precision": "area",
                 "source": "area-centre",
-                "role": "primary"
+                "role": "backup"
+              },
+              {
+                "name": "Hongganeyanggopchang (홍가네양곱창)",
+                "name_ko": "홍가네양곱창",
+                "lat": 35.098,
+                "lng": 129.0285,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "backup"
+              },
+              {
+                "name": "Pork gukbap near Nampo",
+                "name_ko": "남포동 돼지국밥",
+                "lat": 35.098,
+                "lng": 129.0285,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "backup"
+              },
+              {
+                "name": "BIFF Square street food",
+                "name_ko": "BIFF광장",
+                "lat": 35.098,
+                "lng": 129.0285,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "backup"
               }
-            ]
+            ],
+            "photos": [],
+            "description": "Milmyeon is Busan's chilled noodle soup, ₩8,000 (S$7.88); open from 10:30 (about 10:30–21:30). Alts: 18beonwandangjip (18번완당집) for paper-thin wonton soup (완당) or Hongganeyanggopchang (홍가네양곱창) for grilled gopchang. Skip Busan Tower in rain (open-air, windy, foggy) and taxi straight to dinner and back across Yeongdo Bridge to Cheonghak-dong."
           }
         ]
       },
@@ -18795,6 +19166,104 @@
         "summary": "Busan morning 59% rain (~9 mm) for checkout and the KTX, then Seoul flurries (-4 to 2°C). Take a taxi to the station; the afternoon is already indoors. Seoullo 7017 night stroll becomes a warm Myeongdong / Shinsegae evening.",
         "note": "Sat 19 Dec: the Seoullo skygarden is open-air and icy, so skipped. Keep the Lotte Department Store perk. Yongsan Chiikawa Shop is Naver-booking-only now (booking opens 14 Dec at 3pm), so only plan it if you reserve.",
         "stops": [
+          {
+            "time": "09:00–09:45",
+            "emoji": "🥐",
+            "place": "Breakfast: Cochonnet",
+            "type": "meal",
+            "description": "Top pick before the 10:00 checkout and 11:30 KTX. Opens 09:00, closed Tuesdays (Sat 19 Dec is open).",
+            "restaurant": "Cochonnet (꼬쇼네)",
+            "cost_text": "Brunch about ₩18,000–25,000 (S$17.73–24.63) pp",
+            "cost_krw": {
+              "min": 18000,
+              "max": 25000
+            },
+            "vs_singapore": "about the same as a Tiong Bahru café brunch (SG ~S$16–22)",
+            "booking_status": "No booking needed",
+            "booking_note": "Opens 09:00; closed Tuesdays (Sat 19 Dec is open).",
+            "photos": [],
+            "nav": {
+              "name": "Cochonnet (꼬쇼네)",
+              "name_ko": "꼬쇼네",
+              "lat": 35.0902854,
+              "lng": 129.0578986,
+              "naver_url": "https://map.naver.com/p/entry/place/1156723114"
+            },
+            "backups": [
+              {
+                "name": "Baeksechon Sundae Pork Gukbap",
+                "query": "백세촌 순대돼지국밥",
+                "note": "Tue–Sat open 24 hours; Cheonghak-dong area, ttaro pork gukbap ₩10,000 (S$9.85).",
+                "naver_url": "https://map.naver.com/p/entry/place/1554210159"
+              },
+              {
+                "name": "Watda Sikdang (beef suji hotpot)",
+                "query": "왔다식당",
+                "note": "Mon–Sat 08:30–14:30; suji jeongol ₩15,000 (S$14.78) pp (2+ portions).",
+                "naver_url": "https://map.naver.com/p/entry/place/16385644"
+              },
+              {
+                "name": "Daegeon Myeongga Pork Gukbap",
+                "query": "대건명가 돼지국밥",
+                "note": "07:00–22:00 daily; ~5 min walk from Busan Station, dwaeji-gukbap ₩10,500 (S$10.34).",
+                "naver_url": "https://map.naver.com/p/entry/place/1562771887"
+              },
+              {
+                "name": "Artcent Busan Station",
+                "query": "아트센트 부산역점",
+                "note": "08:00–21:00 daily; ground floor of Busan Station, brunch toast ₩13,600 (S$13.40).",
+                "naver_url": "https://map.naver.com/p/entry/place/2047708026"
+              }
+            ],
+            "nearby_query": "영도 청학동 브런치",
+            "geo": [
+              {
+                "name": "Cochonnet (꼬쇼네)",
+                "name_ko": "꼬쇼네",
+                "lat": 35.0902854,
+                "lng": 129.0578986,
+                "precision": "exact",
+                "source": "naver-place",
+                "role": "primary"
+              },
+              {
+                "name": "Baeksechon Sundae Pork Gukbap",
+                "name_ko": "백세촌 순대돼지국밥",
+                "lat": 35.083,
+                "lng": 129.06,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "backup"
+              },
+              {
+                "name": "Watda Sikdang (beef suji hotpot)",
+                "name_ko": "왔다식당",
+                "lat": 35.083,
+                "lng": 129.06,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "backup"
+              },
+              {
+                "name": "Daegeon Myeongga Pork Gukbap",
+                "name_ko": "대건명가 돼지국밥",
+                "lat": 35.1151,
+                "lng": 129.0422,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "backup"
+              },
+              {
+                "name": "Artcent Busan Station",
+                "name_ko": "아트센트 부산역점",
+                "lat": 35.1151,
+                "lng": 129.0422,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "backup"
+              }
+            ]
+          },
           {
             "time": "10:00",
             "emoji": "🧳",
