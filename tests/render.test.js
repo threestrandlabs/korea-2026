@@ -210,13 +210,28 @@ async function launchBrowser() {
     await page.waitForSelector('.dayhead');
     const d4Txt = await page.locator('#app').textContent();
     const d4Grazie = page.locator('.tli', { hasText: 'Grazie' });
+    const d4GrazieTxt = await d4Grazie.textContent();
     check(modePath + ' dinner shows Grazie and Red Lighthouse alt, no gukbap dinner',
       (await d4Grazie.count()) === 1 &&
-      /Red Lighthouse/.test(await d4Grazie.textContent()) &&
+      /Red Lighthouse/.test(d4GrazieTxt) &&
       !/gukbap dinner/i.test(d4Txt) &&
       (await page.locator('a[href="https://map.naver.com/p/entry/place/1029372849"]').count()) >= 1 &&
       (await page.locator('a[href="https://map.naver.com/p/entry/place/1388135664"]').count()) >= 1 &&
       (await page.locator('a[href*="kakao"], .nb-kakao').count()) === 0);
+    check(modePath + ' Grazie card shows Walk-in OK and not No booking needed',
+      d4GrazieTxt.includes('Walk-in OK') && !d4GrazieTxt.includes('No booking needed'), d4GrazieTxt);
+    const badgeBox = await d4Grazie.locator('.tcard').evaluate((c) => {
+      const b = c.querySelector('.badge');
+      const cr = c.getBoundingClientRect(), br = b.getBoundingClientRect();
+      return { ok: br.right <= cr.right + 0.5 && br.width <= cr.width, cardRight: cr.right, badgeRight: br.right };
+    });
+    check(modePath + ' Grazie badge wraps within card at 390px', badgeBox.ok, JSON.stringify(badgeBox));
+    if (modePath === '#d4/wet') {
+      const d4WetSummary = await page.locator('#day-panel-wet .wetcard > p').textContent();
+      check('d4/wet summary mentions cosy indoor Italian dinner at Grazie and not indoor seafood dinner',
+        d4WetSummary.includes('cosy indoor Italian dinner at Grazie') && !d4WetSummary.includes('indoor seafood dinner'),
+        d4WetSummary);
+    }
   }
   for (const modePath of ['#d5', '#d5/wet']) {
     await page.goto(ORIGIN + '/?now=2026-12-30T10:00' + modePath);
@@ -1141,8 +1156,8 @@ async function launchBrowser() {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
-  check('sw is v24, precaches app.js/styles.css, and does not precache must-eat photos',
-    sw.includes("VERSION = 'kr2026-v24-2026-12-15'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
+  check('sw is v25, precaches app.js/styles.css, and does not precache must-eat photos',
+    sw.includes("VERSION = 'kr2026-v25-2026-12-15'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
 
   // 8) Phase 2: Collapsible lazy Leaflet maps + offline SVG fallback across Day timelines, Right-now, and Must-eat.
   const mapCtx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });
