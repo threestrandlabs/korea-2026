@@ -1999,12 +1999,12 @@
       "weekday": "Tuesday",
       "date_label": "Tue 15 Dec",
       "city": "Seoul",
-      "area": "Seochon + Changdeokgung / Insadong + Dongdaemun or Yongsan (Gyeongbokgung closed Tuesdays)",
+      "area": "Seochon + Changdeokgung / Insadong + Dongdaemun (Gyeongbokgung closed Tuesdays)",
       "title": "Changdeokgung, crafts, One More Bag & a mall",
       "walking": "About 4–5 km walking (estimate)",
       "rides": "Subway Lines 1/3/4/5 with T-money (about ₩1,550 (S$1.53) per ride)",
-      "note": "Base: Seochon (last night here). Gyeongbokgung is closed today (Tuesday). Bukchon skipped. Bugak Skyway dropped. All getting-around today is by subway (Lines 1/3/4/5) and on foot. Pick one mall: Option A Dongdaemun or Option B Yongsan.",
-      "planning_summary": "Breakfast in Seochon → Line 3 to Anguk → Changdeokgung → Insadong crafts → lunch: Jaedong soft tofu (sundubu, eaten) → Line 3 back to Gyeongbokgung → One More Bag (James's must-go) → Line 3 + Line 4 to Dongdaemun (Option A) or Line 3 + Line 1 to Yongsan (Option B) → DDP lights (Option A only) → Line 5 (or Line 1) to Jongno 3-ga → dinner + hanok alleys in Ikseon-dong → Line 3 home to Seochon. Bukchon skipped.",
+      "note": "Base: Seochon (last night here). Gyeongbokgung is closed today (Tuesday). Bukchon skipped. Bugak Skyway dropped. All getting-around today is by subway (Lines 1/3/4/5) and on foot. Mall: Dongdaemun (Hyundai Outlet & Doota).",
+      "planning_summary": "Breakfast in Seochon → Line 3 to Anguk → Changdeokgung → lunch: Jaedong soft tofu (sundubu, eaten) → Insadong crafts → Line 3 back to Gyeongbokgung → One More Bag (James's must-go) → Line 3 + Line 4 to Dongdaemun → Dongdaemun mall → dinner: Korean BBQ at Yukjeup Gwanriso The Room Euljiro → DDP lights → subway home to Seochon. Bukchon skipped.",
       "hero_photo": {
         "key": "gyeongbokgung"
       },
@@ -2128,11 +2128,27 @@
           }
         },
         {
-          "time": "11:50–12:15",
+          "time": "12:15–13:05",
+          "emoji": "🍲",
+          "place": "Lunch: Jaedong soft tofu (sundubu) · eaten ✓",
+          "type": "meal",
+          "description": "Warm soft tofu stew in Jaedong, near Anguk. Already enjoyed, ahead of schedule.",
+          "restaurant": null,
+          "cost_text": null,
+          "cost_krw": null,
+          "vs_singapore": null,
+          "booking_status": null,
+          "booking_note": null,
+          "photos": [],
+          "nav": null,
+          "hide_visit_button": true
+        },
+        {
+          "time": "13:45–14:30",
           "emoji": "🎨",
           "place": "Insadong craft shops",
           "type": "activity",
-          "description": "Ssamziegil (쌈지길) and the KCDF gallery shop (공예정원, 한국공예디자인문화진흥원 갤러리숍), about a 10-min walk from the palace.",
+          "description": "Ssamziegil (쌈지길) and the KCDF gallery shop (공예정원, 한국공예디자인문화진흥원 갤러리숍) — an easy stroll from lunch in Jaedong/Anguk.",
           "restaurant": null,
           "cost_text": "Shopping TBD",
           "cost_krw": null,
@@ -2168,26 +2184,11 @@
           ]
         },
         {
-          "time": "12:15–13:05",
-          "emoji": "🍲",
-          "place": "Lunch: Jaedong soft tofu (sundubu) · eaten ✓",
-          "type": "meal",
-          "description": "Warm soft tofu stew in Jaedong, near Anguk. Already enjoyed, ahead of schedule.",
-          "restaurant": null,
-          "cost_text": null,
-          "cost_krw": null,
-          "vs_singapore": null,
-          "booking_status": "No booking needed",
-          "booking_note": null,
-          "photos": [],
-          "nav": null
-        },
-        {
-          "time": "13:05–13:15",
+          "time": "14:30–14:50",
           "emoji": "🚇",
           "place": "Line 3 Anguk → Gyeongbokgung",
           "type": "transport",
-          "description": "Short ride back to Seochon on Line 3 (2 stops) after lunch; One More Bag is about 5 min from Gyeongbokgung Stn Exit 1.",
+          "description": "Short ride to Seochon on Line 3 (2 stops); One More Bag is about 5 min from Gyeongbokgung Stn Exit 1.",
           "restaurant": null,
           "cost_text": "About ₩1,550 (S$1.53) on T-money",
           "cost_krw": {
@@ -2205,7 +2206,7 @@
           }
         },
         {
-          "time": "13:15–13:45",
+          "time": "14:50–15:20",
           "emoji": "👜",
           "place": "One More Bag (원모어백) · James's must-go",
           "type": "activity",
@@ -2224,11 +2225,11 @@
           }
         },
         {
-          "time": "13:45–14:15",
+          "time": "15:20–15:50",
           "emoji": "🚇",
           "place": "Line 3 to Chungmuro, then Line 4 to Dongdaemun History & Culture Park",
           "type": "transport",
-          "description": "Option A: Line 3 from Gyeongbokgung to Chungmuro, then Line 4 to Dongdaemun History & Culture Park Stn. Option B: Line 3 to Jongno 3-ga, then Line 1 to Yongsan, about 40 min.",
+          "description": "Line 3 from Gyeongbokgung to Chungmuro, then Line 4 to Dongdaemun History & Culture Park Stn.",
           "restaurant": null,
           "cost_text": "About ₩1,550 (S$1.53) on T-money",
           "cost_krw": {
@@ -2237,7 +2238,7 @@
           },
           "vs_singapore": null,
           "booking_status": "No booking needed",
-          "booking_note": "Option A takes about 30 min; Option B to Yongsan takes about 40 min. Subway fare is an estimate on T-money.",
+          "booking_note": "Takes about 30 min. Subway fare is an estimate on T-money.",
           "photos": [],
           "nav": {
             "name": "Hyundai Outlet Dongdaemun",
@@ -2246,17 +2247,17 @@
           }
         },
         {
-          "time": "14:15–18:25",
+          "time": "15:50–18:00",
           "emoji": "🛍️",
-          "place": "Mall — pick one: Option A Dongdaemun or Option B Yongsan",
+          "place": "Dongdaemun mall: Hyundai Outlet & Doota",
           "type": "activity",
-          "description": "Option A · Dongdaemun: Hyundai Outlet Dongdaemun (현대아울렛 동대문점) 10:30–21:00 Mon–Thu, plus Doota Mall (두타몰) next door, 10:30–24:00, so you can shop again after dinner. Option B · Yongsan I'Park Mall (용산 아이파크몰): 10:30–20:30 Sun–Thu, connected to Yongsan Stn (Line 1). Electronics, a Pokémon card shop, home and furniture stores, lots of restaurants.",
+          "description": "Hyundai Outlet Dongdaemun (현대아울렛 동대문점) 10:30–21:00 Mon–Thu, plus Doota Mall (두타몰) next door, 10:30–24:00, so you can browse again after dinner if you feel like it.",
           "restaurant": null,
           "cost_text": "Shopping budget TBD",
           "cost_krw": null,
           "vs_singapore": null,
           "booking_status": "No booking needed",
-          "booking_note": "Pick Option A (Dongdaemun) or Option B (Yongsan) — not both. Option B timing: mall about 14:15–18:35 because the trip to Yongsan takes about 40 min.",
+          "booking_note": "Doota Mall next door stays open until 24:00.",
           "photos": [
             {
               "key": "doota"
@@ -2267,32 +2268,62 @@
             "name_ko": "현대아울렛 동대문점",
             "naver_url": "https://map.naver.com/p/entry/place/37817814"
           },
-          "backups_label": "Either/or: pick one mall",
+          "backups_label": "Dongdaemun malls",
           "backups": [
             {
-              "name": "Option A · Hyundai Outlet Dongdaemun",
+              "name": "Hyundai Outlet Dongdaemun",
               "query": "현대아울렛 동대문점",
               "note": "10:30–21:00 Mon–Thu; fashion, lifestyle & food hall (Dongdaemun Stn Exit 8).",
               "naver_url": "https://map.naver.com/p/entry/place/37817814"
             },
             {
-              "name": "Option A · Doota Mall",
+              "name": "Doota Mall",
               "query": "두타몰",
               "note": "10:30–24:00 daily; next door to Hyundai Outlet, stays open late for after dinner.",
               "naver_url": "https://map.naver.com/p/entry/place/38766844"
-            },
-            {
-              "name": "Option B · Yongsan I'Park Mall",
-              "query": "아이파크몰 용산점",
-              "note": "10:30–20:30 Sun–Thu; connected to Yongsan Stn (Line 1). Electronics, Pokémon cards, home goods & restaurants.",
-              "naver_url": "https://map.naver.com/p/entry/place/1791636481"
             }
           ]
         },
         {
-          "time": "18:25–18:50",
+          "time": "18:00–19:15",
+          "emoji": "🥩",
+          "place": "Dinner: Yukjeup Gwanriso The Room Euljiro (육즙관리소 더룸 을지로)",
+          "type": "meal",
+          "description": "Korean BBQ with Jirisan black pork; staff grill for you. About 2 min from Dongdaemun History & Culture Park Stn Exit 13.",
+          "restaurant": "Yukjeup Gwanriso The Room Euljiro (육즙관리소 더룸 을지로)",
+          "cost_text": "5-cut platter ₩57,000 (S$56.16) for 2 · about ₩35,000 (S$34) each with sides",
+          "cost_krw": {
+            "min": 28500,
+            "max": 35000
+          },
+          "vs_singapore": null,
+          "booking_status": "Book or walk in",
+          "booking_note": "Tip: book on Naver or CatchTable, or expect a queue.",
+          "photos": [
+            {
+              "key": "kbbq"
+            }
+          ],
+          "nav": {
+            "name": "Yukjeup Gwanriso The Room Euljiro",
+            "name_ko": "육즙관리소 더룸 을지로",
+            "naver_url": "https://map.naver.com/p/entry/place/2033717879"
+          },
+          "backups_label": "Backups nearby",
+          "backups": [
+            {
+              "name": "Woojeong Sogalbi (beef galbi)"
+            },
+            {
+              "name": "Hanam Pig House Dongdaemun"
+            }
+          ],
+          "nearby_query": "동대문역사문화공원 맛집"
+        },
+        {
+          "time": "19:15–19:45",
           "emoji": "✨",
-          "place": "DDP night lights and photos (Option A only)",
+          "place": "DDP night lights and photos",
           "type": "activity",
           "description": "Dongdaemun Design Plaza (DDP) exterior curves and night lights — dark from about 17:15. Free photo stroll right across from Hyundai Outlet and Doota Mall.",
           "restaurant": null,
@@ -2300,7 +2331,7 @@
           "cost_krw": null,
           "vs_singapore": null,
           "booking_status": "No booking needed",
-          "booking_note": "Option A (Dongdaemun) only; skip if you picked Option B (Yongsan).",
+          "booking_note": "Right across from Hyundai Outlet and Doota Mall.",
           "photos": [],
           "optional": true,
           "nav": {
@@ -2310,149 +2341,11 @@
           }
         },
         {
-          "time": "18:50–19:10",
+          "time": "after 19:45",
           "emoji": "🚇",
-          "place": "Line 5 to Jongno 3-ga, then walk",
+          "place": "Subway home to Seochon",
           "type": "transport",
-          "description": "Option A: 3 stops on Line 5, then a short walk to Ikseon-dong. Option B: skip DDP, Line 1 from Yongsan back to Jongno 3-ga (about 30 min), dinner at about 19:05.",
-          "restaurant": null,
-          "cost_text": "About ₩1,550 (S$1.53) on T-money",
-          "cost_krw": {
-            "min": 1550,
-            "max": 1550
-          },
-          "vs_singapore": null,
-          "booking_status": "No booking needed",
-          "booking_note": "Subway fare is an estimate on T-money.",
-          "photos": [],
-          "nav": {
-            "name": "Ikseon-dong",
-            "name_ko": "익선동",
-            "lat": 37.57436,
-            "lng": 126.98978,
-            "naver_url": "https://map.naver.com/p/search/%EC%9D%B5%EC%84%A0%EB%8F%99%20%EC%84%9C%EC%9A%B8"
-          }
-        },
-        {
-          "time": "19:10–21:10",
-          "emoji": "🍽️",
-          "place": "Dinner in Ikseon-dong",
-          "type": "meal",
-          "description": "Korean BBQ & cold noodles right in Ikseon-dong at Goundon (고운돈 익선점). Alts nearby in Insadong / Jongno 3-ga: Sotnaeeum for individual hot-pot rice sets (떡갈비 솥밥), or Jonggamandu for warming dumpling hot pot.",
-          "restaurant": "Goundon (고운돈 익선점) · Alts: Sotnaeeum (솥내음 종로인사동점) or Jonggamandu (종가만두)",
-          "cost_text": "Goundon sides/noodles ₩6,000–13,000 (S$5.91–S$12.81) · Sotnaeeum ₩15,800–25,000 (S$15.57–S$24.63) · Jonggamandu ₩13,000–14,000/person (S$12.81–S$13.79)",
-          "cost_krw": {
-            "min": 13000,
-            "max": 25000
-          },
-          "vs_singapore": "Korean BBQ or hot-pot rice sets in Singapore are about S$18–30 per person",
-          "booking_status": "No booking needed",
-          "booking_note": "Walk-in dinner (Option B: about 19:05). Cost is a typical estimate from menu listings.",
-          "photos": [],
-          "nav": {
-            "name": "Ikseon-dong",
-            "name_ko": "익선동",
-            "lat": 37.57436,
-            "lng": 126.98978,
-            "naver_url": "https://map.naver.com/p/search/%EC%9D%B5%EC%84%A0%EB%8F%99%20%EC%84%9C%EC%9A%B8"
-          },
-          "backups": [
-            {
-              "name": "Goundon (고운돈 익선점)",
-              "query": "고운돈 익선점",
-              "note": "Korean BBQ & yukhoe cold noodles in Ikseon-dong; sides/noodles ₩6,000–13,000 (S$5.91–S$12.81).",
-              "naver_url": "https://map.naver.com/p/entry/place/1630345460"
-            },
-            {
-              "name": "Sotnaeeum (솥내음 종로인사동점)",
-              "query": "솥내음 종로인사동점",
-              "note": "Tteokgalbi & seafood hot-pot rice sets, ₩15,800–25,000 (S$15.57–S$24.63).",
-              "naver_url": "https://map.naver.com/p/entry/place/1915561327"
-            },
-            {
-              "name": "Jonggamandu (종가만두)",
-              "query": "종가만두",
-              "note": "Warming dumpling hot pot, ₩13,000–14,000/person (S$12.81–S$13.79).",
-              "naver_url": "https://map.naver.com/p/entry/place/1336373058"
-            },
-            {
-              "name": "Insadongmaneulbossam (인사동마늘보쌈)",
-              "query": "인사동마늘보쌈",
-              "note": "Garlic boiled pork belly wraps to share, ₩32,000 small (S$31.53).",
-              "naver_url": "https://map.naver.com/p/entry/place/37942234"
-            }
-          ],
-          "nearby_query": "익선동 맛집",
-          "geo": [
-            {
-              "name": "Goundon (고운돈 익선점)",
-              "name_ko": "고운돈 익선점",
-              "lat": 37.5765,
-              "lng": 126.9854,
-              "precision": "area",
-              "source": "area-centre",
-              "role": "primary"
-            },
-            {
-              "name": "Sotnaeeum (솥내음 종로인사동점)",
-              "name_ko": "솥내음 종로인사동점",
-              "lat": 37.57213,
-              "lng": 126.98699,
-              "precision": "exact",
-              "source": "osm-nominatim",
-              "role": "primary"
-            },
-            {
-              "name": "Jonggamandu (종가만두)",
-              "name_ko": "종가만두",
-              "lat": 37.5765,
-              "lng": 126.9854,
-              "precision": "area",
-              "source": "area-centre",
-              "role": "primary"
-            },
-            {
-              "name": "Insadongmaneulbossam (인사동마늘보쌈)",
-              "name_ko": "인사동마늘보쌈",
-              "lat": 37.57384,
-              "lng": 126.98619,
-              "precision": "exact",
-              "source": "osm-nominatim",
-              "role": "backup"
-            }
-          ]
-        },
-        {
-          "time": "21:10–22:00",
-          "emoji": "🏮",
-          "place": "Ikseon-dong hanok alleys stroll",
-          "type": "activity",
-          "description": "Lantern-lit hanok lanes, cafés, desserts and small bars; flat and easy; 5 min walk from Jongno 3-ga Stn. Stop for dessert or a drink. With Option A you could instead head back for Doota late shopping (open until 24:00).",
-          "restaurant": null,
-          "cost_text": "Free (café/drinks extra)",
-          "cost_krw": null,
-          "vs_singapore": null,
-          "booking_status": "No booking needed",
-          "booking_note": "Flat hanok alleys; easy evening walk.",
-          "photos": [
-            {
-              "key": "ikseon"
-            }
-          ],
-          "nav": {
-            "name": "Ikseon-dong",
-            "name_ko": "익선동",
-            "lat": 37.57436,
-            "lng": 126.98978,
-            "naver_url": "https://map.naver.com/p/search/%EC%9D%B5%EC%84%A0%EB%8F%99%20%EC%84%9C%EC%9A%B8"
-          }
-        },
-        {
-          "time": "~22:20",
-          "emoji": "🚇",
-          "place": "Line 3 Jongno 3-ga → Gyeongbokgung, home to Seochon",
-          "type": "transport",
-          "description": "About 5 min walk to Jongno 3-ga Stn, then 2 stops on Line 3 to Gyeongbokgung Stn. Neighbourhood only (last night in Seochon before tomorrow's KTX to Busan).",
+          "description": "Subway back to Seochon (neighbourhood only; last night in Seochon before tomorrow's KTX to Busan).",
           "restaurant": null,
           "cost_text": "About ₩1,550 (S$1.53) on T-money",
           "cost_krw": {
@@ -2497,24 +2390,6 @@
           "lat": 37.57426,
           "lng": 126.98482,
           "naver_url": "https://map.naver.com/p/entry/place/11859069"
-        },
-        {
-          "order": 4,
-          "key": "yongsan",
-          "name": "Yongsan I'Park Mall (Option B)",
-          "name_ko": "아이파크몰 용산점",
-          "lat": 37.5294,
-          "lng": 126.9649,
-          "naver_url": "https://map.naver.com/p/entry/place/1791636481"
-        },
-        {
-          "order": 5,
-          "key": "ikseon",
-          "name": "Ikseon-dong",
-          "name_ko": "익선동",
-          "lat": 37.57436,
-          "lng": 126.98978,
-          "naver_url": "https://map.naver.com/p/search/%EC%9D%B5%EC%84%A0%EB%8F%99%20%EC%84%9C%EC%9A%B8"
         }
       ],
       "directions": [
@@ -2539,17 +2414,17 @@
         },
         {
           "label": "B",
-          "from": "Changdeokgung",
-          "from_ko": "창덕궁",
+          "from": "Jaedong / Anguk (lunch)",
+          "from_ko": "재동·안국",
           "to": "Insadong (Ssamziegil / KCDF)",
           "to_ko": "인사동 (쌈지길·공예정원)",
           "modes": [
             "Walk"
           ],
           "steps": [
-            "Walk south from Changdeokgung into Insadong (Ssamziegil and KCDF gallery shop)."
+            "Easy stroll from lunch in Jaedong/Anguk into Insadong (Ssamziegil and KCDF gallery shop)."
           ],
-          "time": "~10 min",
+          "time": null,
           "fare": "Free",
           "check": null,
           "kakao_url": null,
@@ -2578,17 +2453,15 @@
           "label": "D",
           "from": "Seochon",
           "from_ko": "서촌",
-          "to": "Dongdaemun (Option A) or Yongsan (Option B)",
-          "to_ko": "동대문 · 용산",
+          "to": "Dongdaemun",
+          "to_ko": "동대문",
           "modes": [
-            "Line 3 + Line 4",
-            "or Line 3 + Line 1"
+            "Line 3 + Line 4"
           ],
           "steps": [
-            "Option A (Dongdaemun): Line 3 from Gyeongbokgung to Chungmuro, then Line 4 to Dongdaemun History & Culture Park Stn (~30 min).",
-            "Option B (Yongsan): Line 3 from Gyeongbokgung to Jongno 3-ga, then Line 1 to Yongsan Stn (~40 min; I'Park Mall is connected to the station)."
+            "Line 3 from Gyeongbokgung to Chungmuro, then Line 4 to Dongdaemun History & Culture Park Stn (~30 min)."
           ],
-          "time": "~30 min (Option A) / ~40 min (Option B)",
+          "time": "~30 min",
           "fare": "About ₩1,550 (S$1.53) on T-money",
           "check": "Subway fare estimate.",
           "kakao_url": null,
@@ -2596,39 +2469,35 @@
         },
         {
           "label": "E",
-          "from": "Mall (Dongdaemun or Yongsan)",
-          "from_ko": "동대문·용산",
-          "to": "Ikseon-dong",
-          "to_ko": "익선동",
+          "from": "Dongdaemun mall",
+          "from_ko": "동대문",
+          "to": "Yukjeup Gwanriso The Room Euljiro",
+          "to_ko": "육즙관리소 더룸 을지로",
           "modes": [
-            "Line 5",
-            "or Line 1",
             "Walk"
           ],
           "steps": [
-            "Option A (Dongdaemun): 3 stops on Line 5 to Jongno 3-ga Stn, then a short walk to Ikseon-dong (~20 min).",
-            "Option B (Yongsan): skip DDP and take Line 1 from Yongsan back to Jongno 3-ga Stn (~30 min), then walk to Ikseon-dong (dinner at about 19:05)."
+            "Short walk from Dongdaemun mall to the restaurant, about 2 min from Dongdaemun History & Culture Park Stn Exit 13."
           ],
-          "time": "~20 min (Option A) / ~30 min (Option B)",
-          "fare": "About ₩1,550 (S$1.53) on T-money",
-          "check": "Subway fare estimate.",
+          "time": null,
+          "fare": "Free",
+          "check": null,
           "kakao_url": null,
           "naver_url": null
         },
         {
           "label": "F",
-          "from": "Ikseon-dong",
-          "from_ko": "익선동",
+          "from": "DDP (Dongdaemun)",
+          "from_ko": "동대문디자인플라자",
           "to": "Seochon",
           "to_ko": "서촌",
           "modes": [
-            "Walk",
-            "Line 3"
+            "Subway"
           ],
           "steps": [
-            "About 5 min walk to Jongno 3-ga Stn, then Line 3 to Gyeongbokgung Stn (2 stops, neighbourhood only)."
+            "Take the subway back to Seochon (neighbourhood only)."
           ],
-          "time": "~15–20 min",
+          "time": null,
           "fare": "About ₩1,550 (S$1.53) on T-money",
           "check": "Subway fare estimate.",
           "kakao_url": null,
@@ -2636,8 +2505,7 @@
         }
       ],
       "night_view_alternatives": [
-        "Tonight: Ikseon-dong hanok alleys after dinner (lantern-lit, flat and easy).",
-        "With Option A: DDP night lights before dinner; Doota Mall stays open until 24:00.",
+        "Tonight: DDP night lights after dinner (19:15–19:45).",
         "Bugak Skyway dropped from today."
       ],
       "breakfast": {
@@ -8131,7 +7999,7 @@
         "itinerary_days": [
           "Day 1 · Sun 13 Dec · late dinner (21:15)",
           "Day 2 · Mon 14 Dec · lunch (12:30–13:45)",
-          "Day 3 · Tue 15 Dec · lunch (13:15–14:45)"
+          "Day 3 · Tue 15 Dec · lunch (12:15–13:05)"
         ],
         "note": "",
         "entries": [
@@ -8950,7 +8818,7 @@
           3
         ],
         "itinerary_days": [
-          "Day 3 · Tue 15 Dec · Insadong crafts (11:45), dinner in Ikseon-dong (18:45)"
+          "Day 3 · Tue 15 Dec · Insadong crafts (13:45), lunch in Jaedong (12:15)"
         ],
         "note": "",
         "entries": [
@@ -17981,7 +17849,7 @@
         "id": "d3",
         "date": "2026-12-15",
         "rain_risk": "low",
-        "summary": "Seoul, Tue 15 Dec: 12% rain, 3.4–6.9°C (Open-Meteo forecast, checked 15 Dec 2026). Wet version: same route as the main plan, all by subway — Seochon breakfast cafés, a shorter Changdeokgung (or indoor Insadong/Ssamziegil if pouring), Insadong crafts, lunch: Jaedong soft tofu (sundubu, eaten), One More Bag, the indoor mall either/or (Dongdaemun or Yongsan), a quick covered look at DDP (Option A), dinner in Ikseon-dong, then a short stroll or café.",
+        "summary": "Seoul, Tue 15 Dec: 12% rain, 3.4–6.9°C (Open-Meteo forecast, checked 15 Dec 2026). Wet version: same route as the main plan, all by subway — Seochon breakfast cafés, a shorter Changdeokgung (or indoor Insadong/Ssamziegil if pouring), lunch: Jaedong soft tofu (sundubu, eaten), indoor Insadong crafts, One More Bag, the indoor Dongdaemun mall, indoor Korean BBQ dinner at Yukjeup Gwanriso The Room Euljiro, a quick covered look at DDP, then subway home to Seochon.",
         "note": "Tuesday: Gyeongbokgung is closed. Breakfast at the Seochon cafés in the Breakfast options list (all indoor). Bring an umbrella. Bukchon skipped.",
         "stops": [
           {
@@ -18118,11 +17986,27 @@
             ]
           },
           {
-            "time": "11:30–12:15",
+            "time": "12:15–13:05",
+            "emoji": "🍲",
+            "place": "Lunch: Jaedong soft tofu (sundubu) · eaten ✓",
+            "type": "meal",
+            "description": "Warm soft tofu stew in Jaedong, near Anguk. Already enjoyed, ahead of schedule.",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": null,
+            "booking_note": null,
+            "photos": [],
+            "nav": null,
+            "hide_visit_button": true
+          },
+          {
+            "time": "13:45–14:30",
             "emoji": "🎨",
             "place": "Insadong craft shops (indoor)",
             "type": "activity",
-            "description": "Ssamziegil (쌈지길) and the KCDF gallery shop (공예정원, 한국공예디자인문화진흥원 갤러리숍), covered and indoor, about a 10-min walk from the palace.",
+            "description": "Ssamziegil (쌈지길) and the KCDF gallery shop (공예정원, 한국공예디자인문화진흥원 갤러리숍), covered and indoor — an easy stroll from lunch in Jaedong/Anguk.",
             "restaurant": null,
             "cost_text": "Shopping TBD",
             "cost_krw": null,
@@ -18158,26 +18042,11 @@
             ]
           },
           {
-            "time": "12:15–13:05",
-            "emoji": "🍲",
-            "place": "Lunch: Jaedong soft tofu (sundubu) · eaten ✓",
-            "type": "meal",
-            "description": "Warm soft tofu stew in Jaedong, near Anguk. Already enjoyed, ahead of schedule.",
-            "restaurant": null,
-            "cost_text": null,
-            "cost_krw": null,
-            "vs_singapore": null,
-            "booking_status": "No booking needed",
-            "booking_note": null,
-            "photos": [],
-            "nav": null
-          },
-          {
-            "time": "13:05–13:15",
+            "time": "14:30–14:50",
             "emoji": "🚇",
             "place": "Line 3 Anguk → Gyeongbokgung",
             "type": "transport",
-            "description": "Short ride back to Seochon on Line 3 (2 stops) after lunch; One More Bag is about 5 min from Gyeongbokgung Stn Exit 1.",
+            "description": "Short ride to Seochon on Line 3 (2 stops); One More Bag is about 5 min from Gyeongbokgung Stn Exit 1.",
             "restaurant": null,
             "cost_text": "About ₩1,550 (S$1.53) on T-money",
             "cost_krw": {
@@ -18195,7 +18064,7 @@
             }
           },
           {
-            "time": "13:15–13:45",
+            "time": "14:50–15:20",
             "emoji": "👜",
             "place": "One More Bag (원모어백) · James's must-go",
             "type": "activity",
@@ -18214,11 +18083,11 @@
             }
           },
           {
-            "time": "13:45–14:15",
+            "time": "15:20–15:50",
             "emoji": "🚇",
             "place": "Line 3 to Chungmuro, then Line 4 to Dongdaemun History & Culture Park",
             "type": "transport",
-            "description": "Option A: Line 3 from Gyeongbokgung to Chungmuro, then Line 4 to Dongdaemun History & Culture Park Stn. Option B: Line 3 to Jongno 3-ga, then Line 1 to Yongsan, about 40 min.",
+            "description": "Line 3 from Gyeongbokgung to Chungmuro, then Line 4 to Dongdaemun History & Culture Park Stn.",
             "restaurant": null,
             "cost_text": "About ₩1,550 (S$1.53) on T-money",
             "cost_krw": {
@@ -18227,7 +18096,7 @@
             },
             "vs_singapore": null,
             "booking_status": "No booking needed",
-            "booking_note": "Option A takes about 30 min; Option B to Yongsan takes about 40 min. Subway fare is an estimate on T-money.",
+            "booking_note": "Takes about 30 min. Subway fare is an estimate on T-money.",
             "photos": [],
             "nav": {
               "name": "Hyundai Outlet Dongdaemun",
@@ -18236,17 +18105,17 @@
             }
           },
           {
-            "time": "14:15–18:25",
+            "time": "15:50–18:00",
             "emoji": "🛍️",
-            "place": "Mall — pick one: Option A Dongdaemun or Option B Yongsan",
+            "place": "Dongdaemun mall: Hyundai Outlet & Doota",
             "type": "activity",
-            "description": "Both malls are indoor. Option A · Dongdaemun: Hyundai Outlet Dongdaemun (현대아울렛 동대문점) 10:30–21:00 Mon–Thu, plus Doota Mall (두타몰) next door, 10:30–24:00, so you can shop again after dinner. Option B · Yongsan I'Park Mall (용산 아이파크몰): 10:30–20:30 Sun–Thu, connected to Yongsan Stn (Line 1). Electronics, a Pokémon card shop, home and furniture stores, lots of restaurants.",
+            "description": "Both malls are indoor. Hyundai Outlet Dongdaemun (현대아울렛 동대문점) 10:30–21:00 Mon–Thu, plus Doota Mall (두타몰) next door, 10:30–24:00, so you can browse again after dinner if you feel like it.",
             "restaurant": null,
             "cost_text": "Shopping budget TBD",
             "cost_krw": null,
             "vs_singapore": null,
             "booking_status": "No booking needed",
-            "booking_note": "Pick Option A (Dongdaemun) or Option B (Yongsan) — not both. Option B timing: mall about 14:15–18:35 because the trip to Yongsan takes about 40 min.",
+            "booking_note": "Doota Mall next door stays open until 24:00.",
             "photos": [
               {
                 "key": "doota"
@@ -18257,32 +18126,62 @@
               "name_ko": "현대아울렛 동대문점",
               "naver_url": "https://map.naver.com/p/entry/place/37817814"
             },
-            "backups_label": "Either/or: pick one mall",
+            "backups_label": "Dongdaemun malls",
             "backups": [
               {
-                "name": "Option A · Hyundai Outlet Dongdaemun",
+                "name": "Hyundai Outlet Dongdaemun",
                 "query": "현대아울렛 동대문점",
                 "note": "10:30–21:00 Mon–Thu; fashion, lifestyle & food hall (Dongdaemun Stn Exit 8).",
                 "naver_url": "https://map.naver.com/p/entry/place/37817814"
               },
               {
-                "name": "Option A · Doota Mall",
+                "name": "Doota Mall",
                 "query": "두타몰",
                 "note": "10:30–24:00 daily; next door to Hyundai Outlet, stays open late for after dinner.",
                 "naver_url": "https://map.naver.com/p/entry/place/38766844"
-              },
-              {
-                "name": "Option B · Yongsan I'Park Mall",
-                "query": "아이파크몰 용산점",
-                "note": "10:30–20:30 Sun–Thu; connected to Yongsan Stn (Line 1). Electronics, Pokémon cards, home goods & restaurants.",
-                "naver_url": "https://map.naver.com/p/entry/place/1791636481"
               }
             ]
           },
           {
-            "time": "18:25–18:50",
+            "time": "18:00–19:15",
+            "emoji": "🥩",
+            "place": "Dinner: Yukjeup Gwanriso The Room Euljiro (육즙관리소 더룸 을지로)",
+            "type": "meal",
+            "description": "Indoor Korean BBQ with Jirisan black pork; staff grill for you. About 2 min from Dongdaemun History & Culture Park Stn Exit 13.",
+            "restaurant": "Yukjeup Gwanriso The Room Euljiro (육즙관리소 더룸 을지로)",
+            "cost_text": "5-cut platter ₩57,000 (S$56.16) for 2 · about ₩35,000 (S$34) each with sides",
+            "cost_krw": {
+              "min": 28500,
+              "max": 35000
+            },
+            "vs_singapore": null,
+            "booking_status": "Book or walk in",
+            "booking_note": "Tip: book on Naver or CatchTable, or expect a queue.",
+            "photos": [
+              {
+                "key": "kbbq"
+              }
+            ],
+            "nav": {
+              "name": "Yukjeup Gwanriso The Room Euljiro",
+              "name_ko": "육즙관리소 더룸 을지로",
+              "naver_url": "https://map.naver.com/p/entry/place/2033717879"
+            },
+            "backups_label": "Backups nearby",
+            "backups": [
+              {
+                "name": "Woojeong Sogalbi (beef galbi)"
+              },
+              {
+                "name": "Hanam Pig House Dongdaemun"
+              }
+            ],
+            "nearby_query": "동대문역사문화공원 맛집"
+          },
+          {
+            "time": "19:15–19:45",
             "emoji": "✨",
-            "place": "DDP night lights — quick look from under cover (Option A only)",
+            "place": "DDP night lights — quick look from under cover",
             "type": "activity",
             "description": "Dongdaemun Design Plaza (DDP) exterior curves and night lights — dark from about 17:15. If raining, just a quick look from a covered spot or the DDP underpass, then head on.",
             "restaurant": null,
@@ -18290,7 +18189,7 @@
             "cost_krw": null,
             "vs_singapore": null,
             "booking_status": "No booking needed",
-            "booking_note": "Option A (Dongdaemun) only; skip if you picked Option B (Yongsan).",
+            "booking_note": "Right across from Hyundai Outlet and Doota Mall.",
             "photos": [],
             "optional": true,
             "nav": {
@@ -18300,149 +18199,11 @@
             }
           },
           {
-            "time": "18:50–19:10",
+            "time": "after 19:45",
             "emoji": "🚇",
-            "place": "Line 5 to Jongno 3-ga, then walk",
+            "place": "Subway home to Seochon",
             "type": "transport",
-            "description": "Option A: 3 stops on Line 5, then a short walk to Ikseon-dong. Option B: skip DDP, Line 1 from Yongsan back to Jongno 3-ga (about 30 min), dinner at about 19:05.",
-            "restaurant": null,
-            "cost_text": "About ₩1,550 (S$1.53) on T-money",
-            "cost_krw": {
-              "min": 1550,
-              "max": 1550
-            },
-            "vs_singapore": null,
-            "booking_status": "No booking needed",
-            "booking_note": "Subway fare is an estimate on T-money.",
-            "photos": [],
-            "nav": {
-              "name": "Ikseon-dong",
-              "name_ko": "익선동",
-              "lat": 37.57436,
-              "lng": 126.98978,
-              "naver_url": "https://map.naver.com/p/search/%EC%9D%B5%EC%84%A0%EB%8F%99%20%EC%84%9C%EC%9A%B8"
-            }
-          },
-          {
-            "time": "19:10–21:10",
-            "emoji": "🍽️",
-            "place": "Dinner in Ikseon-dong",
-            "type": "meal",
-            "description": "Korean BBQ & cold noodles right in Ikseon-dong at Goundon (고운돈 익선점). Alts nearby in Insadong / Jongno 3-ga: Sotnaeeum for individual hot-pot rice sets (떡갈비 솥밥), or Jonggamandu for warming dumpling hot pot. Indoor restaurants.",
-            "restaurant": "Goundon (고운돈 익선점) · Alts: Sotnaeeum (솥내음 종로인사동점) or Jonggamandu (종가만두)",
-            "cost_text": "Goundon sides/noodles ₩6,000–13,000 (S$5.91–S$12.81) · Sotnaeeum ₩15,800–25,000 (S$15.57–S$24.63) · Jonggamandu ₩13,000–14,000/person (S$12.81–S$13.79)",
-            "cost_krw": {
-              "min": 13000,
-              "max": 25000
-            },
-            "vs_singapore": "Korean BBQ or hot-pot rice sets in Singapore are about S$18–30 per person",
-            "booking_status": "No booking needed",
-            "booking_note": "Walk-in dinner (Option B: about 19:05). Cost is a typical estimate from menu listings.",
-            "photos": [],
-            "nav": {
-              "name": "Ikseon-dong",
-              "name_ko": "익선동",
-              "lat": 37.57436,
-              "lng": 126.98978,
-              "naver_url": "https://map.naver.com/p/search/%EC%9D%B5%EC%84%A0%EB%8F%99%20%EC%84%9C%EC%9A%B8"
-            },
-            "backups": [
-              {
-                "name": "Goundon (고운돈 익선점)",
-                "query": "고운돈 익선점",
-                "note": "Korean BBQ & yukhoe cold noodles in Ikseon-dong; sides/noodles ₩6,000–13,000 (S$5.91–S$12.81).",
-                "naver_url": "https://map.naver.com/p/entry/place/1630345460"
-              },
-              {
-                "name": "Sotnaeeum (솥내음 종로인사동점)",
-                "query": "솥내음 종로인사동점",
-                "note": "Tteokgalbi & seafood hot-pot rice sets, ₩15,800–25,000 (S$15.57–S$24.63).",
-                "naver_url": "https://map.naver.com/p/entry/place/1915561327"
-              },
-              {
-                "name": "Jonggamandu (종가만두)",
-                "query": "종가만두",
-                "note": "Warming dumpling hot pot, ₩13,000–14,000/person (S$12.81–S$13.79).",
-                "naver_url": "https://map.naver.com/p/entry/place/1336373058"
-              },
-              {
-                "name": "Insadongmaneulbossam (인사동마늘보쌈)",
-                "query": "인사동마늘보쌈",
-                "note": "Garlic boiled pork belly wraps to share, ₩32,000 small (S$31.53).",
-                "naver_url": "https://map.naver.com/p/entry/place/37942234"
-              }
-            ],
-            "nearby_query": "익선동 맛집",
-            "geo": [
-              {
-                "name": "Goundon (고운돈 익선점)",
-                "name_ko": "고운돈 익선점",
-                "lat": 37.5765,
-                "lng": 126.9854,
-                "precision": "area",
-                "source": "area-centre",
-                "role": "primary"
-              },
-              {
-                "name": "Sotnaeeum (솥내음 종로인사동점)",
-                "name_ko": "솥내음 종로인사동점",
-                "lat": 37.57213,
-                "lng": 126.98699,
-                "precision": "exact",
-                "source": "osm-nominatim",
-                "role": "primary"
-              },
-              {
-                "name": "Jonggamandu (종가만두)",
-                "name_ko": "종가만두",
-                "lat": 37.5765,
-                "lng": 126.9854,
-                "precision": "area",
-                "source": "area-centre",
-                "role": "primary"
-              },
-              {
-                "name": "Insadongmaneulbossam (인사동마늘보쌈)",
-                "name_ko": "인사동마늘보쌈",
-                "lat": 37.57384,
-                "lng": 126.98619,
-                "precision": "exact",
-                "source": "osm-nominatim",
-                "role": "backup"
-              }
-            ]
-          },
-          {
-            "time": "21:10–22:00",
-            "emoji": "☕",
-            "place": "Ikseon-dong: short alley stroll or a hanok café",
-            "type": "activity",
-            "description": "Lantern-lit hanok lanes, cafés, desserts and small bars; flat and easy; 5 min walk from Jongno 3-ga Stn. If raining, keep the stroll short or swap it for dessert or a drink in a covered Ikseon-dong hanok café.",
-            "restaurant": null,
-            "cost_text": "Free (café/drinks extra)",
-            "cost_krw": null,
-            "vs_singapore": null,
-            "booking_status": "No booking needed",
-            "booking_note": "Flat hanok alleys; easy evening walk or indoor café stop.",
-            "photos": [
-              {
-                "key": "ikseon"
-              }
-            ],
-            "nav": {
-              "name": "Ikseon-dong",
-              "name_ko": "익선동",
-              "lat": 37.57436,
-              "lng": 126.98978,
-              "naver_url": "https://map.naver.com/p/search/%EC%9D%B5%EC%84%A0%EB%8F%99%20%EC%84%9C%EC%9A%B8"
-            }
-          },
-          {
-            "time": "~22:20",
-            "emoji": "🚇",
-            "place": "Line 3 Jongno 3-ga → Gyeongbokgung, home to Seochon",
-            "type": "transport",
-            "description": "About 5 min walk to Jongno 3-ga Stn, then 2 stops on Line 3 to Gyeongbokgung Stn. Neighbourhood only (last night in Seochon before tomorrow's KTX to Busan).",
+            "description": "Subway back to Seochon (neighbourhood only; last night in Seochon before tomorrow's KTX to Busan).",
             "restaurant": null,
             "cost_text": "About ₩1,550 (S$1.53) on T-money",
             "cost_krw": {

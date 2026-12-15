@@ -158,37 +158,59 @@ async function launchBrowser() {
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d3');
   await page.waitForSelector('.dayhead');
   check('d3 has no Bukchon heading', (await page.locator('.tli h4', { hasText: 'Bukchon' }).count()) === 0);
-  check('d3 has mall Option A / Option B heading', (await page.locator('.tli h4', { hasText: /Option A.*Option B|pick one/ }).count()) === 1);
+  check('d3 has Dongdaemun mall heading and no pick-one / Option A / Option B',
+    (await page.locator('.tli h4', { hasText: 'Dongdaemun mall: Hyundai Outlet & Doota' }).count()) === 1 &&
+    (await page.locator('.tli h4', { hasText: /Option A|Option B|pick one/ }).count()) === 0);
   check('d3 has One More Bag heading', (await page.locator('.tli h4', { hasText: 'One More Bag' }).count()) === 1);
   check('d3 has no Bugak heading', (await page.locator('.tli h4', { hasText: 'Bugak' }).count()) === 0);
   check('d3 has no Taxi heading', (await page.locator('.tli h4', { hasText: 'Taxi' }).count()) === 0);
   check('d3 has a Line 3 heading', (await page.locator('.tli h4', { hasText: 'Line 3' }).count()) >= 1);
   check('no Kakao links anywhere on d3', (await page.locator('a[href*="kakao"], .nb-kakao').count()) === 0);
+  const d3Lunch = page.locator('.tli', { hasText: 'Jaedong soft tofu' });
+  check('d3 lunch card has no No booking needed badge and no Mark visited button',
+    (await d3Lunch.locator('.badge').count()) === 0 && (await d3Lunch.locator('.visit-btn').count()) === 0);
+  const d3Dinner = page.locator('.tli', { hasText: 'Yukjeup Gwanriso' });
+  check('d3 Yukjeup dinner backups have no Naver buttons',
+    (await d3Dinner.locator('.bk:not(.bk-more)').count()) === 2 &&
+    (await d3Dinner.locator('.bk:not(.bk-more) .nb-naver').count()) === 0);
   const d3GlanceTxt = await page.locator('.glance-card').textContent();
   const d3AppTxt = await page.locator('#app').textContent();
-  check('d3 at-a-glance shows 12:15–13:05 Jaedong soft tofu, 13:15–13:45 One More Bag, 14:15–18:25 mall',
+  check('d3 at-a-glance shows 12:15–13:05 Jaedong soft tofu, 13:45–14:30 Insadong, 14:50–15:20 One More Bag, 15:50–18:00 Dongdaemun mall, 18:00–19:15 Yukjeup, 19:15–19:45 DDP',
     /12:15–13:05.*Jaedong soft tofu/.test(d3GlanceTxt) &&
-    /13:15–13:45.*One More Bag/.test(d3GlanceTxt) &&
-    /14:15–18:25.*Mall/.test(d3GlanceTxt), d3GlanceTxt);
-  check('d3 has no Lunch in Seochon, 13:25–14:55, or 15:25–18:25',
-    !/Lunch in Seochon|13:25–14:55|15:25–18:25/.test(d3AppTxt));
+    /13:45–14:30.*Insadong/.test(d3GlanceTxt) &&
+    /14:50–15:20.*One More Bag/.test(d3GlanceTxt) &&
+    /15:50–18:00.*Dongdaemun mall/.test(d3GlanceTxt) &&
+    /18:00–19:15.*Yukjeup/.test(d3GlanceTxt) &&
+    /19:15–19:45.*DDP/.test(d3GlanceTxt), d3GlanceTxt);
+  check('d3 has no Ikseon-dong, pick one, Yongsan, 13:15–13:45, 14:15–18:25, Lunch in Seochon, 13:25–14:55, or 15:25–18:25',
+    !/Ikseon-dong|Yongsan/i.test(d3AppTxt) &&
+    !/pick one|13:15–13:45|14:15–18:25|Lunch in Seochon|13:25–14:55|15:25–18:25/.test(d3AppTxt));
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d3/wet');
   await page.waitForSelector('#day-panel-wet .wetcard');
   const d3WetTxt = await page.locator('#day-panel-wet').textContent();
   const d3WetGlanceTxt = await page.locator('#day-panel-wet .glance-card').textContent();
-  check('d3/wet at-a-glance shows 12:15–13:05 Jaedong soft tofu, 13:15–13:45 One More Bag, 14:15–18:25 mall',
+  check('d3/wet at-a-glance shows 12:15–13:05 Jaedong soft tofu, 13:45–14:30 Insadong, 14:50–15:20 One More Bag, 15:50–18:00 Dongdaemun mall, 18:00–19:15 Yukjeup, 19:15–19:45 DDP',
     /12:15–13:05.*Jaedong soft tofu/.test(d3WetGlanceTxt) &&
-    /13:15–13:45.*One More Bag/.test(d3WetGlanceTxt) &&
-    /14:15–18:25.*Mall/.test(d3WetGlanceTxt), d3WetGlanceTxt);
-  check('d3/wet has no Lunch in Seochon, 13:25–14:55, or 15:25–18:25',
-    !/Lunch in Seochon|13:25–14:55|15:25–18:25/.test(d3WetTxt));
+    /13:45–14:30.*Insadong/.test(d3WetGlanceTxt) &&
+    /14:50–15:20.*One More Bag/.test(d3WetGlanceTxt) &&
+    /15:50–18:00.*Dongdaemun mall/.test(d3WetGlanceTxt) &&
+    /18:00–19:15.*Yukjeup/.test(d3WetGlanceTxt) &&
+    /19:15–19:45.*DDP/.test(d3WetGlanceTxt), d3WetGlanceTxt);
+  check('d3/wet has no Ikseon-dong, pick one, Yongsan, 13:15–13:45, 14:15–18:25, Lunch in Seochon, 13:25–14:55, or 15:25–18:25',
+    !/Ikseon-dong|Yongsan/i.test(d3WetTxt) &&
+    !/pick one|13:15–13:45|14:15–18:25|Lunch in Seochon|13:25–14:55|15:25–18:25/.test(d3WetTxt));
   check('d3/wet has no Tongin text in wet panel', !/Tongin/i.test(d3WetTxt));
   check('d3/wet has One More Bag heading', (await page.locator('#day-panel-wet .tli h4', { hasText: 'One More Bag' }).count()) === 1);
-  check('d3/wet has mall pick one heading', (await page.locator('#day-panel-wet .tli h4', { hasText: 'pick one' }).count()) === 1);
+  check('d3/wet has Dongdaemun mall heading and no pick one',
+    (await page.locator('#day-panel-wet .tli h4', { hasText: 'Dongdaemun mall: Hyundai Outlet & Doota' }).count()) === 1 &&
+    (await page.locator('#day-panel-wet .tli h4', { hasText: /pick one|Option A|Option B/ }).count()) === 0);
+  const d3WetLunch = page.locator('#day-panel-wet .tli', { hasText: 'Jaedong soft tofu' });
+  check('d3/wet lunch card has no badge and no Mark visited button',
+    (await d3WetLunch.locator('.badge').count()) === 0 && (await d3WetLunch.locator('.visit-btn').count()) === 0);
   check('d3/wet has breakfast options block (5 options)', (await page.locator('#day-panel-wet details.breakfast').count()) === 1 && (await page.locator('#day-panel-wet details.breakfast .bk').count()) === 5);
   check('d3/wet has no Bugak text in wet panel', !/Bugak/i.test(d3WetTxt));
-  check('d3/wet DDP stop time is 18:25–18:50',
-    (await page.locator('#day-panel-wet .tli', { hasText: 'DDP night lights' }).locator('.ttime').textContent()) === '18:25–18:50');
+  check('d3/wet DDP stop time is 19:15–19:45',
+    (await page.locator('#day-panel-wet .tli', { hasText: 'DDP night lights' }).locator('.ttime').textContent()) === '19:15–19:45');
   const d3WetSummary = await page.locator('#day-panel-wet .wetcard > p').textContent();
   check('d3/wet summary mentions Open-Meteo and not Dry-ish',
     d3WetSummary.includes('Open-Meteo') && !d3WetSummary.includes('Dry-ish'), d3WetSummary);
@@ -712,7 +734,7 @@ async function launchBrowser() {
     const days = document.querySelectorAll('.cl-day').length;
     const wetMarkers = document.querySelectorAll('.cl-kind-wet').length;
     const visitedTiles = document.querySelectorAll('.cl-tile.is-visited').length;
-    return /^2 \/ \d+/.test(overall) && cities === 2 && days === 10 && wetMarkers === 20 && visitedTiles === 2 &&
+    return /^2 \/ \d+/.test(overall) && cities === 2 && days === 10 && wetMarkers === 19 && visitedTiles === 2 &&
       document.querySelector('.cl-tile[data-visit-id="d4-normal-0"]').classList.contains('is-visited') &&
       document.querySelector('.cl-tile[data-visit-id="d4-wet-4"]').classList.contains('is-visited');
   }));
@@ -729,7 +751,7 @@ async function launchBrowser() {
     (await page.locator('.cl-tile').count()) === 2 && (await page.locator('.cl-tile.is-visited').count()) === 2);
   await page.locator('.cl-filter[data-cl-filter="unvisited"]').click();
   check('To revisit filter hides visited tiles',
-    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 103);
+    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 99);
   await page.locator('.cl-filter[data-cl-filter="all"]').click();
   check('Checklist contains a MAPLE AGIT tile',
     (await page.locator('.cl-day[data-day-id="d8"] .cl-tile', { hasText: 'MAPLE AGIT' }).count()) === 1);
@@ -1171,8 +1193,8 @@ async function launchBrowser() {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
-  check('sw is v26, precaches app.js/styles.css, and does not precache must-eat photos',
-    sw.includes("VERSION = 'kr2026-v26-2026-12-15'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
+  check('sw is v27, precaches app.js/styles.css, and does not precache must-eat photos',
+    sw.includes("VERSION = 'kr2026-v27-2026-12-15'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
 
   // 8) Phase 2: Collapsible lazy Leaflet maps + offline SVG fallback across Day timelines, Right-now, and Must-eat.
   const mapCtx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });
@@ -1504,8 +1526,8 @@ async function launchBrowser() {
     nowInfo.nowCount === 1 && nowInfo.nowPlace.length > 0 && nowInfo.nowPlace === nowInfo.nextStopPlace && /^(Now|Next)$/.test(nowInfo.nowBadge),
     JSON.stringify(nowInfo));
 
-  // Tapping a later entry ("Dinner in Ikseon-dong") scrolls target card into viewport and keeps #d3 route.
-  const dinnerLink = gp.locator('.glance-link', { hasText: 'Dinner in Ikseon-dong' });
+  // Tapping a later entry ("Dinner: Yukjeup Gwanriso The Room Euljiro") scrolls target card into viewport and keeps #d3 route.
+  const dinnerLink = gp.locator('.glance-link', { hasText: 'Yukjeup Gwanriso' });
   const targetId = await dinnerLink.getAttribute('data-target');
   await dinnerLink.click();
   await gp.waitForFunction((id) => {
@@ -1542,7 +1564,7 @@ async function launchBrowser() {
       stickyBottom
     };
   }, targetId);
-  check('tapping Dinner in Ikseon-dong on 390x844 scrolls target card into view and stays on #d3',
+  check('tapping Dinner: Yukjeup Gwanriso on 390x844 scrolls target card into view and stays on #d3',
     tapRes.hash === '#d3' && tapRes.found && tapRes.top >= tapRes.stickyBottom && tapRes.top < tapRes.vh,
     JSON.stringify(tapRes));
 

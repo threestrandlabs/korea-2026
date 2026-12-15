@@ -82,6 +82,11 @@ def check_meal_geo(where, s, day_id):
                 err('%s: exact coord (%.5f, %.5f) is %.2f km from relevant refs (> 6 km)' % (gw, lat, lng, min_d))
 
 
+def is_name_only_meal(day_id, s):
+    # d3 Yukjeup dinner uses name-only backups without links or unverified coords.
+    return day_id == 'd3' and 'yukjeup gwanriso' in (s.get('place') or '').lower()
+
+
 DAYS = {day['id']: day for day in d['days']}
 
 for day in d['days']:
@@ -97,13 +102,15 @@ for day in d['days']:
             if 'lat' in nav and not in_korea(nav['lat'], nav['lng']):
                 err(where + ': nav outside Korea')
         if s['type'] == 'meal' and 'eaten' not in (s.get('place') or '').lower():
+            name_only = is_name_only_meal(day['id'], s)
             bk = s.get('backups') or []
             if not bk or not s.get('nearby_query'):
                 err(where + ': meal without backups / nearby_query')
             for x in bk:
-                if not x.get('name') or not x.get('query'):
+                if not x.get('name') or (not name_only and not x.get('query')):
                     err(where + ': backup missing name/query')
-            check_meal_geo(where, s, day['id'])
+            if not name_only:
+                check_meal_geo(where, s, day['id'])
     pb = day.get('plan_b')
     if pb:
         for i, s in enumerate(pb.get('stops') or []):
@@ -258,7 +265,8 @@ else:
                 if not s.get(k):
                     err('%s wet stop %d: missing %s' % (wid, i, k))
             if s.get('type') == 'meal' and 'eaten' not in (s.get('place') or '').lower():
-                check_meal_geo('%s wet stop %d (%s)' % (wid, i, s.get('place')), s, wid)
+                if not is_name_only_meal(wid, s):
+                    check_meal_geo('%s wet stop %d (%s)' % (wid, i, s.get('place')), s, wid)
 
     def all_keys(o):
         if isinstance(o, dict):

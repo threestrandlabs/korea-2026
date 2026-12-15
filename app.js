@@ -233,10 +233,11 @@
     var items = list.map(function (x, bi) {
       var bkPhoto = foodPhotoFor(x.name + (x.query ? ' ' + x.query : ''), null);
       var nameHtml = bkPhoto ? mePopoverHtml(stopPrefix + '-bk-' + bi, x.name, null, bkPhoto) : '<b>' + esc(x.name) + '</b>';
+      var btnHtml = (x.naver_url || x.query) ? naverBtn(x.query, null, '🚇 Naver', x.naver_url) : '';
       return '' +
         '<li class="bk">' +
         '<span class="bk-txt">' + nameHtml + '<span class="bk-note">' + esc(x.note || '') + '</span></span>' +
-        naverBtn(x.query, null, '🚇 Naver', x.naver_url) +
+        btnHtml +
         '</li>';
     }).join('');
     var nearby = s.nearby_query ?
@@ -534,6 +535,7 @@
     var wetLegacyMap = {};
 
     (day.stops || []).forEach(function (s, i) {
+      if (s.hide_visit_button) return;
       var vid = day.id + '-normal-' + i;
       var k = normStopPlace(s.place);
       if (!seen[k]) seen[k] = vid;
@@ -541,6 +543,7 @@
     });
     if (day.plan_b && day.plan_b.stops) {
       day.plan_b.stops.forEach(function (s, i) {
+        if (s.hide_visit_button) return;
         var vid = day.id + '-planb-' + i;
         var k = normStopPlace(s.place);
         if (!seen[k]) seen[k] = vid;
@@ -550,6 +553,7 @@
     var wd = wetDayFor(day.id);
     if (wd && wd.stops) {
       wd.stops.forEach(function (s, i) {
+        if (s.hide_visit_button) return;
         var legacyId = day.id + '-wet-' + i;
         var k = normStopPlace(s.place);
         if (seen[k]) {
@@ -2208,7 +2212,7 @@
       '<div class="tcard"' + (cardId ? ' id="' + esc(cardId) + '"' : '') + '>' +
       (isNext ? '<span class="nextpill"><img src="img/chiikawa.png" alt="">Next up</span>' : '') +
       (s.optional ? '<span class="optpill">⭐ Optional — skip if tired</span>' : '') +
-      '<div class="trow"><span class="node sm ' + info.cls + '" aria-hidden="true">' + (s.emoji || '') + '</span><h4>' + placeHtml + '</h4>' + badgeHtml(s.booking_status) + '</div>' +
+      '<div class="trow"><span class="node sm ' + info.cls + '" aria-hidden="true">' + (s.emoji || '') + '</span><h4>' + placeHtml + '</h4>' + (s.booking_status ? badgeHtml(s.booking_status) : '') + '</div>' +
       restHtml +
       stopPhotosHtml(s) +
       (s.description ? '<p class="note">' + esc(s.description) + '</p>' : '') +
@@ -2220,7 +2224,7 @@
       (s.booking_note ? '<span class="bnote">' + esc(s.booking_note) + '</span>' : '') +
       (links ? '<span class="bnote">Book: ' + links + '</span>' : '') +
       navRowHtml(s.nav) +
-      visitBtnHtml(visitId) +
+      (s.hide_visit_button ? '' : visitBtnHtml(visitId)) +
       stopMapHtml +
       backupsHtml(s, prefix) +
       renderContingency(s.contingency) +
