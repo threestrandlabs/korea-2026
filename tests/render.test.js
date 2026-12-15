@@ -164,9 +164,24 @@ async function launchBrowser() {
   check('d3 has no Taxi heading', (await page.locator('.tli h4', { hasText: 'Taxi' }).count()) === 0);
   check('d3 has a Line 3 heading', (await page.locator('.tli h4', { hasText: 'Line 3' }).count()) >= 1);
   check('no Kakao links anywhere on d3', (await page.locator('a[href*="kakao"], .nb-kakao').count()) === 0);
+  const d3GlanceTxt = await page.locator('.glance-card').textContent();
+  const d3AppTxt = await page.locator('#app').textContent();
+  check('d3 at-a-glance shows 12:15–13:05 Jaedong soft tofu, 13:15–13:45 One More Bag, 14:15–18:25 mall',
+    /12:15–13:05.*Jaedong soft tofu/.test(d3GlanceTxt) &&
+    /13:15–13:45.*One More Bag/.test(d3GlanceTxt) &&
+    /14:15–18:25.*Mall/.test(d3GlanceTxt), d3GlanceTxt);
+  check('d3 has no Lunch in Seochon, 13:25–14:55, or 15:25–18:25',
+    !/Lunch in Seochon|13:25–14:55|15:25–18:25/.test(d3AppTxt));
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d3/wet');
   await page.waitForSelector('#day-panel-wet .wetcard');
   const d3WetTxt = await page.locator('#day-panel-wet').textContent();
+  const d3WetGlanceTxt = await page.locator('#day-panel-wet .glance-card').textContent();
+  check('d3/wet at-a-glance shows 12:15–13:05 Jaedong soft tofu, 13:15–13:45 One More Bag, 14:15–18:25 mall',
+    /12:15–13:05.*Jaedong soft tofu/.test(d3WetGlanceTxt) &&
+    /13:15–13:45.*One More Bag/.test(d3WetGlanceTxt) &&
+    /14:15–18:25.*Mall/.test(d3WetGlanceTxt), d3WetGlanceTxt);
+  check('d3/wet has no Lunch in Seochon, 13:25–14:55, or 15:25–18:25',
+    !/Lunch in Seochon|13:25–14:55|15:25–18:25/.test(d3WetTxt));
   check('d3/wet has no Tongin text in wet panel', !/Tongin/i.test(d3WetTxt));
   check('d3/wet has One More Bag heading', (await page.locator('#day-panel-wet .tli h4', { hasText: 'One More Bag' }).count()) === 1);
   check('d3/wet has mall pick one heading', (await page.locator('#day-panel-wet .tli h4', { hasText: 'pick one' }).count()) === 1);
@@ -1156,8 +1171,8 @@ async function launchBrowser() {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
-  check('sw is v25, precaches app.js/styles.css, and does not precache must-eat photos',
-    sw.includes("VERSION = 'kr2026-v25-2026-12-15'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
+  check('sw is v26, precaches app.js/styles.css, and does not precache must-eat photos',
+    sw.includes("VERSION = 'kr2026-v26-2026-12-15'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
 
   // 8) Phase 2: Collapsible lazy Leaflet maps + offline SVG fallback across Day timelines, Right-now, and Must-eat.
   const mapCtx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });

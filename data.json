@@ -2004,7 +2004,7 @@
       "walking": "About 4–5 km walking (estimate)",
       "rides": "Subway Lines 1/3/4/5 with T-money (about ₩1,550 (S$1.53) per ride)",
       "note": "Base: Seochon (last night here). Gyeongbokgung is closed today (Tuesday). Bukchon skipped. Bugak Skyway dropped. All getting-around today is by subway (Lines 1/3/4/5) and on foot. Pick one mall: Option A Dongdaemun or Option B Yongsan.",
-      "planning_summary": "Breakfast in Seochon → Line 3 to Anguk → Changdeokgung → Insadong crafts → Line 3 back to Gyeongbokgung → One More Bag (James's must-go) → lunch in Seochon → Line 3 + Line 4 to Dongdaemun (Option A) or Line 3 + Line 1 to Yongsan (Option B) → DDP lights (Option A only) → Line 5 (or Line 1) to Jongno 3-ga → dinner + hanok alleys in Ikseon-dong → Line 3 home to Seochon. Bukchon skipped.",
+      "planning_summary": "Breakfast in Seochon → Line 3 to Anguk → Changdeokgung → Insadong crafts → lunch: Jaedong soft tofu (sundubu, eaten) → Line 3 back to Gyeongbokgung → One More Bag (James's must-go) → Line 3 + Line 4 to Dongdaemun (Option A) or Line 3 + Line 1 to Yongsan (Option B) → DDP lights (Option A only) → Line 5 (or Line 1) to Jongno 3-ga → dinner + hanok alleys in Ikseon-dong → Line 3 home to Seochon. Bukchon skipped.",
       "hero_photo": {
         "key": "gyeongbokgung"
       },
@@ -2128,11 +2128,11 @@
           }
         },
         {
-          "time": "11:50–12:35",
+          "time": "11:50–12:15",
           "emoji": "🎨",
           "place": "Insadong craft shops",
           "type": "activity",
-          "description": "Ssamziegil (쌈지길) and the KCDF gallery shop (공예정원, 한국공예디자인문화진흥원 갤러리숍), about a 10-min walk from the palace. Grab a snack: lunch is late.",
+          "description": "Ssamziegil (쌈지길) and the KCDF gallery shop (공예정원, 한국공예디자인문화진흥원 갤러리숍), about a 10-min walk from the palace.",
           "restaurant": null,
           "cost_text": "Shopping TBD",
           "cost_krw": null,
@@ -2168,11 +2168,26 @@
           ]
         },
         {
-          "time": "12:35–12:55",
+          "time": "12:15–13:05",
+          "emoji": "🍲",
+          "place": "Lunch: Jaedong soft tofu (sundubu) · eaten ✓",
+          "type": "meal",
+          "description": "Warm soft tofu stew in Jaedong, near Anguk. Already enjoyed, ahead of schedule.",
+          "restaurant": null,
+          "cost_text": null,
+          "cost_krw": null,
+          "vs_singapore": null,
+          "booking_status": "No booking needed",
+          "booking_note": null,
+          "photos": [],
+          "nav": null
+        },
+        {
+          "time": "13:05–13:15",
           "emoji": "🚇",
           "place": "Line 3 Anguk → Gyeongbokgung",
           "type": "transport",
-          "description": "Back to Seochon on Line 3 (2 stops); One More Bag is about 5 min from Gyeongbokgung Stn Exit 1.",
+          "description": "Short ride back to Seochon on Line 3 (2 stops) after lunch; One More Bag is about 5 min from Gyeongbokgung Stn Exit 1.",
           "restaurant": null,
           "cost_text": "About ₩1,550 (S$1.53) on T-money",
           "cost_krw": {
@@ -2190,7 +2205,7 @@
           }
         },
         {
-          "time": "12:55–13:25",
+          "time": "13:15–13:45",
           "emoji": "👜",
           "place": "One More Bag (원모어백) · James's must-go",
           "type": "activity",
@@ -2209,113 +2224,7 @@
           }
         },
         {
-          "time": "13:25–14:55",
-          "emoji": "🍲",
-          "place": "Lunch in Seochon",
-          "type": "meal",
-          "description": "Rich mazesoba ramen at Kandasoba near Gyeongbokgung, or warm ginseng chicken soup at Tosokchon Samgyetang. Alts: Doryang for braised dongpo pork & Chinese dishes, or Seochon Gyedan-jip / Sejong Village Food Street.",
-          "restaurant": "Kandasoba (칸다소바 경복궁점) · Alts: Tosokchon Samgyetang (토속촌삼계탕) or Doryang (도량)",
-          "cost_text": "Kandasoba ₩11,000 (S$10.84) · Tosokchon ₩20,000 (S$19.70) · Doryang ₩25,000–40,000 (S$24.63–S$39.41)",
-          "cost_krw": {
-            "min": 11000,
-            "max": 25000
-          },
-          "vs_singapore": "a bowl of ramen in Singapore is ~S$14–22; Korean samgyetang in SG ~S$18–26",
-          "booking_status": "No booking needed",
-          "booking_note": "Walk-in lunch in Seochon. Cost is a typical estimate, not a quote.",
-          "photos": [
-            {
-              "key": "sejongfood"
-            }
-          ],
-          "nav": {
-            "name": "Gyeongbokgung Station",
-            "name_ko": "경복궁역",
-            "naver_url": "https://map.naver.com/p/entry/place/13479431"
-          },
-          "backups": [
-            {
-              "name": "Kandasoba (칸다소바 경복궁점)",
-              "query": "칸다소바 경복궁점",
-              "note": "Mazesoba & abura soba ramen, ₩11,000 (S$10.84).",
-              "naver_url": "https://map.naver.com/p/entry/place/1920065620"
-            },
-            {
-              "name": "Tosokchon Samgyetang",
-              "query": "토속촌삼계탕",
-              "note": "Ginseng chicken soup, ₩20,000 (S$19.70); 10:00–22:00.",
-              "naver_url": "https://map.naver.com/p/entry/place/35597924"
-            },
-            {
-              "name": "Doryang (도량)",
-              "query": "도량",
-              "note": "Chinese dishes & dongpo braised pork, ₩25,000–40,000 (S$24.63–S$39.41).",
-              "naver_url": "https://map.naver.com/p/entry/place/1817207066"
-            },
-            {
-              "name": "Seochon Gyedan-jip",
-              "query": "서촌계단집",
-              "note": "Seafood and side dishes in Seochon.",
-              "naver_url": "https://map.naver.com/p/entry/place/31694842"
-            },
-            {
-              "name": "Sejong Village Food Street",
-              "query": "세종마을음식문화거리",
-              "note": "Small restaurants by Gyeongbokgung Stn Exit 2.",
-              "naver_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%EB%A7%88%EC%9D%84%EC%9D%8C%EC%8B%9D%EB%AC%B8%ED%99%94%EA%B1%B0%EB%A6%AC%20%EC%84%9C%EC%9A%B8"
-            }
-          ],
-          "nearby_query": "서촌 맛집",
-          "geo": [
-            {
-              "name": "Kandasoba (칸다소바 경복궁점)",
-              "name_ko": "칸다소바 경복궁점",
-              "lat": 37.57819,
-              "lng": 126.97124,
-              "precision": "exact",
-              "source": "osm-nominatim",
-              "role": "primary"
-            },
-            {
-              "name": "Tosokchon Samgyetang",
-              "name_ko": "토속촌삼계탕",
-              "lat": 37.57768,
-              "lng": 126.97153,
-              "precision": "exact",
-              "source": "osm-nominatim",
-              "role": "primary"
-            },
-            {
-              "name": "Doryang (도량)",
-              "name_ko": "도량",
-              "lat": 37.5785,
-              "lng": 126.9715,
-              "precision": "area",
-              "source": "area-centre",
-              "role": "backup"
-            },
-            {
-              "name": "Seochon Gyedan-jip",
-              "name_ko": "서촌계단집",
-              "lat": 37.57642,
-              "lng": 126.97138,
-              "precision": "exact",
-              "source": "osm-nominatim",
-              "role": "backup"
-            },
-            {
-              "name": "Sejong Village Food Street",
-              "name_ko": "세종마을음식문화거리",
-              "lat": 37.5785,
-              "lng": 126.9715,
-              "precision": "area",
-              "source": "area-centre",
-              "role": "backup"
-            }
-          ]
-        },
-        {
-          "time": "14:55–15:25",
+          "time": "13:45–14:15",
           "emoji": "🚇",
           "place": "Line 3 to Chungmuro, then Line 4 to Dongdaemun History & Culture Park",
           "type": "transport",
@@ -2337,7 +2246,7 @@
           }
         },
         {
-          "time": "15:25–18:25",
+          "time": "14:15–18:25",
           "emoji": "🛍️",
           "place": "Mall — pick one: Option A Dongdaemun or Option B Yongsan",
           "type": "activity",
@@ -2347,7 +2256,7 @@
           "cost_krw": null,
           "vs_singapore": null,
           "booking_status": "No booking needed",
-          "booking_note": "Pick Option A (Dongdaemun) or Option B (Yongsan) — not both. Option B timing: mall about 15:35–18:35 because the trip to Yongsan takes about 40 min.",
+          "booking_note": "Pick Option A (Dongdaemun) or Option B (Yongsan) — not both. Option B timing: mall about 14:15–18:35 because the trip to Yongsan takes about 40 min.",
           "photos": [
             {
               "key": "doota"
@@ -18072,7 +17981,7 @@
         "id": "d3",
         "date": "2026-12-15",
         "rain_risk": "low",
-        "summary": "Seoul, Tue 15 Dec: 12% rain, 3.4–6.9°C (Open-Meteo forecast, checked 15 Dec 2026). Wet version: same route as the main plan, all by subway — Seochon breakfast cafés, a shorter Changdeokgung (or indoor Insadong/Ssamziegil if pouring), Insadong crafts, One More Bag, lunch in Seochon, the indoor mall either/or (Dongdaemun or Yongsan), a quick covered look at DDP (Option A), dinner in Ikseon-dong, then a short stroll or café.",
+        "summary": "Seoul, Tue 15 Dec: 12% rain, 3.4–6.9°C (Open-Meteo forecast, checked 15 Dec 2026). Wet version: same route as the main plan, all by subway — Seochon breakfast cafés, a shorter Changdeokgung (or indoor Insadong/Ssamziegil if pouring), Insadong crafts, lunch: Jaedong soft tofu (sundubu, eaten), One More Bag, the indoor mall either/or (Dongdaemun or Yongsan), a quick covered look at DDP (Option A), dinner in Ikseon-dong, then a short stroll or café.",
         "note": "Tuesday: Gyeongbokgung is closed. Breakfast at the Seochon cafés in the Breakfast options list (all indoor). Bring an umbrella. Bukchon skipped.",
         "stops": [
           {
@@ -18209,11 +18118,11 @@
             ]
           },
           {
-            "time": "11:30–12:35",
+            "time": "11:30–12:15",
             "emoji": "🎨",
             "place": "Insadong craft shops (indoor)",
             "type": "activity",
-            "description": "Ssamziegil (쌈지길) and the KCDF gallery shop (공예정원, 한국공예디자인문화진흥원 갤러리숍), covered and indoor, about a 10-min walk from the palace. Grab a snack: lunch is late.",
+            "description": "Ssamziegil (쌈지길) and the KCDF gallery shop (공예정원, 한국공예디자인문화진흥원 갤러리숍), covered and indoor, about a 10-min walk from the palace.",
             "restaurant": null,
             "cost_text": "Shopping TBD",
             "cost_krw": null,
@@ -18249,11 +18158,26 @@
             ]
           },
           {
-            "time": "12:35–12:55",
+            "time": "12:15–13:05",
+            "emoji": "🍲",
+            "place": "Lunch: Jaedong soft tofu (sundubu) · eaten ✓",
+            "type": "meal",
+            "description": "Warm soft tofu stew in Jaedong, near Anguk. Already enjoyed, ahead of schedule.",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": null,
+            "photos": [],
+            "nav": null
+          },
+          {
+            "time": "13:05–13:15",
             "emoji": "🚇",
             "place": "Line 3 Anguk → Gyeongbokgung",
             "type": "transport",
-            "description": "Back to Seochon on Line 3 (2 stops); One More Bag is about 5 min from Gyeongbokgung Stn Exit 1.",
+            "description": "Short ride back to Seochon on Line 3 (2 stops) after lunch; One More Bag is about 5 min from Gyeongbokgung Stn Exit 1.",
             "restaurant": null,
             "cost_text": "About ₩1,550 (S$1.53) on T-money",
             "cost_krw": {
@@ -18271,7 +18195,7 @@
             }
           },
           {
-            "time": "12:55–13:25",
+            "time": "13:15–13:45",
             "emoji": "👜",
             "place": "One More Bag (원모어백) · James's must-go",
             "type": "activity",
@@ -18290,113 +18214,7 @@
             }
           },
           {
-            "time": "13:25–14:55",
-            "emoji": "🍲",
-            "place": "Lunch in Seochon",
-            "type": "meal",
-            "description": "Rich mazesoba ramen at Kandasoba near Gyeongbokgung, or warm ginseng chicken soup at Tosokchon Samgyetang. Alts: Doryang for braised dongpo pork & Chinese dishes, or Seochon Gyedan-jip / Sejong Village Food Street.",
-            "restaurant": "Kandasoba (칸다소바 경복궁점) · Alts: Tosokchon Samgyetang (토속촌삼계탕) or Doryang (도량)",
-            "cost_text": "Kandasoba ₩11,000 (S$10.84) · Tosokchon ₩20,000 (S$19.70) · Doryang ₩25,000–40,000 (S$24.63–S$39.41)",
-            "cost_krw": {
-              "min": 11000,
-              "max": 25000
-            },
-            "vs_singapore": "a bowl of ramen in Singapore is ~S$14–22; Korean samgyetang in SG ~S$18–26",
-            "booking_status": "No booking needed",
-            "booking_note": "Walk-in lunch in Seochon. Cost is a typical estimate, not a quote.",
-            "photos": [
-              {
-                "key": "sejongfood"
-              }
-            ],
-            "nav": {
-              "name": "Gyeongbokgung Station",
-              "name_ko": "경복궁역",
-              "naver_url": "https://map.naver.com/p/entry/place/13479431"
-            },
-            "backups": [
-              {
-                "name": "Kandasoba (칸다소바 경복궁점)",
-                "query": "칸다소바 경복궁점",
-                "note": "Mazesoba & abura soba ramen, ₩11,000 (S$10.84).",
-                "naver_url": "https://map.naver.com/p/entry/place/1920065620"
-              },
-              {
-                "name": "Tosokchon Samgyetang",
-                "query": "토속촌삼계탕",
-                "note": "Ginseng chicken soup, ₩20,000 (S$19.70); 10:00–22:00.",
-                "naver_url": "https://map.naver.com/p/entry/place/35597924"
-              },
-              {
-                "name": "Doryang (도량)",
-                "query": "도량",
-                "note": "Chinese dishes & dongpo braised pork, ₩25,000–40,000 (S$24.63–S$39.41).",
-                "naver_url": "https://map.naver.com/p/entry/place/1817207066"
-              },
-              {
-                "name": "Seochon Gyedan-jip",
-                "query": "서촌계단집",
-                "note": "Seafood and side dishes in Seochon.",
-                "naver_url": "https://map.naver.com/p/entry/place/31694842"
-              },
-              {
-                "name": "Sejong Village Food Street",
-                "query": "세종마을음식문화거리",
-                "note": "Small restaurants by Gyeongbokgung Stn Exit 2.",
-                "naver_url": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%EB%A7%88%EC%9D%84%EC%9D%8C%EC%8B%9D%EB%AC%B8%ED%99%94%EA%B1%B0%EB%A6%AC%20%EC%84%9C%EC%9A%B8"
-              }
-            ],
-            "nearby_query": "서촌 맛집",
-            "geo": [
-              {
-                "name": "Kandasoba (칸다소바 경복궁점)",
-                "name_ko": "칸다소바 경복궁점",
-                "lat": 37.57819,
-                "lng": 126.97124,
-                "precision": "exact",
-                "source": "osm-nominatim",
-                "role": "primary"
-              },
-              {
-                "name": "Tosokchon Samgyetang",
-                "name_ko": "토속촌삼계탕",
-                "lat": 37.57768,
-                "lng": 126.97153,
-                "precision": "exact",
-                "source": "osm-nominatim",
-                "role": "primary"
-              },
-              {
-                "name": "Doryang (도량)",
-                "name_ko": "도량",
-                "lat": 37.5785,
-                "lng": 126.9715,
-                "precision": "area",
-                "source": "area-centre",
-                "role": "backup"
-              },
-              {
-                "name": "Seochon Gyedan-jip",
-                "name_ko": "서촌계단집",
-                "lat": 37.57642,
-                "lng": 126.97138,
-                "precision": "exact",
-                "source": "osm-nominatim",
-                "role": "backup"
-              },
-              {
-                "name": "Sejong Village Food Street",
-                "name_ko": "세종마을음식문화거리",
-                "lat": 37.5785,
-                "lng": 126.9715,
-                "precision": "area",
-                "source": "area-centre",
-                "role": "backup"
-              }
-            ]
-          },
-          {
-            "time": "14:55–15:25",
+            "time": "13:45–14:15",
             "emoji": "🚇",
             "place": "Line 3 to Chungmuro, then Line 4 to Dongdaemun History & Culture Park",
             "type": "transport",
@@ -18418,7 +18236,7 @@
             }
           },
           {
-            "time": "15:25–18:25",
+            "time": "14:15–18:25",
             "emoji": "🛍️",
             "place": "Mall — pick one: Option A Dongdaemun or Option B Yongsan",
             "type": "activity",
@@ -18428,7 +18246,7 @@
             "cost_krw": null,
             "vs_singapore": null,
             "booking_status": "No booking needed",
-            "booking_note": "Pick Option A (Dongdaemun) or Option B (Yongsan) — not both. Option B timing: mall about 15:35–18:35 because the trip to Yongsan takes about 40 min.",
+            "booking_note": "Pick Option A (Dongdaemun) or Option B (Yongsan) — not both. Option B timing: mall about 14:15–18:35 because the trip to Yongsan takes about 40 min.",
             "photos": [
               {
                 "key": "doota"

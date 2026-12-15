@@ -96,7 +96,7 @@ for day in d['days']:
                 err(where + ': nav missing name/name_ko')
             if 'lat' in nav and not in_korea(nav['lat'], nav['lng']):
                 err(where + ': nav outside Korea')
-        if s['type'] == 'meal':
+        if s['type'] == 'meal' and 'eaten' not in (s.get('place') or '').lower():
             bk = s.get('backups') or []
             if not bk or not s.get('nearby_query'):
                 err(where + ': meal without backups / nearby_query')
@@ -107,7 +107,7 @@ for day in d['days']:
     pb = day.get('plan_b')
     if pb:
         for i, s in enumerate(pb.get('stops') or []):
-            if s.get('type') == 'meal':
+            if s.get('type') == 'meal' and 'eaten' not in (s.get('place') or '').lower():
                 check_meal_geo('%s plan_b stop %d (%s)' % (day['id'], i, s.get('place')), s, day['id'])
     for p in day.get('map_pins', []):
         if not in_korea(p['lat'], p['lng']):
@@ -257,7 +257,7 @@ else:
             for k in ('place', 'type', 'time'):
                 if not s.get(k):
                     err('%s wet stop %d: missing %s' % (wid, i, k))
-            if s.get('type') == 'meal':
+            if s.get('type') == 'meal' and 'eaten' not in (s.get('place') or '').lower():
                 check_meal_geo('%s wet stop %d (%s)' % (wid, i, s.get('place')), s, wid)
 
     def all_keys(o):
