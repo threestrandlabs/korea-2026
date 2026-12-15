@@ -1785,7 +1785,7 @@
 
   function areaFromText(text) {
     var t = String(text || '');
-    if (/seochon|tongin|gyeongbokgung|gwanghwamun|kyobo|bugak|tosokchon/i.test(t)) return 'seochon';
+    if (/seochon|tongin|gyeongbokgung|gwanghwamun|kyobo|bugak|tosokchon|mobv/i.test(t)) return 'seochon';
     if (/anguk|insadong|ikseon|bukchon|changdeokgung|ssamziegil/i.test(t)) return 'anguk-insadong-ikseon';
     if (/gwangjang|cheonggyecheon|dongdaemun|naksan/i.test(t)) return 'gwangjang';
     if (/myeongdong|chungmuro|namsan|shinsegae main|hoehyeon|seoullo|lotte department store myeongdong/i.test(t)) return 'myeongdong';
@@ -2193,8 +2193,13 @@
     var dayMatch = /^d(\d+)-/.exec(prefix);
     var stopPins = (s.type === 'meal' && s.geo && s.geo.length && dayMatch) ? selectStopGeoPins(s.geo) : [];
     var busanPin = stopPins.find(function (p) { return p.lat < 36; });
+    var stopRef = busanPin
+      ? stayRefForCoords(busanPin.lat, busanPin.lng)
+      : (+dayMatch[1] === 4 && stopPins.length && stopPins[0].lat >= 36)
+        ? stayRefForCoords(stopPins[0].lat, stopPins[0].lng)
+        : stayRefForDay(+dayMatch[1]);
     var stopMapHtml = stopPins.length
-      ? foodMapHtml('stop-' + prefix, stopPins, busanPin ? stayRefForCoords(busanPin.lat, busanPin.lng) : stayRefForDay(+dayMatch[1]))
+      ? foodMapHtml('stop-' + prefix, stopPins, stopRef)
       : '';
     var cardId = prefix ? 'stop-' + prefix : '';
     return '' +

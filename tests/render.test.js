@@ -111,14 +111,24 @@ async function launchBrowser() {
   check('today tab marked', (await page.locator('.tab-today').count()) === 1);
   if (SHOTS) await page.screenshot({ path: SHOTS + '/today.png' });
 
-  // Day 4: breakfast, booked KTX, nav buttons, backups.
+  // Day 4: MOBV brunch, checkout, taxi, booked KTX, nav buttons, backups.
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d4');
   await page.waitForSelector('.dayhead');
   const stops = await page.locator('.tli h4').allTextContents();
-  check('d4 starts with breakfast', /breakfast/i.test(stops[0]), stops[0]);
+  const times = await page.locator('.tli .ttime').allTextContents();
+  check('d4 starts with MOBV brunch', /Brunch: MOBV/i.test(stops[0]), stops[0]);
+  check('d4 morning times are 10:30–11:30 MOBV, 11:30–12:00 checkout, 12:00 taxi',
+    times[0] === '10:30–11:30' && times[1] === '11:30–12:00' && /by 12:00/.test(stops[1]) && times[2] === '12:00',
+    JSON.stringify({ times: times.slice(0, 3), stops: stops.slice(0, 3) }));
+  check('d4 MOBV links to Naver place 1187495648',
+    (await page.locator('.tli').first().locator('a[href="https://map.naver.com/p/entry/place/1187495648"]').count()) === 1);
   check('d4 shows booked KTX 13:18', (await page.locator('.ttime', { hasText: '13:18–15:59' }).count()) === 1);
   check('d4 has Naver buttons on stops', (await page.locator('.navrow-stop .nb-naver').count()) >= 6);
-  check('d4 breakfast has 3 backups', (await page.locator('.tli').first().locator('.bk:not(.bk-more)').count()) === 3);
+  check('d4 brunch has 2 backups (PHAL and As Like)',
+    (await page.locator('.tli').first().locator('.bk:not(.bk-more)').count()) === 2 &&
+    (await page.locator('.tli').first().locator('a[href="https://map.naver.com/p/entry/place/1524521706"]').count()) === 1 &&
+    (await page.locator('.tli').first().locator('a[href="https://map.naver.com/p/entry/place/1580576074"]').count()) === 1);
+  check('d4 has no Tosokchon', !/tosokchon|토속촌/i.test(await page.locator('#app').textContent()));
   check('no Kakao links anywhere on d4', (await page.locator('a[href*="kakao"], .nb-kakao').count()) === 0);
   const naverHrefs = await page.locator('.navrow-stop .nb-naver').evaluateAll((els) => els.map((a) => a.getAttribute('href')));
   check('d4 Naver stop links use place IDs where known', naverHrefs.filter((h) => /^https:\/\/map\.naver\.com\/p\/entry\/place\/\d+$/.test(h)).length >= 5, naverHrefs.join(' '));
@@ -278,7 +288,17 @@ async function launchBrowser() {
   for (const modePath of ['#d4', '#d4/wet']) {
     await page.goto(ORIGIN + '/?now=2026-12-30T10:00' + modePath);
     await page.waitForSelector('.dayhead');
-    const d4Txt = await page.locator('#app').textContent();
+    const panel = modePath === '#d4/wet' ? '#day-panel-wet' : '#app';
+    const d4Txt = await page.locator(panel).textContent();
+    const d4Times = await page.locator(panel + ' .tli .ttime').allTextContents();
+    const d4Stops = await page.locator(panel + ' .tli h4').allTextContents();
+    check(modePath + ' morning has MOBV 10:30–11:30, checkout 11:30–12:00, taxi 12:00, KTX 13:18–15:59, and no Tosokchon',
+      /Brunch: MOBV/i.test(d4Stops[0]) &&
+      d4Times[0] === '10:30–11:30' && d4Times[1] === '11:30–12:00' &&
+      d4Times[2] === '12:00' && d4Times[3] === '13:18–15:59' &&
+      (await page.locator(panel + ' a[href="https://map.naver.com/p/entry/place/1187495648"]').count()) >= 1 &&
+      !/tosokchon|토속촌/i.test(d4Txt),
+      JSON.stringify({ d4Times: d4Times.slice(0, 4), d4Stops: d4Stops.slice(0, 4) }));
     const d4Grazie = page.locator('.tli', { hasText: 'Grazie' });
     const d4GrazieTxt = await d4Grazie.textContent();
     check(modePath + ' dinner shows Grazie and Red Lighthouse alt, no gukbap dinner',
@@ -753,10 +773,10 @@ async function launchBrowser() {
     /Visited/.test(await d4FirstVisit.textContent()) &&
     /^1\//.test(await page.locator('.cl-tab-cnt').textContent()));
   await page.locator('#day-tab-wet').click();
-  await page.waitForSelector('.visit-btn[data-visit-id="d4-wet-4"]');
-  await page.locator('.visit-btn[data-visit-id="d4-wet-4"]').click();
+  await page.waitForSelector('.visit-btn[data-visit-id="d4-wet-5"]');
+  await page.locator('.visit-btn[data-visit-id="d4-wet-5"]').click();
   check('Wet stop Mark visited toggles to Visited and updates count to 2',
-    (await page.locator('.visit-btn[data-visit-id="d4-wet-4"]').getAttribute('aria-pressed')) === 'true' &&
+    (await page.locator('.visit-btn[data-visit-id="d4-wet-5"]').getAttribute('aria-pressed')) === 'true' &&
     /^2\//.test(await page.locator('.cl-tab-cnt').textContent()));
 
   await page.locator('.tabs a.tab[href="#checklist"]').click();
@@ -769,7 +789,7 @@ async function launchBrowser() {
     const visitedTiles = document.querySelectorAll('.cl-tile.is-visited').length;
     return /^2 \/ \d+/.test(overall) && cities === 2 && days === 10 && wetMarkers === 19 && visitedTiles === 2 &&
       document.querySelector('.cl-tile[data-visit-id="d4-normal-0"]').classList.contains('is-visited') &&
-      document.querySelector('.cl-tile[data-visit-id="d4-wet-4"]').classList.contains('is-visited');
+      document.querySelector('.cl-tile[data-visit-id="d4-wet-5"]').classList.contains('is-visited');
   }));
 
   await page.reload();
@@ -989,28 +1009,28 @@ async function launchBrowser() {
   check('Non-meal stop in Right now gets no trigger', (await page.locator('#right-now .rn-stop-place .me-name').count()) === 0);
 
   // 3) Day normal view: meal heading, restaurant line, backup item open popovers; non-meal & generic get none.
-  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d4');
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d5');
   await page.waitForSelector('.dayhead');
-  const d4MealBtn = page.locator('.tli h4 .me-name').first();
-  const d4MealPopId = await d4MealBtn.getAttribute('aria-controls');
-  await d4MealBtn.tap();
+  const d5MealBtn = page.locator('.tli h4 .me-name').first();
+  const d5MealPopId = await d5MealBtn.getAttribute('aria-controls');
+  await d5MealBtn.tap();
   await page.waitForFunction((id) => {
     const img = document.querySelector('#' + id + ' img');
     return img && img.complete && img.naturalWidth > 0;
-  }, d4MealPopId, { timeout: 5000 });
+  }, d5MealPopId, { timeout: 5000 });
   check('Day normal meal stop heading opens popover with loaded img',
-    (await d4MealBtn.getAttribute('aria-expanded')) === 'true');
+    (await d5MealBtn.getAttribute('aria-expanded')) === 'true');
   await page.keyboard.press('Escape');
 
-  const d4RestBtn = page.locator('.tli .restaurant .me-name').first();
-  const d4RestPopId = await d4RestBtn.getAttribute('aria-controls');
-  await d4RestBtn.tap();
+  const d5RestBtn = page.locator('.tli .restaurant .me-name').first();
+  const d5RestPopId = await d5RestBtn.getAttribute('aria-controls');
+  await d5RestBtn.tap();
   await page.waitForFunction((id) => {
     const img = document.querySelector('#' + id + ' img');
     return img && img.complete && img.naturalWidth > 0;
-  }, d4RestPopId, { timeout: 5000 });
+  }, d5RestPopId, { timeout: 5000 });
   check('Day normal restaurant line opens popover with loaded img',
-    (await d4RestBtn.getAttribute('aria-expanded')) === 'true');
+    (await d5RestBtn.getAttribute('aria-expanded')) === 'true');
   await page.keyboard.press('Escape');
 
   // Backup inside <details class="planb backups"> must not be clipped.
@@ -1226,8 +1246,8 @@ async function launchBrowser() {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
-  check('sw is v28, precaches app.js/styles.css, and does not precache must-eat photos',
-    sw.includes("VERSION = 'kr2026-v28-2026-12-15'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
+  check('sw is v29, precaches app.js/styles.css, and does not precache must-eat photos',
+    sw.includes("VERSION = 'kr2026-v29-2026-12-16'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
 
   // 8) Phase 2: Collapsible lazy Leaflet maps + offline SVG fallback across Day timelines, Right-now, and Must-eat.
   const mapCtx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });

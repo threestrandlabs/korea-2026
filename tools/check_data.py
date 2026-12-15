@@ -45,7 +45,7 @@ def haversine_km(lat1, lng1, lat2, lng2):
 
 def city_refs_for(day_id, stop):
     pl = (stop.get('place') or '').lower()
-    if day_id in ('d5', 'd6') or (day_id == 'd4' and 'tosokchon' not in pl) or (day_id == 'd7' and 'cochonnet' in pl):
+    if day_id in ('d5', 'd6') or (day_id == 'd4' and 'mobv' not in pl and 'brunch' not in pl) or (day_id == 'd7' and 'cochonnet' in pl):
         slugs = BUSAN_SLUGS
     else:
         slugs = SEOUL_SLUGS

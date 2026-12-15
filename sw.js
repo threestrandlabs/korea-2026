@@ -3,7 +3,7 @@
  * - data.json: network first (always fresh when online), cached copy when offline.
  * - everything else: cache first, filled on install and on first view.
  */
-var VERSION = 'kr2026-v28-2026-12-15';
+var VERSION = 'kr2026-v29-2026-12-16';
 var PRECACHE = [
   "./",
   "index.html",

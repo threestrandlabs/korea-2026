@@ -2602,78 +2602,61 @@
       "walking": "About 3–5 km walking (estimate)",
       "rides": "1 KTX + taxi or bus to Yeongdo + local taxis",
       "note": "Travel day. Rail-bike / Everland day-trips from the old plan move to an optional last-leg Plan B (see Day 8).",
-      "planning_summary": "Late breakfast near the hanok (10:00) → pack, check out 11:30 → taxi to Seoul Station → booked KTX 13:18 → Busan 15:59 → Kakao T (or bus 88/101) to Yeongdo Cheonghak-dong (self check-in) → Huinnyeoul at twilight → Grazie gnocchi dinner on Yeongdo.",
+      "planning_summary": "Brunch at MOBV (10:30) → pack, check out by 12:00 → taxi to Seoul Station (12:00) → booked KTX 13:18 → Busan 15:59 → Kakao T (or bus 88/101) to Yeongdo Cheonghak-dong (self check-in) → Huinnyeoul at twilight → Grazie gnocchi dinner on Yeongdo.",
       "hero_photo": {
         "key": "jagalchi"
       },
       "stops": [
         {
-          "time": "10:00–11:00",
-          "emoji": "🍗",
-          "place": "Late breakfast: Tosokchon Samgyetang",
+          "time": "10:30–11:30",
+          "emoji": "🥣",
+          "place": "Brunch: MOBV (모브)",
           "type": "meal",
-          "description": "A filling ginseng chicken soup to carry you through the train (no lunch today). Opens 10:00: arrive at opening to beat the lunch queue.",
-          "restaurant": "Tosokchon Samgyetang (near Gyeongbokgung Stn Exit 2)",
-          "cost_text": "Samgyetang about ₩20,000–25,000 pp estimate",
+          "description": "A filling brunch to carry you through the train (no lunch today). Quiet, cosy café locals love, near Gyeongbokgung Stn (사직로8길 7). Opens 10:00. Try the tomato soup with cheese toast ₩11,000 (S$10.84) or egg Benedict ₩16,000 (S$15.76), about a Singapore café brunch price.",
+          "restaurant": "MOBV (모브)",
+          "cost_text": "Tomato soup with cheese toast ₩11,000 (S$10.84) · egg Benedict ₩16,000 (S$15.76)",
           "cost_krw": {
-            "min": 20000,
-            "max": 25000
+            "min": 11000,
+            "max": 16000
           },
-          "vs_singapore": null,
+          "vs_singapore": "about a Singapore café brunch price",
           "booking_status": "No booking needed",
-          "booking_note": "Hours 10:00–22:00 daily (several guides). Check Naver on the day.",
-          "photos": [
-            {
-              "key": "samgyetang"
-            }
-          ],
+          "booking_note": "Opens 10:00.",
+          "photos": [],
           "nav": {
-            "name": "Tosokchon Samgyetang",
-            "name_ko": "토속촌삼계탕",
-            "naver_url": "https://map.naver.com/p/entry/place/35597924"
+            "name": "MOBV (모브)",
+            "name_ko": "모브",
+            "lat": 37.5752461,
+            "lng": 126.9697345,
+            "naver_url": "https://map.naver.com/p/entry/place/1187495648"
           },
           "backups": [
             {
-              "name": "Leedorim Blot Coffee X Bake",
-              "query": "이도림 블로트커피",
-              "note": "Bakery café, opens 08:00.",
-              "naver_url": "https://map.naver.com/p/entry/place/1335290092"
-            },
-            {
-              "name": "PHAL",
+              "name": "PHAL (팔)",
               "query": "PHAL 서촌",
-              "note": "Brunch 10:00–14:00, ~7 min from Gyeongbokgung Stn Exit 2.",
+              "note": "자하문로9길 6. Known for French toast ₩13,000–15,000.",
               "naver_url": "https://map.naver.com/p/entry/place/1524521706"
             },
             {
-              "name": "Hyoja Bakery",
-              "query": "효자베이커리",
-              "note": "Seochon bakery. Hours unconfirmed: check Naver.",
-              "naver_url": "https://map.naver.com/p/entry/place/17898357"
+              "name": "As Like (애즈라이크)",
+              "query": "애즈라이크 서촌",
+              "note": "효자로7길 23. Salads and sandwiches.",
+              "naver_url": "https://map.naver.com/p/entry/place/1580576074"
             }
           ],
           "nearby_query": "서촌 브런치",
           "geo": [
             {
-              "name": "Tosokchon Samgyetang (near Gyeongbokgung Stn Exit 2)",
-              "name_ko": "토속촌삼계탕",
-              "lat": 37.57768,
-              "lng": 126.97153,
+              "name": "MOBV (모브)",
+              "name_ko": "모브",
+              "lat": 37.5752461,
+              "lng": 126.9697345,
               "precision": "exact",
-              "source": "osm-nominatim",
+              "source": "naver-place",
               "role": "primary"
             },
             {
-              "name": "Leedorim Blot Coffee X Bake",
-              "name_ko": "이도림 블로트커피",
-              "lat": 37.5785,
-              "lng": 126.9715,
-              "precision": "area",
-              "source": "area-centre",
-              "role": "backup"
-            },
-            {
-              "name": "PHAL",
+              "name": "PHAL (팔)",
               "name_ko": "PHAL 서촌",
               "lat": 37.5785,
               "lng": 126.9715,
@@ -2682,22 +2665,22 @@
               "role": "backup"
             },
             {
-              "name": "Hyoja Bakery",
-              "name_ko": "효자베이커리",
-              "lat": 37.5785,
-              "lng": 126.9715,
-              "precision": "area",
-              "source": "area-centre",
+              "name": "As Like (애즈라이크)",
+              "name_ko": "애즈라이크 서촌",
+              "lat": 37.5783143,
+              "lng": 126.9733577,
+              "precision": "exact",
+              "source": "naver-place",
               "role": "backup"
             }
           ]
         },
         {
-          "time": "11:00–11:30",
+          "time": "11:30–12:00",
           "emoji": "🧳",
-          "place": "Pack and check out Seochon hanok (11:30)",
+          "place": "Pack and check out Seochon hanok (by 12:00)",
           "type": "hotel",
-          "description": "Back from breakfast, pack, and check out at 11:30 (latest 12:00). Keep bags with you for the KTX.",
+          "description": "Back from brunch, pack, and check out by 12:00 (latest 12:00). Keep bags with you for the KTX.",
           "restaurant": null,
           "cost_text": null,
           "cost_krw": null,
@@ -2718,11 +2701,11 @@
           }
         },
         {
-          "time": "11:45",
+          "time": "12:00",
           "emoji": "🚇",
           "place": "Seochon → Seoul Station",
           "type": "transport",
-          "description": "Taxi with bags is easiest (about 15–20 min). Or walk to Gyeongbokgung Stn → Line 3 to Seoul Station. You will have about an hour at the station: buy train snacks and find the platform.",
+          "description": "Taxi with bags (about 15–20 min), arrive about 12:20; be on the platform by about 13:05 for the 13:18 KTX. You can buy train snacks at the station.",
           "restaurant": null,
           "cost_text": "Taxi estimate ₩12,000–18,000; subway ~₩1,550 (S$1.53)",
           "cost_krw": {
@@ -3060,7 +3043,7 @@
       ],
       "breakfast": {
         "area": "Seochon",
-        "intro": "Wed 16 Dec: an easy morning before the KTX at 13:18 (Tosokchon opens 10:00 if you prefer that). Check-out is by 11:30.",
+        "intro": "Wed 16 Dec: brunch at MOBV at 10:30 before the KTX at 13:18 (or pick an earlier spot below). Check-out is by 12:00.",
         "spots": [
           {
             "id": "boan",
@@ -18323,11 +18306,79 @@
         "note": "Take taxis Seochon → Seoul Station and Busan Station → Yeongdo, not buses. Carry a compact umbrella and a waterproof layer. Huinnyeoul Culture Village is a cliff-edge outdoor walk and slippery in rain; skip it and do it only on a dry day. Arte Museum Busan is on Yeongdo itself, so you stay near your stay.",
         "stops": [
           {
-            "time": "10:30",
+            "time": "10:30–11:30",
+            "emoji": "🥣",
+            "place": "Brunch: MOBV (모브)",
+            "type": "meal",
+            "description": "A filling brunch to carry you through the train (no lunch today). Quiet, cosy indoor café locals love, near Gyeongbokgung Stn (사직로8길 7)—suits a rainy morning. Opens 10:00. Try the tomato soup with cheese toast ₩11,000 (S$10.84) or egg Benedict ₩16,000 (S$15.76), about a Singapore café brunch price.",
+            "restaurant": "MOBV (모브)",
+            "cost_text": "Tomato soup with cheese toast ₩11,000 (S$10.84) · egg Benedict ₩16,000 (S$15.76)",
+            "cost_krw": {
+              "min": 11000,
+              "max": 16000
+            },
+            "vs_singapore": "about a Singapore café brunch price",
+            "booking_status": "No booking needed",
+            "booking_note": "Opens 10:00.",
+            "photos": [],
+            "nav": {
+              "name": "MOBV (모브)",
+              "name_ko": "모브",
+              "lat": 37.5752461,
+              "lng": 126.9697345,
+              "naver_url": "https://map.naver.com/p/entry/place/1187495648"
+            },
+            "backups": [
+              {
+                "name": "PHAL (팔)",
+                "query": "PHAL 서촌",
+                "note": "자하문로9길 6. Known for French toast ₩13,000–15,000.",
+                "naver_url": "https://map.naver.com/p/entry/place/1524521706"
+              },
+              {
+                "name": "As Like (애즈라이크)",
+                "query": "애즈라이크 서촌",
+                "note": "효자로7길 23. Salads and sandwiches.",
+                "naver_url": "https://map.naver.com/p/entry/place/1580576074"
+              }
+            ],
+            "nearby_query": "서촌 브런치",
+            "geo": [
+              {
+                "name": "MOBV (모브)",
+                "name_ko": "모브",
+                "lat": 37.5752461,
+                "lng": 126.9697345,
+                "precision": "exact",
+                "source": "naver-place",
+                "role": "primary"
+              },
+              {
+                "name": "PHAL (팔)",
+                "name_ko": "PHAL 서촌",
+                "lat": 37.5785,
+                "lng": 126.9715,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "backup"
+              },
+              {
+                "name": "As Like (애즈라이크)",
+                "name_ko": "애즈라이크 서촌",
+                "lat": 37.5783143,
+                "lng": 126.9733577,
+                "precision": "exact",
+                "source": "naver-place",
+                "role": "backup"
+              }
+            ]
+          },
+          {
+            "time": "11:30–12:00",
             "emoji": "🧳",
-            "place": "Check out Seochon hanok (by 12:00)",
+            "place": "Pack and check out Seochon hanok (by 12:00)",
             "type": "hotel",
-            "description": "Check out by 12:00. Keep bags with you for the KTX.",
+            "description": "Back from brunch, pack, and check out by 12:00 (latest 12:00). Keep bags with you for the KTX.",
             "restaurant": null,
             "cost_text": null,
             "cost_krw": null,
@@ -18337,11 +18388,11 @@
             "photos": []
           },
           {
-            "time": "11:00",
+            "time": "12:00",
             "emoji": "🚇",
             "place": "Seochon → Seoul Station",
             "type": "transport",
-            "description": "Taxi with bags is easiest. Or walk to Gyeongbokgung Stn → Line 3 to Seoul Station. Taxi, not subway, in heavy rain.",
+            "description": "Taxi with bags in the rain (about 15–20 min), arrive about 12:20; be on the platform by about 13:05 for the 13:18 KTX. You can buy train snacks at the station.",
             "restaurant": null,
             "cost_text": "Taxi estimate ₩12,000–18,000; subway ~₩1,550 (S$1.53)",
             "cost_krw": {
@@ -18354,11 +18405,11 @@
             "photos": []
           },
           {
-            "time": "12:00",
+            "time": "13:18–15:59",
             "emoji": "🚄",
             "place": "KTX Seoul → Busan",
             "type": "transport",
-            "description": "Aim for a midday departure so you reach Busan Station ~14:30–15:00 and still make the 15:00 Yeongdo check-in. Fastest trains about 2 h 18 min; typical 2 h 30–50 min. Book Korail+ / korail.com. Book the KTX if you have not; wet days fill up.",
+            "description": "Booked KTX Seoul 13:18 → Busan 15:59 (2 h 41 min). Seat and car are on your Korail ticket. Grab snacks at Seoul Station before boarding: there is no lunch today.",
             "restaurant": null,
             "cost_text": "₩54,400 (S$53.60) pp standard adult (reference fare from 1 Sep 2026)",
             "cost_krw": {
@@ -18366,12 +18417,12 @@
               "max": 54400
             },
             "vs_singapore": null,
-            "booking_status": "Needs booking",
-            "booking_note": "KTX Seoul–Busan reference ₩54,400 since 1 Sep 2026 (Korail). Pick a specific train nearer the date.",
+            "booking_status": "Booked",
+            "booking_note": "Booked (Korail confirmation email). Be on the platform 10 min early.",
             "photos": []
           },
           {
-            "time": "15:00",
+            "time": "16:00",
             "emoji": "🚕",
             "place": "Busan Station → Yeongdo check-in",
             "type": "hotel",
