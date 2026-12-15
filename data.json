@@ -5661,18 +5661,81 @@
       "weekday": "Monday",
       "date_label": "Mon 21 Dec",
       "city": "Seoul",
-      "area": "Myeongdong / Chungmuro base → Mangwon, Hongdae, The Hyundai Seoul, Yeouido, Yongsan, Noryangjin",
-      "title": "Hongdae, river sunset, Chiikawa Shop, farewell sashimi",
+      "area": "Myeongdong / Chungmuro base → Gangnam (Samsung), Mangwon, Hongdae, The Hyundai Seoul, Yeouido, Yongsan, Noryangjin",
+      "title": "Samsung Gangnam, Hongdae, river sunset, Chiikawa Shop, farewell sashimi",
       "walking": "About 6–7 km walking (estimate)",
-      "rides": "4–5 subway rides (from Chungmuro, Line 3/4)",
-      "note": "Base: Myeongdong / Chungmuro Airbnb. Day 9 is a west-Seoul loop; farewell dinner is sashimi at Noryangjin, then home. At The Hyundai Seoul (Yeouido), collect the Korean Air free souvenir set at the Global Desk, 6F, before sunset. COEX / Lotte World Tower from old Day 6 can still swap in if you prefer Gangnam. Night-view alts: Namsan (very close to the stay), Seoul Sky, Seoullo, Naksan. Banpo fountain off in winter.",
-      "planning_summary": "Mangwon Market lunch → Yeonnam-dong cafés → Hongdae → The Hyundai Seoul (collect the KE souvenir set at the Global Desk, 6F) → sunset at Yeouido Hangang Park → Chiikawa Shop at Yongsan I'Park Mall → farewell sashimi at Noryangjin (1 stop on Line 1) → home to pack for the 18:35 flight tomorrow.",
+      "rides": "5–6 subway rides (from Chungmuro, Line 3/4)",
+      "note": "Base: Myeongdong / Chungmuro Airbnb. Day 9 starts with Samsung Gangnam in the morning, then loops across west Seoul (Mangwon, Hongdae, Yeouido, Yongsan) and ends with farewell sashimi at Noryangjin, then home. At The Hyundai Seoul (Yeouido), collect the Korean Air free souvenir set at the Global Desk, 6F, before sunset. COEX / Lotte World Tower from old Day 6 can still swap in if you want more time in Gangnam. Night-view alts: Namsan (very close to the stay), Seoul Sky, Seoullo, Naksan. Banpo fountain off in winter.",
+      "planning_summary": "Samsung Gangnam flagship store (10:00–11:10) → Mangwon Market lunch (12:00–13:00) → Yeonnam-dong cafés → Hongdae → The Hyundai Seoul (collect the KE souvenir set at the Global Desk, 6F) → sunset at Yeouido Hangang Park → Chiikawa Shop at Yongsan I'Park Mall → farewell sashimi at Noryangjin (1 stop on Line 1) → home to pack for the 18:35 flight tomorrow.",
       "hero_photo": {
         "key": "mangwon"
       },
       "stops": [
         {
-          "time": "11:30–12:45",
+          "time": "9:25–9:55",
+          "emoji": "🚇",
+          "place": "Line 3 Chungmuro → Gyodae, then Line 2 to Gangnam",
+          "type": "transport",
+          "description": "Walk 3 min to Chungmuro Station, take Line 3 south to Gyodae, then transfer to Line 2 one stop east to Gangnam Station (Exit 10). About 30 min from the Myeongdong / Chungmuro area.",
+          "restaurant": null,
+          "cost_text": null,
+          "cost_krw": null,
+          "vs_singapore": null,
+          "booking_status": "No booking needed",
+          "booking_note": "About 30 min total. Confirm exact train/transfer on Naver Map.",
+          "photos": [],
+          "nav": {
+            "name": "Samsung Gangnam",
+            "name_ko": "삼성 강남",
+            "lat": 37.4991451,
+            "lng": 127.0265329,
+            "naver_url": "https://map.naver.com/p/entry/place/1513678852"
+          }
+        },
+        {
+          "time": "10:00–11:10",
+          "emoji": "📱",
+          "place": "Samsung Gangnam flagship store (삼성 강남)",
+          "type": "activity",
+          "description": "Five floors: a Galaxy floor, a photo spot, media art, a café, and a service centre in the basement (handy for phone issues). 1-minute walk from Gangnam Station Exit 10. Open daily 10:00–20:00. Garmin note: nearby option is the Garmin Gangnam store at Dogok-ro 116, ground floor, open 11:00–20:00 daily, a short hop from Gangnam Station. The vívomove Trend (Garmin's analog hybrid watch) is discontinued in Korea, so stock is unlikely, but you can try on other vívomove models. It's cheaper on Amazon.sg (black, S$296.72) than in Korea. Garmin store list: https://www.garmin.com/ko-KR/buy/brand-store/",
+          "restaurant": null,
+          "cost_text": null,
+          "cost_krw": null,
+          "vs_singapore": null,
+          "booking_status": "No booking needed",
+          "booking_note": "Open daily 10:00–20:00. 1-min walk from Gangnam Station Exit 10.",
+          "photos": [],
+          "nav": {
+            "name": "Samsung Gangnam",
+            "name_ko": "삼성 강남",
+            "lat": 37.4991451,
+            "lng": 127.0265329,
+            "naver_url": "https://map.naver.com/p/entry/place/1513678852"
+          }
+        },
+        {
+          "time": "11:10–12:00",
+          "emoji": "🚇",
+          "place": "Line 2 Gangnam → Hapjeong, then Line 6 to Mangwon",
+          "type": "transport",
+          "description": "Take Line 2 from Gangnam to Hapjeong, then transfer to Line 6 one stop to Mangwon. About 42 min by subway (allow ~45–50 min with the transfer and walk to Mangwon Market).",
+          "restaurant": null,
+          "cost_text": null,
+          "cost_krw": null,
+          "vs_singapore": null,
+          "booking_status": "No booking needed",
+          "booking_note": "1 transfer at Hapjeong (Line 2 + Line 6). Confirm route on Naver Map.",
+          "photos": [],
+          "nav": {
+            "name": "Mangwon Market",
+            "name_ko": "망원시장",
+            "lat": 37.55662,
+            "lng": 126.90605,
+            "naver_url": "https://map.naver.com/p/entry/place/13305251"
+          }
+        },
+        {
+          "time": "12:00–13:00",
           "emoji": "🥢",
           "place": "Mangwon Market lunch",
           "type": "meal",
@@ -5747,7 +5810,7 @@
           ]
         },
         {
-          "time": "13:00–14:15",
+          "time": "13:15–14:10",
           "emoji": "☕",
           "place": "Yeonnam-dong cafés",
           "type": "meal",
@@ -5817,7 +5880,7 @@
           ]
         },
         {
-          "time": "14:15–15:15",
+          "time": "14:10–15:05",
           "emoji": "👕",
           "place": "Hongdae shops",
           "type": "activity",
@@ -5982,6 +6045,15 @@
         },
         {
           "order": 2,
+          "key": "samsung_gangnam",
+          "name": "Samsung Gangnam",
+          "name_ko": "삼성 강남",
+          "lat": 37.4991451,
+          "lng": 127.0265329,
+          "naver_url": "https://map.naver.com/p/entry/place/1513678852"
+        },
+        {
+          "order": 3,
           "key": "mangwon",
           "name": "Mangwon Market",
           "name_ko": "망원시장",
@@ -5990,7 +6062,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/13305251"
         },
         {
-          "order": 3,
+          "order": 4,
           "key": "hongdae",
           "name": "Hongdae (Hongik Univ. Stn)",
           "name_ko": "홍대입구역",
@@ -5999,7 +6071,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/13466099"
         },
         {
-          "order": 4,
+          "order": 5,
           "key": "hyundai",
           "name": "The Hyundai Seoul",
           "name_ko": "더현대 서울",
@@ -6008,7 +6080,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/1386302181"
         },
         {
-          "order": 5,
+          "order": 6,
           "key": "hangang",
           "name": "Yeouido Hangang Park",
           "name_ko": "여의도한강공원",
@@ -6017,7 +6089,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/13416869"
         },
         {
-          "order": 6,
+          "order": 7,
           "key": "yongsan",
           "name": "Chiikawa Shop, Yongsan I'Park Mall",
           "name_ko": "아이파크몰 용산점",
@@ -6026,7 +6098,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/1791636481"
         },
         {
-          "order": 7,
+          "order": 8,
           "key": "noryangjin",
           "name": "Noryangjin Fisheries Wholesale Market",
           "name_ko": "노량진수산시장",
@@ -6040,24 +6112,44 @@
           "label": "A",
           "from": "Myeongdong / Chungmuro stay",
           "from_ko": "명동·충무로 숙소",
-          "to": "Mangwon Market",
-          "to_ko": "망원시장",
+          "to": "Samsung Gangnam",
+          "to_ko": "삼성 강남",
           "modes": [
-            "Line 3 + Line 2 + Line 6"
+            "Line 3 + Line 2"
           ],
           "steps": [
             "Walk 3 min to Chungmuro Station.",
-            "Line 3 one stop to Euljiro 3-ga, then Line 2 west toward Hapjeong / Hongik Univ.",
-            "For Mangwon, transfer at Hapjeong to Line 6 (one stop) or walk from Hapjeong. About 30–40 min in total. Confirm on Kakao or Naver Map."
+            "Take Line 3 south to Gyodae, then transfer to Line 2 one stop east to Gangnam Station.",
+            "Exit 10, 1-minute walk to Samsung Gangnam. About 30 min in total."
           ],
-          "time": "30–40 min",
-          "fare": "~₩1,550–2,150 (S$1.53–S$2.12)",
-          "check": "Confirm on Naver or Kakao Map.",
+          "time": "about 30 min",
+          "fare": null,
+          "check": "Confirm on Naver Map.",
           "kakao_url": null,
-          "naver_url": null
+          "naver_url": "https://map.naver.com/p/entry/place/1513678852"
         },
         {
           "label": "B",
+          "from": "Samsung Gangnam",
+          "from_ko": "삼성 강남",
+          "to": "Mangwon Market",
+          "to_ko": "망원시장",
+          "modes": [
+            "Line 2 + Line 6"
+          ],
+          "steps": [
+            "Take Line 2 from Gangnam to Hapjeong.",
+            "Transfer at Hapjeong to Line 6 one stop to Mangwon, then walk to Mangwon Market.",
+            "About 42 min by subway (allow ~45–50 min with the transfer and walk)."
+          ],
+          "time": "~42 min subway (45–50 min door-to-door)",
+          "fare": null,
+          "check": "Confirm on Naver Map.",
+          "kakao_url": null,
+          "naver_url": "https://map.naver.com/p/entry/place/13305251"
+        },
+        {
+          "label": "C",
           "from": "Mangwon",
           "from_ko": "망원",
           "to": "Yeonnam / Hongdae",
@@ -6075,7 +6167,7 @@
           "naver_url": null
         },
         {
-          "label": "C",
+          "label": "D",
           "from": "Hongdae",
           "from_ko": "홍대",
           "to": "The Hyundai Seoul / Yeouido",
@@ -6094,7 +6186,7 @@
           "naver_url": null
         },
         {
-          "label": "D",
+          "label": "E",
           "from": "Yeouido Hangang Park",
           "from_ko": "여의도한강공원",
           "to": "Yongsan I'Park Mall",
@@ -6114,7 +6206,7 @@
           "naver_url": null
         },
         {
-          "label": "E",
+          "label": "F",
           "from": "Yongsan",
           "from_ko": "용산",
           "to": "Noryangjin Fish Market",
@@ -6132,7 +6224,7 @@
           "naver_url": null
         },
         {
-          "label": "F",
+          "label": "G",
           "from": "Noryangjin",
           "from_ko": "노량진",
           "to": "Myeongdong / Chungmuro stay (home to pack)",
@@ -6161,7 +6253,7 @@
       ],
       "breakfast": {
         "area": "Myeongdong / Chungmuro",
-        "intro": "Mon 21 Dec: a relaxed morning, because Mangwon lunch is at 11:30. Go to Hadongkwan before about 9:30, as it sells out.",
+        "intro": "Mon 21 Dec: leave for Gangnam around 9:25 so you reach Samsung Gangnam for its 10:00 opening. Pick a spot open early (Flat Slipper, Lucky Seoul, Sounds of Apple or Hijuk Hijuk from 07:00–08:00), or go to Hadongkwan early (opens 07:00) before it sells out.",
         "spots": [
           {
             "id": "hadong",
@@ -19099,11 +19191,74 @@
         "id": "d9",
         "date": "2026-12-21",
         "rain_risk": "low",
-        "summary": "Dry-ish Seoul (15%, -4 to 4°C). Almost all the day is indoors already; only the cold Yeouido sunset is swapped for more time at The Hyundai Seoul and IFC Mall.",
+        "summary": "Dry-ish Seoul (15%, -4 to 4°C). Morning starts indoors at Samsung Gangnam (10:00–11:10), and almost all the day is indoors already; only the cold Yeouido sunset is swapped for more time at The Hyundai Seoul and IFC Mall.",
         "note": "Monday: Sejong Story is closed Mondays. The Hyundai Seoul is open 10:30–20:00 Mon–Thu. Chiikawa Clinic popup at The Hyundai (5F) is reservation-only via PopcornD Play. Sounds Forest Christmas Village needs booking or an on-site waitlist. Noryangjin Fish Market is under a roof.",
         "stops": [
           {
-            "time": "11:30–12:45",
+            "time": "9:25–9:55",
+            "emoji": "🚇",
+            "place": "Line 3 Chungmuro → Gyodae, then Line 2 to Gangnam",
+            "type": "transport",
+            "description": "Walk 3 min to Chungmuro Station, take Line 3 south to Gyodae, then transfer to Line 2 one stop east to Gangnam Station (Exit 10). About 30 min from the Myeongdong / Chungmuro area.",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": "About 30 min total. Confirm exact train/transfer on Naver Map.",
+            "photos": [],
+            "nav": {
+              "name": "Samsung Gangnam",
+              "name_ko": "삼성 강남",
+              "lat": 37.4991451,
+              "lng": 127.0265329,
+              "naver_url": "https://map.naver.com/p/entry/place/1513678852"
+            }
+          },
+          {
+            "time": "10:00–11:10",
+            "emoji": "📱",
+            "place": "Samsung Gangnam flagship store (삼성 강남)",
+            "type": "activity",
+            "description": "Five floors: a Galaxy floor, a photo spot, media art, a café, and a service centre in the basement (handy for phone issues). 1-minute walk from Gangnam Station Exit 10. Open daily 10:00–20:00. Garmin note: nearby option is the Garmin Gangnam store at Dogok-ro 116, ground floor, open 11:00–20:00 daily, a short hop from Gangnam Station. The vívomove Trend (Garmin's analog hybrid watch) is discontinued in Korea, so stock is unlikely, but you can try on other vívomove models. It's cheaper on Amazon.sg (black, S$296.72) than in Korea. Garmin store list: https://www.garmin.com/ko-KR/buy/brand-store/",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": "Open daily 10:00–20:00. 1-min walk from Gangnam Station Exit 10.",
+            "photos": [],
+            "nav": {
+              "name": "Samsung Gangnam",
+              "name_ko": "삼성 강남",
+              "lat": 37.4991451,
+              "lng": 127.0265329,
+              "naver_url": "https://map.naver.com/p/entry/place/1513678852"
+            }
+          },
+          {
+            "time": "11:10–12:00",
+            "emoji": "🚇",
+            "place": "Line 2 Gangnam → Hapjeong, then Line 6 to Mangwon",
+            "type": "transport",
+            "description": "Take Line 2 from Gangnam to Hapjeong, then transfer to Line 6 one stop to Mangwon. About 42 min by subway (allow ~45–50 min with the transfer and walk to Mangwon Market).",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": "1 transfer at Hapjeong (Line 2 + Line 6). Confirm route on Naver Map.",
+            "photos": [],
+            "nav": {
+              "name": "Mangwon Market",
+              "name_ko": "망원시장",
+              "lat": 37.55662,
+              "lng": 126.90605,
+              "naver_url": "https://map.naver.com/p/entry/place/13305251"
+            }
+          },
+          {
+            "time": "12:00–13:00",
             "emoji": "🥢",
             "place": "Mangwon Market lunch",
             "type": "meal",
@@ -19131,7 +19286,7 @@
             ]
           },
           {
-            "time": "13:00–14:15",
+            "time": "13:15–14:10",
             "emoji": "☕",
             "place": "Yeonnam-dong cafés",
             "type": "meal",
@@ -19159,7 +19314,7 @@
             ]
           },
           {
-            "time": "14:15–15:30",
+            "time": "14:10–15:05",
             "emoji": "👕",
             "place": "Hongdae shops",
             "type": "activity",

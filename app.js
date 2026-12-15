@@ -172,20 +172,13 @@
   }
 
   // ---------- navigation (Naver first: it does public transport in Korea) ----------
-  var APP_NAME = 'kr2026.trip';
-
   function naverWebUrl(q) {
     return 'https://map.naver.com/p/search/' + encodeURIComponent(q);
   }
-  function naverAppRouteUrl(nav) {
-    return 'nmap://route/public?dlat=' + nav.lat + '&dlng=' + nav.lng +
-      '&dname=' + encodeURIComponent(nav.name_ko) + '&appname=' + APP_NAME;
-  }
   // Place-ID links (https://map.naver.com/p/entry/place/<id>) open the exact place; a text search is only the fallback.
   function naverBtn(q, nav, label, placeUrl) {
-    var app = (nav && nav.lat != null) ? ' data-app="' + esc(naverAppRouteUrl(nav)) + '"' : '';
     var href = placeUrl || (nav && nav.naver_url) || naverWebUrl(q);
-    return '<a class="navbtn nb-naver" href="' + esc(href) + '" target="_blank" rel="noopener" data-action="open-naver"' + app + '>' +
+    return '<a class="navbtn nb-naver" href="' + esc(href) + '" target="_blank" rel="noopener">' +
       esc(label || '🚇 Naver') + '</a>';
   }
 
@@ -2017,11 +2010,10 @@
       }).join('') : '<li class="rn-empty">No ' + esc(cats.find(function (c) { return c.id === rnState.cat; }).label) + ' picks in ' + esc(meta.short) + ' — try All.</li>';
 
       // Convenience store shortcut (Addition B)
-      var convNaver, convApp = '';
+      var convNaver;
       if (rnState.gpsKorea) {
         var g = rnState.gpsKorea;
         convNaver = 'https://map.naver.com/p/search/' + encodeURIComponent('편의점') + '?c=15.00,' + g.lng.toFixed(5) + ',' + g.lat.toFixed(5) + ',0,dh';
-        convApp = ' data-app="' + esc('nmap://search?query=' + encodeURIComponent('편의점') + '&lat=' + g.lat + '&lng=' + g.lng + '&appname=' + APP_NAME) + '"';
       } else {
         convNaver = naverWebUrl('편의점 ' + meta.ko);
       }
@@ -2042,7 +2034,7 @@
         '<div class="rn-conv-row">' +
         '<span class="rn-conv-label">🏪 Nearest convenience store <small>(CU · GS25 · 7-Eleven)</small></span>' +
         '<div class="rn-conv-links">' +
-        '<a class="navbtn nb-naver" href="' + esc(convNaver) + '" target="_blank" rel="noopener" data-action="open-naver"' + convApp + '>Naver</a>' +
+        '<a class="navbtn nb-naver" href="' + esc(convNaver) + '" target="_blank" rel="noopener">Naver</a>' +
         '</div>' +
         '</div>' +
         '<div class="rn-card-foot">' +
@@ -2977,21 +2969,6 @@
       var fmId = btn.getAttribute('data-fmap-id');
       var fmWrap = fmId && btn.closest('.fmap-wrap');
       if (fmId && fmWrap) openFmap(fmId, fmWrap, btn.getAttribute('data-mode'));
-    } else if (action === 'open-naver') {
-      // On phones, try the Naver Map app with transit directions; fall back to the web link.
-      var appUrl = btn.getAttribute('data-app');
-      if (appUrl && /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) {
-        e.preventDefault();
-        var webUrl = btn.getAttribute('href');
-        var left = false;
-        var onHide = function () { left = true; };
-        document.addEventListener('visibilitychange', onHide, { once: true });
-        window.location.href = appUrl;
-        setTimeout(function () {
-          document.removeEventListener('visibilitychange', onHide);
-          if (!left && !document.hidden) window.location.href = webUrl;
-        }, 1600);
-      }
     }
   });
 

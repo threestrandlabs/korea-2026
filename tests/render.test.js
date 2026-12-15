@@ -240,6 +240,39 @@ async function launchBrowser() {
   await page.waitForSelector('.dayhead');
   check('d9 has no Wangbijib stop', (await page.locator('.tli h4', { hasText: 'Wangbijib' }).count()) === 0);
   check('d9 has the Chiikawa Shop, no Clinic', (await page.locator('.tli h4', { hasText: 'Chiikawa Shop' }).count()) === 1 && (await page.locator('.tli h4', { hasText: 'Clinic' }).count()) === 0);
+  check('d9 has Samsung Gangnam 10:00–11:10, Mangwon 12:00–13:00, Sunset 17:00–17:45',
+    (await page.locator('.tli', { hasText: 'Samsung Gangnam flagship store' }).locator('.ttime').textContent()) === '10:00–11:10' &&
+    (await page.locator('.tli', { hasText: 'Mangwon Market lunch' }).locator('.ttime').textContent()) === '12:00–13:00' &&
+    (await page.locator('.tli', { hasText: 'Sunset at Yeouido Hangang Park' }).locator('.ttime').textContent()) === '17:00–17:45' &&
+    (await page.locator('a.nb-naver[href="https://map.naver.com/p/entry/place/1513678852"]').count()) >= 1);
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d9/wet');
+  await page.waitForSelector('#day-panel-wet .wetcard');
+  check('d9/wet has Samsung Gangnam 10:00–11:10 and Mangwon 12:00–13:00',
+    (await page.locator('#day-panel-wet .tli', { hasText: 'Samsung Gangnam flagship store' }).locator('.ttime').textContent()) === '10:00–11:10' &&
+    (await page.locator('#day-panel-wet .tli', { hasText: 'Mangwon Market lunch' }).locator('.ttime').textContent()) === '12:00–13:00');
+  await page.setViewportSize({ width: 412, height: 915 });
+  for (const d9Hash of ['#d9', '#d9/wet']) {
+    await page.goto(ORIGIN + '/?now=2026-12-30T10:00' + d9Hash);
+    const panelSel = d9Hash === '#d9/wet' ? '#day-panel-wet' : '#day-panel-normal';
+    await page.waitForSelector(panelSel + ' .tcard');
+    const samsung = page.locator(panelSel + ' .tli', { hasText: 'Samsung Gangnam flagship store' }).locator('.tcard');
+    const ov = await samsung.evaluate((c) => {
+      const n = c.querySelector('.note');
+      return {
+        ok: document.documentElement.scrollWidth <= innerWidth &&
+          c.scrollWidth <= c.clientWidth + 1 &&
+          n.getBoundingClientRect().right <= c.getBoundingClientRect().right + 0.5 &&
+          n.textContent.includes('Garmin note:') &&
+          n.textContent.includes('https://www.garmin.com/ko-KR/buy/brand-store/'),
+        docScrollW: document.documentElement.scrollWidth,
+        innerW: innerWidth,
+        cardScrollW: c.scrollWidth,
+        cardClientW: c.clientWidth
+      };
+    });
+    check(d9Hash + ' Samsung card shows Garmin note without overflow at 412px', ov.ok, JSON.stringify(ov));
+  }
+  await page.setViewportSize({ width: 390, height: 844 });
 
   // v24: Busan (d4, d5) & Day 7 (d7) food updates — dry + wet + naver links + no kakao.
   for (const modePath of ['#d4', '#d4/wet']) {
@@ -751,7 +784,7 @@ async function launchBrowser() {
     (await page.locator('.cl-tile').count()) === 2 && (await page.locator('.cl-tile.is-visited').count()) === 2);
   await page.locator('.cl-filter[data-cl-filter="unvisited"]').click();
   check('To revisit filter hides visited tiles',
-    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 99);
+    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 102);
   await page.locator('.cl-filter[data-cl-filter="all"]').click();
   check('Checklist contains a MAPLE AGIT tile',
     (await page.locator('.cl-day[data-day-id="d8"] .cl-tile', { hasText: 'MAPLE AGIT' }).count()) === 1);
@@ -1193,8 +1226,8 @@ async function launchBrowser() {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
-  check('sw is v27, precaches app.js/styles.css, and does not precache must-eat photos',
-    sw.includes("VERSION = 'kr2026-v27-2026-12-15'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
+  check('sw is v28, precaches app.js/styles.css, and does not precache must-eat photos',
+    sw.includes("VERSION = 'kr2026-v28-2026-12-15'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
 
   // 8) Phase 2: Collapsible lazy Leaflet maps + offline SVG fallback across Day timelines, Right-now, and Must-eat.
   const mapCtx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });
