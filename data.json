@@ -319,6 +319,19 @@
           },
           {
             "no": 17,
+            "key": "starfield",
+            "name": "Starfield Library (COEX)",
+            "name_ko": "별마당도서관",
+            "lat": 37.5101676,
+            "lng": 127.0600884,
+            "days": [
+              "Day 9"
+            ],
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/search/%EB%B3%84%EB%A7%88%EB%8B%B9%EB%8F%84%EC%84%9C%EA%B4%80"
+          },
+          {
+            "no": 18,
             "key": "mangwon",
             "name": "Mangwon Market",
             "name_ko": "망원시장",
@@ -331,7 +344,7 @@
             "naver_url": "https://map.naver.com/p/entry/place/13305251"
           },
           {
-            "no": 18,
+            "no": 19,
             "key": "hongdae",
             "name": "Hongdae (Hongik Univ. Stn)",
             "name_ko": "홍대입구역",
@@ -344,7 +357,7 @@
             "naver_url": "https://map.naver.com/p/entry/place/13466099"
           },
           {
-            "no": 19,
+            "no": 20,
             "key": "hyundai",
             "name": "The Hyundai Seoul",
             "name_ko": "더현대 서울",
@@ -357,7 +370,7 @@
             "naver_url": "https://map.naver.com/p/entry/place/1386302181"
           },
           {
-            "no": 20,
+            "no": 21,
             "key": "yeouido",
             "name": "Yeouido Hangang Park",
             "name_ko": "여의도한강공원",
@@ -368,7 +381,7 @@
             "naver_url": "https://map.naver.com/p/entry/place/13416869"
           },
           {
-            "no": 21,
+            "no": 22,
             "key": "noryangjin",
             "name": "Noryangjin Fisheries Wholesale Market",
             "name_ko": "노량진수산시장",
@@ -381,7 +394,7 @@
             "naver_url": "https://map.naver.com/p/entry/place/13400819"
           },
           {
-            "no": 22,
+            "no": 23,
             "key": "naksan",
             "name": "Naksan Park (city wall)",
             "name_ko": "낙산공원",
@@ -394,7 +407,7 @@
             "naver_url": "https://map.naver.com/p/entry/place/13299765"
           },
           {
-            "no": 23,
+            "no": 24,
             "key": "bugak",
             "name": "Bugak Skyway Pavilion",
             "name_ko": "북악팔각정",
@@ -407,7 +420,7 @@
             "naver_url": "https://map.naver.com/p/entry/place/11879080"
           },
           {
-            "no": 24,
+            "no": 25,
             "key": "namsan",
             "name": "Namsan Seoul Tower",
             "name_ko": "남산서울타워",
@@ -420,7 +433,7 @@
             "naver_url": "https://map.naver.com/p/entry/place/11662870"
           },
           {
-            "no": 25,
+            "no": 26,
             "key": "seoullo",
             "name": "Seoullo 7017",
             "name_ko": "서울로7017",
@@ -433,7 +446,7 @@
             "naver_url": "https://map.naver.com/p/entry/place/35756931"
           },
           {
-            "no": 26,
+            "no": 27,
             "key": "seoulsky",
             "name": "Lotte World Tower Seoul Sky",
             "name_ko": "롯데월드타워 서울스카이",
@@ -447,7 +460,7 @@
             "naver_url": "https://map.naver.com/p/entry/place/303218356"
           },
           {
-            "no": 27,
+            "no": 28,
             "key": "yongsan",
             "name": "Chiikawa Shop, Yongsan I'Park Mall",
             "name_ko": "아이파크몰 용산점",
@@ -5671,12 +5684,12 @@
       "weekday": "Monday",
       "date_label": "Mon 21 Dec",
       "city": "Seoul",
-      "area": "Myeongdong / Chungmuro base → Gangnam (Samsung), Mangwon, Hongdae, The Hyundai Seoul, Yeouido, Yongsan, Noryangjin",
-      "title": "Samsung Gangnam, Hongdae, river sunset, Chiikawa Shop, farewell sashimi",
+      "area": "Myeongdong / Chungmuro base → Gangnam (Samsung, COEX Starfield Library), Mangwon, Hongdae, The Hyundai Seoul, Yeouido, Yongsan, Noryangjin",
+      "title": "Samsung Gangnam, Starfield Library, Hongdae, river sunset, Chiikawa Shop, farewell sashimi",
       "walking": "About 6–7 km walking (estimate)",
-      "rides": "5–6 subway rides (from Chungmuro, Line 3/4)",
-      "note": "Base: Myeongdong / Chungmuro Airbnb. Day 9 starts with Samsung Gangnam in the morning, then loops across west Seoul (Mangwon, Hongdae, Yeouido, Yongsan) and ends with farewell sashimi at Noryangjin, then home. At The Hyundai Seoul (Yeouido), collect the Korean Air free souvenir set at the Global Desk, 6F, before sunset. COEX / Lotte World Tower from old Day 6 can still swap in if you want more time in Gangnam. Night-view alts: Namsan (very close to the stay), Seoul Sky, Seoullo, Naksan. Banpo fountain off in winter.",
-      "planning_summary": "Samsung Gangnam flagship store (10:00–11:10) → Mangwon Market lunch (12:00–13:00) → Yeonnam-dong cafés → Hongdae → The Hyundai Seoul (collect the KE souvenir set at the Global Desk, 6F) → sunset at Yeouido Hangang Park → Chiikawa Shop at Yongsan I'Park Mall → farewell sashimi at Noryangjin (1 stop on Line 1) → home to pack for the 18:35 flight tomorrow.",
+      "rides": "6–7 subway rides (from Chungmuro, Line 3/4)",
+      "note": "Base: Myeongdong / Chungmuro Airbnb. Day 9 starts with Samsung Gangnam and Starfield Library (COEX) in the morning, then loops across west Seoul (Mangwon, Hongdae, Yeouido, Yongsan) and ends with farewell sashimi at Noryangjin, then home. At The Hyundai Seoul (Yeouido), collect the Korean Air free souvenir set at the Global Desk, 6F, before sunset. Lotte World Tower from old Day 6 can still swap in if you want more time in Gangnam. Night-view alts: Namsan (very close to the stay), Seoul Sky, Seoullo, Naksan. Banpo fountain off in winter.",
+      "planning_summary": "Samsung Gangnam flagship store (10:00–11:00) → Starfield Library, COEX (11:15–11:55) → Mangwon Market lunch (12:50–13:45) → Yeonnam-dong cafés → Hongdae → The Hyundai Seoul (collect the KE souvenir set at the Global Desk, 6F) → sunset at Yeouido Hangang Park → Chiikawa Shop at Yongsan I'Park Mall → farewell sashimi at Noryangjin (1 stop on Line 1) → home to pack for the 18:35 flight tomorrow.",
       "hero_photo": {
         "key": "mangwon"
       },
@@ -5703,7 +5716,7 @@
           }
         },
         {
-          "time": "10:00–11:10",
+          "time": "10:00–11:00",
           "emoji": "📱",
           "place": "Samsung Gangnam flagship store (삼성 강남)",
           "type": "activity",
@@ -5724,11 +5737,57 @@
           }
         },
         {
-          "time": "11:10–12:00",
+          "time": "11:00–11:15",
           "emoji": "🚇",
-          "place": "Line 2 Gangnam → Hapjeong, then Line 6 to Mangwon",
+          "place": "Line 2 Gangnam → Samseong",
           "type": "transport",
-          "description": "Take Line 2 from Gangnam to Hapjeong, then transfer to Line 6 one stop to Mangwon. About 42 min by subway (allow ~45–50 min with the transfer and walk to Mangwon Market).",
+          "description": "Take Line 2 east 3 stops from Gangnam Station to Samseong Station (about 6–8 min on the train, ~15 min door-to-door), then walk underground into Starfield COEX Mall to Starfield Library.",
+          "restaurant": null,
+          "cost_text": null,
+          "cost_krw": null,
+          "vs_singapore": null,
+          "booking_status": "No booking needed",
+          "booking_note": "3 stops on Line 2 (Gangnam → Samseong), connected underground to COEX. Confirm route on Naver Map.",
+          "photos": [],
+          "nav": {
+            "name": "Starfield Library (COEX)",
+            "name_ko": "별마당도서관",
+            "lat": 37.5101676,
+            "lng": 127.0600884,
+            "naver_url": "https://map.naver.com/p/search/%EB%B3%84%EB%A7%88%EB%8B%B9%EB%8F%84%EC%84%9C%EA%B4%80"
+          }
+        },
+        {
+          "time": "11:15–11:55",
+          "emoji": "📚",
+          "place": "Starfield Library (별마당 도서관), COEX",
+          "type": "activity",
+          "description": "Free open library inside Starfield COEX Mall with 13 m tall bookshelves, one of Seoul's most photographed indoor spots. Right by Samseong Station (Line 2), connected underground.",
+          "restaurant": null,
+          "cost_text": "Free",
+          "cost_krw": null,
+          "vs_singapore": null,
+          "booking_status": "No booking needed",
+          "booking_note": "Starfield COEX Mall, Samseong-dong, Gangnam-gu.",
+          "photos": [
+            {
+              "key": "starfield"
+            }
+          ],
+          "nav": {
+            "name": "Starfield Library (COEX)",
+            "name_ko": "별마당도서관",
+            "lat": 37.5101676,
+            "lng": 127.0600884,
+            "naver_url": "https://map.naver.com/p/search/%EB%B3%84%EB%A7%88%EB%8B%B9%EB%8F%84%EC%84%9C%EA%B4%80"
+          }
+        },
+        {
+          "time": "11:55–12:50",
+          "emoji": "🚇",
+          "place": "Line 2 Samseong → Hapjeong, then Line 6 to Mangwon",
+          "type": "transport",
+          "description": "Take Line 2 west from Samseong to Hapjeong, then transfer to Line 6 one stop to Mangwon. About 50–55 min door-to-door with the transfer and walk to Mangwon Market.",
           "restaurant": null,
           "cost_text": null,
           "cost_krw": null,
@@ -5745,7 +5804,7 @@
           }
         },
         {
-          "time": "12:00–13:00",
+          "time": "12:50–13:45",
           "emoji": "🥢",
           "place": "Mangwon Market lunch",
           "type": "meal",
@@ -5820,7 +5879,7 @@
           ]
         },
         {
-          "time": "13:15–14:10",
+          "time": "13:55–14:30",
           "emoji": "☕",
           "place": "Yeonnam-dong cafés",
           "type": "meal",
@@ -5890,7 +5949,7 @@
           ]
         },
         {
-          "time": "14:10–15:05",
+          "time": "14:30–15:10",
           "emoji": "👕",
           "place": "Hongdae shops",
           "type": "activity",
@@ -6064,6 +6123,15 @@
         },
         {
           "order": 3,
+          "key": "starfield",
+          "name": "Starfield Library (COEX)",
+          "name_ko": "별마당도서관",
+          "lat": 37.5101676,
+          "lng": 127.0600884,
+          "naver_url": "https://map.naver.com/p/search/%EB%B3%84%EB%A7%88%EB%8B%B9%EB%8F%84%EC%84%9C%EA%B4%80"
+        },
+        {
+          "order": 4,
           "key": "mangwon",
           "name": "Mangwon Market",
           "name_ko": "망원시장",
@@ -6072,7 +6140,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/13305251"
         },
         {
-          "order": 4,
+          "order": 5,
           "key": "hongdae",
           "name": "Hongdae (Hongik Univ. Stn)",
           "name_ko": "홍대입구역",
@@ -6081,7 +6149,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/13466099"
         },
         {
-          "order": 5,
+          "order": 6,
           "key": "hyundai",
           "name": "The Hyundai Seoul",
           "name_ko": "더현대 서울",
@@ -6090,7 +6158,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/1386302181"
         },
         {
-          "order": 6,
+          "order": 7,
           "key": "hangang",
           "name": "Yeouido Hangang Park",
           "name_ko": "여의도한강공원",
@@ -6099,7 +6167,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/13416869"
         },
         {
-          "order": 7,
+          "order": 8,
           "key": "yongsan",
           "name": "Chiikawa Shop, Yongsan I'Park Mall",
           "name_ko": "아이파크몰 용산점",
@@ -6108,7 +6176,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/1791636481"
         },
         {
-          "order": 8,
+          "order": 9,
           "key": "noryangjin",
           "name": "Noryangjin Fisheries Wholesale Market",
           "name_ko": "노량진수산시장",
@@ -6142,24 +6210,43 @@
           "label": "B",
           "from": "Samsung Gangnam",
           "from_ko": "삼성 강남",
+          "to": "Starfield Library (COEX)",
+          "to_ko": "별마당도서관",
+          "modes": [
+            "Line 2"
+          ],
+          "steps": [
+            "Take Line 2 east 3 stops from Gangnam Station to Samseong Station.",
+            "Exit underground directly into Starfield COEX Mall to Starfield Library (~15 min door-to-door)."
+          ],
+          "time": "~15 min (3 stops)",
+          "fare": null,
+          "check": "Confirm on Naver Map.",
+          "kakao_url": null,
+          "naver_url": "https://map.naver.com/p/search/%EB%B3%84%EB%A7%88%EB%8B%B9%EB%8F%84%EC%84%9C%EA%B4%80"
+        },
+        {
+          "label": "C",
+          "from": "Starfield Library (COEX)",
+          "from_ko": "별마당도서관",
           "to": "Mangwon Market",
           "to_ko": "망원시장",
           "modes": [
             "Line 2 + Line 6"
           ],
           "steps": [
-            "Take Line 2 from Gangnam to Hapjeong.",
+            "Take Line 2 west from Samseong to Hapjeong.",
             "Transfer at Hapjeong to Line 6 one stop to Mangwon, then walk to Mangwon Market.",
-            "About 42 min by subway (allow ~45–50 min with the transfer and walk)."
+            "About 50–55 min door-to-door (11:55–12:50)."
           ],
-          "time": "~42 min subway (45–50 min door-to-door)",
+          "time": "~50–55 min door-to-door",
           "fare": null,
           "check": "Confirm on Naver Map.",
           "kakao_url": null,
           "naver_url": "https://map.naver.com/p/entry/place/13305251"
         },
         {
-          "label": "C",
+          "label": "D",
           "from": "Mangwon",
           "from_ko": "망원",
           "to": "Yeonnam / Hongdae",
@@ -6177,7 +6264,7 @@
           "naver_url": null
         },
         {
-          "label": "D",
+          "label": "E",
           "from": "Hongdae",
           "from_ko": "홍대",
           "to": "The Hyundai Seoul / Yeouido",
@@ -6196,7 +6283,7 @@
           "naver_url": null
         },
         {
-          "label": "E",
+          "label": "F",
           "from": "Yeouido Hangang Park",
           "from_ko": "여의도한강공원",
           "to": "Yongsan I'Park Mall",
@@ -6216,7 +6303,7 @@
           "naver_url": null
         },
         {
-          "label": "F",
+          "label": "G",
           "from": "Yongsan",
           "from_ko": "용산",
           "to": "Noryangjin Fish Market",
@@ -6234,7 +6321,7 @@
           "naver_url": null
         },
         {
-          "label": "G",
+          "label": "H",
           "from": "Noryangjin",
           "from_ko": "노량진",
           "to": "Myeongdong / Chungmuro stay (home to pack)",
@@ -12170,7 +12257,7 @@
           9
         ],
         "itinerary_days": [
-          "Day 9 · Mon 21 Dec · lunch (11:30–12:45)"
+          "Day 9 · Mon 21 Dec · lunch (12:50–13:45)"
         ],
         "note": "",
         "entries": [
@@ -12877,7 +12964,7 @@
               "https://www.gajagoapp.kr/망원-맛집",
               "https://www.diningcode.com/profile.php?rid=6mufoSr4FzxH"
             ],
-            "tips": "Hours (Naver): Wed/Thu/Fri 11:30–20:30; Sat/Sun 11:30–21:00. Expect a queue at peak times; go early or off-peak. Order: 히레카츠 — pork fillet katsu and 온우동 — hot udon. Closed on Mon/Tue (Naver/Diningcode). ⚠️ Closed on Mon, which clashes with Day 9 · Mon 21 Dec · lunch (11:30–12:45). About 350 m from the centre of this area.",
+            "tips": "Hours (Naver): Wed/Thu/Fri 11:30–20:30; Sat/Sun 11:30–21:00. Expect a queue at peak times; go early or off-peak. Order: 히레카츠 — pork fillet katsu and 온우동 — hot udon. Closed on Mon/Tue (Naver/Diningcode). ⚠️ Closed on Mon, which clashes with Day 9 · Mon 21 Dec · lunch (12:50–13:45). About 350 m from the centre of this area.",
             "image": "assets/must-eat/mangwon-9-heki.jpg",
             "image_w": 800,
             "image_h": 1067,
@@ -12957,7 +13044,7 @@
             "review_sources": [
               "https://www.gajagoapp.kr/망원-라멘"
             ],
-            "tips": "Hours (Naver): Wed/Thu/Fri/Sat/Sun 11:30–20:30. Order: 카라미소라멘 — miso ramen and 토리쇼유라멘 — shoyu ramen. Closed on Mon/Tue (Naver/Diningcode). ⚠️ Closed on Mon, which clashes with Day 9 · Mon 21 Dec · lunch (11:30–12:45). About 150 m from the centre of this area.",
+            "tips": "Hours (Naver): Wed/Thu/Fri/Sat/Sun 11:30–20:30. Order: 카라미소라멘 — miso ramen and 토리쇼유라멘 — shoyu ramen. Closed on Mon/Tue (Naver/Diningcode). ⚠️ Closed on Mon, which clashes with Day 9 · Mon 21 Dec · lunch (12:50–13:45). About 150 m from the centre of this area.",
             "image": "assets/must-eat/mangwon-10-sikamei.jpg",
             "image_w": 800,
             "image_h": 600,
@@ -19276,7 +19363,7 @@
         "id": "d9",
         "date": "2026-12-21",
         "rain_risk": "low",
-        "summary": "Dry-ish Seoul (15%, -4 to 4°C). Morning starts indoors at Samsung Gangnam (10:00–11:10), and almost all the day is indoors already; only the cold Yeouido sunset is swapped for more time at The Hyundai Seoul and IFC Mall.",
+        "summary": "Dry-ish Seoul (15%, -4 to 4°C). Morning starts indoors at Samsung Gangnam (10:00–11:00) and Starfield Library at COEX (11:15–11:55), and almost all the day is indoors already; only the cold Yeouido sunset is swapped for more time at The Hyundai Seoul and IFC Mall.",
         "note": "Monday: Sejong Story is closed Mondays. The Hyundai Seoul is open 10:30–20:00 Mon–Thu. Chiikawa Clinic popup at The Hyundai (5F) is reservation-only via PopcornD Play. Sounds Forest Christmas Village needs booking or an on-site waitlist. Noryangjin Fish Market is under a roof.",
         "stops": [
           {
@@ -19301,7 +19388,7 @@
             }
           },
           {
-            "time": "10:00–11:10",
+            "time": "10:00–11:00",
             "emoji": "📱",
             "place": "Samsung Gangnam flagship store (삼성 강남)",
             "type": "activity",
@@ -19322,11 +19409,57 @@
             }
           },
           {
-            "time": "11:10–12:00",
+            "time": "11:00–11:15",
             "emoji": "🚇",
-            "place": "Line 2 Gangnam → Hapjeong, then Line 6 to Mangwon",
+            "place": "Line 2 Gangnam → Samseong",
             "type": "transport",
-            "description": "Take Line 2 from Gangnam to Hapjeong, then transfer to Line 6 one stop to Mangwon. About 42 min by subway (allow ~45–50 min with the transfer and walk to Mangwon Market).",
+            "description": "Take Line 2 east 3 stops from Gangnam Station to Samseong Station (about 6–8 min on the train, ~15 min door-to-door), then walk underground into Starfield COEX Mall to Starfield Library.",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": "3 stops on Line 2 (Gangnam → Samseong), connected underground to COEX. Confirm route on Naver Map.",
+            "photos": [],
+            "nav": {
+              "name": "Starfield Library (COEX)",
+              "name_ko": "별마당도서관",
+              "lat": 37.5101676,
+              "lng": 127.0600884,
+              "naver_url": "https://map.naver.com/p/search/%EB%B3%84%EB%A7%88%EB%8B%B9%EB%8F%84%EC%84%9C%EA%B4%80"
+            }
+          },
+          {
+            "time": "11:15–11:55",
+            "emoji": "📚",
+            "place": "Starfield Library (별마당 도서관), COEX",
+            "type": "activity",
+            "description": "Free open library inside Starfield COEX Mall with 13 m tall bookshelves, one of Seoul's most photographed indoor spots. Right by Samseong Station (Line 2), connected underground.",
+            "restaurant": null,
+            "cost_text": "Free",
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": "Starfield COEX Mall, Samseong-dong, Gangnam-gu.",
+            "photos": [
+              {
+                "key": "starfield"
+              }
+            ],
+            "nav": {
+              "name": "Starfield Library (COEX)",
+              "name_ko": "별마당도서관",
+              "lat": 37.5101676,
+              "lng": 127.0600884,
+              "naver_url": "https://map.naver.com/p/search/%EB%B3%84%EB%A7%88%EB%8B%B9%EB%8F%84%EC%84%9C%EA%B4%80"
+            }
+          },
+          {
+            "time": "11:55–12:50",
+            "emoji": "🚇",
+            "place": "Line 2 Samseong → Hapjeong, then Line 6 to Mangwon",
+            "type": "transport",
+            "description": "Take Line 2 west from Samseong to Hapjeong, then transfer to Line 6 one stop to Mangwon. About 50–55 min door-to-door with the transfer and walk to Mangwon Market.",
             "restaurant": null,
             "cost_text": null,
             "cost_krw": null,
@@ -19343,7 +19476,7 @@
             }
           },
           {
-            "time": "12:00–13:00",
+            "time": "12:50–13:45",
             "emoji": "🥢",
             "place": "Mangwon Market lunch",
             "type": "meal",
@@ -19371,7 +19504,7 @@
             ]
           },
           {
-            "time": "13:15–14:10",
+            "time": "13:55–14:30",
             "emoji": "☕",
             "place": "Yeonnam-dong cafés",
             "type": "meal",
@@ -19399,7 +19532,7 @@
             ]
           },
           {
-            "time": "14:10–15:05",
+            "time": "14:30–15:10",
             "emoji": "👕",
             "place": "Hongdae shops",
             "type": "activity",
