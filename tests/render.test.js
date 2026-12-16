@@ -1246,8 +1246,8 @@ async function launchBrowser() {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
-  check('sw is v29, precaches app.js/styles.css, and does not precache must-eat photos',
-    sw.includes("VERSION = 'kr2026-v29-2026-12-16'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
+  check('sw is v30, precaches app.js/styles.css, and does not precache must-eat photos',
+    sw.includes("VERSION = 'kr2026-v30-2026-12-16'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
 
   // 8) Phase 2: Collapsible lazy Leaflet maps + offline SVG fallback across Day timelines, Right-now, and Must-eat.
   const mapCtx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });

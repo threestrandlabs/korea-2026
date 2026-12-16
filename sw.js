@@ -3,7 +3,7 @@
  * - data.json: network first (always fresh when online), cached copy when offline.
  * - everything else: cache first, filled on install and on first view.
  */
-var VERSION = 'kr2026-v29-2026-12-16';
+var VERSION = 'kr2026-v30-2026-12-16';
 var PRECACHE = [
   "./",
   "index.html",
@@ -159,6 +159,7 @@ self.addEventListener('fetch', function (event) {
   var req = event.request;
   if (req.method !== 'GET') return;
   var url = new URL(req.url);
+  if (url.pathname.indexOf('/expenses/') !== -1 || /\/expenses$/.test(url.pathname)) return;
   var sameOrigin = url.origin === self.location.origin;
   var fontHost = /fonts\.(googleapis|gstatic)\.com$|cdn\.jsdelivr\.net$/.test(url.hostname);
   if (!sameOrigin && !fontHost) return; // tile.openstreetmap.org maps, booking sites: straight to network
