@@ -326,7 +326,7 @@ async function launchBrowser() {
   for (const modePath of ['#d5', '#d5/wet']) {
     await page.goto(ORIGIN + '/?now=2026-12-30T10:00' + modePath);
     await page.waitForSelector('.dayhead');
-    const d5Lunch = page.locator('.tli', { hasText: 'Mokjangwon' });
+    const d5Lunch = page.locator('.tli', { hasText: 'Dongsam-dong Bul Jjamppong' });
     const d5Jagalchi = page.locator('.tli', { hasText: 'Jagalchi Market' });
     const d5Dinner = page.locator('.tli', { hasText: 'Halmae Gaya Milmyeon' });
     const d5Txt = await page.locator('#app').textContent();
@@ -804,7 +804,7 @@ async function launchBrowser() {
     (await page.locator('.cl-tile').count()) === 2 && (await page.locator('.cl-tile.is-visited').count()) === 2);
   await page.locator('.cl-filter[data-cl-filter="unvisited"]').click();
   check('To revisit filter hides visited tiles',
-    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 100);
+    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 101);
   await page.locator('.cl-filter[data-cl-filter="all"]').click();
   check('Checklist contains a MAPLE AGIT tile',
     (await page.locator('.cl-day[data-day-id="d8"] .cl-tile', { hasText: 'MAPLE AGIT' }).count()) === 1);
@@ -1247,7 +1247,7 @@ async function launchBrowser() {
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
   check('sw is v30, precaches app.js/styles.css, and does not precache must-eat photos',
-    sw.includes("VERSION = 'kr2026-v31-2026-12-16'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
+    sw.includes("VERSION = 'kr2026-v32-2026-12-16'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
 
   // 8) Phase 2: Collapsible lazy Leaflet maps + offline SVG fallback across Day timelines, Right-now, and Must-eat.
   const mapCtx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });

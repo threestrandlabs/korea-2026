@@ -777,6 +777,19 @@
             "on_map": "city",
             "naver_url": "https://map.naver.com/p/entry/place/1156723114",
             "no": 24
+          },
+          {
+            "no": 25,
+            "key": "arte_museum_busan",
+            "name": "Arte Museum Busan",
+            "name_ko": "아르떼뮤지엄 부산",
+            "lat": 35.0865249,
+            "lng": 129.0759058,
+            "days": [
+              "Day 5"
+            ],
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/search/%EC%95%84%EB%A5%B4%EB%96%BC%EB%AE%A4%EC%A7%80%EC%97%84%20%EB%B6%80%EC%82%B0"
           }
         ]
       }
@@ -3117,16 +3130,40 @@
       "weekday": "Thursday",
       "date_label": "Thu 17 Dec",
       "city": "Busan",
-      "area": "Yeongdo → Gamcheon → Nampo",
-      "title": "Yeongdo lunch, Gamcheon colours, Nampo snacks",
+      "area": "Yeongdo (Arte Museum · Mokjangwon) → Gamcheon → Nampo",
+      "title": "Arte Museum, Yeongdo lunch, Gamcheon colours, Nampo snacks",
       "walking": "About 6–7 km walking (estimate)",
       "rides": "Several Kakao T taxis (+ optional Line 1 / village bus for Gamcheon)",
       "note": "Base: Yeongdo (Cheonghak-dong). No subway on the island — Kakao T / bus to Nampo (Line 1). Night view: Busan Tower; Hwangnyeongsan as the big-panorama alternative.",
-      "planning_summary": "Yeongdo (Mokjangwon lunch or Dongsam-dong Bul Jjamppong) → Gamcheon Culture Village → Nampo / BIFF / Gukje → Jagalchi Market walk → Busan Tower at Yongdusan for night port views → Halmae Gaya Milmyeon dinner near Nampo → taxi home to Yeongdo. Alt night view: Hwangnyeongsan lookout by Kakao T.",
+      "planning_summary": "Yeongdo morning at Arte Museum Busan (short taxi to Mokjangwon lunch or Dongsam-dong Bul Jjamppong) → Gamcheon Culture Village → Nampo / BIFF / Gukje → Jagalchi Market walk → Busan Tower at Yongdusan for night port views → Halmae Gaya Milmyeon dinner near Nampo → taxi home to Yeongdo. Alt night view: Hwangnyeongsan lookout by Kakao T.",
       "hero_photo": {
         "key": "gamcheon"
       },
       "stops": [
+        {
+          "time": "10:00–11:30",
+          "emoji": "🎨",
+          "place": "Arte Museum Busan (아르떼뮤지엄 부산)",
+          "type": "activity",
+          "description": "Immersive media-art space with light, sound and scent, indoors, so it's good if it rains. Open 10:00–20:00 (last entry 19:00). Allow 1–1.5 h, then a short taxi to Mokjangwon lunch.",
+          "restaurant": null,
+          "cost_text": "Free with James's pass pick · normally ₩22,000 (S$21.67) weekday adult",
+          "cost_krw": {
+            "min": 0,
+            "max": 22000
+          },
+          "vs_singapore": null,
+          "booking_status": "Optional – book online",
+          "booking_note": "29 Haeyang-ro 247beon-gil, Yeongdo-gu, Busan. Open daily 10:00–20:00 (last entry 19:00). Naver booking available.",
+          "photos": [],
+          "nav": {
+            "name": "Arte Museum Busan",
+            "name_ko": "아르떼뮤지엄 부산",
+            "lat": 35.0865249,
+            "lng": 129.0759058,
+            "naver_url": "https://map.naver.com/p/search/%EC%95%84%EB%A5%B4%EB%96%BC%EB%AE%A4%EC%A7%80%EC%97%84%20%EB%B6%80%EC%82%B0"
+          }
+        },
         {
           "time": "12:30",
           "emoji": "🥩",
@@ -3413,6 +3450,15 @@
         },
         {
           "order": 2,
+          "key": "arte_museum_busan",
+          "name": "Arte Museum Busan",
+          "name_ko": "아르떼뮤지엄 부산",
+          "lat": 35.0865249,
+          "lng": 129.0759058,
+          "naver_url": "https://map.naver.com/p/search/%EC%95%84%EB%A5%B4%EB%96%BC%EB%AE%A4%EC%A7%80%EC%97%84%20%EB%B6%80%EC%82%B0"
+        },
+        {
+          "order": 3,
           "key": "mokjangwon",
           "name": "Mokjangwon",
           "name_ko": "목장원",
@@ -3421,7 +3467,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/37468157"
         },
         {
-          "order": 3,
+          "order": 4,
           "key": "bul_jjamppong",
           "name": "Dongsam-dong Bul Jjamppong",
           "name_ko": "동삼동불짬뽕",
@@ -3430,7 +3476,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/32015597"
         },
         {
-          "order": 4,
+          "order": 5,
           "key": "gamcheon",
           "name": "Gamcheon Culture Village",
           "name_ko": "감천문화마을",
@@ -3439,7 +3485,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/21884707"
         },
         {
-          "order": 5,
+          "order": 6,
           "key": "nampo",
           "name": "Nampo Station",
           "name_ko": "남포역",
@@ -3448,7 +3494,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/13479785"
         },
         {
-          "order": 6,
+          "order": 7,
           "key": "biff",
           "name": "BIFF Square",
           "name_ko": "BIFF광장",
@@ -3457,7 +3503,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/11672349"
         },
         {
-          "order": 7,
+          "order": 8,
           "key": "gukje",
           "name": "Gukje Market",
           "name_ko": "국제시장",
@@ -3466,7 +3512,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/13491723"
         },
         {
-          "order": 8,
+          "order": 9,
           "key": "jagalchi",
           "name": "Jagalchi Market",
           "name_ko": "자갈치시장",
@@ -3475,7 +3521,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/11535750"
         },
         {
-          "order": 9,
+          "order": 10,
           "key": "yeongdodari_hoe",
           "name": "Yeongdodari Hoe",
           "name_ko": "영도다리횟집",
@@ -3484,7 +3530,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/1902289726"
         },
         {
-          "order": 10,
+          "order": 11,
           "key": "busantower",
           "name": "Busan Tower (Yongdusan Park)",
           "name_ko": "부산타워",
@@ -3493,7 +3539,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/20058995"
         },
         {
-          "order": 11,
+          "order": 12,
           "key": "halmae_gaya_milmyeon",
           "name": "Halmae Gaya Milmyeon",
           "name_ko": "할매가야밀면",
@@ -18450,9 +18496,33 @@
         "id": "d5",
         "date": "2026-12-17",
         "rain_risk": "high",
-        "summary": "Wet Busan day (84% rain, ~3 mm, 4–12°C). Swap the open-air hill village of Gamcheon for Lotte Gwangbok and covered Nampo.",
+        "summary": "Wet Busan day (84% rain, ~3 mm, 4–12°C). Start indoors at Arte Museum Busan on Yeongdo, then swap the open-air hill village of Gamcheon for Lotte Gwangbok and covered Nampo.",
         "note": "Thursday: all indoor options are open. Gwangbok Underground Shopping Center is open 10:00–22:00 (closed 2nd Tuesday of the month only). Gamcheon's alleys are steep and slippery in rain, so I'd do it only on a dry day.",
         "stops": [
+          {
+            "time": "10:00–11:30",
+            "emoji": "🎨",
+            "place": "Arte Museum Busan (아르떼뮤지엄 부산)",
+            "type": "activity",
+            "description": "Immersive media-art space with light, sound and scent, indoors, so it's good if it rains. Open 10:00–20:00 (last entry 19:00). Allow 1–1.5 h, then a short taxi to Mokjangwon lunch.",
+            "restaurant": null,
+            "cost_text": "Free with James's pass pick · normally ₩22,000 (S$21.67) weekday adult",
+            "cost_krw": {
+              "min": 0,
+              "max": 22000
+            },
+            "vs_singapore": null,
+            "booking_status": "Optional – book online",
+            "booking_note": "29 Haeyang-ro 247beon-gil, Yeongdo-gu, Busan. Open daily 10:00–20:00 (last entry 19:00). Naver booking available.",
+            "photos": [],
+            "nav": {
+              "name": "Arte Museum Busan",
+              "name_ko": "아르떼뮤지엄 부산",
+              "lat": 35.0865249,
+              "lng": 129.0759058,
+              "naver_url": "https://map.naver.com/p/search/%EC%95%84%EB%A5%B4%EB%96%BC%EB%AE%A4%EC%A7%80%EC%97%84%20%EB%B6%80%EC%82%B0"
+            }
+          },
           {
             "time": "12:30",
             "emoji": "🥩",
