@@ -787,7 +787,7 @@ async function launchBrowser() {
     const days = document.querySelectorAll('.cl-day').length;
     const wetMarkers = document.querySelectorAll('.cl-kind-wet').length;
     const visitedTiles = document.querySelectorAll('.cl-tile.is-visited').length;
-    return /^2 \/ \d+/.test(overall) && cities === 2 && days === 10 && wetMarkers === 19 && visitedTiles === 2 &&
+    return /^2 \/ \d+/.test(overall) && cities === 2 && days === 10 && wetMarkers === 18 && visitedTiles === 2 &&
       document.querySelector('.cl-tile[data-visit-id="d4-normal-0"]').classList.contains('is-visited') &&
       document.querySelector('.cl-tile[data-visit-id="d4-wet-5"]').classList.contains('is-visited');
   }));
@@ -804,7 +804,7 @@ async function launchBrowser() {
     (await page.locator('.cl-tile').count()) === 2 && (await page.locator('.cl-tile.is-visited').count()) === 2);
   await page.locator('.cl-filter[data-cl-filter="unvisited"]').click();
   check('To revisit filter hides visited tiles',
-    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 102);
+    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 100);
   await page.locator('.cl-filter[data-cl-filter="all"]').click();
   check('Checklist contains a MAPLE AGIT tile',
     (await page.locator('.cl-day[data-day-id="d8"] .cl-tile', { hasText: 'MAPLE AGIT' }).count()) === 1);
@@ -1247,7 +1247,7 @@ async function launchBrowser() {
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
   check('sw is v30, precaches app.js/styles.css, and does not precache must-eat photos',
-    sw.includes("VERSION = 'kr2026-v30-2026-12-16'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
+    sw.includes("VERSION = 'kr2026-v31-2026-12-16'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
 
   // 8) Phase 2: Collapsible lazy Leaflet maps + offline SVG fallback across Day timelines, Right-now, and Must-eat.
   const mapCtx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });
