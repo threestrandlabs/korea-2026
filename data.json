@@ -612,6 +612,19 @@
           },
           {
             "no": 12,
+            "key": "busan_x_the_sky",
+            "name": "BUSAN X the SKY",
+            "name_ko": "부산엑스더스카이",
+            "lat": 35.1598316,
+            "lng": 129.1697374,
+            "days": [
+              "Day 6"
+            ],
+            "on_map": "city",
+            "naver_url": "https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%EC%97%91%EC%8A%A4%EB%8D%94%EC%8A%A4%EC%B9%B4%EC%9D%B4"
+          },
+          {
+            "no": 13,
             "key": "centum",
             "name": "Spa Land, Shinsegae Centum City",
             "name_ko": "신세계 센텀시티 스파랜드",
@@ -622,7 +635,7 @@
             "naver_url": "https://map.naver.com/p/search/%EC%8B%A0%EC%84%B8%EA%B3%84%20%EC%84%BC%ED%85%80%EC%8B%9C%ED%8B%B0%20%EC%8A%A4%ED%8C%8C%EB%9E%9C%EB%93%9C%20%EB%B6%80%EC%82%B0"
           },
           {
-            "no": 13,
+            "no": 14,
             "key": "busantower",
             "name": "Busan Tower (Yongdusan Park)",
             "name_ko": "부산타워 (용두산공원)",
@@ -635,7 +648,7 @@
             "naver_url": "https://map.naver.com/p/entry/place/20058995"
           },
           {
-            "no": 14,
+            "no": 15,
             "key": "hwangnyeongsan",
             "name": "Hwangnyeongsan night view",
             "name_ko": "황령산 봉수대 야경",
@@ -649,7 +662,7 @@
             "naver_url": "https://map.naver.com/p/entry/place/36247128"
           },
           {
-            "no": 15,
+            "no": 16,
             "key": "gwangalli",
             "name": "Gwangalli Beach / Gwangan Bridge lights",
             "name_ko": "광안리·광안대교 야경",
@@ -662,7 +675,7 @@
             "naver_url": "https://map.naver.com/p/search/%EA%B4%91%EC%95%88%EB%A6%AC%C2%B7%EA%B4%91%EC%95%88%EB%8C%80%EA%B5%90%20%EC%95%BC%EA%B2%BD"
           },
           {
-            "no": 16,
+            "no": 17,
             "key": "bay101",
             "name": "The Bay 101 (Marine City)",
             "name_ko": "더베이101",
@@ -675,7 +688,7 @@
             "naver_url": "https://map.naver.com/p/entry/place/35058096"
           },
           {
-            "no": 17,
+            "no": 18,
             "key": "songdo_skywalk",
             "name": "Songdo Cloud Trail / Skywalk",
             "name_ko": "송도 구름산책로",
@@ -698,7 +711,7 @@
             ],
             "on_map": "city",
             "naver_url": "https://map.naver.com/p/entry/place/1029372849",
-            "no": 18
+            "no": 19
           },
           {
             "key": "red_lighthouse",
@@ -711,7 +724,7 @@
             ],
             "on_map": "city",
             "naver_url": "https://map.naver.com/p/entry/place/1388135664",
-            "no": 19
+            "no": 20
           },
           {
             "key": "mokjangwon",
@@ -724,7 +737,7 @@
             ],
             "on_map": "city",
             "naver_url": "https://map.naver.com/p/entry/place/37468157",
-            "no": 20
+            "no": 21
           },
           {
             "key": "bul_jjamppong",
@@ -737,7 +750,7 @@
             ],
             "on_map": "city",
             "naver_url": "https://map.naver.com/p/entry/place/32015597",
-            "no": 21
+            "no": 22
           },
           {
             "key": "yeongdodari_hoe",
@@ -750,7 +763,7 @@
             ],
             "on_map": "city",
             "naver_url": "https://map.naver.com/p/entry/place/1902289726",
-            "no": 22
+            "no": 23
           },
           {
             "key": "halmae_gaya_milmyeon",
@@ -763,7 +776,7 @@
             ],
             "on_map": "city",
             "naver_url": "https://map.naver.com/p/entry/place/11842781",
-            "no": 23
+            "no": 24
           },
           {
             "key": "cochonnet",
@@ -776,10 +789,10 @@
             ],
             "on_map": "city",
             "naver_url": "https://map.naver.com/p/entry/place/1156723114",
-            "no": 24
+            "no": 25
           },
           {
-            "no": 25,
+            "no": 26,
             "key": "arte_museum_busan",
             "name": "Arte Museum Busan",
             "name_ko": "아르떼뮤지엄 부산",
@@ -3721,11 +3734,11 @@
       "date_label": "Fri 18 Dec",
       "city": "Busan",
       "area": "East Busan coast (Haedong Yonggungsa → Beach Train → Haeundae → Centum Spa Land optional)",
-      "title": "Sea temple, Beach Train, Haeundae night",
+      "title": "Sea temple, Beach Train, BUSAN X the SKY, Haeundae night",
       "walking": "About 5–6 km walking (estimate)",
       "rides": "Taxi to/from Yeongdo + Line 2 coastal hops",
       "note": "Base: Yeongdo. Furthest day from the stay. Gwangalli drone show is typically Saturday evenings; you leave Busan Saturday morning, so it is not on this plan — bridge lights still run nightly.",
-      "planning_summary": "East-coast day from Yeongdo: Haedong Yonggungsa → Blueline Beach Train (Songjeong → Mipo) → Haeundae beach & market → optional Spa Land → evening at Gwangalli for Gwangan Bridge lights → taxi/subway home to Yeongdo. Alts: Blueline evening ride, The Bay 101 (Marine City), Songdo Cloud Trail/Skywalk, or Hwangnyeongsan.",
+      "planning_summary": "East-coast day from Yeongdo: Haedong Yonggungsa → Blueline Beach Train (Songjeong → Mipo) → BUSAN X the SKY → lunch near Haeundae → Haeundae beach & market → optional Spa Land → evening at Gwangalli for Gwangan Bridge lights → taxi/subway home to Yeongdo. Alts: Blueline evening ride, The Bay 101 (Marine City), Songdo Cloud Trail/Skywalk, or Hwangnyeongsan.",
       "hero_photo": {
         "key": "yonggungsa"
       },
@@ -3782,7 +3795,31 @@
           }
         },
         {
-          "time": "13:15",
+          "time": "12:50–13:45",
+          "emoji": "🏙️",
+          "place": "BUSAN X the SKY (부산엑스더스카이)",
+          "type": "activity",
+          "description": "Observatory on floors 98–100 of the 411 m LCT Landmark Tower, looking straight down on Haeundae Beach. Short walk from the Mipo end of the Beach Train. Timed tickets. Skip it if foggy.",
+          "restaurant": null,
+          "cost_text": "Adult ₩29,000 (S$28.57), or free if picked as the one free pass attraction (James is choosing between this and Arte)",
+          "cost_krw": {
+            "min": 0,
+            "max": 29000
+          },
+          "vs_singapore": null,
+          "booking_status": "Optional – book online",
+          "booking_note": "30 Dalmaji-gil, Haeundae-gu, Busan. Open 10:00–21:00, last entry 20:30.",
+          "photos": [],
+          "nav": {
+            "name": "BUSAN X the SKY",
+            "name_ko": "부산엑스더스카이",
+            "lat": 35.1598316,
+            "lng": 129.1697374,
+            "naver_url": "https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%EC%97%91%EC%8A%A4%EB%8D%94%EC%8A%A4%EC%B9%B4%EC%9D%B4"
+          }
+        },
+        {
+          "time": "14:00",
           "emoji": "🍜",
           "place": "Lunch near Haeundae",
           "type": "meal",
@@ -3887,11 +3924,11 @@
           ]
         },
         {
-          "time": "14:30–15:30",
+          "time": "15:00–15:40",
           "emoji": "🏖️",
           "place": "Haeundae Beach and market",
           "type": "activity",
-          "description": "Walk the sand. Snack in Haeundae Traditional Market.",
+          "description": "Walk the sand. Snack in Haeundae Traditional Market. Short stroll — you'll already have seen the beach from above.",
           "restaurant": null,
           "cost_text": null,
           "cost_krw": null,
@@ -3916,7 +3953,7 @@
           "emoji": "♨️",
           "place": "Spa Land, Shinsegae Centum City",
           "type": "activity",
-          "description": "4 hours of baths and saunas. Then shop in the department store. Optional if you want a soak; otherwise watch Haeundae lights / head back earlier.",
+          "description": "4 hours of baths and saunas. Then shop in the department store. Optional if you want a soak; otherwise watch Haeundae lights / head back earlier. Taxi from Haeundae about 10 min.",
           "restaurant": null,
           "cost_text": "₩26,000 (S$25.62)",
           "cost_krw": {
@@ -4101,6 +4138,15 @@
         },
         {
           "order": 4,
+          "key": "busan_x_the_sky",
+          "name": "BUSAN X the SKY",
+          "name_ko": "부산엑스더스카이",
+          "lat": 35.1598316,
+          "lng": 129.1697374,
+          "naver_url": "https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%EC%97%91%EC%8A%A4%EB%8D%94%EC%8A%A4%EC%B9%B4%EC%9D%B4"
+        },
+        {
+          "order": 5,
           "key": "haeundae",
           "name": "Haeundae Beach",
           "name_ko": "해운대해수욕장",
@@ -4109,7 +4155,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/11491806"
         },
         {
-          "order": 5,
+          "order": 6,
           "key": "shinsegae",
           "name": "Spa Land, Shinsegae Centum City",
           "name_ko": "신세계 센텀시티 스파랜드",
@@ -4118,7 +4164,7 @@
           "naver_url": "https://map.naver.com/p/search/%EC%8B%A0%EC%84%B8%EA%B3%84%20%EC%84%BC%ED%85%80%EC%8B%9C%ED%8B%B0%20%EC%8A%A4%ED%8C%8C%EB%9E%9C%EB%93%9C%20%EB%B6%80%EC%82%B0"
         },
         {
-          "order": 6,
+          "order": 7,
           "key": "gwangalli",
           "name": "Gwangalli Beach",
           "name_ko": "광안리해수욕장",
@@ -4160,7 +4206,7 @@
           ],
           "steps": [
             "Kakao T from the temple to Blueline Park Songjeong Station (about 10 min).",
-            "Beach Train to Mipo (Haeundae end); walk 5–10 min to the beach and lunch."
+            "Beach Train to Mipo (Haeundae end); short walk to BUSAN X the SKY, then to Haeundae beach and lunch."
           ],
           "time": "40–60 min with the ride",
           "fare": "Taxi estimate ₩6,000–10,000 + train about ₩7,000 pp",
@@ -16072,7 +16118,7 @@
           6
         ],
         "itinerary_days": [
-          "Day 6 · Fri 18 Dec · lunch (13:15) and market (14:30–15:30)"
+          "Day 6 · Fri 18 Dec · lunch (14:00) and market (15:00–15:40)"
         ],
         "note": "Only 8 places passed the quality and distance checks.",
         "entries": [
