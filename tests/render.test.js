@@ -143,7 +143,7 @@ async function launchBrowser() {
 
   // Taxi card.
   await page.locator('.nb-taxi').nth(5).click();
-  check('taxi card shows Korean', (await page.locator('.taxi-ko').textContent()) === '흰여울문화마을');
+  check('taxi card shows Korean', (await page.locator('.taxi-ko').textContent()) === '아르떼뮤지엄 부산');
   if (SHOTS) await page.screenshot({ path: SHOTS + '/taxi.png' });
   await page.locator('[data-action="close-taxi"]').click();
   check('taxi card closes', await page.locator('.taxicard').isHidden());
@@ -775,10 +775,10 @@ async function launchBrowser() {
     /Visited/.test(await d4FirstVisit.textContent()) &&
     /^1\//.test(await page.locator('.cl-tab-cnt').textContent()));
   await page.locator('#day-tab-wet').click();
-  await page.waitForSelector('.visit-btn[data-visit-id="d4-wet-5"]');
-  await page.locator('.visit-btn[data-visit-id="d4-wet-5"]').click();
+  await page.waitForSelector('.visit-btn[data-visit-id="d4-normal-5"]');
+  await page.locator('.visit-btn[data-visit-id="d4-normal-5"]').click();
   check('Wet stop Mark visited toggles to Visited and updates count to 2',
-    (await page.locator('.visit-btn[data-visit-id="d4-wet-5"]').getAttribute('aria-pressed')) === 'true' &&
+    (await page.locator('.visit-btn[data-visit-id="d4-normal-5"]').getAttribute('aria-pressed')) === 'true' &&
     /^2\//.test(await page.locator('.cl-tab-cnt').textContent()));
 
   await page.locator('.tabs a.tab[href="#checklist"]').click();
@@ -789,9 +789,9 @@ async function launchBrowser() {
     const days = document.querySelectorAll('.cl-day').length;
     const wetMarkers = document.querySelectorAll('.cl-kind-wet').length;
     const visitedTiles = document.querySelectorAll('.cl-tile.is-visited').length;
-    return /^2 \/ \d+/.test(overall) && cities === 2 && days === 10 && wetMarkers === 18 && visitedTiles === 2 &&
+    return /^2 \/ \d+/.test(overall) && cities === 2 && days === 10 && wetMarkers === 17 && visitedTiles === 2 &&
       document.querySelector('.cl-tile[data-visit-id="d4-normal-0"]').classList.contains('is-visited') &&
-      document.querySelector('.cl-tile[data-visit-id="d4-wet-5"]').classList.contains('is-visited');
+      document.querySelector('.cl-tile[data-visit-id="d4-normal-5"]').classList.contains('is-visited');
   }));
 
   await page.reload();
@@ -806,7 +806,7 @@ async function launchBrowser() {
     (await page.locator('.cl-tile').count()) === 2 && (await page.locator('.cl-tile.is-visited').count()) === 2);
   await page.locator('.cl-filter[data-cl-filter="unvisited"]').click();
   check('To revisit filter hides visited tiles',
-    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 104);
+    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 103);
   await page.locator('.cl-filter[data-cl-filter="all"]').click();
   check('Checklist contains a MAPLE AGIT tile',
     (await page.locator('.cl-day[data-day-id="d8"] .cl-tile', { hasText: 'MAPLE AGIT' }).count()) === 1);
@@ -1249,7 +1249,7 @@ async function launchBrowser() {
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
   check('sw is v30, precaches app.js/styles.css, and does not precache must-eat photos',
-    sw.includes("VERSION = 'kr2026-v35-2026-12-16'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
+    sw.includes("VERSION = 'kr2026-v36-2026-12-16'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
 
   // 8) Phase 2: Collapsible lazy Leaflet maps + offline SVG fallback across Day timelines, Right-now, and Must-eat.
   const mapCtx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });

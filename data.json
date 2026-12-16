@@ -17,7 +17,7 @@
       "Prices use ₩1,015 = S$1. Transport fares from official/reference sources (AREX, Korail, Busan city bus, Airport Limousine 6015); taxi amounts are estimates.",
       "Day maps: use the Google Maps route link on each day to explore pins and directions.",
       "Booking status legend: Booked / Not booked / Needs booking / No booking needed / TBD.",
-      "Night views added 10 Nov 2026 (SGT): Naksan (D2), Bugak Skyway (D3), Huinnyeoul sunset (D4), Busan Tower + Hwangnyeongsan alt (D5), Gwangalli bridge lights + alts (D6), Seoullo 7017 (D7), Namsan Tower (D8, now close to the Chungmuro stay), last-leg alts (D9). Banpo rainbow fountain off in winter. Tower hours/prices verified Nov 2026 from Visit Seoul / operators; confirm nearer the date.",
+      "Night views added 10 Nov 2026 (SGT): Naksan (D2), Bugak Skyway (D3), Huinnyeoul (D5 morning), Busan Tower + Hwangnyeongsan alt (D5), Gwangalli bridge lights + alts (D6), Seoullo 7017 (D7), Namsan Tower (D8, now close to the Chungmuro stay), last-leg alts (D9). Banpo rainbow fountain off in winter. Tower hours/prices verified Nov 2026 from Visit Seoul / operators; confirm nearer the date.",
       "Chiikawa: Day 8 is the Chiikawa Winter Spa (Caribbean Bay) + Everland Chiikawa festival; Day 9 has the permanent Chiikawa Shop at Yongsan I'Park Mall (no booking needed)."
     ],
     "photos_note": "Photos are from Wikimedia Commons under free licences (CC0, public domain, KOGL Type 1, CC BY, CC BY-SA). Each photo lists its author, licence and source page. Resized and converted to WebP for this page; no other changes. Dish photos are examples, not the exact restaurant.",
@@ -514,7 +514,7 @@
             "lat": 35.07776,
             "lng": 129.04526,
             "days": [
-              "Day 4"
+              "Day 5"
             ],
             "on_map": "city",
             "naver_url": "https://map.naver.com/p/entry/place/37418047"
@@ -812,7 +812,7 @@
             "lat": 35.0865249,
             "lng": 129.0759058,
             "days": [
-              "Day 5"
+              "Day 4"
             ],
             "on_map": "city",
             "naver_url": "https://map.naver.com/p/search/%EC%95%84%EB%A5%B4%EB%96%BC%EB%AE%A4%EC%A7%80%EC%97%84%20%EB%B6%80%EC%82%B0"
@@ -2623,12 +2623,12 @@
       "weekday": "Wednesday",
       "date_label": "Wed 16 Dec",
       "city": "Seoul → Busan",
-      "area": "Seochon → KTX → Yeongdo (Cheonghak-dong) + Huinnyeoul / Nampo",
-      "title": "KTX to Busan, Yeongdo check-in, cliff village",
+      "area": "Seochon → KTX → Yeongdo (Cheonghak-dong) + Arte Museum / Nampo",
+      "title": "KTX to Busan, Yeongdo check-in, Arte Museum",
       "walking": "About 3–5 km walking (estimate)",
       "rides": "1 KTX + taxi or bus to Yeongdo + local taxis",
       "note": "Travel day. Rail-bike / Everland day-trips from the old plan move to an optional last-leg Plan B (see Day 8).",
-      "planning_summary": "Brunch at MOBV (10:30) → pack, check out by 12:00 → taxi to Seoul Station (12:00) → booked KTX 13:18 → Busan 15:59 → Kakao T (or bus 88/101) to Yeongdo Cheonghak-dong (self check-in) → Huinnyeoul at twilight → Grazie gnocchi dinner on Yeongdo.",
+      "planning_summary": "Brunch at MOBV (10:30) → pack, check out by 12:00 → taxi to Seoul Station (12:00) → booked KTX 13:18 → Busan 15:59 → Kakao T (or bus 88/101) to Yeongdo Cheonghak-dong (self check-in) → Arte Museum Busan in the evening → Grazie gnocchi dinner on Yeongdo.",
       "hero_photo": {
         "key": "jagalchi"
       },
@@ -2814,28 +2814,27 @@
           }
         },
         {
-          "time": "17:00–18:00",
-          "emoji": "🌅",
-          "place": "Huinnyeoul Culture Village",
+          "time": "17:00–18:30",
+          "emoji": "🎨",
+          "place": "Arte Museum Busan (아르떼뮤지엄 부산)",
           "type": "activity",
-          "description": "Coastal cliff village on Yeongdo. You will just miss the sunset (~17:15), so come for twilight and the harbour lights. Short Kakao T from Cheonghak-dong (~10–15 min).",
+          "description": "Immersive media-art space with light, sound and scent, indoors, so it's good if it rains. Open 10:00–20:00 (last entry 19:00). Allow 1–1.5 h, then dinner on Yeongdo.",
           "restaurant": null,
-          "cost_text": "Free (cafés extra)",
-          "cost_krw": null,
+          "cost_text": "Free with James's pass pick · normally ₩22,000 (S$21.67) weekday adult",
+          "cost_krw": {
+            "min": 0,
+            "max": 22000
+          },
           "vs_singapore": null,
-          "booking_status": "No booking needed",
-          "booking_note": "Free to walk; cafés extra. Some cafés close around 18:00.",
-          "photos": [
-            {
-              "key": "huinnyeoul"
-            }
-          ],
+          "booking_status": "Optional – book online",
+          "booking_note": "29 Haeyang-ro 247beon-gil, Yeongdo-gu, Busan. Open daily 10:00–20:00 (last entry 19:00). Naver booking available.",
+          "photos": [],
           "nav": {
-            "name": "Huinnyeoul Culture Village",
-            "name_ko": "흰여울문화마을",
-            "lat": 35.07776,
-            "lng": 129.04526,
-            "naver_url": "https://map.naver.com/p/entry/place/37418047"
+            "name": "Arte Museum Busan",
+            "name_ko": "아르떼뮤지엄 부산",
+            "lat": 35.0865249,
+            "lng": 129.0759058,
+            "naver_url": "https://map.naver.com/p/search/%EC%95%84%EB%A5%B4%EB%96%BC%EB%AE%A4%EC%A7%80%EC%97%84%20%EB%B6%80%EC%82%B0"
           }
         },
         {
@@ -2931,12 +2930,12 @@
         },
         {
           "order": 5,
-          "key": "huinnyeoul",
-          "name": "Huinnyeoul Culture Village",
-          "name_ko": "흰여울문화마을",
-          "lat": 35.07776,
-          "lng": 129.04526,
-          "naver_url": "https://map.naver.com/p/entry/place/37418047"
+          "key": "arte_museum_busan",
+          "name": "Arte Museum Busan",
+          "name_ko": "아르떼뮤지엄 부산",
+          "lat": 35.0865249,
+          "lng": 129.0759058,
+          "naver_url": "https://map.naver.com/p/search/%EC%95%84%EB%A5%B4%EB%96%BC%EB%AE%A4%EC%A7%80%EC%97%84%20%EB%B6%80%EC%82%B0"
         },
         {
           "order": 6,
@@ -3024,13 +3023,13 @@
           "label": "D",
           "from": "Yeongdo stay",
           "from_ko": "영도",
-          "to": "Huinnyeoul Culture Village",
-          "to_ko": "흰여울문화마을",
+          "to": "Arte Museum Busan",
+          "to_ko": "아르떼뮤지엄 부산",
           "modes": [
             "Taxi"
           ],
           "steps": [
-            "Short Kakao T ride within Yeongdo to Huinnyeoul."
+            "Short Kakao T ride within Yeongdo to Arte Museum Busan."
           ],
           "time": "10–15 min",
           "fare": "Taxi estimate ₩6,000–10,000",
@@ -3040,15 +3039,15 @@
         },
         {
           "label": "E",
-          "from": "Huinnyeoul / Yeongdo",
-          "from_ko": "흰여울·영도",
+          "from": "Arte Museum / Yeongdo",
+          "from_ko": "아르떼뮤지엄·영도",
           "to": "Grazie (Cheonghak-dong, Yeongdo) or Red Lighthouse",
           "to_ko": "그라치에·청학동",
           "modes": [
             "Taxi"
           ],
           "steps": [
-            "Short Kakao T ride on Yeongdo to Grazie in Cheonghak-dong (near the stay and Huinnyeoul), or to Red Lighthouse on Yeongdo.",
+            "Short Kakao T ride on Yeongdo to Grazie in Cheonghak-dong (near the stay), or to Red Lighthouse on Yeongdo.",
             "Return by taxi to your stay (no subway on the island)."
           ],
           "time": null,
@@ -3064,8 +3063,8 @@
         "everland_summary": "A friend's compromise option. Everland instead of the rail bike: 09:40 shuttle from Myeongdong, full day in the park, 18:30 shuttle back, dinner and late shopping at Doota. Sparex is left out to keep it relaxed."
       },
       "night_view_alternatives": [
-        "Primary tonight: Huinnyeoul Culture Village at twilight (harbour lights from Yeongdo).",
-        "Dinner after: Grazie in Cheonghak-dong, Yeongdo (near the stay and Huinnyeoul), or Red Lighthouse on Yeongdo."
+        "Tonight: Arte Museum Busan on Yeongdo (visited in the evening instead of Huinnyeoul; Huinnyeoul moves to Day 5 morning).",
+        "Dinner after: Grazie in Cheonghak-dong, Yeongdo (near the stay), or Red Lighthouse on Yeongdo."
       ],
       "breakfast": {
         "area": "Seochon",
@@ -3156,38 +3155,39 @@
       "weekday": "Thursday",
       "date_label": "Thu 17 Dec",
       "city": "Busan",
-      "area": "Yeongdo (Arte Museum · Mokjangwon) → Gamcheon → Nampo",
-      "title": "Arte Museum, Yeongdo lunch, Gamcheon colours, Nampo snacks",
+      "area": "Yeongdo (Huinnyeoul · Mokjangwon) → Gamcheon → Nampo",
+      "title": "Huinnyeoul, Yeongdo lunch, Gamcheon colours, Nampo snacks",
       "walking": "About 6–7 km walking (estimate)",
       "rides": "Several Kakao T taxis (+ optional Line 1 / village bus for Gamcheon)",
       "note": "Base: Yeongdo (Cheonghak-dong). No subway on the island — Kakao T / bus to Nampo (Line 1). Night view: Busan Tower; Hwangnyeongsan as the big-panorama alternative.",
-      "planning_summary": "Yeongdo morning at Arte Museum Busan (short taxi to Mokjangwon lunch or Dongsam-dong Bul Jjamppong) → Gamcheon Culture Village → Nampo / BIFF / Gukje → Jagalchi Market walk → Busan Tower at Yongdusan for night port views → Halmae Gaya Milmyeon dinner near Nampo → taxi home to Yeongdo. Alt night view: Hwangnyeongsan lookout by Kakao T.",
+      "planning_summary": "Yeongdo morning at Huinnyeoul Culture Village (short taxi from the stay, then short taxi to Mokjangwon lunch or Dongsam-dong Bul Jjamppong) → Gamcheon Culture Village → Nampo / BIFF / Gukje → Jagalchi Market walk → Busan Tower at Yongdusan for night port views → Halmae Gaya Milmyeon dinner near Nampo → taxi home to Yeongdo. Alt night view: Hwangnyeongsan lookout by Kakao T.",
       "hero_photo": {
         "key": "gamcheon"
       },
       "stops": [
         {
           "time": "10:00–11:30",
-          "emoji": "🎨",
-          "place": "Arte Museum Busan (아르떼뮤지엄 부산)",
+          "emoji": "🌊",
+          "place": "Huinnyeoul Culture Village (흰여울문화마을)",
           "type": "activity",
-          "description": "Immersive media-art space with light, sound and scent, indoors, so it's good if it rains. Open 10:00–20:00 (last entry 19:00). Allow 1–1.5 h, then a short taxi to Mokjangwon lunch.",
+          "description": "Coastal cliff village on Yeongdo, a short taxi from your Cheonghak-dong stay. Morning walk along the cliff path with sea views, then a short taxi to Mokjangwon lunch at 12:30. The cliff path and stairs can be slippery if wet, so wear good shoes. Most cafés open around 10:30–11:00. It gets windy from midday, so bring a warm layer.",
           "restaurant": null,
-          "cost_text": "Free with James's pass pick · normally ₩22,000 (S$21.67) weekday adult",
-          "cost_krw": {
-            "min": 0,
-            "max": 22000
-          },
+          "cost_text": "Free (cafés extra)",
+          "cost_krw": null,
           "vs_singapore": null,
-          "booking_status": "Optional – book online",
-          "booking_note": "29 Haeyang-ro 247beon-gil, Yeongdo-gu, Busan. Open daily 10:00–20:00 (last entry 19:00). Naver booking available.",
-          "photos": [],
+          "booking_status": "No booking needed",
+          "booking_note": "Free to walk; cafés extra.",
+          "photos": [
+            {
+              "key": "huinnyeoul"
+            }
+          ],
           "nav": {
-            "name": "Arte Museum Busan",
-            "name_ko": "아르떼뮤지엄 부산",
-            "lat": 35.0865249,
-            "lng": 129.0759058,
-            "naver_url": "https://map.naver.com/p/search/%EC%95%84%EB%A5%B4%EB%96%BC%EB%AE%A4%EC%A7%80%EC%97%84%20%EB%B6%80%EC%82%B0"
+            "name": "Huinnyeoul Culture Village",
+            "name_ko": "흰여울문화마을",
+            "lat": 35.07776,
+            "lng": 129.04526,
+            "naver_url": "https://map.naver.com/p/entry/place/37418047"
           }
         },
         {
@@ -3476,12 +3476,12 @@
         },
         {
           "order": 2,
-          "key": "arte_museum_busan",
-          "name": "Arte Museum Busan",
-          "name_ko": "아르떼뮤지엄 부산",
-          "lat": 35.0865249,
-          "lng": 129.0759058,
-          "naver_url": "https://map.naver.com/p/search/%EC%95%84%EB%A5%B4%EB%96%BC%EB%AE%A4%EC%A7%80%EC%97%84%20%EB%B6%80%EC%82%B0"
+          "key": "huinnyeoul",
+          "name": "Huinnyeoul Culture Village",
+          "name_ko": "흰여울문화마을",
+          "lat": 35.07776,
+          "lng": 129.04526,
+          "naver_url": "https://map.naver.com/p/entry/place/37418047"
         },
         {
           "order": 3,
@@ -15388,8 +15388,8 @@
           7
         ],
         "itinerary_days": [
-          "Day 4 · Wed 16 Dec · Huinnyeoul (16:00)",
-          "Day 5 · Thu 17 Dec · lunch on Yeongdo (12:30)",
+          "Day 4 · Wed 16 Dec · Arte Museum Busan (17:00)",
+          "Day 5 · Thu 17 Dec · Huinnyeoul morning (10:00) + lunch on Yeongdo (12:30)",
           "Days 4–7 · near the Busan stay"
         ],
         "note": "",
@@ -18416,7 +18416,7 @@
         "id": "d4",
         "date": "2026-12-16",
         "rain_risk": "high",
-        "summary": "WETTEST DAY. Seoul 96% rain (~11 mm, 4–5°C) in the morning, Busan 90% (~7 mm) when you arrive. Keep everything door-to-door by taxi, then Arte Museum Busan instead of the hilltop village, and a cosy indoor Italian dinner at Grazie.",
+        "summary": "WETTEST DAY. Seoul 96% rain (~11 mm, 4–5°C) in the morning, Busan 90% (~7 mm) when you arrive. Keep everything door-to-door by taxi, then Arte Museum Busan in the evening, and a cosy indoor Italian dinner at Grazie.",
         "note": "Take taxis Seochon → Seoul Station and Busan Station → Yeongdo, not buses. Carry a compact umbrella and a waterproof layer. Huinnyeoul Culture Village is a cliff-edge outdoor walk and slippery in rain; skip it and do it only on a dry day. Arte Museum Busan is on Yeongdo itself, so you stay near your stay.",
         "stops": [
           {
@@ -18553,16 +18553,16 @@
             "photos": []
           },
           {
-            "time": "16:15–18:00",
+            "time": "17:00–18:30",
             "emoji": "🎨",
-            "place": "Arte Museum Busan, Yeongdo (replaces Huinnyeoul Culture Village)",
+            "place": "Arte Museum Busan (아르떼뮤지엄 부산)",
             "type": "activity",
             "description": "Immersive media-art rooms (flowers, waves, lanterns) that photograph beautifully and are fully indoor. It sits on Yeongdo's Haeyang-ro, a short taxi from your neighbourhood, with a café inside. A good photography and videography stop.",
             "restaurant": null,
-            "cost_text": "₩19,000 (S$18.72) adult weekday ticket",
+            "cost_text": "Free with James's pass pick · normally ₩22,000 (S$21.67) weekday adult",
             "cost_krw": {
-              "min": 19000,
-              "max": 19000
+              "min": 0,
+              "max": 22000
             },
             "vs_singapore": "Similar immersive shows in Singapore (ArtScience Museum, teamLab-style) run about S$28–40",
             "booking_status": "Optional – book online",
@@ -18629,31 +18629,32 @@
         "id": "d5",
         "date": "2026-12-17",
         "rain_risk": "high",
-        "summary": "Wet Busan day (84% rain, ~3 mm, 4–12°C). Start indoors at Arte Museum Busan on Yeongdo, then swap the open-air hill village of Gamcheon for Lotte Gwangbok and covered Nampo.",
+        "summary": "Wet Busan day (84% rain, ~3 mm, 4–12°C). Start the morning at Huinnyeoul Culture Village on Yeongdo (cliff path slippery in rain), then swap the open-air hill village of Gamcheon for Lotte Gwangbok and covered Nampo.",
         "note": "Thursday: all indoor options are open. Gwangbok Underground Shopping Center is open 10:00–22:00 (closed 2nd Tuesday of the month only). Gamcheon's alleys are steep and slippery in rain, so I'd do it only on a dry day.",
         "stops": [
           {
             "time": "10:00–11:30",
-            "emoji": "🎨",
-            "place": "Arte Museum Busan (아르떼뮤지엄 부산)",
+            "emoji": "🌊",
+            "place": "Huinnyeoul Culture Village (흰여울문화마을)",
             "type": "activity",
-            "description": "Immersive media-art space with light, sound and scent, indoors, so it's good if it rains. Open 10:00–20:00 (last entry 19:00). Allow 1–1.5 h, then a short taxi to Mokjangwon lunch.",
+            "description": "Coastal cliff village on Yeongdo, a short taxi from your Cheonghak-dong stay. Morning walk along the cliff path with sea views, then a short taxi to Mokjangwon lunch at 12:30. The cliff path and stairs can be slippery if wet, so wear good shoes. Most cafés open around 10:30–11:00. If it is raining, take extra care on the cliff path and stairs. It gets windy from midday, so bring a warm layer.",
             "restaurant": null,
-            "cost_text": "Free with James's pass pick · normally ₩22,000 (S$21.67) weekday adult",
-            "cost_krw": {
-              "min": 0,
-              "max": 22000
-            },
+            "cost_text": "Free (cafés extra)",
+            "cost_krw": null,
             "vs_singapore": null,
-            "booking_status": "Optional – book online",
-            "booking_note": "29 Haeyang-ro 247beon-gil, Yeongdo-gu, Busan. Open daily 10:00–20:00 (last entry 19:00). Naver booking available.",
-            "photos": [],
+            "booking_status": "No booking needed",
+            "booking_note": "Free to walk; cafés extra.",
+            "photos": [
+              {
+                "key": "huinnyeoul"
+              }
+            ],
             "nav": {
-              "name": "Arte Museum Busan",
-              "name_ko": "아르떼뮤지엄 부산",
-              "lat": 35.0865249,
-              "lng": 129.0759058,
-              "naver_url": "https://map.naver.com/p/search/%EC%95%84%EB%A5%B4%EB%96%BC%EB%AE%A4%EC%A7%80%EC%97%84%20%EB%B6%80%EC%82%B0"
+              "name": "Huinnyeoul Culture Village",
+              "name_ko": "흰여울문화마을",
+              "lat": 35.07776,
+              "lng": 129.04526,
+              "naver_url": "https://map.naver.com/p/entry/place/37418047"
             }
           },
           {
