@@ -3155,22 +3155,22 @@
       "weekday": "Thursday",
       "date_label": "Thu 17 Dec",
       "city": "Busan",
-      "area": "Yeongdo (Huinnyeoul · Mokjangwon) → Gamcheon → Nampo",
-      "title": "Huinnyeoul, Yeongdo lunch, Gamcheon colours, Nampo snacks",
+      "area": "Yeongdo (Huinnyeoul · Red Lighthouse) → Gamcheon → Nampo",
+      "title": "Huinnyeoul, Red Lighthouse lunch, Gamcheon colours, Nampo snacks",
       "walking": "About 6–7 km walking (estimate)",
       "rides": "Several Kakao T taxis (+ optional Line 1 / village bus for Gamcheon)",
       "note": "Base: Yeongdo (Cheonghak-dong). No subway on the island — Kakao T / bus to Nampo (Line 1). Night view: Busan Tower; Hwangnyeongsan as the big-panorama alternative.",
-      "planning_summary": "Yeongdo morning at Huinnyeoul Culture Village (short taxi from the stay, then short taxi to Mokjangwon lunch or Dongsam-dong Bul Jjamppong) → Gamcheon Culture Village → Nampo / BIFF / Gukje → Jagalchi Market walk → Busan Tower at Yongdusan for night port views → Halmae Gaya Milmyeon dinner near Nampo → taxi home to Yeongdo. Alt night view: Hwangnyeongsan lookout by Kakao T.",
+      "planning_summary": "Yeongdo morning at Huinnyeoul Culture Village & 75 Square (short taxi from the stay, then short taxi to Red Lighthouse lunch) → Gamcheon Culture Village → Nampo / BIFF / Gukje → Jagalchi Market walk → Busan Tower at Yongdusan for night port views → Halmae Gaya Milmyeon dinner near Nampo → taxi home to Yeongdo. Alt night view: Hwangnyeongsan lookout by Kakao T.",
       "hero_photo": {
         "key": "gamcheon"
       },
       "stops": [
         {
-          "time": "10:00–11:30",
+          "time": "10:30–12:00",
           "emoji": "🌊",
-          "place": "Huinnyeoul Culture Village (흰여울문화마을)",
+          "place": "Huinnyeoul Culture Village & 75 Square (Jeoryeong coastal walk)",
           "type": "activity",
-          "description": "Coastal cliff village on Yeongdo, a short taxi from your Cheonghak-dong stay. Morning walk along the cliff path with sea views, then a short taxi to Mokjangwon lunch at 12:30. The cliff path and stairs can be slippery if wet, so wear good shoes. Most cafés open around 10:30–11:00. It gets windy from midday, so bring a warm layer.",
+          "description": "Coastal cliff village on Yeongdo, a short taxi from your Cheonghak-dong stay. Morning walk along the Huinnyeoul cliff path plus the Jeoryeong coastal walk (절영해안산책로) down by 75 Square with sea views, then taxi about 5 minutes to Red Lighthouse for lunch at 12:15. The cliff path and stairs can be slippery if wet, so wear good shoes. Most cafés open around 10:30–11:00. It gets windy from midday, so bring a warm layer.",
           "restaurant": null,
           "cost_text": "Free (cafés extra)",
           "cost_krw": null,
@@ -3191,26 +3191,26 @@
           }
         },
         {
-          "time": "12:30",
-          "emoji": "🥩",
-          "place": "Lunch on Yeongdo: Mokjangwon (목장원)",
+          "time": "12:15–13:45",
+          "emoji": "🐟",
+          "place": "Lunch at Red Lighthouse (빨간등대 영도본점)",
           "type": "meal",
-          "restaurant": "Mokjangwon (목장원) · Alt: Dongsam-dong Bul Jjamppong (동삼동불짬뽕)",
-          "cost_text": "Weekday lunch soup ₩18,000 (S$17.73) · galbi ₩35,000–38,000 (S$34.48–37.44) · Alt jjamppong ₩8,000 (S$7.88)",
+          "restaurant": "Red Lighthouse (빨간등대 영도본점)",
+          "cost_text": "Lunch set meals from ₩22,000 (S$21.67) pp (seafood set) up to ₩30,000 (abalone mulhoe) · 2-person minimum",
           "cost_krw": {
-            "min": 18000,
-            "max": 38000
+            "min": 22000,
+            "max": 30000
           },
-          "vs_singapore": "same or a bit cheaper than mid-range Korean BBQ in Singapore (about S$40–60)",
+          "vs_singapore": null,
           "booking_status": "No booking needed",
-          "booking_note": "Mokjangwon: open daily 11:30–21:30. Alt Dongsam-dong Bul Jjamppong: open 10:30–20:00, closed Tuesdays (Thu 17 Dec is open).",
+          "booking_note": "Queue on Tabling. Hours 11:30–21:30, break 15:00–16:50. 2-person minimum.",
           "photos": [],
           "nav": {
-            "name": "Mokjangwon",
-            "name_ko": "목장원",
-            "lat": 35.0716472,
-            "lng": 129.0573867,
-            "naver_url": "https://map.naver.com/p/entry/place/37468157"
+            "name": "Red Lighthouse",
+            "name_ko": "빨간등대 영도본점",
+            "lat": 35.0849532,
+            "lng": 129.0357317,
+            "naver_url": "https://map.naver.com/p/entry/place/1388135664"
           },
           "backups": [
             {
@@ -3223,10 +3223,10 @@
           "nearby_query": "영도 태종대 맛집",
           "geo": [
             {
-              "name": "Mokjangwon (목장원)",
-              "name_ko": "목장원",
-              "lat": 35.0716472,
-              "lng": 129.0573867,
+              "name": "Red Lighthouse (빨간등대 영도본점)",
+              "name_ko": "빨간등대 영도본점",
+              "lat": 35.0849532,
+              "lng": 129.0357317,
               "precision": "exact",
               "source": "naver-place",
               "role": "primary"
@@ -3241,14 +3241,14 @@
               "role": "backup"
             }
           ],
-          "description": "Lunch on Yeongdo. Open daily 11:30–21:30. Weekday lunch soup ₩18,000, galbi ₩35,000–38,000. Cheaper alternative: Dongsam-dong Bul Jjamppong (동삼동불짬뽕) on Yeongdo (open 10:30–20:00, closed Tuesdays; jjamppong ₩8,000, tangsuyuk M ₩22,000)."
+          "description": "Seafood restaurant on the 2nd floor at 남항서로 40, Yeongdo, at the Namhang Bridge end. Taxi about 5 minutes from 75 Square. Lunch is set meals, 2-person minimum, from ₩22,000 (S$21.67) per person for the seafood set up to ₩30,000 for abalone mulhoe. Hours 11:30–21:30, break 15:00–16:50. Queue on Tabling."
         },
         {
           "time": "14:00–16:00",
           "emoji": "🎨",
           "place": "Gamcheon Culture Village",
           "type": "activity",
-          "description": "Colourful hillside village. From Yeongdo: taxi to Toseong / Gamcheon, or taxi to Nampo then Line 1 + village bus. Follow the fish arrows.",
+          "description": "Colourful hillside village. From Yeongdo: taxi to Toseong / Gamcheon, or taxi to Nampo then Line 1 + village bus. Follow the fish arrows. From Red Lighthouse: taxi 10–15 min over Namhang Bridge.",
           "restaurant": null,
           "cost_text": "Free",
           "cost_krw": null,
@@ -3338,7 +3338,7 @@
           "emoji": "🗼",
           "place": "Busan Tower (Yongdusan Park)",
           "type": "activity",
-          "description": "Short walk or escalator up from Nampo / Gwangbok-ro into Yongdusan Park, then the tower observatory for port and Yeongdo Bridge lights. Park itself is free; tower ticket is separate. Last entry 21:30.",
+          "description": "Short walk or escalator up from Nampo / Gwangbok-ro into Yongdusan Park, then the tower observatory for port and Yeongdo Bridge lights. Park itself is free; tower ticket is separate. Last entry 21:30. Gwangbok-ro Winter Light festival lights from 17:30, free.",
           "restaurant": null,
           "cost_text": "Adult ₩12,000 (S$11.82); park free",
           "cost_krw": {
@@ -3485,12 +3485,12 @@
         },
         {
           "order": 3,
-          "key": "mokjangwon",
-          "name": "Mokjangwon",
-          "name_ko": "목장원",
-          "lat": 35.0716472,
-          "lng": 129.0573867,
-          "naver_url": "https://map.naver.com/p/entry/place/37468157"
+          "key": "red_lighthouse",
+          "name": "Red Lighthouse",
+          "name_ko": "빨간등대 영도본점",
+          "lat": 35.0849532,
+          "lng": 129.0357317,
+          "naver_url": "https://map.naver.com/p/entry/place/1388135664"
         },
         {
           "order": 4,
@@ -3659,7 +3659,7 @@
       ],
       "breakfast": {
         "area": "Yeongdo",
-        "intro": "Thu 17 Dec: lunch at Mokjangwon is at 12:30, so you have a relaxed morning. The three gukbap and haejang-guk places are open before 8:00, Watda opens 08:30 and Cochonnet (꼬쇼네) opens 09:00.",
+        "intro": "Thu 17 Dec: lunch at Red Lighthouse is at 12:15, so you have a relaxed morning. The three gukbap and haejang-guk places are open before 8:00, Watda opens 08:30 and Cochonnet (꼬쇼네) opens 09:00.",
         "spots": [
           {
             "id": "deogine",
@@ -15389,7 +15389,7 @@
         ],
         "itinerary_days": [
           "Day 4 · Wed 16 Dec · Arte Museum Busan (17:00)",
-          "Day 5 · Thu 17 Dec · Huinnyeoul morning (10:00) + lunch on Yeongdo (12:30)",
+          "Day 5 · Thu 17 Dec · Huinnyeoul morning (10:30) + Red Lighthouse lunch (12:15)",
           "Days 4–7 · near the Busan stay"
         ],
         "note": "",
@@ -18417,7 +18417,7 @@
         "date": "2026-12-16",
         "rain_risk": "high",
         "summary": "WETTEST DAY. Seoul 96% rain (~11 mm, 4–5°C) in the morning, Busan 90% (~7 mm) when you arrive. Keep everything door-to-door by taxi, then Arte Museum Busan in the evening, and a cosy indoor Italian dinner at Grazie.",
-        "note": "Take taxis Seochon → Seoul Station and Busan Station → Yeongdo, not buses. Carry a compact umbrella and a waterproof layer. Huinnyeoul Culture Village is a cliff-edge outdoor walk and slippery in rain; skip it and do it only on a dry day. Arte Museum Busan is on Yeongdo itself, so you stay near your stay.",
+        "note": "Take taxis Seochon → Seoul Station and Busan Station → Yeongdo, not buses. Carry a compact umbrella and a waterproof layer. Arte Museum Busan is on Yeongdo itself, so you stay near your stay.",
         "stops": [
           {
             "time": "10:30–11:30",
@@ -18629,15 +18629,15 @@
         "id": "d5",
         "date": "2026-12-17",
         "rain_risk": "high",
-        "summary": "Wet Busan day (84% rain, ~3 mm, 4–12°C). Start the morning at Huinnyeoul Culture Village on Yeongdo (cliff path slippery in rain), then swap the open-air hill village of Gamcheon for Lotte Gwangbok and covered Nampo.",
+        "summary": "Wet Busan day (84% rain, ~3 mm, 4–12°C). Start the morning at Huinnyeoul Culture Village & 75 Square on Yeongdo (cliff path slippery in rain), then Red Lighthouse lunch, then swap the open-air hill village of Gamcheon for Lotte Gwangbok and covered Nampo.",
         "note": "Thursday: all indoor options are open. Gwangbok Underground Shopping Center is open 10:00–22:00 (closed 2nd Tuesday of the month only). Gamcheon's alleys are steep and slippery in rain, so I'd do it only on a dry day.",
         "stops": [
           {
-            "time": "10:00–11:30",
+            "time": "10:30–12:00",
             "emoji": "🌊",
-            "place": "Huinnyeoul Culture Village (흰여울문화마을)",
+            "place": "Huinnyeoul Culture Village & 75 Square (Jeoryeong coastal walk)",
             "type": "activity",
-            "description": "Coastal cliff village on Yeongdo, a short taxi from your Cheonghak-dong stay. Morning walk along the cliff path with sea views, then a short taxi to Mokjangwon lunch at 12:30. The cliff path and stairs can be slippery if wet, so wear good shoes. Most cafés open around 10:30–11:00. If it is raining, take extra care on the cliff path and stairs. It gets windy from midday, so bring a warm layer.",
+            "description": "Coastal cliff village on Yeongdo, a short taxi from your Cheonghak-dong stay. Morning walk along the Huinnyeoul cliff path plus the Jeoryeong coastal walk (절영해안산책로) down by 75 Square with sea views, then taxi about 5 minutes to Red Lighthouse for lunch at 12:15. The cliff path and stairs can be slippery if wet, so wear good shoes. Most cafés open around 10:30–11:00. If it is raining, take extra care on the cliff path and stairs. It gets windy from midday, so bring a warm layer.",
             "restaurant": null,
             "cost_text": "Free (cafés extra)",
             "cost_krw": null,
@@ -18658,26 +18658,26 @@
             }
           },
           {
-            "time": "12:30",
-            "emoji": "🥩",
-            "place": "Lunch on Yeongdo: Mokjangwon (목장원)",
+            "time": "12:15–13:45",
+            "emoji": "🐟",
+            "place": "Lunch at Red Lighthouse (빨간등대 영도본점)",
             "type": "meal",
-            "restaurant": "Mokjangwon (목장원) · Alt: Dongsam-dong Bul Jjamppong (동삼동불짬뽕)",
-            "cost_text": "Weekday lunch soup ₩18,000 (S$17.73) · galbi ₩35,000–38,000 (S$34.48–37.44) · Alt jjamppong ₩8,000 (S$7.88)",
+            "restaurant": "Red Lighthouse (빨간등대 영도본점)",
+            "cost_text": "Lunch set meals from ₩22,000 (S$21.67) pp (seafood set) up to ₩30,000 (abalone mulhoe) · 2-person minimum",
             "cost_krw": {
-              "min": 18000,
-              "max": 38000
+              "min": 22000,
+              "max": 30000
             },
-            "vs_singapore": "same or a bit cheaper than mid-range Korean BBQ in Singapore (about S$40–60)",
+            "vs_singapore": null,
             "booking_status": "No booking needed",
-            "booking_note": "Mokjangwon: open daily 11:30–21:30. Alt Dongsam-dong Bul Jjamppong: open 10:30–20:00, closed Tuesdays (Thu 17 Dec is open).",
+            "booking_note": "Queue on Tabling. Hours 11:30–21:30, break 15:00–16:50. 2-person minimum.",
             "photos": [],
             "nav": {
-              "name": "Mokjangwon",
-              "name_ko": "목장원",
-              "lat": 35.0716472,
-              "lng": 129.0573867,
-              "naver_url": "https://map.naver.com/p/entry/place/37468157"
+              "name": "Red Lighthouse",
+              "name_ko": "빨간등대 영도본점",
+              "lat": 35.0849532,
+              "lng": 129.0357317,
+              "naver_url": "https://map.naver.com/p/entry/place/1388135664"
             },
             "backups": [
               {
@@ -18690,10 +18690,10 @@
             "nearby_query": "영도 태종대 맛집",
             "geo": [
               {
-                "name": "Mokjangwon (목장원)",
-                "name_ko": "목장원",
-                "lat": 35.0716472,
-                "lng": 129.0573867,
+                "name": "Red Lighthouse (빨간등대 영도본점)",
+                "name_ko": "빨간등대 영도본점",
+                "lat": 35.0849532,
+                "lng": 129.0357317,
                 "precision": "exact",
                 "source": "naver-place",
                 "role": "primary"
@@ -18708,7 +18708,7 @@
                 "role": "backup"
               }
             ],
-            "description": "Indoor lunch on Yeongdo. Open daily 11:30–21:30. Weekday lunch soup ₩18,000, galbi ₩35,000–38,000. Cheaper alternative: Dongsam-dong Bul Jjamppong (동삼동불짬뽕) on Yeongdo (open 10:30–20:00, closed Tuesdays; jjamppong ₩8,000, tangsuyuk M ₩22,000)."
+            "description": "Indoor seafood lunch on the 2nd floor at 남항서로 40, Yeongdo, at the Namhang Bridge end. Taxi about 5 minutes from 75 Square. Lunch is set meals, 2-person minimum, from ₩22,000 (S$21.67) per person for the seafood set up to ₩30,000 for abalone mulhoe. Hours 11:30–21:30, break 15:00–16:50. Queue on Tabling."
           },
           {
             "time": "14:00–16:30",

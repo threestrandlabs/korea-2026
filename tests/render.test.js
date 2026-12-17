@@ -107,7 +107,7 @@ async function launchBrowser() {
   await page.waitForSelector('.dayhead');
   check('opens today (d5) on 17 Dec', (await page.evaluate(() => location.hash)) === '#d5');
   const next = await page.locator('.tli.is-next h4').textContent();
-  check('next stop at 13:00 on d5 is Gamcheon', /Gamcheon/.test(next), next);
+  check('next stop at 13:00 on d5 is Red Lighthouse', /Red Lighthouse/.test(next), next);
   check('today tab marked', (await page.locator('.tab-today').count()) === 1);
   if (SHOTS) await page.screenshot({ path: SHOTS + '/today.png' });
 
@@ -328,15 +328,18 @@ async function launchBrowser() {
   for (const modePath of ['#d5', '#d5/wet']) {
     await page.goto(ORIGIN + '/?now=2026-12-30T10:00' + modePath);
     await page.waitForSelector('.dayhead');
-    const d5Lunch = page.locator('.tli', { hasText: 'Dongsam-dong Bul Jjamppong' });
+    const d5Lunch = page.locator('.tli', { hasText: 'Lunch at Red Lighthouse' });
     const d5Jagalchi = page.locator('.tli', { hasText: 'Jagalchi Market' });
     const d5Dinner = page.locator('.tli', { hasText: 'Halmae Gaya Milmyeon' });
     const d5Txt = await page.locator('#app').textContent();
-    check(modePath + ' lunch shows Mokjangwon + Bul Jjamppong',
+    check(modePath + ' lunch shows Red Lighthouse + Bul Jjamppong backup, no Mokjangwon',
       (await d5Lunch.count()) === 1 &&
+      /Red Lighthouse \(빨간등대/.test(await d5Lunch.textContent()) &&
       /Dongsam-dong Bul Jjamppong/.test(await d5Lunch.textContent()) &&
-      (await page.locator('a[href="https://map.naver.com/p/entry/place/37468157"]').count()) >= 1 &&
-      (await page.locator('a[href="https://map.naver.com/p/entry/place/32015597"]').count()) >= 1);
+      (await page.locator('a[href="https://map.naver.com/p/entry/place/1388135664"]').count()) >= 1 &&
+      (await page.locator('a[href="https://map.naver.com/p/entry/place/32015597"]').count()) >= 1 &&
+      !/Mokjangwon|목장원/.test(d5Txt) &&
+      (await page.locator('a[href="https://map.naver.com/p/entry/place/37468157"]').count()) === 0);
     check(modePath + ' has Jagalchi stop with Yeongdodari Hoe',
       (await d5Jagalchi.count()) === 1 &&
       /Yeongdodari Hoe/.test(await d5Jagalchi.textContent()) &&
@@ -1249,7 +1252,7 @@ async function launchBrowser() {
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
   check('sw is v30, precaches app.js/styles.css, and does not precache must-eat photos',
-    sw.includes("VERSION = 'kr2026-v36-2026-12-16'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
+    sw.includes("VERSION = 'kr2026-v37-2026-12-17'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
 
   // 8) Phase 2: Collapsible lazy Leaflet maps + offline SVG fallback across Day timelines, Right-now, and Must-eat.
   const mapCtx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });
