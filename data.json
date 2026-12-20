@@ -13,12 +13,12 @@
       "Busan: no subway on Yeongdo. From Busan Station take a taxi (recommended with bags, about 15–20 min, ₩10,000–18,000 estimate) or bus 88 / 101 (also 88-1) toward Taejongdae; same in reverse on Day 7 checkout.",
       "Days 7–10 directions start from Chungmuro. Namsan Tower (Day 8) is a short walk from the Myeongdong / Chungmuro stay. Day 10: checkout 11:00, leave about 13:15–13:30, AREX Express via Line 4 (3 stops) or airport bus 6015 from Chungmuro / Myeongdong.",
       "Flights booked: KE648 SIN→ICN 13 Dec 10:30–18:10; KE645 ICN→SIN 22 Dec 18:35→23 Dec 00:15. Party of 2.",
-      "Korean Air passenger perks (non-Korean nationals; ticket bought via official Korean Air channels), valid until 31 Dec 2026 (KST): LOTTE Department Store Myeongdong Main Store, 1F Tax Refund Lounge next to Gucci (Day 7 afternoon 14:45–15:45 while waiting for check-in; Day 10 morning is the backup) and The Hyundai Seoul, Global Desk 6F (Day 9, 15:45–17:00, do this first so sunset is not rushed). Bring passport, the KE648 boarding pass and the Korean Air app.",
+      "Korean Air passenger perks (non-Korean nationals; ticket bought via official Korean Air channels), valid until 31 Dec 2026 (KST): LOTTE Department Store Myeongdong Main Store, 1F Tax Refund Lounge next to Gucci (Day 7 afternoon 14:45–15:45 while waiting for check-in; Day 10 morning is the backup) and The Hyundai Seoul, Global Desk 6F (Day 8, 16:30–18:30). Bring passport, the KE648 boarding pass and the Korean Air app.",
       "Prices use ₩1,015 = S$1. Transport fares from official/reference sources (AREX, Korail, Busan city bus, Airport Limousine 6015); taxi amounts are estimates.",
       "Day maps: use the Google Maps route link on each day to explore pins and directions.",
       "Booking status legend: Booked / Not booked / Needs booking / No booking needed / TBD.",
       "Night views added 10 Nov 2026 (SGT): Naksan (D2), Bugak Skyway (D3), Huinnyeoul (D5 morning), Busan Tower + Hwangnyeongsan alt (D5), Gwangalli bridge lights + alts (D6), Seoullo 7017 (D7), Namsan Tower (D8, now close to the Chungmuro stay), last-leg alts (D9). Banpo rainbow fountain off in winter. Tower hours/prices verified Nov 2026 from Visit Seoul / operators; confirm nearer the date.",
-      "Chiikawa: Day 8 is the Chiikawa Winter Spa (Caribbean Bay) + Everland Chiikawa festival; Day 9 has the permanent Chiikawa Shop at Yongsan I'Park Mall (no booking needed)."
+      "Chiikawa: Day 8 evening has the permanent Chiikawa Shop at Yongsan I'Park Mall (no booking needed); the Everland + Caribbean Bay Chiikawa day is Day 9 Plan B."
     ],
     "photos_note": "Photos are from Wikimedia Commons under free licences (CC0, public domain, KOGL Type 1, CC BY, CC BY-SA). Each photo lists its author, licence and source page. Resized and converted to WebP for this page; no other changes. Dish photos are examples, not the exact restaurant.",
     "trip_ready_edit": "2026-12-06",
@@ -325,7 +325,7 @@
             "lat": 37.5101676,
             "lng": 127.0600884,
             "days": [
-              "Day 9"
+              "Day 8"
             ],
             "on_map": "city",
             "naver_url": "https://map.naver.com/p/search/%EB%B3%84%EB%A7%88%EB%8B%B9%EB%8F%84%EC%84%9C%EA%B4%80"
@@ -364,7 +364,7 @@
             "lat": 37.5259,
             "lng": 126.9284,
             "days": [
-              "Day 9"
+              "Day 8"
             ],
             "on_map": "city",
             "naver_url": "https://map.naver.com/p/entry/place/1386302181"
@@ -467,7 +467,7 @@
             "lat": 37.5294,
             "lng": 126.9649,
             "days": [
-              "Day 9"
+              "Day 8"
             ],
             "on_map": "city",
             "naver_url": "https://map.naver.com/p/entry/place/1791636481"
@@ -4974,119 +4974,121 @@
       "weekday": "Sunday",
       "date_label": "Sun 20 Dec",
       "city": "Seoul",
-      "area": "Myeongdong → Caribbean Bay + Everland (Yongin) → Myeongdong",
-      "title": "Chiikawa day: winter spa + Everland",
-      "walking": "About 5–7 km walking inside the resort (estimate)",
-      "rides": "Round-trip shuttle bus (about 1 h each way)",
-      "note": "Sunday: expect crowds, so arrive early at the spa. Bring passport, swimwear and a towel. Namsan Tower moved to Day 7 evening. The old Seongsu / Seoul Forest / Goto Mall day is kept below as Plan B.",
-      "planning_summary": "9:20 shuttle from Myeongdong → Chiikawa Winter Spa at Caribbean Bay → lunch → Everland Chiikawa festival (free same day) → shuttle back → Korean BBQ in Myeongdong.",
+      "area": "Myeongdong / Chungmuro → Gangnam (COEX, Samsung, MAPLE AGIT) → Yeouido (The Hyundai Seoul) → Yongsan → Myeongdong / Chungmuro",
+      "title": "Starfield Library & COEX lunch, Samsung Gangnam, MAPLE AGIT, The Hyundai Seoul, Chiikawa Shop",
+      "walking": "About 4–5 km walking indoors and between stations (estimate)",
+      "rides": "4 subway hops + 1 short Uber (Yeouido → Yongsan)",
+      "note": "Sunday 20 Dec (late start, all indoor): Chungmuro → Starfield Library & COEX lunch → Samsung Gangnam → MAPLE AGIT → The Hyundai Seoul (collect the Korean Air souvenir set at the 6F Global Desk, valid until 31 Dec 2026) → Chiikawa Shop at Yongsan I'Park Mall → Korean BBQ or light soup back in Myeongdong / Chungmuro. The original Seongsu / Seoul Forest / Goto Mall city day is kept below as Plan B.",
+      "planning_summary": "10:30 subway to COEX → Starfield Library (11:00–12:00) → COEX lunch (12:00–13:00) → Samsung Gangnam (13:15–14:30) → MAPLE AGIT (14:40–16:00) → The Hyundai Seoul + KE 6F desk (16:30–18:30) → Chiikawa Shop Yongsan (18:45–20:00) → Korean BBQ dinner or light soup in Myeongdong / Chungmuro (20:30).",
       "hero_photo": {
-        "key": "everland"
+        "key": "starfield"
       },
       "stops": [
         {
-          "time": "9:00–9:20",
-          "emoji": "🚌",
-          "place": "Shuttle to Everland (Myeongdong Stn Exit 1)",
+          "time": "10:30–11:00",
+          "emoji": "🚇",
+          "place": "Line 4 Chungmuro → Euljiro 3-ga, then Line 2 direct to Samseong (COEX)",
           "type": "transport",
-          "description": "Walk 5–10 min from the stay to Myeongdong Stn Exit 1. The shuttle leaves about 9:20 and takes about an hour. Pack swimwear, a towel and a plastic bag for wet things.",
-          "restaurant": null,
-          "cost_text": null,
-          "cost_krw": null,
-          "vs_singapore": null,
-          "booking_status": "Needs booking",
-          "booking_note": "Book a round-trip Everland/Caribbean Bay shuttle (about ₩12,000 return; Creatrip / Pelago / KKday). Check the exact stop and return time on your ticket.",
-          "photos": [
-            {
-              "key": "myeongdong"
-            }
-          ],
-          "nav": {
-            "name": "Myeongdong Stn Exit 1",
-            "name_ko": "명동역 1번출구",
-            "naver_url": "https://map.naver.com/p/entry/place/13490479"
-          }
-        },
-        {
-          "time": "10:30–13:30",
-          "emoji": "♨️",
-          "place": "Chiikawa Winter Spa at Caribbean Bay",
-          "type": "activity",
-          "description": "Chiikawa-themed winter spa (3 Dec 2026 – 1 Mar 2027): six character saunas, a hinoki bath with Chiikawa sculptures, a warm lazy river and photo spots. Limited Chiikawa goods are released from mid-December.",
-          "restaurant": null,
-          "cost_text": null,
-          "cost_krw": null,
-          "vs_singapore": null,
-          "booking_status": "Needs booking",
-          "booking_note": "Buy the Caribbean Bay ticket online (foreigner e-tickets are cheaper than the gate). Spa hours and prices for the event were not published when checked (7 Dec): confirm on the official site. Winter weekends listed to 18:00.",
-          "photos": [],
-          "nav": {
-            "name": "Caribbean Bay",
-            "name_ko": "캐리비안베이",
-            "naver_url": "https://map.naver.com/p/entry/place/12113040"
-          }
-        },
-        {
-          "time": "13:30",
-          "emoji": "🍜",
-          "place": "Lunch at the resort",
-          "type": "meal",
-          "description": "Eat inside Caribbean Bay or at Everland after you cross over.",
+          "description": "Walk 3 min to Chungmuro Station, Line 4 one stop to Euljiro 3-ga, then Line 2 direct to Samseong (no further transfers, connected underground into Starfield COEX Mall). About 30 min.",
           "restaurant": null,
           "cost_text": null,
           "cost_krw": null,
           "vs_singapore": null,
           "booking_status": "No booking needed",
-          "booking_note": null,
+          "booking_note": "About 30 min total. Confirm route on Naver Map.",
+          "photos": [],
+          "nav": {
+            "name": "Starfield Library (COEX)",
+            "name_ko": "별마당도서관",
+            "lat": 37.5101676,
+            "lng": 127.0600884,
+            "naver_url": "https://map.naver.com/p/search/%EB%B3%84%EB%A7%88%EB%8B%B9%EB%8F%84%EC%84%9C%EA%B4%80"
+          }
+        },
+        {
+          "time": "11:00–12:00",
+          "emoji": "📚",
+          "place": "Starfield Library (별마당 도서관), COEX",
+          "type": "activity",
+          "description": "Free open library inside Starfield COEX Mall with 13 m tall bookshelves, one of Seoul's most photographed indoor spots. Right by Samseong Station (Line 2), connected underground.",
+          "restaurant": null,
+          "cost_text": "Free",
+          "cost_krw": null,
+          "vs_singapore": null,
+          "booking_status": "No booking needed",
+          "booking_note": "Starfield COEX Mall, Samseong-dong, Gangnam-gu.",
           "photos": [
             {
-              "key": "everland"
+              "key": "starfield"
             }
           ],
           "nav": {
-            "name": "Everland",
-            "name_ko": "에버랜드",
-            "naver_url": "https://map.naver.com/p/entry/place/11574457"
+            "name": "Starfield Library (COEX)",
+            "name_ko": "별마당도서관",
+            "lat": 37.5101676,
+            "lng": 127.0600884,
+            "naver_url": "https://map.naver.com/p/search/%EB%B3%84%EB%A7%88%EB%8B%B9%EB%8F%84%EC%84%9C%EA%B4%80"
+          }
+        },
+        {
+          "time": "12:00–13:00",
+          "emoji": "🍜",
+          "place": "Lunch at COEX / Starfield COEX Mall",
+          "type": "meal",
+          "description": "Eat inside Starfield COEX Mall (connected underground to Starfield Library).",
+          "restaurant": "Starfield COEX Mall (choose inside the mall)",
+          "cost_text": null,
+          "cost_krw": null,
+          "vs_singapore": null,
+          "booking_status": "No booking needed",
+          "booking_note": null,
+          "photos": [],
+          "nav": {
+            "name": "Starfield COEX Mall",
+            "name_ko": "스타필드 코엑스몰",
+            "lat": 37.5101676,
+            "lng": 127.0600884,
+            "naver_url": "https://map.naver.com/p/search/%EC%BD%94%EC%97%91%EC%8A%A4%EB%AA%B0%20%EB%A7%9B%EC%A7%91"
           },
           "backups": [
             {
-              "name": "Everland restaurants",
-              "query": "에버랜드 식당",
-              "note": "Food courts and snack stands throughout the park.",
-              "naver_url": "https://map.naver.com/p/search/%EC%97%90%EB%B2%84%EB%9E%9C%EB%93%9C%20%EC%8B%9D%EB%8B%B9%20%EC%84%9C%EC%9A%B8"
+              "name": "Starfield COEX Mall food court",
+              "query": "스타필드 코엑스몰 푸드코트",
+              "note": "Food court and casual dining inside the mall.",
+              "naver_url": "https://map.naver.com/p/search/%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%20%EC%BD%94%EC%97%91%EC%8A%A4%EB%AA%B0%20%ED%91%B8%EB%93%9C%EC%BD%94%ED%8A%B8"
             },
             {
-              "name": "Caribbean Bay food court",
-              "query": "캐리비안베이 푸드코트",
-              "note": "Eat before leaving the spa.",
-              "naver_url": "https://map.naver.com/p/search/%EC%BA%90%EB%A6%AC%EB%B9%84%EC%95%88%EB%B2%A0%EC%9D%B4%20%ED%91%B8%EB%93%9C%EC%BD%94%ED%8A%B8%20%EC%84%9C%EC%9A%B8"
+              "name": "Restaurants in COEX Mall",
+              "query": "코엑스몰 식당",
+              "note": "Restaurants across B1/B2 inside COEX Mall.",
+              "naver_url": "https://map.naver.com/p/search/%EC%BD%94%EC%97%91%EC%8A%A4%EB%AA%B0%20%EC%8B%9D%EB%8B%B9"
             }
           ],
-          "nearby_query": "에버랜드 맛집",
+          "nearby_query": "코엑스몰 맛집",
           "geo": [
             {
-              "name": "Everland",
-              "name_ko": "에버랜드",
-              "lat": 37.29197,
-              "lng": 127.20262,
-              "precision": "exact",
-              "source": "osm-nominatim",
+              "name": "Starfield COEX Mall",
+              "name_ko": "스타필드 코엑스몰",
+              "lat": 37.5101676,
+              "lng": 127.0600884,
+              "precision": "area",
+              "source": "area-centre",
               "role": "primary"
             },
             {
-              "name": "Everland restaurants",
-              "name_ko": "에버랜드 식당",
-              "lat": 37.2939,
-              "lng": 127.2025,
+              "name": "Starfield COEX Mall food court",
+              "name_ko": "스타필드 코엑스몰 푸드코트",
+              "lat": 37.5101676,
+              "lng": 127.0600884,
               "precision": "area",
               "source": "area-centre",
               "role": "backup"
             },
             {
-              "name": "Caribbean Bay food court",
-              "name_ko": "캐리비안베이 푸드코트",
-              "lat": 37.2939,
-              "lng": 127.2025,
+              "name": "Restaurants in COEX Mall",
+              "name_ko": "코엑스몰 식당",
+              "lat": 37.5101676,
+              "lng": 127.0600884,
               "precision": "area",
               "source": "area-centre",
               "role": "backup"
@@ -5094,53 +5096,98 @@
           ]
         },
         {
-          "time": "14:30–17:30",
-          "emoji": "🎄",
-          "place": "Everland: Chiikawa \"Holiday Wish\" festival",
+          "time": "13:15–14:30",
+          "emoji": "📱",
+          "place": "Samsung Gangnam flagship store (삼성 강남)",
           "type": "activity",
-          "description": "Everland's Chiikawa winter festival starts 19 Dec. Same-day Caribbean Bay visitors get free Everland entry. Hunt for the Everland-only Chiikawa goods and the Christmas lights at dusk.",
+          "description": "Getting there: Line 2, 3 stops Samseong → Gangnam, Exit 10, 1-min walk. Open Sun 10:00–20:00 (daily). Five floors: a Galaxy floor, a photo spot, media art, a café, and a service centre in the basement (handy for phone issues). Garmin note: nearby option is the Garmin Gangnam store at Dogok-ro 116, ground floor, open 11:00–20:00 daily, a short hop from Gangnam Station. The vívomove Trend (Garmin's analog hybrid watch) is discontinued in Korea, so stock is unlikely, but you can try on other vívomove models. It's cheaper on Amazon.sg (black, S$296.72) than in Korea. Garmin store list: https://www.garmin.com/ko-KR/buy/brand-store/",
           "restaurant": null,
           "cost_text": null,
           "cost_krw": null,
           "vs_singapore": null,
           "booking_status": "No booking needed",
-          "booking_note": "Free same day with your Caribbean Bay ticket (bring the ticket). Some outdoor rides may not run in winter.",
-          "photos": [
-            {
-              "key": "everland"
-            }
-          ],
+          "booking_note": "Open Sun 10:00–20:00 (daily 10:00–20:00). Line 2, 3 stops Samseong → Gangnam, Exit 10, 1-min walk.",
+          "photos": [],
           "nav": {
-            "name": "Everland",
-            "name_ko": "에버랜드",
-            "naver_url": "https://map.naver.com/p/entry/place/11574457"
+            "name": "Samsung Gangnam",
+            "name_ko": "삼성 강남",
+            "lat": 37.4991451,
+            "lng": 127.0265329,
+            "naver_url": "https://map.naver.com/p/entry/place/1513678852"
           }
         },
         {
-          "time": "18:00",
-          "emoji": "🚌",
-          "place": "Shuttle back to Myeongdong",
-          "type": "transport",
-          "description": "Take the return shuttle at the time on your ticket (about an hour). Taxi back is expensive.",
+          "time": "14:40–16:00",
+          "emoji": "🍁",
+          "place": "MAPLE AGIT (메이플 아지트) — Gangnam Station Exit 4",
+          "type": "activity",
+          "description": "Nexon's permanent MapleStory flagship space (364 Gangnam-daero, 1F, right outside Gangnam Station Exit 4). Goods shop (10:00–21:00, free entry) has Orange Mushroom & Pink Bean displays, plushies, job keyrings, gaming gear, and a DIY custom keycap zone. A 24h Maple-themed PC bang inside serves themed drinks (Slime Green Grape Ade, Pink Bean Strawberry Latte, Orange Mushroom Ade) and snacks. 5–8 min walk from Samsung Gangnam.",
+          "restaurant": null,
+          "cost_text": "Goods shop free to enter · Themed drinks ₩5,500–6,500 (S$5.42–S$6.40); snacks ₩7,500–9,500 (S$7.39–S$9.36); non-member PC ₩3,000 (S$2.96) per 50 min",
+          "cost_krw": null,
+          "vs_singapore": "themed drinks are similar to S$6–8 café drinks in Singapore",
+          "booking_status": "No booking needed",
+          "booking_note": "Goods shop closes 21:00; PC bang is 24h. Taxi address: 서울특별시 강남구 강남대로 364 1층 (강남역 4번 출구 메이플 아지트).",
+          "photos": [],
+          "nav": {
+            "name": "MAPLE AGIT, Gangnam Station Exit 4",
+            "name_ko": "메이플 아지트",
+            "lat": 37.498,
+            "lng": 127.0276
+          }
+        },
+        {
+          "time": "16:30–18:30",
+          "emoji": "🏬",
+          "place": "The Hyundai Seoul",
+          "type": "activity",
+          "description": "Big, bright mall with a great food hall. Getting there: walk to Sinnonhyeon Station (신논현역), Line 9 Express 3 stops (~12 min) to Yeouido Station Exit 3, underground walkway straight in. Open Sun 10:30–20:30 (Sunday afternoon is busy). Go to the Global Desk on 6F first for the free Korean Air souvenir set (pen, sticky notes, stickers, luggage sticker), then browse. Korean Air international-passenger perk (non-Korean nationals only). The ticket must have been bought via the Korean Air website, app, service centre, or a regional office. Bring your foreign passport, your Korean Air boarding pass (keep the KE648 arrival boarding pass), and the Korean Air app. At the desk, complete the consent form and email verification. Valid until 31 Dec 2026 (KST). Side note: OSULLOC (B1) and Super Matcha are here for organic Korean matcha drinks and powder tins.",
           "restaurant": null,
           "cost_text": null,
           "cost_krw": null,
           "vs_singapore": null,
-          "booking_status": "Needs booking",
-          "booking_note": "Part of the round-trip shuttle booking.",
-          "photos": [],
+          "booking_status": "No booking needed",
+          "booking_note": "Korean Air perk: collect at The Hyundai Seoul Global Desk, 6F. Valid until 31 Dec 2026 (KST). Free souvenir set. Open Sun 10:30–20:30; Sunday afternoon is busy.",
+          "photos": [
+            {
+              "key": "hyundai"
+            }
+          ],
           "nav": {
-            "name": "Myeongdong Stn",
-            "name_ko": "명동역",
-            "naver_url": "https://map.naver.com/p/entry/place/13490479"
+            "name": "The Hyundai Seoul",
+            "name_ko": "더현대 서울",
+            "lat": 37.5259,
+            "lng": 126.9284,
+            "naver_url": "https://map.naver.com/p/entry/place/1386302181"
           }
         },
         {
-          "time": "20:00",
+          "time": "18:45–20:00",
+          "emoji": "🐹",
+          "place": "Chiikawa Shop, Yongsan I'Park Mall",
+          "type": "activity",
+          "description": "Korea's first official permanent Chiikawa store (opened Feb 2026), inside I'Park Mall right at Yongsan Station (Living Park 3F Dopamine Station, open daily 10:30–22:00, card only — no cash). Plush toys and goods without the pop-up's booking rules. About 10-min Uber (용산 아이파크몰) from The Hyundai Seoul.",
+          "restaurant": null,
+          "cost_text": null,
+          "cost_krw": null,
+          "vs_singapore": null,
+          "booking_status": "No booking needed",
+          "booking_note": "Living Park 3F Dopamine Station; open daily 10:30–22:00; card only (no cash). Normally walk-in. On some busy dates it has used Naver reservations only: check I'Park Mall / Chiikawa Korea notices.",
+          "photos": [],
+          "nav": {
+            "name": "I'Park Mall Yongsan (Chiikawa Shop)",
+            "name_ko": "아이파크몰 용산점",
+            "lat": 37.5294,
+            "lng": 126.9649,
+            "naver_url": "https://map.naver.com/p/entry/place/1791636481"
+          }
+        },
+        {
+          "time": "20:30",
           "emoji": "🥩",
           "place": "Korean BBQ dinner",
           "type": "meal",
-          "description": "Back from Everland on the shuttle, straight to Korean BBQ in Myeongdong, a short walk from the stay.",
+          "description": "Line 4 Sinyongsan → Chungmuro (~15 min), back near the stay. Korean BBQ (Wangbijib) or a light soup if still recovering.",
           "restaurant": "Wangbijib Myeongdong (staff grill for you), or a backup below",
           "cost_text": "Samgyeopsal 200 g ₩21,321 (S$21.01) (Seoul average)",
           "cost_krw": {
@@ -5218,92 +5265,170 @@
         },
         {
           "order": 2,
-          "key": "everland",
-          "name": "Everland / Caribbean Bay",
-          "name_ko": "에버랜드",
-          "lat": 37.2939,
-          "lng": 127.2025,
-          "naver_url": "https://map.naver.com/p/entry/place/11574457"
+          "key": "starfield",
+          "name": "Starfield Library (COEX)",
+          "name_ko": "별마당도서관",
+          "lat": 37.5101676,
+          "lng": 127.0600884,
+          "naver_url": "https://map.naver.com/p/search/%EB%B3%84%EB%A7%88%EB%8B%B9%EB%8F%84%EC%84%9C%EA%B4%80"
+        },
+        {
+          "order": 3,
+          "key": "samsung_gangnam",
+          "name": "Samsung Gangnam",
+          "name_ko": "삼성 강남",
+          "lat": 37.4991451,
+          "lng": 127.0265329,
+          "naver_url": "https://map.naver.com/p/entry/place/1513678852"
+        },
+        {
+          "order": 4,
+          "key": "maple_agit",
+          "name": "MAPLE AGIT, Gangnam Station Exit 4",
+          "name_ko": "메이플 아지트",
+          "lat": 37.498,
+          "lng": 127.0276,
+          "naver_url": "https://map.naver.com/p/search/%EB%A9%94%EC%9D%B4%ED%94%8C%20%EC%95%84%EC%A7%80%ED%8A%B8"
+        },
+        {
+          "order": 5,
+          "key": "hyundai",
+          "name": "The Hyundai Seoul",
+          "name_ko": "더현대 서울",
+          "lat": 37.5259,
+          "lng": 126.9284,
+          "naver_url": "https://map.naver.com/p/entry/place/1386302181"
+        },
+        {
+          "order": 6,
+          "key": "yongsan",
+          "name": "Chiikawa Shop, Yongsan I'Park Mall",
+          "name_ko": "아이파크몰 용산점",
+          "lat": 37.5294,
+          "lng": 126.9649,
+          "naver_url": "https://map.naver.com/p/entry/place/1791636481"
         }
       ],
       "directions": [
         {
           "label": "A",
-          "from": "Chungmuro stay",
-          "from_ko": "",
-          "to": "Myeongdong Stn Exit 1 (shuttle)",
-          "to_ko": "",
+          "from": "Myeongdong / Chungmuro stay",
+          "from_ko": "명동·충무로 숙소",
+          "to": "Starfield Library (COEX)",
+          "to_ko": "별마당도서관",
+          "modes": [
+            "Line 4 + Line 2"
+          ],
+          "steps": [
+            "Walk 3 min to Chungmuro Station.",
+            "Line 4 one stop to Euljiro 3-ga, then Line 2 direct to Samseong Station (no further transfers).",
+            "Exit underground directly into Starfield COEX Mall to Starfield Library. About 30 min (10:30–11:00)."
+          ],
+          "time": "about 30 min",
+          "fare": null,
+          "check": "Confirm on Naver Map.",
+          "kakao_url": null,
+          "naver_url": "https://map.naver.com/p/search/%EB%B3%84%EB%A7%88%EB%8B%B9%EB%8F%84%EC%84%9C%EA%B4%80"
+        },
+        {
+          "label": "B",
+          "from": "Starfield Library / COEX",
+          "from_ko": "별마당도서관·코엑스",
+          "to": "Samsung Gangnam",
+          "to_ko": "삼성 강남",
+          "modes": [
+            "Line 2"
+          ],
+          "steps": [
+            "Line 2, 3 stops from Samseong Station to Gangnam Station.",
+            "Exit 10, 1-minute walk to Samsung Gangnam (~15 min door-to-door)."
+          ],
+          "time": "~15 min (3 stops)",
+          "fare": null,
+          "check": "Confirm on Naver Map.",
+          "kakao_url": null,
+          "naver_url": "https://map.naver.com/p/entry/place/1513678852"
+        },
+        {
+          "label": "C",
+          "from": "Samsung Gangnam",
+          "from_ko": "삼성 강남",
+          "to": "MAPLE AGIT (Gangnam Station Exit 4)",
+          "to_ko": "메이플 아지트 (강남역 4번 출구)",
           "modes": [
             "Walk"
           ],
           "steps": [
-            "Walk 5–10 min to Myeongdong Stn Exit 1. Be there by 9:10."
+            "Walk 5–8 min along Gangnam-daero to 364 Gangnam-daero, 1F (right outside Gangnam Station Exit 4)."
           ],
-          "time": "10 min",
-          "fare": null,
-          "check": null,
-          "kakao_url": null,
-          "naver_url": null
-        },
-        {
-          "label": "B",
-          "from": "Myeongdong",
-          "from_ko": "",
-          "to": "Caribbean Bay / Everland",
-          "to_ko": "",
-          "modes": [
-            "Shuttle bus"
-          ],
-          "steps": [
-            "Booked shuttle, about an hour. Get off at Caribbean Bay first."
-          ],
-          "time": "About 1 h",
-          "fare": "≈₩12,000 return (shuttle booking)",
-          "check": null,
-          "kakao_url": null,
-          "naver_url": null
-        },
-        {
-          "label": "C",
-          "from": "Caribbean Bay",
-          "from_ko": "",
-          "to": "Everland",
-          "to_ko": "",
-          "modes": [
-            "Resort shuttle / walk"
-          ],
-          "steps": [
-            "Same resort. Follow signs or ask staff for the in-resort shuttle to Everland."
-          ],
-          "time": "Short",
-          "fare": null,
+          "time": "5–8 min walk",
+          "fare": "Free",
           "check": null,
           "kakao_url": null,
           "naver_url": null
         },
         {
           "label": "D",
-          "from": "Everland",
-          "from_ko": "",
-          "to": "Myeongdong (BBQ dinner)",
-          "to_ko": "",
+          "from": "MAPLE AGIT / Sinnonhyeon Station",
+          "from_ko": "메이플 아지트·신논현역",
+          "to": "The Hyundai Seoul",
+          "to_ko": "더현대 서울",
           "modes": [
-            "Shuttle bus"
+            "Walk + Line 9 Express"
           ],
           "steps": [
-            "Return shuttle at the time on your ticket, then walk to dinner."
+            "Walk to Sinnonhyeon Station (신논현역).",
+            "Take Line 9 Express 3 stops (~12 min) to Yeouido Station.",
+            "Exit 3 underground walkway leads straight into The Hyundai Seoul."
           ],
-          "time": "About 1 h",
+          "time": "~25–30 min",
+          "fare": "~₩1,550",
+          "check": "Confirm Express train on Naver Map.",
+          "kakao_url": null,
+          "naver_url": "https://map.naver.com/p/entry/place/1386302181"
+        },
+        {
+          "label": "E",
+          "from": "The Hyundai Seoul",
+          "from_ko": "더현대 서울",
+          "to": "Chiikawa Shop, Yongsan I'Park Mall",
+          "to_ko": "용산 아이파크몰",
+          "modes": [
+            "Uber"
+          ],
+          "steps": [
+            "About 10-min Uber across the river to Yongsan I'Park Mall (용산 아이파크몰), Living Park 3F Dopamine Station."
+          ],
+          "time": "~10 min",
           "fare": null,
-          "check": null,
+          "check": "Set destination to 용산 아이파크몰.",
+          "kakao_url": null,
+          "naver_url": "https://map.naver.com/p/entry/place/1791636481"
+        },
+        {
+          "label": "F",
+          "from": "Yongsan I'Park Mall (Sinyongsan)",
+          "from_ko": "용산 아이파크몰·신용산역",
+          "to": "Myeongdong / Chungmuro stay (dinner)",
+          "to_ko": "명동·충무로",
+          "modes": [
+            "Line 4"
+          ],
+          "steps": [
+            "Walk to Sinyongsan Station and take Line 4 to Chungmuro (~15 min).",
+            "Korean BBQ (Wangbijib) or a light soup near the stay."
+          ],
+          "time": "~15 min",
+          "fare": "~₩1,550",
+          "check": "Confirm on Naver Map.",
           "kakao_url": null,
           "naver_url": null
         }
       ],
       "plan_b": {
         "label": "Plan B for Day 8",
-        "title": "Skip Everland: Seongsu, Seoul Forest, Goto Mall, Namsan",
-        "summary": "If the spa is sold out, it pours, or you would rather shop: the original Day 8 city day.",
+        "title": "Seongsu, Seoul Forest, Goto Mall, MAPLE AGIT, Namsan",
+        "summary": "Alternative city day: the original Seongsu / Seoul Forest / Goto Mall / MAPLE AGIT / Namsan day.",
         "booking_status": "Optional",
         "area": "Seongsu → Seoul Forest → Goto Mall → Gangnam (MAPLE AGIT) → Namsan",
         "walking": "About 7 km walking (estimate)",
@@ -5612,7 +5737,7 @@
       ],
       "breakfast": {
         "area": "Myeongdong / Chungmuro",
-        "intro": "Sun 20 Dec: the Everland shuttle leaves Myeongdong Stn Exit 1 at 9:00, so be done by about 8:40. Hadongkwan is closed on Sundays.",
+        "intro": "Sun 20 Dec: late relaxed start — leave around 10:30 for Starfield Library at COEX. Hadongkwan is closed on Sundays.",
         "spots": [
           {
             "id": "hijuk",
@@ -5684,116 +5809,28 @@
       "weekday": "Monday",
       "date_label": "Mon 21 Dec",
       "city": "Seoul",
-      "area": "Myeongdong / Chungmuro base → Gangnam (COEX Starfield Library, Samsung), Mangwon, Hongdae, The Hyundai Seoul, Yeouido, Yongsan, Noryangjin",
-      "title": "Starfield Library, Samsung Gangnam, Hongdae, river sunset, Chiikawa Shop, farewell sashimi",
-      "walking": "About 6–7 km walking (estimate)",
-      "rides": "6–7 subway rides (from Chungmuro, Line 4)",
-      "note": "Base: Myeongdong / Chungmuro Airbnb. Day 9 starts with Starfield Library (COEX) and Samsung Gangnam in the morning, then loops across west Seoul (Mangwon, Hongdae, Yeouido, Yongsan) and ends with farewell sashimi at Noryangjin, then home. At The Hyundai Seoul (Yeouido), collect the Korean Air free souvenir set at the Global Desk, 6F, before sunset. Lotte World Tower from old Day 6 can still swap in if you want more time in Gangnam. Night-view alts: Namsan (very close to the stay), Seoul Sky, Seoullo, Naksan. Banpo fountain off in winter.",
-      "planning_summary": "Starfield Library, COEX (10:00–10:40) → Samsung Gangnam flagship store (10:55–11:55) → Mangwon Market lunch (12:50–13:45) → Yeonnam-dong cafés → Hongdae → The Hyundai Seoul (collect the KE souvenir set at the Global Desk, 6F) → sunset at Yeouido Hangang Park → Chiikawa Shop at Yongsan I'Park Mall → farewell sashimi at Noryangjin (1 stop on Line 1) → home to pack for the 18:35 flight tomorrow.",
+      "area": "Myeongdong / Chungmuro → Mangwon → Yeonnam → Hongdae → Yeouido Hangang Park → Noryangjin → Myeongdong / Chungmuro",
+      "title": "Relaxed west Seoul: Mangwon lunch, Yeonnam cafés, Hongdae shops, river sunset, Noryangjin sashimi",
+      "walking": "About 4–5 km walking (estimate)",
+      "rides": "3–4 subway rides (from Chungmuro)",
+      "note": "Base: Myeongdong / Chungmuro Airbnb. Relaxed western-Seoul Monday after Day 8's indoor loop: start late at 11:30 for Mangwon Market lunch, Yeonnam-dong cafés, Hongdae shops (MUSINSA Store Hongdae, STAND OIL Hongdae), optional sunset at Yeouido Hangang Park, and farewell sashimi at Noryangjin Fish Market before heading home to pack. The Everland + Caribbean Bay Chiikawa day is kept below as Plan B. Night-view alts: Namsan (very close to the stay), Seoul Sky, Seoullo, Naksan. Banpo fountain off in winter.",
+      "planning_summary": "11:30 subway to Mangwon → Mangwon Market lunch (12:15–13:15) → Yeonnam-dong cafés (13:30–14:30) → Hongdae shops (14:30–16:15) → optional sunset at Yeouido Hangang Park (16:45–17:45) → farewell sashimi at Noryangjin (18:15–19:45) → home to pack for the 18:35 flight tomorrow.",
       "hero_photo": {
         "key": "mangwon"
       },
       "stops": [
         {
-          "time": "9:20–10:00",
+          "time": "11:30–12:15",
           "emoji": "🚇",
-          "place": "Line 4 Chungmuro → Dongdaemun History & Culture Park, then Line 2 to Samseong",
+          "place": "Subway from Chungmuro to Mangwon",
           "type": "transport",
-          "description": "Walk 3 min to Chungmuro Station, take Line 4 to Dongdaemun History & Culture Park, then transfer to Line 2 to Samseong Station (connected underground into Starfield COEX Mall). About 40 min from the Myeongdong / Chungmuro area.",
+          "description": "Subway from Chungmuro to Mangwon (about 40 min; check the route on Naver Map).",
           "restaurant": null,
           "cost_text": null,
           "cost_krw": null,
           "vs_singapore": null,
           "booking_status": "No booking needed",
-          "booking_note": "About 40 min total. Confirm exact train/transfer on Naver Map.",
-          "photos": [],
-          "nav": {
-            "name": "Starfield Library (COEX)",
-            "name_ko": "별마당도서관",
-            "lat": 37.5101676,
-            "lng": 127.0600884,
-            "naver_url": "https://map.naver.com/p/search/%EB%B3%84%EB%A7%88%EB%8B%B9%EB%8F%84%EC%84%9C%EA%B4%80"
-          }
-        },
-        {
-          "time": "10:00–10:40",
-          "emoji": "📚",
-          "place": "Starfield Library (별마당 도서관), COEX",
-          "type": "activity",
-          "description": "Free open library inside Starfield COEX Mall with 13 m tall bookshelves, one of Seoul's most photographed indoor spots. Right by Samseong Station (Line 2), connected underground.",
-          "restaurant": null,
-          "cost_text": "Free",
-          "cost_krw": null,
-          "vs_singapore": null,
-          "booking_status": "No booking needed",
-          "booking_note": "Starfield COEX Mall, Samseong-dong, Gangnam-gu.",
-          "photos": [
-            {
-              "key": "starfield"
-            }
-          ],
-          "nav": {
-            "name": "Starfield Library (COEX)",
-            "name_ko": "별마당도서관",
-            "lat": 37.5101676,
-            "lng": 127.0600884,
-            "naver_url": "https://map.naver.com/p/search/%EB%B3%84%EB%A7%88%EB%8B%B9%EB%8F%84%EC%84%9C%EA%B4%80"
-          }
-        },
-        {
-          "time": "10:40–10:55",
-          "emoji": "🚇",
-          "place": "Line 2 Samseong → Gangnam",
-          "type": "transport",
-          "description": "Take Line 2 west 3 stops from Samseong Station to Gangnam Station (about 6–8 min on the train, ~15 min door-to-door), then Exit 10, 1-minute walk to Samsung Gangnam.",
-          "restaurant": null,
-          "cost_text": null,
-          "cost_krw": null,
-          "vs_singapore": null,
-          "booking_status": "No booking needed",
-          "booking_note": "3 stops on Line 2 (Samseong → Gangnam), 1-min walk from Exit 10. Confirm route on Naver Map.",
-          "photos": [],
-          "nav": {
-            "name": "Samsung Gangnam",
-            "name_ko": "삼성 강남",
-            "lat": 37.4991451,
-            "lng": 127.0265329,
-            "naver_url": "https://map.naver.com/p/entry/place/1513678852"
-          }
-        },
-        {
-          "time": "10:55–11:55",
-          "emoji": "📱",
-          "place": "Samsung Gangnam flagship store (삼성 강남)",
-          "type": "activity",
-          "description": "Five floors: a Galaxy floor, a photo spot, media art, a café, and a service centre in the basement (handy for phone issues). 1-minute walk from Gangnam Station Exit 10. Open daily 10:00–20:00. Garmin note: nearby option is the Garmin Gangnam store at Dogok-ro 116, ground floor, open 11:00–20:00 daily, a short hop from Gangnam Station. The vívomove Trend (Garmin's analog hybrid watch) is discontinued in Korea, so stock is unlikely, but you can try on other vívomove models. It's cheaper on Amazon.sg (black, S$296.72) than in Korea. Garmin store list: https://www.garmin.com/ko-KR/buy/brand-store/",
-          "restaurant": null,
-          "cost_text": null,
-          "cost_krw": null,
-          "vs_singapore": null,
-          "booking_status": "No booking needed",
-          "booking_note": "Open daily 10:00–20:00. 1-min walk from Gangnam Station Exit 10.",
-          "photos": [],
-          "nav": {
-            "name": "Samsung Gangnam",
-            "name_ko": "삼성 강남",
-            "lat": 37.4991451,
-            "lng": 127.0265329,
-            "naver_url": "https://map.naver.com/p/entry/place/1513678852"
-          }
-        },
-        {
-          "time": "11:55–12:50",
-          "emoji": "🚇",
-          "place": "Line 2 Gangnam → Hapjeong, then Line 6 to Mangwon",
-          "type": "transport",
-          "description": "Take Line 2 west from Gangnam to Hapjeong, then transfer to Line 6 one stop to Mangwon. About 50–55 min door-to-door with the transfer and walk to Mangwon Market.",
-          "restaurant": null,
-          "cost_text": null,
-          "cost_krw": null,
-          "vs_singapore": null,
-          "booking_status": "No booking needed",
-          "booking_note": "1 transfer at Hapjeong (Line 2 + Line 6). Confirm route on Naver Map.",
+          "booking_note": "About 40 min. Check the route on Naver Map.",
           "photos": [],
           "nav": {
             "name": "Mangwon Market",
@@ -5804,11 +5841,11 @@
           }
         },
         {
-          "time": "12:50–13:45",
+          "time": "12:15–13:15",
           "emoji": "🥢",
           "place": "Mangwon Market lunch",
           "type": "meal",
-          "description": "Pork cutlet, tteokbokki and hotteok. A real local market. A late lunch after the morning in Gangnam.",
+          "description": "Pork cutlet, tteokbokki and hotteok. A real local market.",
           "restaurant": "Mangwon Market (Basak Macha pork cutlet)",
           "cost_text": "Tteokbokki ₩3,000–5,000 (S$2.96–4.93)",
           "cost_krw": {
@@ -5879,7 +5916,7 @@
           ]
         },
         {
-          "time": "13:55–14:30",
+          "time": "13:30–14:30",
           "emoji": "☕",
           "place": "Yeonnam-dong cafés",
           "type": "meal",
@@ -5949,11 +5986,11 @@
           ]
         },
         {
-          "time": "14:30–15:10",
+          "time": "14:30–16:15",
           "emoji": "👕",
           "place": "Hongdae shops",
           "type": "activity",
-          "description": "Indie fashion, vintage and stationery.",
+          "description": "Indie fashion, vintage and stationery, including MUSINSA Store Hongdae and STAND OIL Hongdae.",
           "restaurant": null,
           "cost_text": null,
           "cost_krw": null,
@@ -5974,36 +6011,11 @@
           }
         },
         {
-          "time": "15:30–16:45",
-          "emoji": "🏬",
-          "place": "The Hyundai Seoul",
-          "type": "activity",
-          "description": "Big, bright mall with a great food hall. Go to the Global Desk on 6F first for the free Korean Air souvenir set (pen, sticky notes, stickers, luggage sticker), then browse. Leave enough time to walk to Yeouido Hangang Park for sunset (~17:15). Korean Air international-passenger perk (non-Korean nationals only). The ticket must have been bought via the Korean Air website, app, service centre, or a regional office. Bring your foreign passport, your Korean Air boarding pass (keep the KE648 arrival boarding pass), and the Korean Air app. At the desk, complete the consent form and email verification. Valid until 31 Dec 2026 (KST). Side note: OSULLOC (B1) and Super Matcha are here for organic Korean matcha drinks and powder tins.",
-          "restaurant": null,
-          "cost_text": null,
-          "cost_krw": null,
-          "vs_singapore": null,
-          "booking_status": "No booking needed",
-          "booking_note": "Korean Air perk: collect at The Hyundai Seoul Global Desk, 6F. Valid until 31 Dec 2026 (KST). Free souvenir set. Do this before heading to the river so sunset is not rushed.",
-          "photos": [
-            {
-              "key": "hyundai"
-            }
-          ],
-          "nav": {
-            "name": "The Hyundai Seoul",
-            "name_ko": "더현대 서울",
-            "lat": 37.5259,
-            "lng": 126.9284,
-            "naver_url": "https://map.naver.com/p/entry/place/1386302181"
-          }
-        },
-        {
-          "time": "17:00–17:45",
+          "time": "16:45–17:45",
           "emoji": "🌇",
           "place": "Sunset at Yeouido Hangang Park",
           "type": "activity",
-          "description": "Walk to the river for sunset (about 17:15). The convenience-store ramyun machine is still there for a warm snack, but save room for dinner.",
+          "description": "(Optional) Walk to the river for sunset (about 17:15). The convenience-store ramyun machine is still there for a warm snack, but save room for dinner.",
           "restaurant": null,
           "cost_text": null,
           "cost_krw": null,
@@ -6024,32 +6036,11 @@
           }
         },
         {
-          "time": "18:00–19:00",
-          "emoji": "🐹",
-          "place": "Chiikawa Shop, Yongsan I'Park Mall",
-          "type": "activity",
-          "description": "Korea's first official permanent Chiikawa store (opened Feb 2026), inside I'Park Mall right at Yongsan Station. Plush toys and goods without the pop-up's booking rules. From Yeouido: taxi about 15 min. Afterwards Noryangjin is just 1 stop on Line 1.",
-          "restaurant": null,
-          "cost_text": null,
-          "cost_krw": null,
-          "vs_singapore": null,
-          "booking_status": "No booking needed",
-          "booking_note": "Normally walk-in. On some busy dates it has used Naver reservations only: check I'Park Mall / Chiikawa Korea notices a few days before. Ask the mall info desk for the floor.",
-          "photos": [],
-          "nav": {
-            "name": "I'Park Mall Yongsan (Chiikawa Shop)",
-            "name_ko": "아이파크몰 용산점",
-            "lat": 37.5294,
-            "lng": 126.9649,
-            "naver_url": "https://map.naver.com/p/entry/place/1791636481"
-          }
-        },
-        {
-          "time": "19:15–20:45",
+          "time": "18:15–19:45",
           "emoji": "🐟",
           "place": "Farewell dinner: Noryangjin Fish Market sashimi",
           "type": "meal",
-          "description": "Pick a fish on the 1F/2F sales floor and agree the price first. The stall slices it and sends it to a 2F restaurant, where you pay a table charge per person. Add the spicy fish stew (maeuntang) from the leftover bones.",
+          "description": "From Hongdae/Yeouido, head to Noryangjin (Line 1 / Line 9). Pick a fish on the 1F/2F sales floor and agree the price first. The stall slices it and sends it to a 2F restaurant, where you pay a table charge per person. Add the spicy fish stew (maeuntang) from the leftover bones.",
           "restaurant": "Noryangjin Fisheries Wholesale Market: buy on 1F/2F, eat at a 2F restaurant (choose on the day)",
           "cost_text": "Sashimi about ₩65,000 (S$64.04) for 450 g (reported, varies) + table charge ₩5,000 (S$4.93) pp (₩6,000 (S$5.91) without stew) + stew ₩10,000 (S$9.85) for 2",
           "cost_krw": {
@@ -6114,24 +6105,6 @@
         },
         {
           "order": 2,
-          "key": "starfield",
-          "name": "Starfield Library (COEX)",
-          "name_ko": "별마당도서관",
-          "lat": 37.5101676,
-          "lng": 127.0600884,
-          "naver_url": "https://map.naver.com/p/search/%EB%B3%84%EB%A7%88%EB%8B%B9%EB%8F%84%EC%84%9C%EA%B4%80"
-        },
-        {
-          "order": 3,
-          "key": "samsung_gangnam",
-          "name": "Samsung Gangnam",
-          "name_ko": "삼성 강남",
-          "lat": 37.4991451,
-          "lng": 127.0265329,
-          "naver_url": "https://map.naver.com/p/entry/place/1513678852"
-        },
-        {
-          "order": 4,
           "key": "mangwon",
           "name": "Mangwon Market",
           "name_ko": "망원시장",
@@ -6140,7 +6113,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/13305251"
         },
         {
-          "order": 5,
+          "order": 3,
           "key": "hongdae",
           "name": "Hongdae (Hongik Univ. Stn)",
           "name_ko": "홍대입구역",
@@ -6149,16 +6122,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/13466099"
         },
         {
-          "order": 6,
-          "key": "hyundai",
-          "name": "The Hyundai Seoul",
-          "name_ko": "더현대 서울",
-          "lat": 37.5259,
-          "lng": 126.9284,
-          "naver_url": "https://map.naver.com/p/entry/place/1386302181"
-        },
-        {
-          "order": 7,
+          "order": 4,
           "key": "hangang",
           "name": "Yeouido Hangang Park",
           "name_ko": "여의도한강공원",
@@ -6167,16 +6131,7 @@
           "naver_url": "https://map.naver.com/p/entry/place/13416869"
         },
         {
-          "order": 8,
-          "key": "yongsan",
-          "name": "Chiikawa Shop, Yongsan I'Park Mall",
-          "name_ko": "아이파크몰 용산점",
-          "lat": 37.5294,
-          "lng": 126.9649,
-          "naver_url": "https://map.naver.com/p/entry/place/1791636481"
-        },
-        {
-          "order": 9,
+          "order": 5,
           "key": "noryangjin",
           "name": "Noryangjin Fisheries Wholesale Market",
           "name_ko": "노량진수산시장",
@@ -6190,63 +6145,22 @@
           "label": "A",
           "from": "Myeongdong / Chungmuro stay",
           "from_ko": "명동·충무로 숙소",
-          "to": "Starfield Library (COEX)",
-          "to_ko": "별마당도서관",
-          "modes": [
-            "Line 4 + Line 2"
-          ],
-          "steps": [
-            "Walk 3 min to Chungmuro Station.",
-            "Take Line 4 to Dongdaemun History & Culture Park, then transfer to Line 2 to Samseong Station.",
-            "Exit underground directly into Starfield COEX Mall to Starfield Library. About 40 min in total (9:20–10:00)."
-          ],
-          "time": "about 40 min",
-          "fare": null,
-          "check": "Confirm on Naver Map.",
-          "kakao_url": null,
-          "naver_url": "https://map.naver.com/p/search/%EB%B3%84%EB%A7%88%EB%8B%B9%EB%8F%84%EC%84%9C%EA%B4%80"
-        },
-        {
-          "label": "B",
-          "from": "Starfield Library (COEX)",
-          "from_ko": "별마당도서관",
-          "to": "Samsung Gangnam",
-          "to_ko": "삼성 강남",
-          "modes": [
-            "Line 2"
-          ],
-          "steps": [
-            "Take Line 2 west 3 stops from Samseong Station to Gangnam Station.",
-            "Exit 10, 1-minute walk to Samsung Gangnam (~15 min door-to-door, 10:40–10:55)."
-          ],
-          "time": "~15 min (3 stops)",
-          "fare": null,
-          "check": "Confirm on Naver Map.",
-          "kakao_url": null,
-          "naver_url": "https://map.naver.com/p/entry/place/1513678852"
-        },
-        {
-          "label": "C",
-          "from": "Samsung Gangnam",
-          "from_ko": "삼성 강남",
           "to": "Mangwon Market",
           "to_ko": "망원시장",
           "modes": [
-            "Line 2 + Line 6"
+            "Subway"
           ],
           "steps": [
-            "Take Line 2 west from Gangnam to Hapjeong.",
-            "Transfer at Hapjeong to Line 6 one stop to Mangwon, then walk to Mangwon Market.",
-            "About 50–55 min door-to-door (11:55–12:50)."
+            "Subway from Chungmuro to Mangwon (about 40 min; check the route on Naver Map), then walk to Mangwon Market."
           ],
-          "time": "~50–55 min door-to-door",
+          "time": "about 40 min",
           "fare": null,
-          "check": "Confirm on Naver Map.",
+          "check": "Confirm route on Naver Map.",
           "kakao_url": null,
           "naver_url": "https://map.naver.com/p/entry/place/13305251"
         },
         {
-          "label": "D",
+          "label": "B",
           "from": "Mangwon",
           "from_ko": "망원",
           "to": "Yeonnam / Hongdae",
@@ -6255,7 +6169,7 @@
             "Walk"
           ],
           "steps": [
-            "Walk to Yeonnam cafés and into Hongdae."
+            "Walk to Yeonnam cafés and into Hongdae (MUSINSA Store Hongdae, STAND OIL Hongdae)."
           ],
           "time": "15–25 min",
           "fare": "Free",
@@ -6264,17 +6178,17 @@
           "naver_url": null
         },
         {
-          "label": "E",
+          "label": "C",
           "from": "Hongdae",
           "from_ko": "홍대",
-          "to": "The Hyundai Seoul / Yeouido",
-          "to_ko": "더현대 서울·여의도",
+          "to": "Yeouido Hangang Park (optional)",
+          "to_ko": "여의도한강공원",
           "modes": [
-            "Line 2 + Line 5",
-            "or walk + subway"
+            "Subway",
+            "or taxi"
           ],
           "steps": [
-            "Subway toward Yeouido / The Hyundai Seoul (check Naver Map)."
+            "Subway toward Yeouinaru / Yeouido Hangang Park (check Naver Map), or a short taxi."
           ],
           "time": "20–30 min",
           "fare": "~₩1,550–2,150",
@@ -6283,45 +6197,25 @@
           "naver_url": null
         },
         {
-          "label": "F",
-          "from": "Yeouido Hangang Park",
-          "from_ko": "여의도한강공원",
-          "to": "Yongsan I'Park Mall",
-          "to_ko": "아이파크몰 용산점",
-          "modes": [
-            "Taxi",
-            "or subway"
-          ],
-          "steps": [
-            "Kakao T across the river to Yongsan Station / I'Park Mall, about 15 min.",
-            "Or subway via Naver Map (Line 5 / Line 1), about 25–30 min."
-          ],
-          "time": "15–30 min",
-          "fare": "Taxi estimate ₩8,000–12,000; subway ~₩1,550",
-          "check": "Taxi estimate.",
-          "kakao_url": null,
-          "naver_url": null
-        },
-        {
-          "label": "G",
-          "from": "Yongsan",
-          "from_ko": "용산",
+          "label": "D",
+          "from": "Yeouido / Hongdae",
+          "from_ko": "여의도·홍대",
           "to": "Noryangjin Fish Market",
           "to_ko": "노량진수산시장",
           "modes": [
-            "Line 1"
+            "Line 9 / Line 1"
           ],
           "steps": [
-            "Line 1 from Yongsan, 1 stop to Noryangjin, then follow the signs / overpass to the fish market."
+            "Noryangjin is on Line 1 / Line 9 (short ride from Yeouido on Line 9, or via Line 2/1 from Hongdae). Follow signs / overpass to the fish market."
           ],
-          "time": "10–15 min",
+          "time": "10–25 min",
           "fare": "~₩1,550 (S$1.53)",
-          "check": null,
+          "check": "Confirm on Naver Map.",
           "kakao_url": null,
-          "naver_url": null
+          "naver_url": "https://map.naver.com/p/entry/place/13400819"
         },
         {
-          "label": "H",
+          "label": "E",
           "from": "Noryangjin",
           "from_ko": "노량진",
           "to": "Myeongdong / Chungmuro stay (home to pack)",
@@ -6331,8 +6225,7 @@
             "or taxi"
           ],
           "steps": [
-            "Line 1 toward Seoul Station, then Line 4 three stops to Chungmuro; or Line 1 to City Hall / transfer as directed by Kakao Map.",
-            "Farewell dinner in Myeongdong is a short walk from the stay. Taxi is fine if you are tired after Noryangjin."
+            "Line 1 toward Seoul Station, then Line 4 three stops to Chungmuro; or taxi home to pack."
           ],
           "time": "20–35 min",
           "fare": "Subway ~₩1,550–2,150; taxi estimate ₩15,000–22,000",
@@ -6350,7 +6243,7 @@
       ],
       "breakfast": {
         "area": "Myeongdong / Chungmuro",
-        "intro": "Mon 21 Dec: leave around 9:20 so you reach Starfield Library at COEX by 10:00. Pick a spot open early (Flat Slipper, Lucky Seoul, Sounds of Apple or Hijuk Hijuk from 07:00–08:00), or go to Hadongkwan early (opens 07:00) before it sells out.",
+        "intro": "Mon 21 Dec: late relaxed start — leave around 11:30 for Mangwon Market. Hadongkwan is open Mondays (07:00–16:00, go earlier before it sells out), or pick Flat Slipper, Lucky Seoul, Sounds of Apple or Hijuk Hijuk.",
         "spots": [
           {
             "id": "hadong",
@@ -6428,6 +6321,315 @@
             "vs_singapore": "abalone porridge in Singapore is roughly S$12–20 (rough estimate, not looked up)",
             "naver_url": "https://map.naver.com/p/entry/place/19754007"
           }
+        ]
+      },
+      "plan_b": {
+        "label": "Plan B for Day 9",
+        "title": "Everland + Caribbean Bay Chiikawa day",
+        "summary": "Chiikawa Winter Spa at Caribbean Bay + Everland Chiikawa festival. Mon 21 Dec is the last day of the 19–21 Dec Chiikawa mascot weekend, with lighter weekday crowds.",
+        "booking_status": "Optional",
+        "area": "Myeongdong → Caribbean Bay + Everland (Yongin) → Myeongdong",
+        "walking": "About 5–7 km walking inside the resort (estimate)",
+        "rides": "Round-trip shuttle bus (about 1 h each way)",
+        "stops": [
+          {
+            "time": "9:00–9:20",
+            "emoji": "🚌",
+            "place": "Shuttle to Everland (Myeongdong Stn Exit 1)",
+            "type": "transport",
+            "description": "Walk 5–10 min from the stay to Myeongdong Stn Exit 1. The shuttle leaves about 9:20 and takes about an hour. Pack swimwear, a towel and a plastic bag for wet things.",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "Needs booking",
+            "booking_note": "Book a round-trip Everland/Caribbean Bay shuttle (about ₩12,000 return; Creatrip / Pelago / KKday). Check the exact stop and return time on your ticket.",
+            "photos": [
+              {
+                "key": "myeongdong"
+              }
+            ],
+            "nav": {
+              "name": "Myeongdong Stn Exit 1",
+              "name_ko": "명동역 1번출구",
+              "naver_url": "https://map.naver.com/p/entry/place/13490479"
+            }
+          },
+          {
+            "time": "10:30–13:30",
+            "emoji": "♨️",
+            "place": "Chiikawa Winter Spa at Caribbean Bay",
+            "type": "activity",
+            "description": "Chiikawa-themed winter spa (3 Dec 2026 – 1 Mar 2027): six character saunas, a hinoki bath with Chiikawa sculptures, a warm lazy river and photo spots. Limited Chiikawa goods are released from mid-December.",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "Needs booking",
+            "booking_note": "Buy the Caribbean Bay ticket online (foreigner e-tickets are cheaper than the gate). Spa hours and prices for the event were not published when checked (7 Dec): confirm on the official site. Mon 21 Dec is the last day of the 19–21 Dec Chiikawa mascot weekend, with lighter weekday crowds.",
+            "photos": [],
+            "nav": {
+              "name": "Caribbean Bay",
+              "name_ko": "캐리비안베이",
+              "naver_url": "https://map.naver.com/p/entry/place/12113040"
+            }
+          },
+          {
+            "time": "13:30",
+            "emoji": "🍜",
+            "place": "Lunch at the resort",
+            "type": "meal",
+            "description": "Eat inside Caribbean Bay or at Everland after you cross over.",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": null,
+            "photos": [
+              {
+                "key": "everland"
+              }
+            ],
+            "nav": {
+              "name": "Everland",
+              "name_ko": "에버랜드",
+              "naver_url": "https://map.naver.com/p/entry/place/11574457"
+            },
+            "backups": [
+              {
+                "name": "Everland restaurants",
+                "query": "에버랜드 식당",
+                "note": "Food courts and snack stands throughout the park.",
+                "naver_url": "https://map.naver.com/p/search/%EC%97%90%EB%B2%84%EB%9E%9C%EB%93%9C%20%EC%8B%9D%EB%8B%B9%20%EC%84%9C%EC%9A%B8"
+              },
+              {
+                "name": "Caribbean Bay food court",
+                "query": "캐리비안베이 푸드코트",
+                "note": "Eat before leaving the spa.",
+                "naver_url": "https://map.naver.com/p/search/%EC%BA%90%EB%A6%AC%EB%B9%84%EC%95%88%EB%B2%A0%EC%9D%B4%20%ED%91%B8%EB%93%9C%EC%BD%94%ED%8A%B8%20%EC%84%9C%EC%9A%B8"
+              }
+            ],
+            "nearby_query": "에버랜드 맛집",
+            "geo": [
+              {
+                "name": "Everland",
+                "name_ko": "에버랜드",
+                "lat": 37.29197,
+                "lng": 127.20262,
+                "precision": "area",
+                "source": "osm-nominatim",
+                "role": "primary"
+              },
+              {
+                "name": "Everland restaurants",
+                "name_ko": "에버랜드 식당",
+                "lat": 37.2939,
+                "lng": 127.2025,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "backup"
+              },
+              {
+                "name": "Caribbean Bay food court",
+                "name_ko": "캐리비안베이 푸드코트",
+                "lat": 37.2939,
+                "lng": 127.2025,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "backup"
+              }
+            ]
+          },
+          {
+            "time": "14:30–17:30",
+            "emoji": "🎄",
+            "place": "Everland: Chiikawa \"Holiday Wish\" festival",
+            "type": "activity",
+            "description": "Everland's Chiikawa winter festival starts 19 Dec — Mon 21 Dec is the last day of the 19–21 Dec Chiikawa mascot weekend, with lighter weekday crowds. Same-day Caribbean Bay visitors get free Everland entry. Hunt for the Everland-only Chiikawa goods and the Christmas lights at dusk.",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": "Free same day with your Caribbean Bay ticket (bring the ticket). Some outdoor rides may not run in winter.",
+            "photos": [
+              {
+                "key": "everland"
+              }
+            ],
+            "nav": {
+              "name": "Everland",
+              "name_ko": "에버랜드",
+              "naver_url": "https://map.naver.com/p/entry/place/11574457"
+            }
+          },
+          {
+            "time": "18:00",
+            "emoji": "🚌",
+            "place": "Shuttle back to Myeongdong",
+            "type": "transport",
+            "description": "Take the return shuttle at the time on your ticket (about an hour). Taxi back is expensive.",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "Needs booking",
+            "booking_note": "Part of the round-trip shuttle booking.",
+            "photos": [],
+            "nav": {
+              "name": "Myeongdong Stn",
+              "name_ko": "명동역",
+              "naver_url": "https://map.naver.com/p/entry/place/13490479"
+            }
+          },
+          {
+            "time": "20:00",
+            "emoji": "🥩",
+            "place": "Korean BBQ dinner",
+            "type": "meal",
+            "description": "Back from Everland on the shuttle, straight to Korean BBQ in Myeongdong, a short walk from the stay.",
+            "restaurant": "Wangbijib Myeongdong (staff grill for you), or a backup below",
+            "cost_text": "Samgyeopsal 200 g ₩21,321 (S$21.01) (Seoul average)",
+            "cost_krw": {
+              "min": 21321,
+              "max": 21321
+            },
+            "vs_singapore": "39% cheaper than Seorae SG, same 200 g, S$33.47 incl. service and GST",
+            "booking_status": "TBD",
+            "booking_note": "Your one Korean BBQ of the trip. Wangbijib has several Myeongdong branches: pick the nearest on Naver.",
+            "photos": [
+              {
+                "key": "kbbq"
+              }
+            ],
+            "nav": {
+              "name": "Wangbijib Myeongdong",
+              "name_ko": "왕비집 명동",
+              "naver_url": "https://map.naver.com/p/entry/place/19866576"
+            },
+            "backups": [
+              {
+                "name": "Dookupsam Myeongdong",
+                "query": "두껍삼 명동",
+                "note": "Thick pork belly, staff grill; about 11:30–22:40.",
+                "naver_url": "https://map.naver.com/p/entry/place/1235482141"
+              },
+              {
+                "name": "Pork belly near Myeongdong",
+                "query": "명동 삼겹살",
+                "note": "Plenty of samgyeopsal places a short walk away.",
+                "naver_url": "https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%20%EC%82%BC%EA%B2%B9%EC%82%B4"
+              }
+            ],
+            "nearby_query": "명동 고기집",
+            "geo": [
+              {
+                "name": "Wangbijib Myeongdong (staff grill for you)",
+                "name_ko": "왕비집 명동",
+                "lat": 37.56439,
+                "lng": 126.9847,
+                "precision": "exact",
+                "source": "osm-nominatim",
+                "role": "primary"
+              },
+              {
+                "name": "Dookupsam Myeongdong",
+                "name_ko": "두껍삼 명동",
+                "lat": 37.5636,
+                "lng": 126.985,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "backup"
+              },
+              {
+                "name": "Pork belly near Myeongdong",
+                "name_ko": "명동 삼겹살",
+                "lat": 37.5636,
+                "lng": 126.985,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "backup"
+              }
+            ]
+          }
+        ],
+        "directions": [
+          {
+            "label": "A",
+            "from": "Chungmuro stay",
+            "from_ko": "",
+            "to": "Myeongdong Stn Exit 1 (shuttle)",
+            "to_ko": "",
+            "modes": [
+              "Walk"
+            ],
+            "steps": [
+              "Walk 5–10 min to Myeongdong Stn Exit 1. Be there by 9:10."
+            ],
+            "time": "10 min",
+            "fare": null,
+            "check": null,
+            "kakao_url": null,
+            "naver_url": null
+          },
+          {
+            "label": "B",
+            "from": "Myeongdong",
+            "from_ko": "",
+            "to": "Caribbean Bay / Everland",
+            "to_ko": "",
+            "modes": [
+              "Shuttle bus"
+            ],
+            "steps": [
+              "Booked shuttle, about an hour. Get off at Caribbean Bay first."
+            ],
+            "time": "About 1 h",
+            "fare": "≈₩12,000 return (shuttle booking)",
+            "check": null,
+            "kakao_url": null,
+            "naver_url": null
+          },
+          {
+            "label": "C",
+            "from": "Caribbean Bay",
+            "from_ko": "",
+            "to": "Everland",
+            "to_ko": "",
+            "modes": [
+              "Resort shuttle / walk"
+            ],
+            "steps": [
+              "Same resort. Follow signs or ask staff for the in-resort shuttle to Everland."
+            ],
+            "time": "Short",
+            "fare": null,
+            "check": null,
+            "kakao_url": null,
+            "naver_url": null
+          },
+          {
+            "label": "D",
+            "from": "Everland",
+            "from_ko": "",
+            "to": "Myeongdong (BBQ dinner)",
+            "to_ko": "",
+            "modes": [
+              "Shuttle bus"
+            ],
+            "steps": [
+              "Return shuttle at the time on your ticket, then walk to dinner."
+            ],
+            "time": "About 1 h",
+            "fare": null,
+            "check": null,
+            "kakao_url": null,
+            "naver_url": null
+          }
+        ],
+        "notes": [
+          "If the shuttle is fully booked: red bus 4105 from Seoul Station Bus Transfer Center (₩3,200 each way), or subway Suin-Bundang Line to Giheung, then the EverLine, then Everland's free shuttle."
         ]
       }
     },
@@ -8151,7 +8353,7 @@
           ],
           [
             "d8-swim",
-            "Day 8 Caribbean Bay: swimwear, flip-flops, a bag for wet things"
+            "Day 9 Plan B Caribbean Bay: swimwear, flip-flops, a bag for wet things"
           ],
           [
             "nights",
@@ -19250,135 +19452,21 @@
         "id": "d8",
         "date": "2026-12-20",
         "rain_risk": "low",
-        "summary": "Seoul about 24% light snow flurries, -3 to 3°C. Wet version keeps Seongsu's shops and Ramura (all indoor), then swaps Seoul Forest, Goto Mall and Namsan for Lotte World Aquarium and Seoul Sky.",
-        "note": "Sunday: everything open. Seongsu to Jamsil is about 15 minutes on Line 2. Seoul Sky opens 10:30 and closes 22:00 Sun–Thu; last entry one hour before. Goto Mall is dropped to keep the day relaxed; swap it back if you prefer shopping to the Aquarium.",
+        "summary": "Seoul about 24% light snow flurries, -3 to 3°C. Today's Gangnam → Yeouido → Yongsan loop is already 100% indoor (subway + underground mall links + short Uber), so the wet/cold plan follows the exact same schedule.",
+        "note": "Sunday: everything open. Starfield Library/COEX, Samsung Gangnam, MAPLE AGIT, The Hyundai Seoul and Yongsan I'Park Mall are all indoors; use the underground links at Samseong (COEX) and Yeouido Exit 3 (The Hyundai Seoul) and take a ~10-min Uber from The Hyundai Seoul to Yongsan I'Park Mall to stay out of the cold/snow.",
         "stops": [
           {
-            "time": "10:30–12:30",
-            "emoji": "🛍️",
-            "place": "Seongsu cafés and concept stores",
-            "type": "activity",
-            "description": "Olive Young N Seongsu, Musinsa and small Korean brands. Cafés and concept stores are indoors; hop between them by taxi.",
-            "restaurant": null,
-            "cost_text": null,
-            "cost_krw": null,
-            "vs_singapore": null,
-            "booking_status": "No booking needed",
-            "booking_note": null,
-            "photos": []
-          },
-          {
-            "time": "12:30",
-            "emoji": "🍜",
-            "place": "Lunch at Ramura (a friend's pick)",
-            "type": "meal",
-            "description": "Book on CatchTable first. Check the branch and hours.",
-            "restaurant": "Ramura",
-            "cost_text": "Kalguksu ₩10,038 (S$9.89) (Seoul average)",
-            "cost_krw": {
-              "min": 10038,
-              "max": 10038
-            },
-            "vs_singapore": "63% cheaper than Seorae kalguksu in SG S$25.90 before service and GST",
-            "booking_status": "Needs booking",
-            "booking_note": "Book on CatchTable; branch and hours not confirmed",
-            "photos": [],
-            "geo": [
-              {
-                "name": "Ramura",
-                "name_ko": "라무라",
-                "lat": 37.53982,
-                "lng": 127.05597,
-                "precision": "exact",
-                "source": "osm-nominatim",
-                "role": "primary"
-              }
-            ]
-          },
-          {
-            "time": "14:00–16:00",
-            "emoji": "🐠",
-            "place": "Lotte World Aquarium, Jamsil (replaces Seoul Forest)",
-            "type": "activity",
-            "description": "Large indoor aquarium inside Lotte World Mall with the long tunnel and shark tank. Warm and photogenic. It is 15 minutes from Seongsu on Line 2.",
-            "restaurant": null,
-            "cost_text": "₩37,000 (S$36.45) adult",
-            "cost_krw": {
-              "min": 37000,
-              "max": 37000
-            },
-            "vs_singapore": "S.E.A. Aquarium in Singapore is about S$40+ for adults",
-            "booking_status": "No booking needed",
-            "booking_note": "Sun: 10:00–22:00, last entry one hour before closing. Online tickets can be cheaper.",
-            "photos": []
-          },
-          {
-            "time": "16:15–18:30",
-            "emoji": "🌆",
-            "place": "Seoul Sky, Lotte World Tower at dusk (replaces Goto Mall and Namsan Tower)",
-            "type": "activity",
-            "description": "Indoor observatory on floors 117–123, with a sunset view of Seoul and the Han River. Better than the open-air Namsan cable car in snow and wind. Combined with the Aquarium costs less.",
-            "restaurant": null,
-            "cost_text": "₩33,000 (S$32.51); Aquarium + Sky combo ₩62,000 (S$61.08) (saves ₩8,000 (S$7.88))",
-            "cost_krw": {
-              "min": 33000,
-              "max": 62000
-            },
-            "vs_singapore": "Singapore Flyer is about S$40",
-            "booking_status": "No booking needed",
-            "booking_note": "Opens 10:30; Sun last entry 21:00. Visibility can be poor in snow, so check the day-of forecast.",
-            "photos": []
-          },
-          {
-            "time": "18:45–20:15",
-            "emoji": "🍖",
-            "place": "Korean BBQ dinner in Lotte World Mall / Jamsil (replaces dinner near Namsan)",
-            "type": "meal",
-            "description": "Eat BBQ at a restaurant in Lotte World Mall, then taxi or subway back to Myeongdong. Alternatively go back to Myeongdong and eat there if you prefer.",
-            "restaurant": "Lotte World Mall restaurants",
-            "cost_text": "Samgyeopsal 200 g ₩21,321 (S$21.01)",
-            "cost_krw": {
-              "min": 21321,
-              "max": 21321
-            },
-            "vs_singapore": "Singapore Korean BBQ is about S$25–40 pp",
-            "booking_status": "No booking needed",
-            "booking_note": "Book ahead on a weekend evening.",
-            "photos": [],
-            "geo": [
-              {
-                "name": "Lotte World Mall restaurants",
-                "name_ko": "롯데월드몰",
-                "lat": 37.51285,
-                "lng": 127.1018,
-                "precision": "exact",
-                "source": "osm-nominatim",
-                "role": "primary"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "day": 9,
-        "id": "d9",
-        "date": "2026-12-21",
-        "rain_risk": "low",
-        "summary": "Dry-ish Seoul (15%, -4 to 4°C). Morning starts indoors at Starfield Library at COEX (10:00–10:40) and Samsung Gangnam (10:55–11:55), and almost all the day is indoors already; only the cold Yeouido sunset is swapped for more time at The Hyundai Seoul and IFC Mall.",
-        "note": "Monday: Sejong Story is closed Mondays. The Hyundai Seoul is open 10:30–20:00 Mon–Thu. Chiikawa Clinic popup at The Hyundai (5F) is reservation-only via PopcornD Play. Sounds Forest Christmas Village needs booking or an on-site waitlist. Noryangjin Fish Market is under a roof.",
-        "stops": [
-          {
-            "time": "9:20–10:00",
+            "time": "10:30–11:00",
             "emoji": "🚇",
-            "place": "Line 4 Chungmuro → Dongdaemun History & Culture Park, then Line 2 to Samseong",
+            "place": "Line 4 Chungmuro → Euljiro 3-ga, then Line 2 direct to Samseong (COEX)",
             "type": "transport",
-            "description": "Walk 3 min to Chungmuro Station, take Line 4 to Dongdaemun History & Culture Park, then transfer to Line 2 to Samseong Station (connected underground into Starfield COEX Mall). About 40 min from the Myeongdong / Chungmuro area.",
+            "description": "Walk 3 min to Chungmuro Station, Line 4 one stop to Euljiro 3-ga, then Line 2 direct to Samseong (no further transfers, connected underground into Starfield COEX Mall). About 30 min.",
             "restaurant": null,
             "cost_text": null,
             "cost_krw": null,
             "vs_singapore": null,
             "booking_status": "No booking needed",
-            "booking_note": "About 40 min total. Confirm exact train/transfer on Naver Map.",
+            "booking_note": "About 30 min total. Confirm route on Naver Map.",
             "photos": [],
             "nav": {
               "name": "Starfield Library (COEX)",
@@ -19389,7 +19477,7 @@
             }
           },
           {
-            "time": "10:00–10:40",
+            "time": "11:00–12:00",
             "emoji": "📚",
             "place": "Starfield Library (별마당 도서관), COEX",
             "type": "activity",
@@ -19414,38 +19502,82 @@
             }
           },
           {
-            "time": "10:40–10:55",
-            "emoji": "🚇",
-            "place": "Line 2 Samseong → Gangnam",
-            "type": "transport",
-            "description": "Take Line 2 west 3 stops from Samseong Station to Gangnam Station (about 6–8 min on the train, ~15 min door-to-door), then Exit 10, 1-minute walk to Samsung Gangnam.",
-            "restaurant": null,
+            "time": "12:00–13:00",
+            "emoji": "🍜",
+            "place": "Lunch at COEX / Starfield COEX Mall",
+            "type": "meal",
+            "description": "Eat inside Starfield COEX Mall (connected underground to Starfield Library).",
+            "restaurant": "Starfield COEX Mall (choose inside the mall)",
             "cost_text": null,
             "cost_krw": null,
             "vs_singapore": null,
             "booking_status": "No booking needed",
-            "booking_note": "3 stops on Line 2 (Samseong → Gangnam), 1-min walk from Exit 10. Confirm route on Naver Map.",
+            "booking_note": null,
             "photos": [],
             "nav": {
-              "name": "Samsung Gangnam",
-              "name_ko": "삼성 강남",
-              "lat": 37.4991451,
-              "lng": 127.0265329,
-              "naver_url": "https://map.naver.com/p/entry/place/1513678852"
-            }
+              "name": "Starfield COEX Mall",
+              "name_ko": "스타필드 코엑스몰",
+              "lat": 37.5101676,
+              "lng": 127.0600884,
+              "naver_url": "https://map.naver.com/p/search/%EC%BD%94%EC%97%91%EC%8A%A4%EB%AA%B0%20%EB%A7%9B%EC%A7%91"
+            },
+            "backups": [
+              {
+                "name": "Starfield COEX Mall food court",
+                "query": "스타필드 코엑스몰 푸드코트",
+                "note": "Food court and casual dining inside the mall.",
+                "naver_url": "https://map.naver.com/p/search/%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%20%EC%BD%94%EC%97%91%EC%8A%A4%EB%AA%B0%20%ED%91%B8%EB%93%9C%EC%BD%94%ED%8A%B8"
+              },
+              {
+                "name": "Restaurants in COEX Mall",
+                "query": "코엑스몰 식당",
+                "note": "Restaurants across B1/B2 inside COEX Mall.",
+                "naver_url": "https://map.naver.com/p/search/%EC%BD%94%EC%97%91%EC%8A%A4%EB%AA%B0%20%EC%8B%9D%EB%8B%B9"
+              }
+            ],
+            "nearby_query": "코엑스몰 맛집",
+            "geo": [
+              {
+                "name": "Starfield COEX Mall",
+                "name_ko": "스타필드 코엑스몰",
+                "lat": 37.5101676,
+                "lng": 127.0600884,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "primary"
+              },
+              {
+                "name": "Starfield COEX Mall food court",
+                "name_ko": "스타필드 코엑스몰 푸드코트",
+                "lat": 37.5101676,
+                "lng": 127.0600884,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "backup"
+              },
+              {
+                "name": "Restaurants in COEX Mall",
+                "name_ko": "코엑스몰 식당",
+                "lat": 37.5101676,
+                "lng": 127.0600884,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "backup"
+              }
+            ]
           },
           {
-            "time": "10:55–11:55",
+            "time": "13:15–14:30",
             "emoji": "📱",
             "place": "Samsung Gangnam flagship store (삼성 강남)",
             "type": "activity",
-            "description": "Five floors: a Galaxy floor, a photo spot, media art, a café, and a service centre in the basement (handy for phone issues). 1-minute walk from Gangnam Station Exit 10. Open daily 10:00–20:00. Garmin note: nearby option is the Garmin Gangnam store at Dogok-ro 116, ground floor, open 11:00–20:00 daily, a short hop from Gangnam Station. The vívomove Trend (Garmin's analog hybrid watch) is discontinued in Korea, so stock is unlikely, but you can try on other vívomove models. It's cheaper on Amazon.sg (black, S$296.72) than in Korea. Garmin store list: https://www.garmin.com/ko-KR/buy/brand-store/",
+            "description": "Getting there: Line 2, 3 stops Samseong → Gangnam, Exit 10, 1-min walk. Open Sun 10:00–20:00 (daily). Five floors: a Galaxy floor, a photo spot, media art, a café, and a service centre in the basement (handy for phone issues). Garmin note: nearby option is the Garmin Gangnam store at Dogok-ro 116, ground floor, open 11:00–20:00 daily, a short hop from Gangnam Station. The vívomove Trend (Garmin's analog hybrid watch) is discontinued in Korea, so stock is unlikely, but you can try on other vívomove models. It's cheaper on Amazon.sg (black, S$296.72) than in Korea. Garmin store list: https://www.garmin.com/ko-KR/buy/brand-store/",
             "restaurant": null,
             "cost_text": null,
             "cost_krw": null,
             "vs_singapore": null,
             "booking_status": "No booking needed",
-            "booking_note": "Open daily 10:00–20:00. 1-min walk from Gangnam Station Exit 10.",
+            "booking_note": "Open Sun 10:00–20:00 (daily 10:00–20:00). Line 2, 3 stops Samseong → Gangnam, Exit 10, 1-min walk.",
             "photos": [],
             "nav": {
               "name": "Samsung Gangnam",
@@ -19456,17 +19588,163 @@
             }
           },
           {
-            "time": "11:55–12:50",
-            "emoji": "🚇",
-            "place": "Line 2 Gangnam → Hapjeong, then Line 6 to Mangwon",
-            "type": "transport",
-            "description": "Take Line 2 west from Gangnam to Hapjeong, then transfer to Line 6 one stop to Mangwon. About 50–55 min door-to-door with the transfer and walk to Mangwon Market.",
+            "time": "14:40–16:00",
+            "emoji": "🍁",
+            "place": "MAPLE AGIT (메이플 아지트) — Gangnam Station Exit 4",
+            "type": "activity",
+            "description": "Nexon's permanent MapleStory flagship space (364 Gangnam-daero, 1F, right outside Gangnam Station Exit 4). Goods shop (10:00–21:00, free entry) has Orange Mushroom & Pink Bean displays, plushies, job keyrings, gaming gear, and a DIY custom keycap zone. A 24h Maple-themed PC bang inside serves themed drinks (Slime Green Grape Ade, Pink Bean Strawberry Latte, Orange Mushroom Ade) and snacks. 5–8 min walk from Samsung Gangnam. Mostly indoors once inside; take a short walk or quick taxi in heavy snow.",
+            "restaurant": null,
+            "cost_text": "Goods shop free to enter · Themed drinks ₩5,500–6,500 (S$5.42–S$6.40); snacks ₩7,500–9,500 (S$7.39–S$9.36); non-member PC ₩3,000 (S$2.96) per 50 min",
+            "cost_krw": null,
+            "vs_singapore": "themed drinks are similar to S$6–8 café drinks in Singapore",
+            "booking_status": "No booking needed",
+            "booking_note": "Goods shop closes 21:00; PC bang is 24h. Taxi address: 서울특별시 강남구 강남대로 364 1층 (강남역 4번 출구 메이플 아지트).",
+            "photos": [],
+            "nav": {
+              "name": "MAPLE AGIT, Gangnam Station Exit 4",
+              "name_ko": "메이플 아지트",
+              "lat": 37.498,
+              "lng": 127.0276
+            }
+          },
+          {
+            "time": "16:30–18:30",
+            "emoji": "🏬",
+            "place": "The Hyundai Seoul",
+            "type": "activity",
+            "description": "Big, bright mall with a great food hall. Getting there: walk to Sinnonhyeon Station (신논현역), Line 9 Express 3 stops (~12 min) to Yeouido Station Exit 3, underground walkway straight in. Open Sun 10:30–20:30 (Sunday afternoon is busy). Go to the Global Desk on 6F first for the free Korean Air souvenir set (pen, sticky notes, stickers, luggage sticker), then browse. Korean Air international-passenger perk (non-Korean nationals only). The ticket must have been bought via the Korean Air website, app, service centre, or a regional office. Bring your foreign passport, your Korean Air boarding pass (keep the KE648 arrival boarding pass), and the Korean Air app. At the desk, complete the consent form and email verification. Valid until 31 Dec 2026 (KST). Side note: OSULLOC (B1) and Super Matcha are here for organic Korean matcha drinks and powder tins. Underground walkway from Yeouido Exit 3 keeps you completely out of the cold/snow.",
             "restaurant": null,
             "cost_text": null,
             "cost_krw": null,
             "vs_singapore": null,
             "booking_status": "No booking needed",
-            "booking_note": "1 transfer at Hapjeong (Line 2 + Line 6). Confirm route on Naver Map.",
+            "booking_note": "Korean Air perk: collect at The Hyundai Seoul Global Desk, 6F. Valid until 31 Dec 2026 (KST). Free souvenir set. Open Sun 10:30–20:30; Sunday afternoon is busy.",
+            "photos": [
+              {
+                "key": "hyundai"
+              }
+            ],
+            "nav": {
+              "name": "The Hyundai Seoul",
+              "name_ko": "더현대 서울",
+              "lat": 37.5259,
+              "lng": 126.9284,
+              "naver_url": "https://map.naver.com/p/entry/place/1386302181"
+            }
+          },
+          {
+            "time": "18:45–20:00",
+            "emoji": "🐹",
+            "place": "Chiikawa Shop, Yongsan I'Park Mall",
+            "type": "activity",
+            "description": "Korea's first official permanent Chiikawa store (opened Feb 2026), inside I'Park Mall right at Yongsan Station (Living Park 3F Dopamine Station, open daily 10:30–22:00, card only — no cash). Plush toys and goods without the pop-up's booking rules. About 10-min Uber (용산 아이파크몰) from The Hyundai Seoul.",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": "Living Park 3F Dopamine Station; open daily 10:30–22:00; card only (no cash). Normally walk-in. On some busy dates it has used Naver reservations only: check I'Park Mall / Chiikawa Korea notices.",
+            "photos": [],
+            "nav": {
+              "name": "I'Park Mall Yongsan (Chiikawa Shop)",
+              "name_ko": "아이파크몰 용산점",
+              "lat": 37.5294,
+              "lng": 126.9649,
+              "naver_url": "https://map.naver.com/p/entry/place/1791636481"
+            }
+          },
+          {
+            "time": "20:30",
+            "emoji": "🥩",
+            "place": "Korean BBQ dinner",
+            "type": "meal",
+            "description": "Line 4 Sinyongsan → Chungmuro (~15 min), back near the stay. Korean BBQ (Wangbijib) or a light soup if still recovering.",
+            "restaurant": "Wangbijib Myeongdong (staff grill for you), or a backup below",
+            "cost_text": "Samgyeopsal 200 g ₩21,321 (S$21.01) (Seoul average)",
+            "cost_krw": {
+              "min": 21321,
+              "max": 21321
+            },
+            "vs_singapore": "39% cheaper than Seorae SG, same 200 g, S$33.47 incl. service and GST",
+            "booking_status": "TBD",
+            "booking_note": "Your one Korean BBQ of the trip. Wangbijib has several Myeongdong branches: pick the nearest on Naver.",
+            "photos": [
+              {
+                "key": "kbbq"
+              }
+            ],
+            "nav": {
+              "name": "Wangbijib Myeongdong",
+              "name_ko": "왕비집 명동",
+              "naver_url": "https://map.naver.com/p/entry/place/19866576"
+            },
+            "backups": [
+              {
+                "name": "Dookupsam Myeongdong",
+                "query": "두껍삼 명동",
+                "note": "Thick pork belly, staff grill; about 11:30–22:40.",
+                "naver_url": "https://map.naver.com/p/entry/place/1235482141"
+              },
+              {
+                "name": "Pork belly near Myeongdong",
+                "query": "명동 삼겹살",
+                "note": "Plenty of samgyeopsal places a short walk away.",
+                "naver_url": "https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%20%EC%82%BC%EA%B2%B9%EC%82%B4"
+              }
+            ],
+            "nearby_query": "명동 고기집",
+            "geo": [
+              {
+                "name": "Wangbijib Myeongdong (staff grill for you)",
+                "name_ko": "왕비집 명동",
+                "lat": 37.56439,
+                "lng": 126.9847,
+                "precision": "exact",
+                "source": "osm-nominatim",
+                "role": "primary"
+              },
+              {
+                "name": "Dookupsam Myeongdong",
+                "name_ko": "두껍삼 명동",
+                "lat": 37.5636,
+                "lng": 126.985,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "backup"
+              },
+              {
+                "name": "Pork belly near Myeongdong",
+                "name_ko": "명동 삼겹살",
+                "lat": 37.5636,
+                "lng": 126.985,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "backup"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": 9,
+        "id": "d9",
+        "date": "2026-12-21",
+        "rain_risk": "low",
+        "summary": "Dry-ish Seoul (15%, -4 to 4°C). Relaxed west-Seoul day: late start at 11:30 for Mangwon Market lunch (partly covered), indoor Yeonnam-dong cafés, Hongdae shops (MUSINSA Store Hongdae, STAND OIL Hongdae) instead of the cold river sunset, and under-roof sashimi at Noryangjin Fish Market.",
+        "note": "Monday: Mangwon Market lanes are partly covered; Yeonnam-dong cafés and Hongdae shops (MUSINSA Store Hongdae, STAND OIL Hongdae) keep you mostly indoors if it drizzles or turns cold. Noryangjin Fish Market is under a roof.",
+        "stops": [
+          {
+            "time": "11:30–12:15",
+            "emoji": "🚇",
+            "place": "Subway from Chungmuro to Mangwon",
+            "type": "transport",
+            "description": "Subway from Chungmuro to Mangwon (about 40 min; check the route on Naver Map).",
+            "restaurant": null,
+            "cost_text": null,
+            "cost_krw": null,
+            "vs_singapore": null,
+            "booking_status": "No booking needed",
+            "booking_note": "About 40 min. Check the route on Naver Map.",
             "photos": [],
             "nav": {
               "name": "Mangwon Market",
@@ -19477,11 +19755,11 @@
             }
           },
           {
-            "time": "12:50–13:45",
+            "time": "12:15–13:15",
             "emoji": "🥢",
             "place": "Mangwon Market lunch",
             "type": "meal",
-            "description": "Pork cutlet, tteokbokki and hotteok. A real local market. Market lanes are partly covered; bring an umbrella. A late lunch after the morning in Gangnam.",
+            "description": "Pork cutlet, tteokbokki and hotteok. A real local market. Market lanes are partly covered; bring an umbrella.",
             "restaurant": "Mangwon Market (Basak Macha pork cutlet)",
             "cost_text": "Tteokbokki ₩3,000–5,000 (S$2.96–4.93)",
             "cost_krw": {
@@ -19492,20 +19770,60 @@
             "booking_status": "No booking needed",
             "booking_note": null,
             "photos": [],
+            "nav": {
+              "name": "Mangwon Market",
+              "name_ko": "망원시장",
+              "lat": 37.55662,
+              "lng": 126.90605,
+              "naver_url": "https://map.naver.com/p/entry/place/13305251"
+            },
+            "backups": [
+              {
+                "name": "Mangwon Market kalguksu",
+                "query": "망원시장 칼국수",
+                "note": "Cheap knife-cut noodles inside the market.",
+                "naver_url": "https://map.naver.com/p/search/%EB%A7%9D%EC%9B%90%EC%8B%9C%EC%9E%A5%20%EC%B9%BC%EA%B5%AD%EC%88%98"
+              },
+              {
+                "name": "Stuffed peppers & tteokbokki",
+                "query": "망원시장 고추튀김",
+                "note": "Fried stuffed peppers and spicy rice cakes.",
+                "naver_url": "https://map.naver.com/p/search/%EB%A7%9D%EC%9B%90%EC%8B%9C%EC%9E%A5%20%EA%B3%A0%EC%B6%94%ED%8A%80%EA%B9%80"
+              }
+            ],
+            "nearby_query": "망원시장 맛집",
             "geo": [
               {
                 "name": "Mangwon Market (Basak Macha pork cutlet)",
-                "name_ko": "바삭마차",
+                "name_ko": "망원시장",
                 "lat": 37.55533,
                 "lng": 126.90658,
                 "precision": "exact",
                 "source": "osm-nominatim",
                 "role": "primary"
+              },
+              {
+                "name": "Mangwon Market kalguksu",
+                "name_ko": "망원시장 칼국수",
+                "lat": 37.55662,
+                "lng": 126.90605,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "backup"
+              },
+              {
+                "name": "Stuffed peppers & tteokbokki",
+                "name_ko": "망원시장 고추튀김",
+                "lat": 37.55662,
+                "lng": 126.90605,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "backup"
               }
             ]
           },
           {
-            "time": "13:55–14:30",
+            "time": "13:30–14:30",
             "emoji": "☕",
             "place": "Yeonnam-dong cafés",
             "type": "meal",
@@ -19520,55 +19838,83 @@
             "booking_status": "No booking needed",
             "booking_note": null,
             "photos": [],
+            "nav": {
+              "name": "Yeonnam-dong cafés",
+              "name_ko": "연남동 카페",
+              "naver_url": "https://map.naver.com/p/search/%EC%97%B0%EB%82%A8%EB%8F%99%20%EC%B9%B4%ED%8E%98%20%EC%84%9C%EC%9A%B8"
+            },
+            "backups": [
+              {
+                "name": "La Touchante",
+                "query": "La Touchante 망원",
+                "note": "Cake café by Mangwon Market west gate 2.",
+                "naver_url": "https://map.naver.com/p/search/La%20Touchante%20%EB%A7%9D%EC%9B%90"
+              },
+              {
+                "name": "Deep Blue Lake",
+                "query": "딥블루레이크 망원",
+                "note": "Coffee in a blue building near Mangwon Stn.",
+                "naver_url": "https://map.naver.com/p/search/%EB%94%A5%EB%B8%94%EB%A3%A8%EB%A0%88%EC%9D%B4%ED%81%AC%20%EB%A7%9D%EC%9B%90"
+              }
+            ],
+            "nearby_query": "연남동 카페",
             "geo": [
               {
                 "name": "TBD (Yeonnam-dong café)",
-                "name_ko": "",
+                "name_ko": "연남동 카페",
                 "lat": 37.55749,
                 "lng": 126.92483,
                 "precision": "area",
                 "source": "area-centre",
                 "role": "primary"
+              },
+              {
+                "name": "La Touchante",
+                "name_ko": "La Touchante 망원",
+                "lat": 37.55662,
+                "lng": 126.90605,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "backup"
+              },
+              {
+                "name": "Deep Blue Lake",
+                "name_ko": "딥블루레이크 망원",
+                "lat": 37.55662,
+                "lng": 126.90605,
+                "precision": "area",
+                "source": "area-centre",
+                "role": "backup"
               }
             ]
           },
           {
-            "time": "14:30–15:10",
+            "time": "14:30–17:45",
             "emoji": "👕",
-            "place": "Hongdae shops",
+            "place": "Hongdae shops & indoor cafés (replaces Yeouido Hangang sunset)",
             "type": "activity",
-            "description": "Indie fashion, vintage and stationery.",
+            "description": "Indie fashion, vintage and stationery — including MUSINSA Store Hongdae and STAND OIL Hongdae. Stay longer in Hongdae shops and indoor Yeonnam/Hongdae cafés instead of the cold river sunset.",
             "restaurant": null,
             "cost_text": null,
             "cost_krw": null,
             "vs_singapore": null,
             "booking_status": "No booking needed",
             "booking_note": null,
-            "photos": []
-          },
-          {
-            "time": "15:45–19:00",
-            "emoji": "🏬",
-            "place": "The Hyundai Seoul + IFC Mall, Yeouido (replaces Yeouido Hangang sunset)",
-            "type": "activity",
-            "description": "The Hyundai Seoul has the Sounds Forest indoor garden, brand stores and a good food hall. If you booked a slot, do the Chiikawa Clinic popup on 5F. IFC Mall is a short walk for extra shops. Skip the freezing river sunset. Side note: OSULLOC (B1) and Super Matcha are here for organic Korean matcha drinks and powder tins.",
-            "restaurant": null,
-            "cost_text": "Free to browse; café ₩6,500 (S$6.40)–₩9,000 (S$8.87)",
-            "cost_krw": {
-              "min": 0,
-              "max": 9000
-            },
-            "vs_singapore": "Similar to a Singapore mall café (S$6–9)",
-            "booking_status": "Optional – reserve popup",
-            "booking_note": "Chiikawa Clinic 100% reservation via PopcornD Play; Sounds Forest Christmas Village booking or waitlist. Mon hours 10:30–20:00.",
-            "photos": []
+            "photos": [],
+            "nav": {
+              "name": "Hongdae (Hongik Univ. Stn)",
+              "name_ko": "홍대입구역",
+              "lat": 37.55749,
+              "lng": 126.92483,
+              "naver_url": "https://map.naver.com/p/entry/place/13466099"
+            }
           },
           {
             "time": "18:15–19:45",
             "emoji": "🐟",
-            "place": "Noryangjin Fish Market sashimi dinner",
+            "place": "Farewell dinner: Noryangjin Fish Market sashimi",
             "type": "meal",
-            "description": "Pick a fish on the 1F/2F sales floor and agree the price first. The stall slices it and sends it to a 2F restaurant, where you pay a table charge per person. Add the spicy fish stew (maeuntang) from the leftover bones. Indoor market building; taxi from Yeouido is about 15 minutes.",
+            "description": "From Hongdae, head to Noryangjin (Line 1 / Line 9). Pick a fish on the 1F/2F sales floor and agree the price first. The stall slices it and sends it to a 2F restaurant, where you pay a table charge per person. Add the spicy fish stew (maeuntang) from the leftover bones. Indoor market building.",
             "restaurant": "Noryangjin Fisheries Wholesale Market: buy on 1F/2F, eat at a 2F restaurant (choose on the day)",
             "cost_text": "Sashimi about ₩65,000 (S$64.04) for 450 g (reported, varies) + table charge ₩5,000 (S$4.93) pp (₩6,000 (S$5.91) without stew) + stew ₩10,000 (S$9.85) for 2",
             "cost_krw": {
@@ -19577,8 +19923,24 @@
             },
             "vs_singapore": "no data for Singapore",
             "booking_status": "No booking needed",
-            "booking_note": "Agree the fish price before paying; check the restaurant's posted table charge before sitting. Market retail open daily (general section 01:30–22:00).",
+            "booking_note": "Agree the fish price before paying; check the restaurant's posted table charge before sitting. Market retail open daily (general section 01:30–22:00). Restaurants are on 2F and 5F; one review rates 5F better.",
             "photos": [],
+            "nav": {
+              "name": "Noryangjin Fisheries Wholesale Market",
+              "name_ko": "노량진수산시장",
+              "lat": 37.51472,
+              "lng": 126.93774,
+              "naver_url": "https://map.naver.com/p/entry/place/13400819"
+            },
+            "backups": [
+              {
+                "name": "5th-floor restaurants",
+                "query": "노량진수산시장",
+                "note": "Same building: one review rates 5F better than 2F. Agree prices first.",
+                "naver_url": "https://map.naver.com/p/entry/place/13400819"
+              }
+            ],
+            "nearby_query": "노량진 맛집",
             "geo": [
               {
                 "name": "Noryangjin Fisheries Wholesale Market: buy on 1F/2F, eat at a 2F restaurant (choose on the day)",
@@ -19588,43 +19950,15 @@
                 "precision": "exact",
                 "source": "osm-nominatim",
                 "role": "primary"
-              }
-            ]
-          },
-          {
-            "time": "20:00–21:30",
-            "emoji": "🥩",
-            "place": "Farewell dinner (Wangbijib Myeongdong or nearby)",
-            "type": "meal",
-            "description": "Celebratory BBQ. Wangbijib in Myeongdong is the old-plan pick and is now a short walk from the Chungmuro stay — no cross-town trip at the end of the day.",
-            "restaurant": "Wangbijib Myeongdong (alt: BBQ buffet near Hongdae)",
-            "cost_text": "BBQ buffet about S$14 (₩14,500) (friend's guide, unchecked)",
-            "cost_krw": {
-              "min": 14500,
-              "max": 14500
-            },
-            "vs_singapore": "60% cheaper than SG BBQ buffet dinner S$28.90–29.90++",
-            "booking_status": "TBD",
-            "booking_note": "Last order 21:00. Price shown on page is the BBQ-buffet alternative (friend's guide, unchecked); Wangbijib price not on page. Convenient walk home to Chungmuro.",
-            "photos": [],
-            "geo": [
-              {
-                "name": "Wangbijib Myeongdong",
-                "name_ko": "왕비집",
-                "lat": 37.56439,
-                "lng": 126.9847,
-                "precision": "exact",
-                "source": "osm-nominatim",
-                "role": "primary"
               },
               {
-                "name": "BBQ buffet near Hongdae",
-                "name_ko": "",
-                "lat": 37.55749,
-                "lng": 126.92483,
-                "precision": "area",
-                "source": "area-centre",
-                "role": "primary"
+                "name": "5th-floor restaurants",
+                "name_ko": "노량진수산시장",
+                "lat": 37.51472,
+                "lng": 126.93774,
+                "precision": "exact",
+                "source": "osm-nominatim",
+                "role": "backup"
               }
             ]
           }

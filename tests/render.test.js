@@ -229,7 +229,13 @@ async function launchBrowser() {
   check('d7 Namsan is optional', (await page.locator('.tli.optional h4', { hasText: 'Namsan' }).count()) === 1);
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d8');
   await page.waitForSelector('.dayhead');
-  check('d8 has the Chiikawa spa', (await page.locator('.tlcard:not(.planbtl) .tli h4', { hasText: 'Chiikawa Winter Spa' }).count()) === 1);
+  check('d8 main has Starfield Library, Samsung Gangnam (13:15–14:30), MAPLE AGIT, The Hyundai Seoul, Chiikawa Shop',
+    (await page.locator('.tlcard:not(.planbtl) .tli h4', { hasText: 'Starfield Library' }).count()) === 1 &&
+    (await page.locator('.tlcard:not(.planbtl) .tli', { hasText: 'Samsung Gangnam flagship store' }).locator('.ttime').textContent()) === '13:15–14:30' &&
+    (await page.locator('.tlcard:not(.planbtl) .tli h4', { hasText: 'MAPLE AGIT' }).count()) === 1 &&
+    (await page.locator('.tlcard:not(.planbtl) .tli h4', { hasText: 'The Hyundai Seoul' }).count()) === 1 &&
+    (await page.locator('.tlcard:not(.planbtl) .tli h4', { hasText: 'Chiikawa Shop' }).count()) === 1 &&
+    (await page.locator('a.nb-naver[href="https://map.naver.com/p/entry/place/1513678852"]').count()) >= 1);
   check('d8 keeps Korean BBQ', (await page.locator('.tlcard:not(.planbtl) .tli h4', { hasText: 'Korean BBQ' }).count()) === 1);
   check('d8 Plan B has Seongsu', (await page.locator('.planbtl .tli h4', { hasText: 'Seongsu' }).count()) === 1);
   const pbStops = await page.locator('.planbtl .tli h4').allTextContents();
@@ -249,23 +255,25 @@ async function launchBrowser() {
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d9');
   await page.waitForSelector('.dayhead');
   check('d9 has no Wangbijib stop', (await page.locator('.tli h4', { hasText: 'Wangbijib' }).count()) === 0);
-  check('d9 has the Chiikawa Shop, no Clinic', (await page.locator('.tli h4', { hasText: 'Chiikawa Shop' }).count()) === 1 && (await page.locator('.tli h4', { hasText: 'Clinic' }).count()) === 0);
-  check('d9 has Starfield 10:00–10:40, Samsung Gangnam 10:55–11:55, Mangwon 12:50–13:45, Sunset 17:00–17:45',
-    (await page.locator('.tli', { hasText: 'Samsung Gangnam flagship store' }).locator('.ttime').textContent()) === '10:55–11:55' &&
-    (await page.locator('.tli', { has: page.locator('h4', { hasText: 'Starfield Library' }) }).locator('.ttime').textContent()) === '10:00–10:40' &&
-    (await page.locator('.tli', { hasText: 'Mangwon Market lunch' }).locator('.ttime').textContent()) === '12:50–13:45' &&
-    (await page.locator('.tli', { hasText: 'Sunset at Yeouido Hangang Park' }).locator('.ttime').textContent()) === '17:00–17:45' &&
-    (await page.locator('a.nb-naver[href="https://map.naver.com/p/entry/place/1513678852"]').count()) >= 1);
+  check('d9 main has no Chiikawa Shop, Starfield, Samsung Gangnam, or The Hyundai Seoul; Plan B has Chiikawa Winter Spa',
+    (await page.locator('.tlcard:not(.planbtl) .tli h4', { hasText: 'Chiikawa Shop' }).count()) === 0 &&
+    (await page.locator('.tlcard:not(.planbtl) .tli h4', { hasText: 'Starfield Library' }).count()) === 0 &&
+    (await page.locator('.tlcard:not(.planbtl) .tli h4', { hasText: 'Samsung Gangnam' }).count()) === 0 &&
+    (await page.locator('.tlcard:not(.planbtl) .tli h4', { hasText: 'The Hyundai Seoul' }).count()) === 0 &&
+    (await page.locator('.planbtl .tli h4', { hasText: 'Chiikawa Winter Spa' }).count()) === 1);
+  check('d9 has Mangwon 12:15–13:15, Sunset 16:45–17:45, Noryangjin 18:15–19:45',
+    (await page.locator('.tlcard:not(.planbtl) .tli', { hasText: 'Mangwon Market lunch' }).locator('.ttime').textContent()) === '12:15–13:15' &&
+    (await page.locator('.tlcard:not(.planbtl) .tli', { hasText: 'Sunset at Yeouido Hangang Park' }).locator('.ttime').textContent()) === '16:45–17:45' &&
+    (await page.locator('.tlcard:not(.planbtl) .tli', { hasText: 'Noryangjin Fish Market sashimi' }).locator('.ttime').textContent()) === '18:15–19:45');
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d9/wet');
   await page.waitForSelector('#day-panel-wet .wetcard');
-  check('d9/wet has Starfield 10:00–10:40, Samsung Gangnam 10:55–11:55 and Mangwon 12:50–13:45',
-    (await page.locator('#day-panel-wet .tli', { hasText: 'Samsung Gangnam flagship store' }).locator('.ttime').textContent()) === '10:55–11:55' &&
-    (await page.locator('#day-panel-wet .tli', { has: page.locator('h4', { hasText: 'Starfield Library' }) }).locator('.ttime').textContent()) === '10:00–10:40' &&
-    (await page.locator('#day-panel-wet .tli', { hasText: 'Mangwon Market lunch' }).locator('.ttime').textContent()) === '12:50–13:45');
+  check('d9/wet has Mangwon 12:15–13:15 and no Starfield Library',
+    (await page.locator('#day-panel-wet .tli', { hasText: 'Mangwon Market lunch' }).locator('.ttime').textContent()) === '12:15–13:15' &&
+    (await page.locator('#day-panel-wet .tli h4', { hasText: 'Starfield Library' }).count()) === 0);
   await page.setViewportSize({ width: 412, height: 915 });
-  for (const d9Hash of ['#d9', '#d9/wet']) {
-    await page.goto(ORIGIN + '/?now=2026-12-30T10:00' + d9Hash);
-    const panelSel = d9Hash === '#d9/wet' ? '#day-panel-wet' : '#day-panel-normal';
+  for (const d8Hash of ['#d8', '#d8/wet']) {
+    await page.goto(ORIGIN + '/?now=2026-12-30T10:00' + d8Hash);
+    const panelSel = d8Hash === '#d8/wet' ? '#day-panel-wet' : '#day-panel-normal';
     await page.waitForSelector(panelSel + ' .tcard');
     const samsung = page.locator(panelSel + ' .tli', { hasText: 'Samsung Gangnam flagship store' }).locator('.tcard');
     const ov = await samsung.evaluate((c) => {
@@ -282,7 +290,7 @@ async function launchBrowser() {
         cardClientW: c.clientWidth
       };
     });
-    check(d9Hash + ' Samsung card shows Garmin note without overflow at 412px', ov.ok, JSON.stringify(ov));
+    check(d8Hash + ' Samsung card shows Garmin note without overflow at 412px', ov.ok, JSON.stringify(ov));
   }
   await page.setViewportSize({ width: 390, height: 844 });
 
@@ -792,7 +800,7 @@ async function launchBrowser() {
     const days = document.querySelectorAll('.cl-day').length;
     const wetMarkers = document.querySelectorAll('.cl-kind-wet').length;
     const visitedTiles = document.querySelectorAll('.cl-tile.is-visited').length;
-    return /^2 \/ \d+/.test(overall) && cities === 2 && days === 10 && wetMarkers === 17 && visitedTiles === 2 &&
+    return /^2 \/ \d+/.test(overall) && cities === 2 && days === 10 && wetMarkers === 13 && visitedTiles === 2 &&
       document.querySelector('.cl-tile[data-visit-id="d4-normal-0"]').classList.contains('is-visited') &&
       document.querySelector('.cl-tile[data-visit-id="d4-normal-5"]').classList.contains('is-visited');
   }));
@@ -809,10 +817,10 @@ async function launchBrowser() {
     (await page.locator('.cl-tile').count()) === 2 && (await page.locator('.cl-tile.is-visited').count()) === 2);
   await page.locator('.cl-filter[data-cl-filter="unvisited"]').click();
   check('To revisit filter hides visited tiles',
-    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 103);
+    (await page.locator('.cl-tile.is-visited').count()) === 0 && (await page.locator('.cl-tile').count()) === 101);
   await page.locator('.cl-filter[data-cl-filter="all"]').click();
-  check('Checklist contains a MAPLE AGIT tile',
-    (await page.locator('.cl-day[data-day-id="d8"] .cl-tile', { hasText: 'MAPLE AGIT' }).count()) === 1);
+  check('Checklist contains MAPLE AGIT tiles on d8 (main + Plan B)',
+    (await page.locator('.cl-day[data-day-id="d8"] .cl-tile', { hasText: 'MAPLE AGIT' }).count()) === 2);
 
   // Toggle on Checklist syncs back to Day view (and Day 4 remembers Wet mode from kr2026-daymode).
   await page.locator('.cl-tile[data-visit-id="d4-normal-0"]').click();
@@ -1064,7 +1072,7 @@ async function launchBrowser() {
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d9');
   await page.waitForSelector('.dayhead');
   check('Generic TBD restaurant line on d9 Yeonnam-dong cafés gets no trigger',
-    (await page.locator('.tli').nth(1).locator('.restaurant .me-name').count()) === 0);
+    (await page.locator('.tli', { hasText: 'Yeonnam-dong cafés' }).locator('.restaurant .me-name').count()) === 0);
 
   // 3b) Restaurant lines with alternatives always show the primary restaurant's photo (not an alt's).
   const restCases = [
@@ -1090,17 +1098,17 @@ async function launchBrowser() {
   check('d6 Gwangalli dinner heading picks primary Ojingeoranghaemurirang',
     Boolean(d6HeadSrc && d6HeadSrc.endsWith('/gwangalli-3-ojingeoranghaemurirang.jpg')), d6HeadSrc);
 
-  // 4) Day wet view: d8/wet Ramura has preview; d7/wet generic "Dinner in Myeongdong" gets none.
+  // 4) Day wet view: d8/wet Korean BBQ dinner has preview; d7/wet generic "Dinner in Myeongdong" gets none.
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d8/wet');
   await page.waitForSelector('.wetcard');
-  const d8WetBtn = page.locator('#day-panel-wet .tli h4 .me-name').first();
+  const d8WetBtn = page.locator('#day-panel-wet .tli', { hasText: 'Korean BBQ dinner' }).locator('h4 .me-name');
   const d8WetPopId = await d8WetBtn.getAttribute('aria-controls');
   await d8WetBtn.tap();
   await page.waitForFunction((id) => {
     const img = document.querySelector('#' + id + ' img');
     return img && img.complete && img.naturalWidth > 0;
   }, d8WetPopId, { timeout: 5000 });
-  check('Wet day meal stop (Ramura on d8/wet) opens popover with loaded img',
+  check('Wet day meal stop (Korean BBQ dinner on d8/wet) opens popover with loaded img',
     (await d8WetBtn.getAttribute('aria-expanded')) === 'true');
   await page.keyboard.press('Escape');
   await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d7/wet');
@@ -1251,8 +1259,8 @@ async function launchBrowser() {
   check('sw precaches all 800px photos', photos.every((f) => sw.includes('img/photos/' + f)));
   const pre = JSON.parse('[' + /PRECACHE = \[([\s\S]*?)\];/.exec(sw)[1] + ']');
   check('every precached file exists', pre.every((f) => f === './' || fs.existsSync(path.join(ROOT, f))));
-  check('sw is v30, precaches app.js/styles.css, and does not precache must-eat photos',
-    sw.includes("VERSION = 'kr2026-v38-2026-12-18'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
+  check('sw is v39, precaches app.js/styles.css, and does not precache must-eat photos',
+    sw.includes("VERSION = 'kr2026-v39-2026-12-20'") && pre.includes('app.js') && pre.includes('styles.css') && !pre.some((f) => f.includes('must-eat')));
 
   // 8) Phase 2: Collapsible lazy Leaflet maps + offline SVG fallback across Day timelines, Right-now, and Must-eat.
   const mapCtx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });

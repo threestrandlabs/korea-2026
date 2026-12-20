@@ -161,16 +161,16 @@ async function tapAndVerifyNaverLink(ctx, page, link, label) {
     }
   }
 
-  // Verify Taxi card button still works on d9
-  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d9');
+  // Verify Taxi card button still works on d8
+  await page.goto(ORIGIN + '/?now=2026-12-30T10:00#d8');
   await page.waitForSelector('.dayhead');
   const samsungTaxi = page.locator('.tli', { hasText: 'Samsung Gangnam flagship store' }).locator('.nb-taxi');
   await samsungTaxi.tap();
-  check('d9 Samsung Gangnam Taxi card opens', (await page.locator('.taxi-ko').textContent()) === '삼성 강남');
+  check('d8 Samsung Gangnam Taxi card opens', (await page.locator('.taxi-ko').textContent()) === '삼성 강남');
   await page.locator('[data-action="close-taxi"]').tap();
-  check('d9 Taxi card closes', await page.locator('.taxicard').isHidden());
+  check('d8 Taxi card closes', await page.locator('.taxicard').isHidden());
 
-  // 2) Right now panel (21 Dec 10:30 KST -> Day 9 Samsung Gangnam)
+  // 2) Right now panel (21 Dec 10:30 KST -> Day 9 Mangwon transport)
   await page.goto(ORIGIN + '/?now=2026-12-21T10:30#overview');
   await page.waitForSelector('#right-now');
   await tapAndVerifyNaverLink(ctx, page, page.locator('#right-now .rn-stop-links a.nb-naver').first(), 'Right now stop Naver');

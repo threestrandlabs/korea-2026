@@ -133,12 +133,16 @@ if sum(1 for s in DAYS['d9']['stops'] if s['type'] == 'meal' and 'dinner' in s['
 opt = sorted(day['id'] for day in d['days'] for s in day['stops'] if s.get('optional'))
 if opt != ['d2', 'd3', 'd6', 'd7']:
     err('optional tags wrong: %s' % opt)
-hy = [s for s in DAYS['d9']['stops'] if s['place'] == 'The Hyundai Seoul'][0]
-if hy['nav']['lng'] > 126.95:
+hy = [s for s in DAYS['d8']['stops'] if s['place'] == 'The Hyundai Seoul']
+if not hy:
+    err('d8 missing The Hyundai Seoul stop')
+elif hy[0]['nav']['lng'] > 126.95:
     err('The Hyundai Seoul is not in Yeouido')
-for p in DAYS['d9']['map_pins']:
-    if p['name'] == 'The Hyundai Seoul' and p['lng'] > 126.95:
-        err('d9 Hyundai pin not in Yeouido')
+hy_pins = [p for p in DAYS['d8']['map_pins'] if p['name'] == 'The Hyundai Seoul']
+if not hy_pins:
+    err('d8 missing The Hyundai Seoul pin')
+elif any(p['lng'] > 126.95 for p in hy_pins):
+    err('d8 Hyundai pin not in Yeouido')
 booked = sorted(set(s['place'] for day in d['days'] for s in day['stops']
                     if s.get('booking_status') == 'Booked' and s['type'] not in ('hotel', 'flight')))
 if booked != ['Haircut at Bellarsi The Blue, Seochon', 'KTX Seoul → Busan']:
